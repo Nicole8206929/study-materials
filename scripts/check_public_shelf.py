@@ -68,8 +68,11 @@ def validate():
         preview = book['preview']
         assert 1 <= len(preview['images']) == preview['pageCount'] <= data['previewLimit']
         source_pages = preview.get('sourcePageCount') or book.get('pages')
-        if book['format'] == 'PDF' and isinstance(source_pages, int) and source_pages > 1:
-            assert preview['pageCount'] < source_pages, f"Preview contains a complete book: {book['id']}"
+        if isinstance(source_pages, int) and source_pages > 0:
+            if source_pages == 1:
+                assert preview.get('kind') == 'title-card' and preview['pageCount'] == 1, 'Single-page documents require a title card'
+            else:
+                assert preview['pageCount'] < source_pages, f"Preview contains a complete book: {book['id']}"
         for image in preview['images']:
             assert re.fullmatch(r'previews/[A-Za-z0-9_-]+/page-\d{3}\.webp', image)
             assert image.startswith(f"previews/{book['id']}/")

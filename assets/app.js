@@ -264,7 +264,7 @@ function bookCard(book) {
   if (book.year) labels.push(String(book.year));
   meta.append(...labels.filter(Boolean).map(label => node("span", "", label)));
   const actions = node("div", "actions");
-  const preview = node("button", "view", `试读 ${book.previewImages.length} 页`);
+  const preview = node("button", "view", book.preview.kind === "title-card" ? "查看题名卡" : `试读 ${book.previewImages.length} 页`);
   preview.type = "button";
   preview.setAttribute("aria-label", `${preview.textContent}《${book.title}》`);
   preview.addEventListener("click", () => previewBook(book));
@@ -377,16 +377,17 @@ function render() {
 
 function previewBook(book) {
   $("previewTitle").textContent = book.title;
-  $("previewHelp").textContent = `当前展示前 ${book.previewImages.length} 页试读，完整原件已锁定。`;
+  const titleCard = book.preview.kind === "title-card";
+  $("previewHelp").textContent = titleCard ? "这份资料只有一页，访客可查看题名卡。完整原件仅本人可用。" : `当前展示前 ${book.previewImages.length} 页试读，完整原件已锁定。`;
   $("previewPages").replaceChildren(...book.previewImages.map((url, index) => {
     const figure = node("figure", "preview-page");
     const picture = node("img", "");
     picture.src = url;
-    picture.alt = `《${book.title}》试读第 ${index + 1} 页`;
+    picture.alt = titleCard ? `《${book.title}》题名卡` : `《${book.title}》试读第 ${index + 1} 页`;
     picture.loading = index ? "lazy" : "eager";
     picture.decoding = "async";
     picture.addEventListener("error", () => { picture.hidden = true; figure.append(node("p", "", "此页暂时无法加载，请检查网络后重新打开试读。")); }, { once: true });
-    figure.append(picture, node("figcaption", "", `第 ${index + 1} 页 · 试读`));
+    figure.append(picture, node("figcaption", "", titleCard ? "书目题名卡" : `第 ${index + 1} 页 · 试读`));
     return figure;
   }));
   $("previewModal").showModal();

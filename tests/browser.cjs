@@ -113,6 +113,12 @@ const bookBySearchTitle = text => {
     assert.deepEqual(await page.locator('.book img').evaluateAll(images=>images.map(image=>image.getAttribute('src'))),[
       new URL(hostile.books[0].preview.images[0],page.url()).href
     ]);
+    const singlePage = {...catalog.books[0], pages:1, preview:{kind:'title-card', sourcePageCount:1, pageCount:1, images:catalog.books[0].preview.images.slice(0,1)}};
+    await page.route('**/books.json', route => route.fulfill({json:{...catalog, books:[singlePage]}}));
+    await page.reload(); await page.locator('.view').click();
+    assert.equal(await page.locator('.view').innerText(), '查看题名卡');
+    assert.equal(await page.locator('#previewPages figcaption').innerText(), '书目题名卡');
+    await page.locator('#previewClose').click();
     await page.unroute('**/books.json');
     await page.goto('http://127.0.0.1:8765/');
     await page.locator('.owner-entry').click();
