@@ -216,6 +216,7 @@ function renderCategories() {
 function renderSubcategories() {
   const choices=subcategories.filter(s=>s.parent===state.cat);
   $('subcategorySection').hidden=!choices.length;
+  if (choices.length) $('subcategoryTitle').textContent = categories.get(state.cat) + '小分类';
   $('subcategories').replaceChildren(...[{id:'',name:'全部'},...choices].map(s=>{
     const count=books.filter(b=>inCategory(b,state.cat)&&(!s.id||bookSubcategories(b).includes(s.id))).length;
     return filterButton(`${s.name} ${count}`,s.id,'tag-chip subcategory',state.subcat===s.id,()=>{

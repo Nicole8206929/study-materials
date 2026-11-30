@@ -1,5 +1,4 @@
 import {DirectUploadClient} from './direct-upload-client.mjs';
-import {makeUploadRelease} from './library-upload.mjs';
 import {screenActivity} from './screen-activity.mjs';
 import {initializeGithubLogin} from './github-login.mjs';
 const tokenKey='nicole-direct-session-v1',pairKey='nicole-direct-pair-v1',activeKey='nicole-direct-active-v1',failedKey='nicole-direct-failed-v1';
@@ -7,7 +6,7 @@ const read=(key,fallback=null)=>{try{return JSON.parse(localStorage.getItem(key)
 const write=(key,value)=>{try{value===null?localStorage.removeItem(key):localStorage.setItem(key,JSON.stringify(value));}catch{}};
 const random=()=>btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(32)))).replaceAll('+','-').replaceAll('/','_').replaceAll('=','');
 const label=bytes=>`${(bytes/1024/1024).toFixed(1)} MB`;
-export function initializeDirectUpload({config,authorizationUrl=location.href,categories,input,onQueued,onResume,notify}){
+export function initializeDirectUpload({config,authorizationUrl=location.href,prepareRelease,input,onQueued,onResume,notify}){
  const el=id=>document.getElementById(id),endpoint=new URL(config.endpoint).origin;
  const entry=new URL(authorizationUrl),connectRequested=entry.searchParams.get('connect')==='github'||new URLSearchParams(entry.hash.slice(1)).has('githubSetup');
  window.nicoleDirectUploaderStarted=true;
@@ -94,7 +93,7 @@ export function initializeDirectUpload({config,authorizationUrl=location.href,ca
   if(!rows.length){notify('请先选择要上传的文件。');return;}
   const selected=input();
   if(selected.expectedCount&&Number(selected.expectedCount)!==rows.length){notify(`本批填写了 ${selected.expectedCount} 份，但只选了 ${rows.length} 份；请补齐或修改文件数。`);return;}
-  try{makeUploadRelease({...selected,expectedCount:rows.length},categories());}catch(error){notify(error.message);return;}
+  try{prepareRelease({...selected,expectedCount:rows.length});}catch(error){notify(error.message);return;}
   controller=new AbortController();const signal=controller.signal;setBusy(true);el('directProgressSection').hidden=false;
   let batch,finalizing=false;
   el('directUploadProgress').value=0;
@@ -117,7 +116,7 @@ export function initializeDirectUpload({config,authorizationUrl=location.href,ca
     }
     checked++;updateRow(row);
    }
-   const prepared=makeUploadRelease({...selected,expectedCount:unique.length},categories());
+   const prepared=prepareRelease({...selected,expectedCount:unique.length});
    if(active){
     let status;
     try{status=await client.status(active.batch);}catch(error){if(error.status!==404)throw error;}

@@ -71,7 +71,13 @@
     },
     {
       "id": "informatics-competition",
-      "name": "信息学竞赛"
+      "name": "信息学竞赛",
+      "searchNames": [
+        "信息学奥赛",
+        "信奥",
+        "OI",
+        "竞赛编程"
+      ]
     }
   ],
   "books": [
@@ -8958,7 +8964,7 @@
       "author": "CCF NOI 科学委员会",
       "cat": "informatics-competition",
       "catName": "信息学竞赛",
-      "desc": "CCF NOI 科学委员会审定的 NOI 系列竞赛大纲 2023 年修订版。分入门级、提高级、NOI 级三档列出知识点与能力要求，可用来自查从 CSP-S 到 NOI 银牌还需要补哪些内容。",
+      "desc": "CCF NOI 科学委员会审定的 2023 年修订版。按入门级、提高级和 NOI 级列出知识点及能力要求，可用来对照所学内容、规划备赛顺序。",
       "pages": 22,
       "size": "6.6 MB",
       "year": 2023,
@@ -8977,7 +8983,10 @@
         "NOI 大纲 2023",
         "NOI竞赛大纲（2023年修订版）",
         "信息学奥赛大纲",
-        "CCF NOI 大纲"
+        "CCF NOI 大纲",
+        "全国青少年信息学奥林匹克竞赛大纲（2023年修订版）.pdf",
+        "NOI 大纲",
+        "CCF NOI 科学委员会"
       ],
       "preview": {
         "images": [
@@ -9002,7 +9011,8 @@
       },
       "subcats": [
         "ic-resources"
-      ]
+      ],
+      "subcat": "ic-resources"
     },
     {
       "id": "algo-erickson",
@@ -9010,7 +9020,7 @@
       "author": "Jeff Erickson",
       "cat": "informatics-competition",
       "catName": "信息学竞赛",
-      "desc": "Jeff Erickson 的算法教材（2019 年第一版，CC BY 4.0 许可）。从递归、分治、回溯、动态规划、贪心讲到图算法、NP 难与近似算法，配大量证明和练习，适合作为算法理论主线。",
+      "desc": "Jeff Erickson《Algorithms》2019 年第一版，适合已有离散数学和基础数据结构知识的读者。正文从递归、回溯和动态规划讲到图算法、最大流与最小割，最后一章讨论 NP 难性。附证明与练习。",
       "pages": 472,
       "size": "25.1 MB",
       "year": 2019,
@@ -9030,7 +9040,11 @@
         "Jeff Erickson",
         "Algorithms-JeffE",
         "算法（Erickson）",
-        "算法教材 英文"
+        "算法教材 英文",
+        "Algorithms-Jeff-Erickson.pdf",
+        "算法设计 Erickson",
+        "最大流与最小割",
+        "NP-Hardness"
       ],
       "preview": {
         "images": [
@@ -9055,6 +9069,11 @@
       },
       "subcats": [
         "ic-advanced"
+      ],
+      "subcat": "ic-advanced",
+      "cats": [
+        "informatics-competition",
+        "computer-science"
       ]
     },
     {
@@ -9063,7 +9082,7 @@
       "author": "Antti Laaksonen",
       "cat": "informatics-competition",
       "catName": "信息学竞赛",
-      "desc": "Antti Laaksonen 的竞赛编程手册（2018 年草稿版，CC BY-NC-SA 4.0 许可）。覆盖复杂度、排序与查找、数据结构、动态规划、图论、数学和字符串等竞赛核心专题，篇幅紧凑，适合入门到提高阶段打底。",
+      "desc": "Antti Laaksonen 的竞赛编程手册，版本日期为 2018 年 7 月 3 日。全书分基础技巧、图算法、高级专题三篇，从排序、复杂度和动态规划读起，再学最短路、树算法及更多竞赛技巧。",
       "pages": 296,
       "size": "1.1 MB",
       "year": 2018,
@@ -9083,7 +9102,10 @@
         "CPH",
         "Antti Laaksonen",
         "book.pdf",
-        "竞赛编程手册"
+        "竞赛编程手册",
+        "Competitive-Programmers-Handbook.pdf",
+        "Competitive Programmers Handbook",
+        "CP Handbook"
       ],
       "preview": {
         "images": [
@@ -9108,7 +9130,8 @@
       },
       "subcats": [
         "ic-basics"
-      ]
+      ],
+      "subcat": "ic-basics"
     },
     {
       "id": "ods-cpp-morin",
@@ -9116,10 +9139,10 @@
       "author": "Pat Morin",
       "cat": "informatics-competition",
       "catName": "信息学竞赛",
-      "desc": "Pat Morin 的开放数据结构教材 C++ 版（Edition 0.1Gβ，CC BY 许可）。从数组、链表、哈希表讲到平衡树、跳表、堆与图结构，每种结构附 C++ 实现和复杂度分析，适合系统补齐数据结构。",
+      "desc": "Pat Morin《Open Data Structures (in C++)》，封面标为 Edition 0.1Gβ。从数组、链表和散列表讲到跳表、平衡树、堆和图，逐章给出 C++ 实现及复杂度分析。",
       "pages": 336,
       "size": "1.5 MB",
-      "year": 2015,
+      "year": null,
       "format": "PDF",
       "bytes": 1519810,
       "tags": [
@@ -9135,7 +9158,10 @@
         "ODS",
         "Pat Morin",
         "ods-cpp",
-        "数据结构 C++ 开放教材"
+        "数据结构 C++ 开放教材",
+        "Open-Data-Structures-in-CPP.pdf",
+        "Open Data Structures (in C++)",
+        "开放数据结构 C++"
       ],
       "preview": {
         "images": [
@@ -9160,92 +9186,62 @@
       },
       "subcats": [
         "ic-data-structures"
+      ],
+      "subcat": "ic-data-structures",
+      "cats": [
+        "informatics-competition",
+        "computer-science"
       ]
     },
     {
       "id": "noi-resource-handouts",
-      "title": "CSP-S/NOIP 公开讲义与教材资源下载清单",
+      "title": "CSP-S 与 NOIP 备赛资源索引（合订本）",
       "author": "个人整理",
       "cat": "informatics-competition",
       "catName": "信息学竞赛",
-      "desc": "个人整理的 CSP-S / NOIP 资源索引，3 页。汇总 OI 公开课程课件仓库、OI Wiki 等入口，并注明版权与使用条件，可按图索骥找讲义。",
-      "pages": 3,
-      "size": "0.0 MB",
+      "desc": "两份个人整理的备赛清单按原文合订。第 1 页起列出讲义、课程和教材入口，第 4 页起列出完整网址、PDF 下载地址及使用说明。目录书签可直接跳转，两份原文中的 39 个链接均可点击。",
+      "pages": 7,
+      "size": "29.3 KB",
       "year": 2026,
       "format": "PDF",
-      "bytes": 36727,
+      "bytes": 30016,
       "tags": [
         "资源索引",
         "CSP-S",
         "NOIP",
-        "讲义",
-        "OI Wiki"
+        "OI Wiki",
+        "同源资料合订"
       ],
       "searchTitles": [
         "CSP-S NOIP 公开讲义与教材资源下载清单",
         "公开讲义清单",
-        "OI 资源清单"
-      ],
-      "preview": {
-        "images": [
-          "previews/noi-resource-handouts/page-001.webp",
-          "previews/noi-resource-handouts/page-002.webp",
-          "previews/noi-resource-handouts/page-003.webp"
-        ],
-        "pageCount": 3,
-        "sourcePageCount": 3
-      },
-      "ownerAccess": {
-        "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/9506d0804efc9761573ca7d076cd3fd4798e7296/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B/CSP-S_NOIP%E5%85%AC%E5%BC%80%E8%AE%B2%E4%B9%89%E4%B8%8E%E6%95%99%E6%9D%90%E8%B5%84%E6%BA%90%E4%B8%8B%E8%BD%BD%E6%B8%85%E5%8D%95.pdf",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/9506d0804efc9761573ca7d076cd3fd4798e7296/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B/CSP-S_NOIP%E5%85%AC%E5%BC%80%E8%AE%B2%E4%B9%89%E4%B8%8E%E6%95%99%E6%9D%90%E8%B5%84%E6%BA%90%E4%B8%8B%E8%BD%BD%E6%B8%85%E5%8D%95.pdf"
-      },
-      "subcats": [
-        "ic-resources"
-      ]
-    },
-    {
-      "id": "noi-resource-links",
-      "title": "CSP-S/NOIP 全部资源网址与可直接下载 PDF 清单",
-      "author": "个人整理",
-      "cat": "informatics-competition",
-      "catName": "信息学竞赛",
-      "desc": "个人整理的 CSP-S / NOIP 网址清单，4 页。逐条核对可直接打开的 PDF（CPH、Open Data Structures 等）与课件仓库地址，标注推荐程度和许可，是上一份讲义清单的完整网址版。",
-      "pages": 4,
-      "size": "0.0 MB",
-      "year": 2026,
-      "format": "PDF",
-      "bytes": 43709,
-      "tags": [
-        "资源索引",
-        "CSP-S",
-        "NOIP",
-        "PDF 下载",
-        "版权"
-      ],
-      "searchTitles": [
+        "OI 资源清单",
+        "CSP-S_NOIP公开讲义与教材资源下载清单.pdf",
+        "CSP-S/NOIP 公开讲义与教材资源下载清单",
+        "CSP-S/NOIP 全部资源网址与可直接下载 PDF 清单",
         "CSP-S NOIP 全部资源网址与直接PDF清单",
         "NOIP 资源网址",
-        "信息学竞赛 PDF 清单"
+        "信息学竞赛 PDF 清单",
+        "CSP-S_NOIP全部资源网址与直接PDF清单.pdf",
+        "CSP-S与NOIP备赛资源索引（合订本）.pdf",
+        "备赛资源索引"
       ],
       "preview": {
         "images": [
-          "previews/noi-resource-links/page-001.webp",
-          "previews/noi-resource-links/page-002.webp",
-          "previews/noi-resource-links/page-003.webp",
-          "previews/noi-resource-links/page-004.webp"
+          "previews/noi-resource-handouts/page-001.webp"
         ],
-        "pageCount": 4,
-        "sourcePageCount": 4
+        "pageCount": 1,
+        "sourcePageCount": 7
       },
       "ownerAccess": {
         "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/9506d0804efc9761573ca7d076cd3fd4798e7296/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B/CSP-S_NOIP%E5%85%A8%E9%83%A8%E8%B5%84%E6%BA%90%E7%BD%91%E5%9D%80%E4%B8%8E%E7%9B%B4%E6%8E%A5PDF%E6%B8%85%E5%8D%95.pdf",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/9506d0804efc9761573ca7d076cd3fd4798e7296/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B/CSP-S_NOIP%E5%85%A8%E9%83%A8%E8%B5%84%E6%BA%90%E7%BD%91%E5%9D%80%E4%B8%8E%E7%9B%B4%E6%8E%A5PDF%E6%B8%85%E5%8D%95.pdf"
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/05b3ccbf553d916f93dd92ab37dd204363ff80ed/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B/CSP-S%E4%B8%8ENOIP%E5%A4%87%E8%B5%9B%E8%B5%84%E6%BA%90%E7%B4%A2%E5%BC%95%EF%BC%88%E5%90%88%E8%AE%A2%E6%9C%AC%EF%BC%89.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/05b3ccbf553d916f93dd92ab37dd204363ff80ed/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B/CSP-S%E4%B8%8ENOIP%E5%A4%87%E8%B5%9B%E8%B5%84%E6%BA%90%E7%B4%A2%E5%BC%95%EF%BC%88%E5%90%88%E8%AE%A2%E6%9C%AC%EF%BC%89.pdf"
       },
       "subcats": [
         "ic-resources"
-      ]
+      ],
+      "subcat": "ic-resources"
     },
     {
       "id": "hsp-research-gasmusic",
@@ -9276,15 +9272,9 @@
       "preview": {
         "images": [
           "previews/hsp-research-gasmusic/page-001.webp",
-          "previews/hsp-research-gasmusic/page-002.webp",
-          "previews/hsp-research-gasmusic/page-003.webp",
-          "previews/hsp-research-gasmusic/page-004.webp",
-          "previews/hsp-research-gasmusic/page-005.webp",
-          "previews/hsp-research-gasmusic/page-006.webp",
-          "previews/hsp-research-gasmusic/page-007.webp",
-          "previews/hsp-research-gasmusic/page-008.webp"
+          "previews/hsp-research-gasmusic/page-002.webp"
         ],
-        "pageCount": 8,
+        "pageCount": 2,
         "sourcePageCount": 8
       },
       "ownerAccess": {
@@ -9299,7 +9289,7 @@
       "author": "李煜东",
       "cat": "informatics-competition",
       "catName": "信息学竞赛",
-      "desc": "李煜东《算法竞赛进阶指南》。按 0x00–0x60 分章讲基本算法、数据结构、搜索、数学知识、动态规划、图论、字符串与综合技巧，覆盖 CSP-S 到 NOI 的主要考点，适合作为提高组冲省选/NOI 的主线教材。",
+      "desc": "李煜东著，2018 年第 1 版，本册为 2019 年第 4 次印刷。以十六进制编号 0x00 至 0x70 编排，涵盖基本算法、数据结构、搜索、动态规划、数学、图论以及综合技巧与实践。",
       "pages": 498,
       "size": "28.9 MB",
       "year": 2018,
@@ -9318,7 +9308,8 @@
         "算法竞赛进阶指南",
         "李煜东",
         "进阶指南",
-        "0x00 基本算法"
+        "0x00 基本算法",
+        "算法竞赛进阶指南-李煜东.pdf"
       ],
       "preview": {
         "images": [
@@ -9343,7 +9334,8 @@
       },
       "subcats": [
         "ic-advanced"
-      ]
+      ],
+      "subcat": "ic-advanced"
     },
     {
       "id": "algo-competition-training-guide",
@@ -9351,7 +9343,7 @@
       "author": "刘汝佳、陈锋",
       "cat": "informatics-competition",
       "catName": "信息学竞赛",
-      "desc": "《算法竞赛入门经典》配套训练指南。全书 6 章，从算法设计基础到数据结构、动态规划、图论、数学与几何专题，用大量例题和习题把知识点落到题目上，适合入门之后做专题强化。",
+      "desc": "刘汝佳、陈锋著，清华大学出版社 2012 年第 1 版。全书六章讲算法设计基础、数学基础、实用数据结构、几何问题、图论算法与模型及更多算法专题，近 200 道例题中收录了多道 ACM/ICPC 赛题。",
       "pages": 531,
       "size": "13.4 MB",
       "year": 2012,
@@ -9362,13 +9354,18 @@
         "训练指南",
         "NOI",
         "专题训练",
-        "刘汝佳"
+        "刘汝佳",
+        "ACM/ICPC"
       ],
       "searchTitles": [
         "算法竞赛入门经典 训练指南",
         "训练指南",
         "刘汝佳 陈锋",
-        "算法竞赛入门经典——训练指南"
+        "算法竞赛入门经典——训练指南",
+        "算法竞赛入门经典-训练指南-刘汝佳-陈锋.pdf",
+        "算法竞赛入门经典训练指南",
+        "刘汝佳",
+        "陈锋"
       ],
       "preview": {
         "images": [
@@ -9393,7 +9390,8 @@
       },
       "subcats": [
         "ic-advanced"
-      ]
+      ],
+      "subcat": "ic-advanced"
     },
     {
       "id": "programming-contest-challenge-2e",
@@ -9401,10 +9399,10 @@
       "author": "秋叶拓哉、岩田阳一、北川宜稔",
       "cat": "informatics-competition",
       "catName": "信息学竞赛",
-      "desc": "日本算法竞赛经典《挑战程序设计竞赛》第 2 版。按初级、中级、高级三档编排，从穷竭搜索、贪心、动态规划到网络流、计算几何与数论，题解细致，可逐级推进到 NOI 难度。",
+      "desc": "秋叶拓哉、岩田阳一、北川宜稔著，巫泽俊、庄俊元、李津羽译，人民邮电出版社 2013 年 7 月出版。由准备篇和初、中、高级篇组成，从搜索、贪心和动态规划逐步进入网络流、计算几何与数论。",
       "pages": 425,
       "size": "92.6 MB",
-      "year": 2014,
+      "year": 2013,
       "format": "PDF",
       "bytes": 92570983,
       "tags": [
@@ -9418,7 +9416,11 @@
         "挑战程序设计竞赛",
         "挑战程序设计竞赛 第2版",
         "秋叶拓哉",
-        "程序设计的挑战"
+        "程序设计的挑战",
+        "挑战程序设计竞赛-第2版-秋叶拓哉.pdf",
+        "巫泽俊",
+        "庄俊元",
+        "李津羽"
       ],
       "preview": {
         "images": [
@@ -9442,8 +9444,10 @@
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/9506d0804efc9761573ca7d076cd3fd4798e7296/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B/%E6%8C%91%E6%88%98%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E7%AB%9E%E8%B5%9B-%E7%AC%AC2%E7%89%88-%E7%A7%8B%E5%8F%B6%E6%8B%93%E5%93%89.pdf"
       },
       "subcats": [
+        "ic-basics",
         "ic-advanced"
-      ]
+      ],
+      "subcat": "ic-basics"
     }
   ],
   "subcategories": [
@@ -9473,13 +9477,13 @@
       "parent": "university-math"
     },
     {
-      "id": "ic-basics",
-      "name": "入门与基础",
+      "id": "ic-resources",
+      "name": "大纲与资源",
       "parent": "informatics-competition"
     },
     {
-      "id": "ic-advanced",
-      "name": "进阶与专题",
+      "id": "ic-basics",
+      "name": "入门与基础",
       "parent": "informatics-competition"
     },
     {
@@ -9488,8 +9492,8 @@
       "parent": "informatics-competition"
     },
     {
-      "id": "ic-resources",
-      "name": "大纲与资源",
+      "id": "ic-advanced",
+      "name": "进阶与专题",
       "parent": "informatics-competition"
     }
   ],

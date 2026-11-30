@@ -31,9 +31,21 @@ const catalogue=require('../books.json');
      assert.equal(await page.locator(`[data-id="${book.id}"] .owner-download`).getAttribute('href'),original.ownerAccess.download);
      await page.reload();await page.locator(`[data-id="${book.id}"]`).waitFor();
     }
+    await page.goto('http://127.0.0.1:8769/?cat=informatics-competition&subcat=ic-basics');
+    await page.waitForSelector('.book');
+    assert.equal(await page.locator('#subcategoryTitle').innerText(),'信息学竞赛小分类');
+    assert.equal(await page.getByRole('group',{name:'信息学竞赛小分类'}).locator('button[aria-pressed="true"]').getAttribute('data-value'),'ic-basics');
+    await page.locator('.owner-entry').click();
+    await page.waitForSelector('#uploadSubcategories input[value="ic-basics"]:checked');
+    assert.deepEqual(await page.locator('#uploadSubcategories legend').allTextContents(),['信息学竞赛']);
+    await page.locator('#uploadCategories input[value="university-math"]').check();
+    await page.locator('#uploadSubcategories input[value="analysis"]').check();
+    assert.deepEqual(await page.locator('#uploadSubcategories legend').allTextContents(),['大学数学','信息学竞赛']);
+    await page.locator('#uploadCategories input[value="university-math"]').uncheck();
+    assert.deepEqual(await page.locator('#uploadSubcategories input:checked').evaluateAll(nodes=>nodes.map(node=>node.value)),['ic-basics']);
     await page.goto('http://127.0.0.1:8769/');await page.waitForSelector('.book');
     assert.equal(await page.locator('.book').count(),catalogue.books.length);assert.deepEqual(errors,[]);
-    console.log(`PASS ${name}: one book in all selected subjects and math branches, correct counts/search/tags, preserved download permission and no duplicate card.`);
+    console.log(`PASS ${name}: cross-listed books, informatics and mathematics shelf-to-upload branches, private original links and unique counts.`);
    }finally{await browser.close();}
   }
  }finally{server.kill();}

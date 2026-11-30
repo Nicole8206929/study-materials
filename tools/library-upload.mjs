@@ -1,12 +1,13 @@
 export const batchPattern=/^upload-\d{8,14}-[a-f0-9]{8,32}$/;
 
-export function makeUploadRelease(input,categories,{stamp,random}={}) {
+export function makeUploadRelease(input,categories,{subcategories=[],stamp,random}={}) {
   const selected=input.cats ?? (input.cat?[input.cat]:[]);
   if (!Array.isArray(selected) || !selected.length || selected.some(id=>!categories.some(c=>c.id===id))) throw new Error('请至少选择一个有效的书架分类。');
   const cats=Array.from(new Set(selected));
   const chosenChildren=input.subcats ?? (input.subcat?[input.subcat]:[]);
-  if (!Array.isArray(chosenChildren) || chosenChildren.some(id=>typeof id!=='string'||!/^[a-z][a-z0-9-]*$/.test(id)) ||
-      (chosenChildren.length&&!cats.includes('university-math'))) throw new Error('请检查大学数学小分类。');
+  if (!Array.isArray(chosenChildren) || chosenChildren.some(id =>
+    !subcategories.some(child => child.id === id && cats.includes(child.parent))
+  )) throw new Error('请选择与所选学科对应的小分类。');
   const subcats=Array.from(new Set(chosenChildren));
   const tags=Array.from(new Set((input.tags||'').split(/[,，;；\n]/).map(t=>t.trim()).filter(Boolean)));
   const title=(input.title||'').trim(),expectedCount=Number(input.expectedCount||0);

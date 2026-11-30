@@ -13,26 +13,27 @@ export function initializeLibraryUpload() {
   let canRestoreDestination=!url.searchParams.has('cat')&&!url.searchParams.has('subcat');
   el('newUploadForm').addEventListener('input',event=>{if(event.target.id!=='directFiles')canRestoreDestination=false;});
   const checked=id=>Array.from(el(id).querySelectorAll('input:checked'),input=>input.value);
+  const prepareRelease = values => makeUploadRelease(values,categories,{subcategories});
   function choice(id,item,selected){
       const label=document.createElement('label'),input=document.createElement('input'),text=document.createElement('span');
       input.type='checkbox';input.name=id;input.value=item.id;input.checked=selected.includes(item.id);
       text.textContent=item.name;label.append(input,text);label.classList.toggle('is-selected',input.checked);return label;
   }
-  function showCategories(items,groups,selected){
+  function showChoices(id,items,groups,selected){
     const byId=new Map(items.map(item=>[item.id,item])),nodes=[];
     for(const group of groups){
       const subjects=group.ids.map(id=>byId.get(id)).filter(Boolean);
       if(!subjects.length)continue;
       const section=document.createElement('fieldset'),legend=document.createElement('legend'),options=document.createElement('div');
       legend.textContent=group.name;options.className='category-options';
-      for(const item of subjects){options.append(choice('uploadCategories',item,selected));byId.delete(item.id);}
+      for(const item of subjects){options.append(choice(id,item,selected));byId.delete(item.id);}
       section.append(legend,options);nodes.push(section);
     }
     if(byId.size){
       const remaining=document.createElement('div');remaining.className='category-options';
-      remaining.append(...[...byId.values()].map(item=>choice('uploadCategories',item,selected)));nodes.push(remaining);
+      remaining.append(...[...byId.values()].map(item=>choice(id,item,selected)));nodes.push(remaining);
     }
-    el('uploadCategories').replaceChildren(...nodes);
+    el(id).replaceChildren(...nodes);
   }
   function updateChoiceLabels(){
     for(const id of ['uploadCategories','uploadSubcategories'])el(id).querySelectorAll('label').forEach(label=>label.classList.toggle('is-selected',label.querySelector('input').checked));
@@ -40,9 +41,14 @@ export function initializeLibraryUpload() {
     el('selectedCategoryCount').textContent=selected.length?`已选 ${selected.length} 类：${selected.map(id=>categories.find(c=>c.id===id)?.name).join('、')}。同一份资料会在这些类别中显示。`:'请至少勾选一个分类。';
   }
   function renderSubcategories(selected=checked('uploadSubcategories')){
-    const items=subcategories.filter(s=>checked('uploadCategories').includes(s.parent));
+    const activeParents = checked('uploadCategories');
+    const items = subcategories.filter(s => activeParents.includes(s.parent));
+    const groups = categories.filter(c => activeParents.includes(c.id)).map(c => ({
+      name:c.name, ids:items.filter(s => s.parent === c.id).map(s => s.id)
+    }));
     el('uploadSubcategoryField').hidden=!items.length;
-    el('uploadSubcategories').replaceChildren(...items.map(item=>choice('uploadSubcategories',item,selected)));updateChoiceLabels();
+    showChoices('uploadSubcategories',items,groups,selected);
+    updateChoiceLabels();
   }
   el('uploadCategories').addEventListener('change',()=>renderSubcategories());
   el('uploadSubcategories').addEventListener('change',updateChoiceLabels);
@@ -125,8 +131,7 @@ export function initializeLibraryUpload() {
     if(!legacyUpload){el('newUploadNotice').textContent='原页上传服务暂未连接，请刷新设置后重试。';return;}
     if (!ready) {el('newUploadNotice').textContent='自动入库尚未启用，请先完成一次性配置。';return;}
     try {
-      const result=makeUploadRelease({cats:checked('uploadCategories'),subcats:checked('uploadSubcategories'),tags:el('uploadTags').value,
-        mode:el('uploadMode').value,title:el('uploadTitle').value,expectedCount:el('uploadExpected').value},categories);
+      const result=prepareRelease(input());
       pending.push({batch:result.batch,cat:result.spec.cat,cats:result.spec.cats,createdAt:new Date().toISOString()});save();render();
       el('newUploadNotice').textContent='已记住所选分类。在 GitHub 添加文件并点 Publish release，返回本页可查看结果；云端整理启动后可关闭手机。';
       el('resumeNewUpload').href=result.url;el('resumeNewUpload').hidden=false;
@@ -156,7 +161,7 @@ export function initializeLibraryUpload() {
         const cat=alias?.cat||requested||subcategories.find(item=>item.id===child)?.parent;
         const selected=catalogueKey?checked('uploadCategories'):[cat].filter(Boolean);
         const children=catalogueKey?checked('uploadSubcategories'):[child].filter(Boolean);
-        showCategories(categories,groups,selected);renderSubcategories(children);catalogueKey=key;render();
+        showChoices('uploadCategories',categories,groups,selected);renderSubcategories(children);catalogueKey=key;render();
       }
       ready=state.version===1&&state.ready===true;el('startNewUpload').disabled=!ready||!legacyUpload;
       el('automationSetup').hidden=ready;el('automationState').textContent=ready?'自动入库已启用。选择分类后上传，不需要回聊天处理。':'自动入库已准备好，尚需完成一次 GitHub 发布授权。启用前不会把资料误报成已入库。';
@@ -165,10 +170,10 @@ export function initializeLibraryUpload() {
         if(!response.ok)throw new Error('原页上传设置暂未载入，请稍后刷新。');
         const config=await response.json();
         if(config.version!==1||typeof config.ready!=='boolean'||config.endpoint!=='https://nicole-private-book-upload.vibrantcloth2.chatgpt.site')throw new Error('原页上传设置不完整，请稍后刷新。');
-        if(!direct)direct=initializeDirectUpload({config,authorizationUrl:url.href,categories:()=>categories,input,onResume:(draft,expectedInput)=>{
+        if(!direct)direct=initializeDirectUpload({config,authorizationUrl:url.href,prepareRelease,input,onResume:(draft,expectedInput)=>{
           if(!canRestoreDestination)return;
           canRestoreDestination=false;
-          showCategories(categories,data.categoryGroups||[],draft.cats);renderSubcategories(draft.subcats||[]);
+          showChoices('uploadCategories',categories,data.categoryGroups||[],draft.cats);renderSubcategories(draft.subcats||[]);
           el('uploadTags').value=draft.tags.join('，');el('uploadMode').value=draft.mode;
           el('uploadTitle').value=draft.title;el('uploadExpected').value=expectedInput||'';
         },notify:message=>{el('newUploadNotice').textContent=message;},onQueued:record=>{

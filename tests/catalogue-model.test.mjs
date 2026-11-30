@@ -24,7 +24,8 @@ test('contextual tags count each book once and do not repeat subject navigation'
  assert.equal(model.tagGroups(data.books,{q:'no-such-book'}).length,0);
 });
 test('catalogue has five math branches and valid unique records',()=>{
- assert.equal(data.subcategories.length,5);assert.equal(data.categoryGroups.flatMap(g=>g.ids).length,data.categories.length);
+ assert.equal(data.subcategories.filter(s=>s.parent==='university-math').length,5);
+ assert.equal(data.subcategories.filter(s=>s.parent==='informatics-competition').length,4);assert.equal(data.categoryGroups.flatMap(g=>g.ids).length,data.categories.length);
  const ids=new Set(),links=new Set();
  for(const b of data.books){
   assert(!ids.has(b.id));ids.add(b.id);

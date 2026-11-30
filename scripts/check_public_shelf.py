@@ -67,6 +67,9 @@ def validate():
         if book.get('ownerAccess'):check_owner_access(book['ownerAccess'])
         preview = book['preview']
         assert 1 <= len(preview['images']) == preview['pageCount'] <= data['previewLimit']
+        source_pages = preview.get('sourcePageCount') or book.get('pages')
+        if book['format'] == 'PDF' and isinstance(source_pages, int) and source_pages > 1:
+            assert preview['pageCount'] < source_pages, f"Preview contains a complete book: {book['id']}"
         for image in preview['images']:
             assert re.fullmatch(r'previews/[A-Za-z0-9_-]+/page-\d{3}\.webp', image)
             assert image.startswith(f"previews/{book['id']}/")

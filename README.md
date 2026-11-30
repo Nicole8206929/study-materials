@@ -2,7 +2,7 @@
 
 网址：https://nicole8206929.github.io/study-materials/
 
-书架向访客开放，首页可按学科浏览，也可直接搜索书名、原文件名、作者或常用别名。每本书提供前 10 页图片试读。书架主人展开书卡上的「本人原件」，即可用有权限的 GitHub 账号查看或下载完整文件。
+书架向访客开放，首页可按学科浏览，也可直接搜索书名、原文件名、作者或常用别名。每本书提供最多 10 页图片试读，短篇资料按实际试读页数展示。书架主人展开书卡上的「本人原件」，即可用有权限的 GitHub 账号查看或下载完整文件。
 
 完整原件和包含原件的旧Git历史已迁移到私有仓库 `Nicole8206929/study-materials-originals`。本人点击卡片入口取回完整文件，沿用 GitHub 登录。静态网页不会凭前端变量伪造本人身份；访客即使得到同一个入口，也没有读取私有仓库的权限。完整合集已发布在私有 Release 归档中，附件 ID、大小和 SHA256 保持不变，下载不再依赖聊天附件。
 
@@ -12,7 +12,7 @@
 | --- | --- |
 | [数学](https://nicole8206929.github.io/study-materials/?group=mathematics) | [大学数学](https://nicole8206929.github.io/study-materials/?cat=university-math)、[竞赛数学](https://nicole8206929.github.io/study-materials/?cat=competition-math) |
 | [自然科学](https://nicole8206929.github.io/study-materials/?group=natural-sciences) | [高中物理竞赛](https://nicole8206929.github.io/study-materials/?cat=high-school-physics-competition)、[大学物理](https://nicole8206929.github.io/study-materials/?cat=university-physics) |
-| [计算机](https://nicole8206929.github.io/study-materials/?group=computing) | [计算机科学](https://nicole8206929.github.io/study-materials/?cat=computer-science)、[人工智能](https://nicole8206929.github.io/study-materials/?cat=artificial-intelligence) |
+| [计算机](https://nicole8206929.github.io/study-materials/?group=computing) | [计算机科学](https://nicole8206929.github.io/study-materials/?cat=computer-science)、[人工智能](https://nicole8206929.github.io/study-materials/?cat=artificial-intelligence)、[信息学竞赛](https://nicole8206929.github.io/study-materials/?cat=informatics-competition) |
 | [语言与心理](https://nicole8206929.github.io/study-materials/?group=humanities) | [英语](https://nicole8206929.github.io/study-materials/?cat=english)、[心理](https://nicole8206929.github.io/study-materials/?cat=psych) |
 | [经济与管理](https://nicole8206929.github.io/study-materials/?group=business) | [经济](https://nicole8206929.github.io/study-materials/?cat=econ)、[金融](https://nicole8206929.github.io/study-materials/?cat=finance) |
 
