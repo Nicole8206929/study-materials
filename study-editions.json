@@ -109,6 +109,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/46e61c1da72ed6f792993c2e68d961652c4987c7/latex-editions/2026-12-02-ods-ch12/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/46e61c1da72ed6f792993c2e68d961652c4987c7/latex-editions/2026-12-02-ods-ch12/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/46e61c1da72ed6f792993c2e68d961652c4987c7/latex-editions/2026-12-02-ods-ch12/original-and-edition.pdf"
+      },
+      {
+        "title": "第 13 章 · 二进制字典树（章首与 13.1 节）",
+        "scope": "原书第 265–272 页至 13.2 节前 · 图 13.1–13.5 与原题 13.1、13.3，附整数和变长字符串字典树实现。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b679dfeb2b38f25301fea2882e01a39ee06841a1/latex-editions/2026-12-02-ods-ch13-binary-trie/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b679dfeb2b38f25301fea2882e01a39ee06841a1/latex-editions/2026-12-02-ods-ch13-binary-trie/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b679dfeb2b38f25301fea2882e01a39ee06841a1/latex-editions/2026-12-02-ods-ch13-binary-trie/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b679dfeb2b38f25301fea2882e01a39ee06841a1/latex-editions/2026-12-02-ods-ch13-binary-trie/original-and-edition.pdf"
       }
     ],
     "upload-735647630": [
