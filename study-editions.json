@@ -340,6 +340,17 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/dbc20aaa206264cfaa32a4692d307fd721619c1a/latex-editions/2026-12-02-gtm-001-ch04/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/dbc20aaa206264cfaa32a4692d307fd721619c1a/latex-editions/2026-12-02-gtm-001-ch04/original-and-edition.pdf"
       }
+    ],
+    "gtm-003": [
+      {
+        "title": "《拓扑向量空间》预备知识 A · 集合与序",
+        "scope": "第二版原书第 1–4 页至 B 节前 · 中文译排，附集合、确界、滤子生成与超滤子延拓的证明。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2be10a6575f95655ab227b478df70511b44a06a2/latex-editions/2026-12-02-gtm-003-prereq-a/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2be10a6575f95655ab227b478df70511b44a06a2/latex-editions/2026-12-02-gtm-003-prereq-a/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2be10a6575f95655ab227b478df70511b44a06a2/latex-editions/2026-12-02-gtm-003-prereq-a/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2be10a6575f95655ab227b478df70511b44a06a2/latex-editions/2026-12-02-gtm-003-prereq-a/original-and-edition.pdf"
+      }
     ]
   }
 }
