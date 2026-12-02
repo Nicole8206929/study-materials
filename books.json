@@ -9448,6 +9448,302 @@
         "ic-advanced"
       ],
       "subcat": "ic-basics"
+    },
+    {
+      "id": "core-chen-tianquan",
+      "title": "数学分析讲义（全三册）",
+      "author": "陈天权",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "北京大学数学教学系列教材，全三册合订：从实数理论、极限与连续，到一元与多元微积分、级数与含参积分，再到流形上的微积分初步。",
+      "pages": 1200,
+      "size": "74.6 MB",
+      "year": 2010,
+      "format": "PDF",
+      "bytes": 74614739,
+      "tags": [
+        "数学核心基础课",
+        "数学分析",
+        "北京大学",
+        "数学教学系列",
+        "三册合订"
+      ],
+      "searchTitles": [
+        "数学分析讲义（全三册）",
+        "数学分析讲义",
+        "陈天权",
+        "数学分析讲义_陈天权_全三册.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/core-chen-tianquan/page-001.webp",
+          "previews/core-chen-tianquan/page-002.webp",
+          "previews/core-chen-tianquan/page-003.webp",
+          "previews/core-chen-tianquan/page-004.webp",
+          "previews/core-chen-tianquan/page-005.webp",
+          "previews/core-chen-tianquan/page-006.webp",
+          "previews/core-chen-tianquan/page-007.webp",
+          "previews/core-chen-tianquan/page-008.webp",
+          "previews/core-chen-tianquan/page-009.webp",
+          "previews/core-chen-tianquan/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 1200
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E8%AE%B2%E4%B9%89_%E9%99%88%E5%A4%A9%E6%9D%83_%E5%85%A8%E4%B8%89%E5%86%8C.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E8%AE%B2%E4%B9%89_%E9%99%88%E5%A4%A9%E6%9D%83_%E5%85%A8%E4%B8%89%E5%86%8C.pdf"
+      }
+    },
+    {
+      "id": "core-rudin-pma",
+      "title": "数学分析原理（第3版）",
+      "author": "Walter Rudin",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Principles of Mathematical Analysis 英文第3版：实数系与完备性、数列与级数、连续、微分、Riemann-Stieltjes 积分、函数序列与多元微积分。",
+      "pages": 330,
+      "size": "2.1 MB",
+      "year": 1976,
+      "format": "PDF",
+      "bytes": 2067761,
+      "tags": [
+        "数学核心基础课",
+        "数学分析",
+        "Rudin",
+        "英文原版",
+        "经典教材"
+      ],
+      "searchTitles": [
+        "数学分析原理（第3版）",
+        "数学分析原理",
+        "Walter Rudin",
+        "数学分析原理_Rudin_第3版.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/core-rudin-pma/page-001.webp",
+          "previews/core-rudin-pma/page-002.webp",
+          "previews/core-rudin-pma/page-003.webp",
+          "previews/core-rudin-pma/page-004.webp",
+          "previews/core-rudin-pma/page-005.webp",
+          "previews/core-rudin-pma/page-006.webp",
+          "previews/core-rudin-pma/page-007.webp",
+          "previews/core-rudin-pma/page-008.webp",
+          "previews/core-rudin-pma/page-009.webp",
+          "previews/core-rudin-pma/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 330
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E5%8E%9F%E7%90%86_Rudin_%E7%AC%AC3%E7%89%88.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E5%8E%9F%E7%90%86_Rudin_%E7%AC%AC3%E7%89%88.pdf"
+      }
+    },
+    {
+      "id": "core-zhang-pingwen",
+      "title": "数值分析",
+      "author": "张平文、李铁军",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "北京大学计算数学教材：误差分析、插值与逼近、数值积分、线性方程组直接法与迭代法、特征值计算、非线性方程与常微分方程数值解。",
+      "pages": 274,
+      "size": "7.6 MB",
+      "year": 2007,
+      "format": "PDF",
+      "bytes": 7616219,
+      "tags": [
+        "数学核心基础课",
+        "数值分析",
+        "计算数学",
+        "北京大学"
+      ],
+      "searchTitles": [
+        "数值分析",
+        "数值分析",
+        "张平文",
+        "数值分析_张平文_李铁军.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/core-zhang-pingwen/page-001.webp",
+          "previews/core-zhang-pingwen/page-002.webp",
+          "previews/core-zhang-pingwen/page-003.webp",
+          "previews/core-zhang-pingwen/page-004.webp",
+          "previews/core-zhang-pingwen/page-005.webp",
+          "previews/core-zhang-pingwen/page-006.webp",
+          "previews/core-zhang-pingwen/page-007.webp",
+          "previews/core-zhang-pingwen/page-008.webp",
+          "previews/core-zhang-pingwen/page-009.webp",
+          "previews/core-zhang-pingwen/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 274
+      },
+      "subcats": [
+        "applied-math"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%80%BC%E5%88%86%E6%9E%90_%E5%BC%A0%E5%B9%B3%E6%96%87_%E6%9D%8E%E9%93%81%E5%86%9B.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%80%BC%E5%88%86%E6%9E%90_%E5%BC%A0%E5%B9%B3%E6%96%87_%E6%9D%8E%E9%93%81%E5%86%9B.pdf"
+      }
+    },
+    {
+      "id": "core-xu-shufang",
+      "title": "数值线性代数（第2版）",
+      "author": "徐树方、高立、张平文",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "北京大学数值代数教材：矩阵分解、最小二乘、QR 与 SVD、特征值问题、迭代法与扰动分析。",
+      "pages": 263,
+      "size": "39.5 MB",
+      "year": 2013,
+      "format": "PDF",
+      "bytes": 39468521,
+      "tags": [
+        "数学核心基础课",
+        "数值线性代数",
+        "矩阵计算",
+        "北京大学"
+      ],
+      "searchTitles": [
+        "数值线性代数（第2版）",
+        "数值线性代数",
+        "徐树方",
+        "数值线性代数_徐树方_第2版.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/core-xu-shufang/page-001.webp",
+          "previews/core-xu-shufang/page-002.webp",
+          "previews/core-xu-shufang/page-003.webp",
+          "previews/core-xu-shufang/page-004.webp",
+          "previews/core-xu-shufang/page-005.webp",
+          "previews/core-xu-shufang/page-006.webp",
+          "previews/core-xu-shufang/page-007.webp",
+          "previews/core-xu-shufang/page-008.webp",
+          "previews/core-xu-shufang/page-009.webp",
+          "previews/core-xu-shufang/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 263
+      },
+      "subcats": [
+        "applied-math"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%80%BC%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0_%E5%BE%90%E6%A0%91%E6%96%B9_%E7%AC%AC2%E7%89%88.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%80%BC%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0_%E5%BE%90%E6%A0%91%E6%96%B9_%E7%AC%AC2%E7%89%88.pdf"
+      }
+    },
+    {
+      "id": "core-trefethen-bau",
+      "title": "Numerical Linear Algebra",
+      "author": "Lloyd N. Trefethen, David Bau III",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Trefethen & Bau 经典：以几何直觉讲解矩阵分解、条件数、QR、特征值算法与迭代方法。",
+      "pages": 376,
+      "size": "5.2 MB",
+      "year": 1997,
+      "format": "PDF",
+      "bytes": 5166216,
+      "tags": [
+        "数学核心基础课",
+        "数值线性代数",
+        "Trefethen",
+        "算法"
+      ],
+      "searchTitles": [
+        "Numerical Linear Algebra",
+        "Numerical Linear Algebra",
+        "Lloyd N. Trefethen, David Bau III",
+        "NumericalLinearAlgebra_Trefethen_Bau.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/core-trefethen-bau/page-001.webp",
+          "previews/core-trefethen-bau/page-002.webp",
+          "previews/core-trefethen-bau/page-003.webp",
+          "previews/core-trefethen-bau/page-004.webp",
+          "previews/core-trefethen-bau/page-005.webp",
+          "previews/core-trefethen-bau/page-006.webp",
+          "previews/core-trefethen-bau/page-007.webp",
+          "previews/core-trefethen-bau/page-008.webp",
+          "previews/core-trefethen-bau/page-009.webp",
+          "previews/core-trefethen-bau/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 376
+      },
+      "subcats": [
+        "applied-math"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/NumericalLinearAlgebra_Trefethen_Bau.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/NumericalLinearAlgebra_Trefethen_Bau.pdf"
+      }
+    },
+    {
+      "id": "core-chen-jiading",
+      "title": "概率统计讲义（第3版）",
+      "author": "陈家鼎、刘婉如、汪仁官",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "概率统计经典讲义：事件与概率、随机变量、多维分布、极限定理、估计与检验、回归与方差分析初步。",
+      "pages": 464,
+      "size": "9.0 MB",
+      "year": 2007,
+      "format": "PDF",
+      "bytes": 9038792,
+      "tags": [
+        "数学核心基础课",
+        "概率论",
+        "数理统计",
+        "讲义"
+      ],
+      "searchTitles": [
+        "概率统计讲义（第3版）",
+        "概率统计讲义",
+        "陈家鼎",
+        "概率统计讲义_陈家鼎_第3版.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/core-chen-jiading/page-001.webp",
+          "previews/core-chen-jiading/page-002.webp",
+          "previews/core-chen-jiading/page-003.webp",
+          "previews/core-chen-jiading/page-004.webp",
+          "previews/core-chen-jiading/page-005.webp",
+          "previews/core-chen-jiading/page-006.webp",
+          "previews/core-chen-jiading/page-007.webp",
+          "previews/core-chen-jiading/page-008.webp",
+          "previews/core-chen-jiading/page-009.webp",
+          "previews/core-chen-jiading/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 464
+      },
+      "subcats": [
+        "probability-statistics"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%A6%82%E7%8E%87%E7%BB%9F%E8%AE%A1%E8%AE%B2%E4%B9%89_%E9%99%88%E5%AE%B6%E9%BC%8E_%E7%AC%AC3%E7%89%88.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%A6%82%E7%8E%87%E7%BB%9F%E8%AE%A1%E8%AE%B2%E4%B9%89_%E9%99%88%E5%AE%B6%E9%BC%8E_%E7%AC%AC3%E7%89%88.pdf"
+      }
     }
   ],
   "subcategories": [
