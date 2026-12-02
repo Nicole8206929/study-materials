@@ -677,6 +677,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2c375635e03bd767c047abe812f4338451346ab9/latex-editions/2026-12-02-gtm-002-ch03/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2c375635e03bd767c047abe812f4338451346ab9/latex-editions/2026-12-02-gtm-002-ch03/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2c375635e03bd767c047abe812f4338451346ab9/latex-editions/2026-12-02-gtm-002-ch03/original-and-edition.pdf"
+      },
+      {
+        "title": "《测度与范畴》第 4 章 · Baire 性质",
+        "scope": "第二版原书第 19–21 页 · 全章中文译排，附 4.1–4.8 的证明、正则开表示和平移相交详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/61ca17b9c5f4602cafe3148bb08bfdb1f623d3d2/latex-editions/2026-12-02-gtm-002-ch04/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/61ca17b9c5f4602cafe3148bb08bfdb1f623d3d2/latex-editions/2026-12-02-gtm-002-ch04/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/61ca17b9c5f4602cafe3148bb08bfdb1f623d3d2/latex-editions/2026-12-02-gtm-002-ch04/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/61ca17b9c5f4602cafe3148bb08bfdb1f623d3d2/latex-editions/2026-12-02-gtm-002-ch04/original-and-edition.pdf"
       }
     ],
     "gtm-001": [
@@ -735,6 +744,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2be10a6575f95655ab227b478df70511b44a06a2/latex-editions/2026-12-02-gtm-003-prereq-a/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2be10a6575f95655ab227b478df70511b44a06a2/latex-editions/2026-12-02-gtm-003-prereq-a/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2be10a6575f95655ab227b478df70511b44a06a2/latex-editions/2026-12-02-gtm-003-prereq-a/original-and-edition.pdf"
+      },
+      {
+        "title": "《拓扑向量空间》预备知识 B.1–B.4 · 普通拓扑学",
+        "scope": "第二版原书第 4–6 页至分离公理前 · 拓扑、滤子收敛、拓扑粗细与乘积商空间，附证明释例。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/61ca17b9c5f4602cafe3148bb08bfdb1f623d3d2/latex-editions/2026-12-02-gtm-003-prereq-b1-b4/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/61ca17b9c5f4602cafe3148bb08bfdb1f623d3d2/latex-editions/2026-12-02-gtm-003-prereq-b1-b4/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/61ca17b9c5f4602cafe3148bb08bfdb1f623d3d2/latex-editions/2026-12-02-gtm-003-prereq-b1-b4/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/61ca17b9c5f4602cafe3148bb08bfdb1f623d3d2/latex-editions/2026-12-02-gtm-003-prereq-b1-b4/original-and-edition.pdf"
       }
     ],
     "cph-laaksonen": [
