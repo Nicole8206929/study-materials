@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "books": {
+    "ods-cpp-morin": [
+      {
+        "title": "第 1 章绪论 · 中文译排",
+        "scope": "原书 1.1–1.3、1.8 节及章首 · 10 页重排，含章末 7 题详解。",
+        "sample": true,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5dbe6e61044b3f5f1e3dbd1b496bdffca00e36bb/latex-editions/2026-12-02/ods-cpp/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5dbe6e61044b3f5f1e3dbd1b496bdffca00e36bb/latex-editions/2026-12-02/ods-cpp/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5dbe6e61044b3f5f1e3dbd1b496bdffca00e36bb/latex-editions/2026-12-02/ods-cpp/answers.pdf",
+        "source": "https://github.com/Nicole8206929/study-materials-originals/raw/5dbe6e61044b3f5f1e3dbd1b496bdffca00e36bb/latex-editions/2026-12-02/ods-cpp/latex-source.zip",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5dbe6e61044b3f5f1e3dbd1b496bdffca00e36bb/latex-editions/2026-12-02/ods-cpp/original-and-edition.pdf"
+      }
+    ],
+    "upload-735647630": [
+      {
+        "title": "紧性与拓扑群",
+        "scope": "7 月 15 日下午补发页 · 1 页完整排录，附命题与例题详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5dbe6e61044b3f5f1e3dbd1b496bdffca00e36bb/latex-editions/2026-12-02/topology-manuscript/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5dbe6e61044b3f5f1e3dbd1b496bdffca00e36bb/latex-editions/2026-12-02/topology-manuscript/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5dbe6e61044b3f5f1e3dbd1b496bdffca00e36bb/latex-editions/2026-12-02/topology-manuscript/answers.pdf",
+        "source": "https://github.com/Nicole8206929/study-materials-originals/raw/5dbe6e61044b3f5f1e3dbd1b496bdffca00e36bb/latex-editions/2026-12-02/topology-manuscript/latex-source.zip",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5dbe6e61044b3f5f1e3dbd1b496bdffca00e36bb/latex-editions/2026-12-02/topology-manuscript/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/5dbe6e61044b3f5f1e3dbd1b496bdffca00e36bb/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%9C%BA%E6%9E%84%E8%B5%84%E6%96%99/%E6%B8%85%E5%8C%97%E5%AD%A6%E5%A0%82/26%E6%9A%91%E5%81%87%E6%B8%85%E5%8C%97%E5%AD%A6%E5%A0%82/%E6%89%8B%E7%A8%BF/7.15%E4%B8%8B%E5%8D%88%E8%A1%A5%E5%8F%91%E9%A1%B5%281%29.pdf"
+      }
+    ]
+  }
+}

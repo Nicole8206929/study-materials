@@ -4,6 +4,7 @@ const {AxeBuilder} = require('@axe-core/playwright');
 const {spawn} = require('node:child_process');
 const path = require('node:path');
 const catalog = require('../books.json');
+const studyEditions = require('../study-editions.json').books;
 const total = catalog.books.length;
 const bookBySearchTitle = text => {
   const book = catalog.books.find(book => [book.title,...(book.searchTitles||[])].some(title=>title.includes(text)));
@@ -62,6 +63,36 @@ const bookBySearchTitle = text => {
     for(const link of await page.locator('.owner-download').all()) {
       const u=new URL(await link.getAttribute('href'));assert.equal(u.origin,'https://github.com');
       assert(u.pathname.startsWith('/Nicole8206929/study-materials-originals/'));assert.equal(u.search,'');assert.equal(u.hash,'');
+    }
+    const matchingBooks = catalog.books.filter(book => Object.hasOwn(studyEditions, book.id));
+    assert.equal(await page.locator('.has-study-editions').count(), matchingBooks.length);
+    for (const book of matchingBooks) {
+      const card = page.locator('.book[data-id="'+book.id+'"]');
+      const details = card.locator('.owner-originals');
+      await details.getByText('本人原件与学习版', {exact: true}).click();
+      assert.equal(await details.locator('.owner-download').getAttribute('href'), book.ownerAccess.download);
+      const sections = details.locator('.study-edition');
+      assert.equal(await sections.count(), studyEditions[book.id].length);
+      for (const [index, edition] of studyEditions[book.id].entries()) {
+        const section = sections.nth(index);
+        assert.equal(await section.locator('.study-edition-scope').innerText(), edition.scope);
+        assert.equal(await section.locator('.study-edition-sample').count(), Number(edition.sample));
+        for (const [label, url] of [
+          ['下载 LaTeX 重排', edition.pdf], ['下载参考答案', edition.answers],
+          ['预览重排', edition.preview], ['下载 LaTeX 源码', edition.source]
+        ]) {
+          const action = section.getByRole('link', {name: new RegExp(label)});
+          assert.equal(await action.getAttribute('href'), url);
+          assert.equal(await action.getAttribute('rel'), 'noopener noreferrer');
+        }
+        if (edition.combined) {
+          assert.equal(await section.getByRole('link', {name: /下载原件与重排合订/}).getAttribute('href'), edition.combined);
+        }
+        if (edition.original) {
+          assert.equal(await section.getByRole('link', {name: /下载手稿原件/}).getAttribute('href'), edition.original);
+        }
+      }
+      await details.locator('summary').click();
     }
     assert.equal(await page.locator('[data-id="robbins-ob"] .book-top span').first().innerText(),'管理');
     await page.locator('#search').fill('宏观经济学原理');

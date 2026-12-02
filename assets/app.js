@@ -5,6 +5,7 @@ import {createCatalogueModel} from '../tools/catalogue-model.mjs?v=20261123';
 const $ = id => document.getElementById(id);
 let books = [];
 let allBooks = [];
+let studyEditions = new Map();
 let management;
 let managementReady;
 let currentCards = new WeakMap();
@@ -23,17 +24,45 @@ const bookCategories=book=>book.cats||[book.cat];
 const bookSubcategories=book=>book.subcats||(book.subcat?[book.subcat]:[]);
 const inCategory=(book,cat)=>cat==='all'||bookCategories(book).includes(cat);
 
-function protectedOwnerAccess(access) {
-  if (!access) return null;
-  if (access.provider !== 'github-private') throw new Error('Invalid owner access');
-  for (const key of ['view','download']) {
-    const url = new URL(access[key]);
-    if (url.origin !== 'https://github.com' || url.username || url.password || url.search || url.hash ||
-        !url.pathname.startsWith('/Nicole8206929/study-materials-originals/') ||
-        !/^\/(?:Nicole8206929\/study-materials-originals)\/(?:blob\/|raw\/|releases\/(?:tag|download)\/)/.test(url.pathname) ||
-        decodeURIComponent(url.pathname).split('/').some(p=>p==='..'||/[\x00-\x1f]/.test(p))) throw new Error('Unprotected original link rejected');
+function protectedOwnerURL(value) {
+  if (typeof value !== 'string') throw new Error('Missing owner link');
+  const url = new URL(value);
+  if (url.origin !== 'https://github.com' || url.username || url.password || url.search || url.hash ||
+      !/^\/Nicole8206929\/study-materials-originals\/(?:blob\/|raw\/|releases\/(?:tag|download)\/)/.test(url.pathname) ||
+      decodeURIComponent(url.pathname).split('/').some(part => part === '..' || /[\x00-\x1f]/.test(part))) {
+    throw new Error('Unprotected owner link rejected');
   }
-  return access;
+  return url.href;
+}
+
+async function loadStudyEditions(signal) {
+  try {
+    const response = await fetch('study-editions.json', {signal, cache: 'no-cache'});
+    if (!response.ok) return new Map();
+    const data = await response.json();
+    if (data.version !== 1 || !data.books) return new Map();
+    const editions = new Map();
+    for (const [id, items] of Object.entries(data.books)) {
+      if (!Array.isArray(items)) continue;
+      const validItems = [];
+      for (const item of items) {
+        try {
+          if (typeof item.title !== 'string' || !item.title.trim() ||
+              typeof item.scope !== 'string' || !item.scope.trim() || typeof item.sample !== 'boolean') continue;
+          const links = {};
+          for (const key of ['preview','pdf','answers','source']) links[key] = protectedOwnerURL(item[key]);
+          for (const key of ['original','combined']) {
+            if (item[key] !== undefined) links[key] = protectedOwnerURL(item[key]);
+          }
+          validItems.push({title: item.title, scope: item.scope, sample: item.sample, links});
+        } catch { /* A malformed attachment must not prevent access to the book. */ }
+      }
+      if (validItems.length) editions.set(id, validItems);
+    }
+    return editions;
+  } catch {
+    return new Map();
+  }
 }
 
 function node(tag, className, text) {
@@ -56,7 +85,11 @@ function validateBook(book) {
   if(book.subcats!==undefined&&(!Array.isArray(book.subcats)||book.subcats.some(s=>typeof s!=='string')||new Set(book.subcats).size!==book.subcats.length||(book.subcat&&book.subcats[0]!==book.subcat)))throw new Error('Invalid subcategory memberships');
   if (!["PDF", "EPUB"].includes(book.format)) throw new Error("Invalid format");
   if (book.file || book.url || book.downloadUrl) throw new Error("Public catalogue must not expose originals");
-  protectedOwnerAccess(book.ownerAccess);
+  if (book.ownerAccess) {
+    if (book.ownerAccess.provider !== 'github-private') throw new Error('Invalid owner access');
+    protectedOwnerURL(book.ownerAccess.view);
+    protectedOwnerURL(book.ownerAccess.download);
+  }
   if (!book.preview || !Array.isArray(book.preview.images) || !book.preview.images.length || book.preview.images.length > 20) throw new Error("Invalid preview");
   return { ...book, format: book.format.toLowerCase(), previewImages: book.preview.images.map(previewURL) };
 }
@@ -71,11 +104,13 @@ async function loadBooks() {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 15000);
   try {
+    const editionsRequest = loadStudyEditions(controller.signal);
     const response = await fetch("books.json", { signal: controller.signal, cache: "no-cache" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (!Array.isArray(data.books)) throw new Error("Invalid catalogue");
     allBooks = data.books.map(validateBook);
+    studyEditions = await editionsRequest;
     await getManagement();
     const removed=await management.visibility();
     books = allBooks.filter(book=>!removed.has(book.id));
@@ -252,6 +287,37 @@ function sizeBytes(book) {
   return match ? Number(match[1]) * 1024 ** ({ B: 0, KB: 1, MB: 2, GB: 3 }[match[2].toUpperCase()]) : 0;
 }
 
+function ownerLink(href, label, className, title) {
+  const link = node('a', className, label);
+  link.href = href;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  link.setAttribute('aria-label', `${label}《${title}》（GitHub 验证权限）`);
+  return link;
+}
+
+function studyEditionSection(edition) {
+  const section = node('section', 'study-edition');
+  const title = node('h4', '', edition.title);
+  if (edition.sample) title.append(node('span', 'study-edition-sample', '样稿'));
+  const links = node('div', 'study-edition-downloads');
+  if (edition.links.original) {
+    links.append(ownerLink(edition.links.original, '下载手稿原件', '', edition.title));
+  }
+  links.append(
+    ownerLink(edition.links.pdf, '下载 LaTeX 重排', 'study-edition-primary', edition.title),
+    ownerLink(edition.links.answers, '下载参考答案', '', edition.title)
+  );
+  const extras = node('div', 'study-edition-extras');
+  extras.append(ownerLink(edition.links.preview, '预览重排', '', edition.title));
+  if (edition.links.combined) {
+    extras.append(ownerLink(edition.links.combined, '下载原件与重排合订', '', edition.title));
+  }
+  extras.append(ownerLink(edition.links.source, '下载 LaTeX 源码', '', edition.title));
+  section.append(title, node('p', 'study-edition-scope', edition.scope), links, extras);
+  return section;
+}
+
 function bookCard(book) {
   const card = node("article", "book");
   card.dataset.id = book.id;
@@ -270,15 +336,17 @@ function bookCard(book) {
   preview.addEventListener("click", () => previewBook(book));
   actions.append(preview);
   if (book.ownerAccess) {
+    const editions = studyEditions.get(book.id) || [];
     const originals = node("details", "owner-originals");
     originals.open = Boolean(management?.canManage);
-    originals.append(node("summary", "", "本人原件"));
+    originals.append(node("summary", "", editions.length ? "本人原件与学习版" : "本人原件"));
     const links = node("div", "owner-links");
-    for (const [key,label,css] of [['view','查看原件','owner-view'],['download','本人下载','owner-download']]) {
-      const link=node('a',css,label);link.href=book.ownerAccess[key];link.target='_blank';link.rel='noopener noreferrer';
-      link.setAttribute('aria-label',`${label}《${book.title}》（GitHub 验证权限）`);links.append(link);
-    }
-    originals.append(links);
+    links.append(
+      ownerLink(book.ownerAccess.view, '查看原件', 'owner-view', book.title),
+      ownerLink(book.ownerAccess.download, editions.length ? '下载原书' : '本人下载', 'owner-download', book.title)
+    );
+    originals.append(links, ...editions.map(studyEditionSection));
+    if (editions.length) actions.classList.add('has-study-editions');
     actions.append(originals);
   }
   if(management?.canManage){

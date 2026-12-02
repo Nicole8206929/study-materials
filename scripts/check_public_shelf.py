@@ -14,13 +14,34 @@ FORBIDDEN = {'.pdf','.epub','.mobi','.zip','.rar','.7z','.tar','.gz'}
 def check_owner_access(access):
     assert set(access)=={'provider','view','download'} and access['provider']=='github-private', 'Invalid owner access'
     for key in ['view','download']:
-        url=urlsplit(access[key])
-        assert url.scheme=='https' and url.netloc=='github.com' and not url.query and not url.fragment, 'Unprotected original link'
-        assert re.match(r'^/Nicole8206929/study-materials-originals/(?:blob/|raw/|releases/(?:tag|download)/)',url.path), 'Owner link must stay in the private repository'
-        assert not any(p=='..' or any(ord(c)<32 for c in p) for p in unquote(url.path).split('/')), 'Unsafe owner path'
+        check_owner_url(access[key])
+
+
+def check_owner_url(value):
+    assert isinstance(value, str) and '\\' not in value, 'Invalid owner link'
+    url = urlsplit(value)
+    assert url.scheme == 'https' and url.netloc == 'github.com' and not url.query and not url.fragment, 'Unprotected owner link'
+    assert re.match(r'^/Nicole8206929/study-materials-originals/(?:blob/|raw/|releases/(?:tag|download)/)', url.path), 'Owner link must stay in the private repository'
+    assert not any(p in {'.', '..'} or any(ord(c) < 32 for c in p) for p in unquote(url.path).split('/')), 'Unsafe owner path'
+
+
+def check_study_editions():
+    data = json.loads((ROOT / 'study-editions.json').read_text(encoding='utf-8'))
+    assert set(data) == {'version', 'books'} and data['version'] == 1 and isinstance(data['books'], dict), 'Invalid study-edition catalogue'
+    required = {'title', 'scope', 'sample', 'preview', 'pdf', 'answers', 'source'}
+    optional = {'original', 'combined'}
+    for book_id, editions in data['books'].items():
+        assert re.fullmatch(r'[A-Za-z0-9_-]+', book_id) and isinstance(editions, list) and editions, 'Invalid study-edition book ID or entries'
+        for edition in editions:
+            assert required <= set(edition) <= required | optional, 'Invalid study-edition fields'
+            assert all(isinstance(edition[key], str) and edition[key].strip() for key in ('title', 'scope')), 'Missing study-edition title or scope'
+            assert isinstance(edition['sample'], bool), 'Missing study-edition sample flag'
+            for key in set(edition) - {'title', 'scope', 'sample'}:
+                check_owner_url(edition[key])
 
 
 def validate():
+    check_study_editions()
     data = json.loads((ROOT / 'books.json').read_text(encoding='utf-8'))
     assert data['access'] == 'public-preview-only'
     assert 1 <= data['previewLimit'] <= 20
