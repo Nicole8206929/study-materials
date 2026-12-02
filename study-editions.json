@@ -66,13 +66,13 @@
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/634513ac6412f6a9e82fcd4fea85e1955d731670/latex-editions/2026-12-02-ods-ch07/original-and-edition.pdf"
       },
       {
-        "title": "第 8 章 · 替罪羊树（章首与 8.1 节前段）",
-        "scope": "原书第 173–177 页 · 子树重建、插入删除、图 8.1–8.2，另附习题 8.1、8.7 详解。",
+        "title": "第 8 章 · 替罪羊树（全章译排）",
+        "scope": "原书第 173–184 页 · 正文与全部习题译排，附习题 8.1–8.3、8.7 详解，余题续编。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2c375635e03bd767c047abe812f4338451346ab9/latex-editions/2026-12-02-ods-ch08-start/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2c375635e03bd767c047abe812f4338451346ab9/latex-editions/2026-12-02-ods-ch08-start/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2c375635e03bd767c047abe812f4338451346ab9/latex-editions/2026-12-02-ods-ch08-start/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2c375635e03bd767c047abe812f4338451346ab9/latex-editions/2026-12-02-ods-ch08-start/original-and-edition.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4bc025af8087b1f76c90554466d20e3d4273f415/latex-editions/2026-12-02-ods-ch08-body/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4bc025af8087b1f76c90554466d20e3d4273f415/latex-editions/2026-12-02-ods-ch08-body/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4bc025af8087b1f76c90554466d20e3d4273f415/latex-editions/2026-12-02-ods-ch08-body/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4bc025af8087b1f76c90554466d20e3d4273f415/latex-editions/2026-12-02-ods-ch08-body/original-and-edition.pdf"
       }
     ],
     "upload-735647630": [
@@ -625,6 +625,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7ac83a532e70f7ef688305d18483dffb9da4e45b/latex-editions/2026-12-02-gtm-001-ch05-start/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7ac83a532e70f7ef688305d18483dffb9da4e45b/latex-editions/2026-12-02-gtm-001-ch05-start/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7ac83a532e70f7ef688305d18483dffb9da4e45b/latex-editions/2026-12-02-gtm-001-ch05-start/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 5 章续段 · 子类与幂集",
+        "scope": "第二版原书第 17–18 页 · 定义 5.9–5.10、公理 4，附第三组 (1)–(19) 详解及第 (13) 题反例。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d2728e31df50854662c9b831ca540df116a9bc38/latex-editions/2026-12-02-gtm-001-ch05-subclasses/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d2728e31df50854662c9b831ca540df116a9bc38/latex-editions/2026-12-02-gtm-001-ch05-subclasses/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d2728e31df50854662c9b831ca540df116a9bc38/latex-editions/2026-12-02-gtm-001-ch05-subclasses/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d2728e31df50854662c9b831ca540df116a9bc38/latex-editions/2026-12-02-gtm-001-ch05-subclasses/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
