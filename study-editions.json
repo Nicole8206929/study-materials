@@ -947,6 +947,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/183872eb79b7114c2c6b4256a91478d906b13f7e/latex-editions/2026-12-02-ai-mml-ch01/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/183872eb79b7114c2c6b4256a91478d906b13f7e/latex-editions/2026-12-02-ai-mml-ch01/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/183872eb79b7114c2c6b4256a91478d906b13f7e/latex-editions/2026-12-02-ai-mml-ch01/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 2 章 · 线性方程组",
+        "scope": "2024 年 1 月 15 日稿第 17–22 页至 2.2 节前 · 图 2.1–2.3、例 2.1–2.2 和习题 2.5(a)–(b) 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cb77becc4e7df6815f7485cb16f9e4add90bd79a/latex-editions/2026-12-02-ai-mml-ch02-systems/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cb77becc4e7df6815f7485cb16f9e4add90bd79a/latex-editions/2026-12-02-ai-mml-ch02-systems/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cb77becc4e7df6815f7485cb16f9e4add90bd79a/latex-editions/2026-12-02-ai-mml-ch02-systems/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cb77becc4e7df6815f7485cb16f9e4add90bd79a/latex-editions/2026-12-02-ai-mml-ch02-systems/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
