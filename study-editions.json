@@ -448,6 +448,16 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9a8c5126a10924fba3223671907f205e0231f54e/latex-editions/2026-12-02-qiuzhen-putnam-hw03-matrices/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9a8c5126a10924fba3223671907f205e0231f54e/latex-editions/2026-12-02-qiuzhen-putnam-hw03-matrices/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/9a8c5126a10924fba3223671907f205e0231f54e/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B/Putnam/%E6%B1%82%E7%9C%9FPutnam%E8%AE%B2%E4%B9%89/homework_3_ymsc_creative_problem_solving__fall_202.pdf"
+      },
+      {
+        "title": "Physics-0 讲义（2023 年春，求真书院） · 1.1.1 质点和参考系",
+        "scope": "原件第 5–7 页及第 8 页 1.1.2 标题前，保留图 1.1、定义 1–5、式（1.1.1）–（1.1.9）及脚注，附逐步核算。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c6af7ab1064acc2ca3fbdfdee47a7bf000d8af0e/latex-editions/2026-12-02-qiuzhen-physics0-kinematics-start/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c6af7ab1064acc2ca3fbdfdee47a7bf000d8af0e/latex-editions/2026-12-02-qiuzhen-physics0-kinematics-start/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c6af7ab1064acc2ca3fbdfdee47a7bf000d8af0e/latex-editions/2026-12-02-qiuzhen-physics0-kinematics-start/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c6af7ab1064acc2ca3fbdfdee47a7bf000d8af0e/latex-editions/2026-12-02-qiuzhen-physics0-kinematics-start/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c6af7ab1064acc2ca3fbdfdee47a7bf000d8af0e/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Physics_0%281%29.pdf"
       }
     ],
     "upload-735637065": [
@@ -618,6 +628,18 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4d5e391ebcd17a760916dfddc68a9f19a2de8360/latex-editions/2026-12-02-math-physics-blocks-front-sec01.1/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4d5e391ebcd17a760916dfddc68a9f19a2de8360/latex-editions/2026-12-02-math-physics-blocks-front-sec01.1/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf"
+      }
+    ],
+    "qf-mathfinance": [
+      {
+        "title": "金融数学：金融工程导论 · 第 1 章 1.1 基本概念和假设",
+        "scope": "Capiński 与 Zastawniak 第一版，印刷页 1–4 及第 5 页 1.2 节标题前，附习题 1.1–1.2 全部问项的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c6af7ab1064acc2ca3fbdfdee47a7bf000d8af0e/latex-editions/2026-12-02-capinski-math-finance-sec01.1/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c6af7ab1064acc2ca3fbdfdee47a7bf000d8af0e/latex-editions/2026-12-02-capinski-math-finance-sec01.1/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c6af7ab1064acc2ca3fbdfdee47a7bf000d8af0e/latex-editions/2026-12-02-capinski-math-finance-sec01.1/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c6af7ab1064acc2ca3fbdfdee47a7bf000d8af0e/latex-editions/2026-12-02-capinski-math-finance-sec01.1/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c6af7ab1064acc2ca3fbdfdee47a7bf000d8af0e/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf"
       }
     ]
   }
