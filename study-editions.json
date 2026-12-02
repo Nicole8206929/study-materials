@@ -1336,6 +1336,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3e01debade853403f52aa88e0ec75841dc0791dc/latex-editions/2026-12-02-gtm-001-ch06-start/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3e01debade853403f52aa88e0ec75841dc0791dc/latex-editions/2026-12-02-gtm-001-ch06-start/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3e01debade853403f52aa88e0ec75841dc0791dc/latex-editions/2026-12-02-gtm-001-ch06-start/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 6 章 · 函数的像和值",
+        "scope": "第二版原书第 26–29 页至关系结构引入前 · 命题 6.7 至 6.17，附第二组 13 道原题及定义校注。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8bb59f852abfc9ef53b3fe36eb2b9d12e6898d74/latex-editions/2026-12-02-gtm-001-ch06-functions/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8bb59f852abfc9ef53b3fe36eb2b9d12e6898d74/latex-editions/2026-12-02-gtm-001-ch06-functions/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8bb59f852abfc9ef53b3fe36eb2b9d12e6898d74/latex-editions/2026-12-02-gtm-001-ch06-functions/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8bb59f852abfc9ef53b3fe36eb2b9d12e6898d74/latex-editions/2026-12-02-gtm-001-ch06-functions/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
