@@ -812,6 +812,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3b194d1edf62f92ef7859e6162a8ef2e6580d1c6/latex-editions/2026-12-02-cph-ch02/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3b194d1edf62f92ef7859e6162a8ef2e6580d1c6/latex-editions/2026-12-02-cph-ch02/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3b194d1edf62f92ef7859e6162a8ef2e6580d1c6/latex-editions/2026-12-02-cph-ch02/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 3 章 · 排序",
+        "scope": "原书第 25–34 页 · 全章中文译排，附排序、C++ 比较器、二分查找、最小解和单峰最大值详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f5234e971be7406773f0ec7629373378f169ca71/latex-editions/2026-12-02-cph-ch03/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f5234e971be7406773f0ec7629373378f169ca71/latex-editions/2026-12-02-cph-ch03/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f5234e971be7406773f0ec7629373378f169ca71/latex-editions/2026-12-02-cph-ch03/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f5234e971be7406773f0ec7629373378f169ca71/latex-editions/2026-12-02-cph-ch03/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
