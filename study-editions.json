@@ -666,6 +666,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6f041cf02151b5dc0aa4095cbcaa67b46de14994/latex-editions/2026-12-02-cph-ch01/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6f041cf02151b5dc0aa4095cbcaa67b46de14994/latex-editions/2026-12-02-cph-ch01/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6f041cf02151b5dc0aa4095cbcaa67b46de14994/latex-editions/2026-12-02-cph-ch01/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 2 章 · 时间复杂度",
+        "scope": "原书第 17–24 页 · 全章中文译排，附循环计数、递归和三个最大子数组和算法详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3b194d1edf62f92ef7859e6162a8ef2e6580d1c6/latex-editions/2026-12-02-cph-ch02/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3b194d1edf62f92ef7859e6162a8ef2e6580d1c6/latex-editions/2026-12-02-cph-ch02/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3b194d1edf62f92ef7859e6162a8ef2e6580d1c6/latex-editions/2026-12-02-cph-ch02/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3b194d1edf62f92ef7859e6162a8ef2e6580d1c6/latex-editions/2026-12-02-cph-ch02/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
