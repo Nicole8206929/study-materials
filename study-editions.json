@@ -174,6 +174,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/0f5f1f62681aeb3ae63412362c3a81c3b12ead28/latex-editions/2026-12-02-gtm-002-ch01/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/0f5f1f62681aeb3ae63412362c3a81c3b12ead28/latex-editions/2026-12-02-gtm-002-ch01/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/0f5f1f62681aeb3ae63412362c3a81c3b12ead28/latex-editions/2026-12-02-gtm-002-ch01/original-and-edition.pdf"
+      },
+      {
+        "title": "《测度与范畴》第 2 章 · 刘维尔数",
+        "scope": "第二版原书第 6–9 页 · 全章中文译排，另附定理 2.1、引理 2.2、定理 2.3–2.4 与原例详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/484f34d242e14684875601899be20b6ffe86cd8c/latex-editions/2026-12-02-gtm-002-ch02/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/484f34d242e14684875601899be20b6ffe86cd8c/latex-editions/2026-12-02-gtm-002-ch02/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/484f34d242e14684875601899be20b6ffe86cd8c/latex-editions/2026-12-02-gtm-002-ch02/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/484f34d242e14684875601899be20b6ffe86cd8c/latex-editions/2026-12-02-gtm-002-ch02/original-and-edition.pdf"
       }
     ],
     "gtm-001": [
@@ -185,6 +194,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4bbf21121102e4ed6078816232364d3633c46b33/latex-editions/2026-12-02-gtm-001-ch01/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4bbf21121102e4ed6078816232364d3633c46b33/latex-editions/2026-12-02-gtm-001-ch01/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4bbf21121102e4ed6078816232364d3633c46b33/latex-editions/2026-12-02-gtm-001-ch01/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 2 章 · 语言与逻辑",
+        "scope": "第二版原书第 4–6 页 · 全章中文译排，另附两个原例、公理实例与逐行推导。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/484f34d242e14684875601899be20b6ffe86cd8c/latex-editions/2026-12-02-gtm-001-ch02/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/484f34d242e14684875601899be20b6ffe86cd8c/latex-editions/2026-12-02-gtm-001-ch02/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/484f34d242e14684875601899be20b6ffe86cd8c/latex-editions/2026-12-02-gtm-001-ch02/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/484f34d242e14684875601899be20b6ffe86cd8c/latex-editions/2026-12-02-gtm-001-ch02/original-and-edition.pdf"
       }
     ]
   }
