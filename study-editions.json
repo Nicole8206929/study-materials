@@ -91,6 +91,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4b1424c1a698e229ca8803bad20bf02526e5595b/latex-editions/2026-12-02-ods-ch10/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4b1424c1a698e229ca8803bad20bf02526e5595b/latex-editions/2026-12-02-ods-ch10/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4b1424c1a698e229ca8803bad20bf02526e5595b/latex-editions/2026-12-02-ods-ch10/original-and-edition.pdf"
+      },
+      {
+        "title": "第 11 章 · 排序算法",
+        "scope": "原书第 225–245 页 · 全章中文译排、图 11.1–11.8，附习题 11.1–11.13 全部要求、计算修订和 C++ 实现。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c397cbbda8016842ef345ff6edd1ac0f067f8a13/latex-editions/2026-12-02-ods-ch11/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c397cbbda8016842ef345ff6edd1ac0f067f8a13/latex-editions/2026-12-02-ods-ch11/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c397cbbda8016842ef345ff6edd1ac0f067f8a13/latex-editions/2026-12-02-ods-ch11/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c397cbbda8016842ef345ff6edd1ac0f067f8a13/latex-editions/2026-12-02-ods-ch11/original-and-edition.pdf"
       }
     ],
     "upload-735647630": [
