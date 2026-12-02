@@ -73,6 +73,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6b3069b38a4d765f4e3fc7720ee21022ed4c3bad/latex-editions/2026-12-02-ods-ch08/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6b3069b38a4d765f4e3fc7720ee21022ed4c3bad/latex-editions/2026-12-02-ods-ch08/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6b3069b38a4d765f4e3fc7720ee21022ed4c3bad/latex-editions/2026-12-02-ods-ch08/original-and-edition.pdf"
+      },
+      {
+        "title": "第 9 章 · 红黑树（章首与 9.1 节）",
+        "scope": "原书第 185–190 页至 9.2 节前 · 2–4 树的增删与图 9.1–9.3，附习题 9.1 和 9.8 的全部小问。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/caa34b1f17daaab7a2890f5606ccab6e330ed175/latex-editions/2026-12-02-ods-ch09-start/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/caa34b1f17daaab7a2890f5606ccab6e330ed175/latex-editions/2026-12-02-ods-ch09-start/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/caa34b1f17daaab7a2890f5606ccab6e330ed175/latex-editions/2026-12-02-ods-ch09-start/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/caa34b1f17daaab7a2890f5606ccab6e330ed175/latex-editions/2026-12-02-ods-ch09-start/original-and-edition.pdf"
       }
     ],
     "upload-735647630": [
@@ -678,22 +687,13 @@
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/dbc20aaa206264cfaa32a4692d307fd721619c1a/latex-editions/2026-12-02-gtm-001-ch04/original-and-edition.pdf"
       },
       {
-        "title": "《公理集合论导论》第 5 章起始段 · 配对与并集",
-        "scope": "第二版原书第 15–17 页至子类与幂集前 · 中文译排及前两组共 20 道原题详解。",
+        "title": "《公理集合论导论》第 5 章 · 类的初等性质",
+        "scope": "第二版原书第 15–22 页 · 全章中文译排，附原书四组共 54 题及分离、替换、正则性的证明详解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7ac83a532e70f7ef688305d18483dffb9da4e45b/latex-editions/2026-12-02-gtm-001-ch05-start/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7ac83a532e70f7ef688305d18483dffb9da4e45b/latex-editions/2026-12-02-gtm-001-ch05-start/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7ac83a532e70f7ef688305d18483dffb9da4e45b/latex-editions/2026-12-02-gtm-001-ch05-start/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7ac83a532e70f7ef688305d18483dffb9da4e45b/latex-editions/2026-12-02-gtm-001-ch05-start/original-and-edition.pdf"
-      },
-      {
-        "title": "《公理集合论导论》第 5 章续段 · 子类与幂集",
-        "scope": "第二版原书第 17–18 页 · 定义 5.9–5.10、公理 4，附第三组 (1)–(19) 详解及第 (13) 题反例。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d2728e31df50854662c9b831ca540df116a9bc38/latex-editions/2026-12-02-gtm-001-ch05-subclasses/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d2728e31df50854662c9b831ca540df116a9bc38/latex-editions/2026-12-02-gtm-001-ch05-subclasses/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d2728e31df50854662c9b831ca540df116a9bc38/latex-editions/2026-12-02-gtm-001-ch05-subclasses/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d2728e31df50854662c9b831ca540df116a9bc38/latex-editions/2026-12-02-gtm-001-ch05-subclasses/original-and-edition.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/183872eb79b7114c2c6b4256a91478d906b13f7e/latex-editions/2026-12-02-gtm-001-ch05/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/183872eb79b7114c2c6b4256a91478d906b13f7e/latex-editions/2026-12-02-gtm-001-ch05/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/183872eb79b7114c2c6b4256a91478d906b13f7e/latex-editions/2026-12-02-gtm-001-ch05/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/183872eb79b7114c2c6b4256a91478d906b13f7e/latex-editions/2026-12-02-gtm-001-ch05/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -781,6 +781,17 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a38cfc29c3551ccd11b01f15fc38fda0a69065c7/latex-editions/2026-12-02-lisi-em-geometry-preface-hodge/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a38cfc29c3551ccd11b01f15fc38fda0a69065c7/latex-editions/2026-12-02-lisi-em-geometry-preface-hodge/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/a38cfc29c3551ccd11b01f15fc38fda0a69065c7/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E5%9B%9B%E5%A4%A7%E5%8A%9B%E5%AD%A6/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2_%E6%9D%8E%E6%80%9D%E8%AE%B2%E4%B9%89-Electromagnetism%20and%20Geometry.pdf"
+      }
+    ],
+    "ai-mml": [
+      {
+        "title": "《机器学习的数学》第 1 章 · 引言与动机",
+        "scope": "2024 年 1 月 15 日稿第 11–16 页 · 全章中文译排、图 1.1，附预测、训练与泛化的数学示例。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/183872eb79b7114c2c6b4256a91478d906b13f7e/latex-editions/2026-12-02-ai-mml-ch01/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/183872eb79b7114c2c6b4256a91478d906b13f7e/latex-editions/2026-12-02-ai-mml-ch01/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/183872eb79b7114c2c6b4256a91478d906b13f7e/latex-editions/2026-12-02-ai-mml-ch01/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/183872eb79b7114c2c6b4256a91478d906b13f7e/latex-editions/2026-12-02-ai-mml-ch01/original-and-edition.pdf"
       }
     ]
   }
