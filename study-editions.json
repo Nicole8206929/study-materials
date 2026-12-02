@@ -82,6 +82,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/caa34b1f17daaab7a2890f5606ccab6e330ed175/latex-editions/2026-12-02-ods-ch09-start/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/caa34b1f17daaab7a2890f5606ccab6e330ed175/latex-editions/2026-12-02-ods-ch09-start/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/caa34b1f17daaab7a2890f5606ccab6e330ed175/latex-editions/2026-12-02-ods-ch09-start/original-and-edition.pdf"
+      },
+      {
+        "title": "第 9 章 · 红黑树模拟 2–4 树（9.2–9.2.2）",
+        "scope": "原书第 190–196 页至插入前 · 图 9.4–9.7、左倾和四个子程序，附引理 9.2、习题 9.4 和 9.5 的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-ods-ch09-representation/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-ods-ch09-representation/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-ods-ch09-representation/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-ods-ch09-representation/original-and-edition.pdf"
       }
     ],
     "upload-735647630": [
@@ -872,6 +881,17 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4954d7d08fc4afc6212036e1c7fc46fab186e41e/latex-editions/2026-12-02-tsinghua-physics-bank-mechanics-01-11/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4954d7d08fc4afc6212036e1c7fc46fab186e41e/latex-editions/2026-12-02-tsinghua-physics-bank-mechanics-01-11/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/4954d7d08fc4afc6212036e1c7fc46fab186e41e/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E3%80%8A%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E3%80%8B%E9%A2%98%E5%BA%93-%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%281%29.pdf"
+      }
+    ],
+    "gtm-004": [
+      {
+        "title": "《同调代数教程》导言 · 前四章的学习顺序",
+        "scope": "1971 年版原书第 1–2 页至第 V 章介绍前 · 中文译排，附 Ext 和 Tor 的整数模计算。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-gtm-004-intro-start/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-gtm-004-intro-start/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-gtm-004-intro-start/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-gtm-004-intro-start/original-and-edition.pdf"
       }
     ]
   }
