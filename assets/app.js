@@ -302,7 +302,7 @@ function studyEditionSection(edition) {
   if (edition.sample) title.append(node('span', 'study-edition-sample', '样稿'));
   const links = node('div', 'study-edition-downloads');
   if (edition.links.original) {
-    links.append(ownerLink(edition.links.original, '下载手稿原件', '', edition.title));
+    links.append(ownerLink(edition.links.original, '下载本份原件', '', edition.title));
   }
   links.append(
     ownerLink(edition.links.pdf, '下载 LaTeX 重排', 'study-edition-primary', edition.title),

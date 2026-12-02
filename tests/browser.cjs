@@ -89,7 +89,7 @@ const bookBySearchTitle = text => {
           assert.equal(await section.getByRole('link', {name: /下载原件与重排合订/}).getAttribute('href'), edition.combined);
         }
         if (edition.original) {
-          assert.equal(await section.getByRole('link', {name: /下载手稿原件/}).getAttribute('href'), edition.original);
+          assert.equal(await section.getByRole('link', {name: /下载本份原件/}).getAttribute('href'), edition.original);
         }
         assert.equal(await section.getByRole('link', {name: /源码/}).count(), 0);
       }
