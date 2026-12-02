@@ -75,40 +75,13 @@
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6b3069b38a4d765f4e3fc7720ee21022ed4c3bad/latex-editions/2026-12-02-ods-ch08/original-and-edition.pdf"
       },
       {
-        "title": "第 9 章 · 红黑树（章首与 9.1 节）",
-        "scope": "原书第 185–190 页至 9.2 节前 · 2–4 树的增删与图 9.1–9.3，附习题 9.1 和 9.8 的全部小问。",
+        "title": "第 9 章 · 红黑树",
+        "scope": "原书第 185–210 页 · 全章中文译排、图 9.1–9.11，附习题 9.1–9.14 全部小问、AVL 实现与实测结果。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/caa34b1f17daaab7a2890f5606ccab6e330ed175/latex-editions/2026-12-02-ods-ch09-start/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/caa34b1f17daaab7a2890f5606ccab6e330ed175/latex-editions/2026-12-02-ods-ch09-start/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/caa34b1f17daaab7a2890f5606ccab6e330ed175/latex-editions/2026-12-02-ods-ch09-start/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/caa34b1f17daaab7a2890f5606ccab6e330ed175/latex-editions/2026-12-02-ods-ch09-start/original-and-edition.pdf"
-      },
-      {
-        "title": "第 9 章 · 红黑树模拟 2–4 树（9.2–9.2.2）",
-        "scope": "原书第 190–196 页至插入前 · 图 9.4–9.7、左倾和四个子程序，附引理 9.2、习题 9.4 和 9.5 的详解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-ods-ch09-representation/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-ods-ch09-representation/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-ods-ch09-representation/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-ods-ch09-representation/original-and-edition.pdf"
-      },
-      {
-        "title": "第 9 章 · 红黑树的插入（9.2.3）",
-        "scope": "原书第 196–199 页至删除前 · 图 9.8 与完整插入代码，附习题 9.2 的逐步树图和 9.6 的极值构造。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/75601b6c18c4c3aab74e3b7b683fbbb68881733a/latex-editions/2026-12-02-ods-ch09-insertion/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/75601b6c18c4c3aab74e3b7b683fbbb68881733a/latex-editions/2026-12-02-ods-ch09-insertion/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/75601b6c18c4c3aab74e3b7b683fbbb68881733a/latex-editions/2026-12-02-ods-ch09-insertion/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/75601b6c18c4c3aab74e3b7b683fbbb68881733a/latex-editions/2026-12-02-ods-ch09-insertion/original-and-edition.pdf"
-      },
-      {
-        "title": "第 9 章 · 红黑树的删除（9.2.4）",
-        "scope": "原书第 199–204 页 · 图 9.9、双重黑修复四种情形，附习题 9.3、9.7、9.9 的详解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9c239695ea8e887c3e0e853f824f7ad688c119f8/latex-editions/2026-12-02-ods-ch09-deletion/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9c239695ea8e887c3e0e853f824f7ad688c119f8/latex-editions/2026-12-02-ods-ch09-deletion/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9c239695ea8e887c3e0e853f824f7ad688c119f8/latex-editions/2026-12-02-ods-ch09-deletion/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9c239695ea8e887c3e0e853f824f7ad688c119f8/latex-editions/2026-12-02-ods-ch09-deletion/original-and-edition.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ed8314ad9fcb5940d5b039d5f26b5dfeb3275339/latex-editions/2026-12-02-ods-ch09/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ed8314ad9fcb5940d5b039d5f26b5dfeb3275339/latex-editions/2026-12-02-ods-ch09/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ed8314ad9fcb5940d5b039d5f26b5dfeb3275339/latex-editions/2026-12-02-ods-ch09/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ed8314ad9fcb5940d5b039d5f26b5dfeb3275339/latex-editions/2026-12-02-ods-ch09/original-and-edition.pdf"
       }
     ],
     "upload-735647630": [
