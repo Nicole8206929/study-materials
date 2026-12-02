@@ -73,6 +73,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a459c2b3fe1da9ea4b5e44990ae21bf7009d1184/latex-editions/2026-12-02-ods-ch07-treap-start/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a459c2b3fe1da9ea4b5e44990ae21bf7009d1184/latex-editions/2026-12-02-ods-ch07-treap-start/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a459c2b3fe1da9ea4b5e44990ae21bf7009d1184/latex-editions/2026-12-02-ods-ch07-treap-start/original-and-edition.pdf"
+      },
+      {
+        "title": "第 7.2 节后段 · Treap 的插入与删除",
+        "scope": "原书第 163–168 页至 7.3 节前 · 图 7.7–7.8、插删与期望时间，附习题 7.1、7.2、7.5、7.6、7.8 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/96626e911c2a3302ce5aaee77ea4480c4bd03ac4/latex-editions/2026-12-02-ods-ch07-treap-operations/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/96626e911c2a3302ce5aaee77ea4480c4bd03ac4/latex-editions/2026-12-02-ods-ch07-treap-operations/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/96626e911c2a3302ce5aaee77ea4480c4bd03ac4/latex-editions/2026-12-02-ods-ch07-treap-operations/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/96626e911c2a3302ce5aaee77ea4480c4bd03ac4/latex-editions/2026-12-02-ods-ch07-treap-operations/original-and-edition.pdf"
       }
     ],
     "upload-735647630": [
