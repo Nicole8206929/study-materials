@@ -84,13 +84,13 @@
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ed8314ad9fcb5940d5b039d5f26b5dfeb3275339/latex-editions/2026-12-02-ods-ch09/original-and-edition.pdf"
       },
       {
-        "title": "第 10 章 · 二叉堆（章首与 10.1 节）",
-        "scope": "原书第 211–217 页至 10.2 节前 · 图 10.1–10.3、习题 10.1–10.5 和 10.9–10.11，附 d 叉堆代码和实测。",
+        "title": "第 10 章 · 堆",
+        "scope": "原书第 211–223 页 · 全章中文译排、图 10.1–10.4，附习题 10.1–10.11 全部要求、可合并堆代码和 d 叉堆实测。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1b62202525129c0bc8747951775321b58a72fb8e/latex-editions/2026-12-02-ods-ch10-binary-heap/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1b62202525129c0bc8747951775321b58a72fb8e/latex-editions/2026-12-02-ods-ch10-binary-heap/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1b62202525129c0bc8747951775321b58a72fb8e/latex-editions/2026-12-02-ods-ch10-binary-heap/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1b62202525129c0bc8747951775321b58a72fb8e/latex-editions/2026-12-02-ods-ch10-binary-heap/original-and-edition.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4b1424c1a698e229ca8803bad20bf02526e5595b/latex-editions/2026-12-02-ods-ch10/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4b1424c1a698e229ca8803bad20bf02526e5595b/latex-editions/2026-12-02-ods-ch10/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4b1424c1a698e229ca8803bad20bf02526e5595b/latex-editions/2026-12-02-ods-ch10/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4b1424c1a698e229ca8803bad20bf02526e5595b/latex-editions/2026-12-02-ods-ch10/original-and-edition.pdf"
       }
     ],
     "upload-735647630": [
