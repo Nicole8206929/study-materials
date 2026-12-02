@@ -2062,6 +2062,17 @@
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/0591437cd25d8ebaef3b3988fc7ce799d64fb2bf/latex-editions/2026-12-02-cheng-olympiad-mechanics-ch01-distance/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/0591437cd25d8ebaef3b3988fc7ce799d64fb2bf/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf"
       }
+    ],
+    "upload-737626449": [
+      {
+        "title": "GTM 169《矩阵分析》第 I 章 · 向量空间与内积空间",
+        "scope": "Rajendra Bhatia 1997 年版第 1–3 页至 I.2 前 · GTM 数学资料分册，附习题 I.1.1–I.1.3 的完整证明。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/55cc5640535f37906878d926bf19685d87eda3ec/latex-editions/2026-12-02-gtm-169-chI1/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/55cc5640535f37906878d926bf19685d87eda3ec/latex-editions/2026-12-02-gtm-169-chI1/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/55cc5640535f37906878d926bf19685d87eda3ec/latex-editions/2026-12-02-gtm-169-chI1/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/55cc5640535f37906878d926bf19685d87eda3ec/latex-editions/2026-12-02-gtm-169-chI1/original-and-edition.pdf"
+      }
     ]
   }
 }
