@@ -1259,13 +1259,13 @@
     ],
     "gtm-004": [
       {
-        "title": "《同调代数教程》导言 · 前四章的学习顺序",
-        "scope": "1971 年版原书第 1–2 页至第 V 章介绍前 · 中文译排，附 Ext 和 Tor 的整数模计算。",
+        "title": "《同调代数教程》导言 · 全篇",
+        "scope": "1971 年版原书第 1–9 页 · 导言全篇、正合偶图、记号和致谢，附 Ext、Tor、张量复形和谱序列的小例题。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-gtm-004-intro-start/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-gtm-004-intro-start/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-gtm-004-intro-start/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-gtm-004-intro-start/original-and-edition.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f7a6899d7c667f33eb38efb6dd8b54fd52848549/latex-editions/2026-12-02-gtm-004-intro/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f7a6899d7c667f33eb38efb6dd8b54fd52848549/latex-editions/2026-12-02-gtm-004-intro/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f7a6899d7c667f33eb38efb6dd8b54fd52848549/latex-editions/2026-12-02-gtm-004-intro/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f7a6899d7c667f33eb38efb6dd8b54fd52848549/latex-editions/2026-12-02-gtm-004-intro/original-and-edition.pdf"
       }
     ]
   }
