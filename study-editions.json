@@ -127,6 +127,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/991280d5acc3c7afa592acea98313179c6dbb450/latex-editions/2026-12-02-ods-ch14-search/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/991280d5acc3c7afa592acea98313179c6dbb450/latex-editions/2026-12-02-ods-ch14-search/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/991280d5acc3c7afa592acea98313179c6dbb450/latex-editions/2026-12-02-ods-ch14-search/original-and-edition.pdf"
+      },
+      {
+        "title": "第 14 章 · B 树的插入与删除（14.2.2–14.2.3）",
+        "scope": "原书第 290–301 页至 14.2.4 节前 · 图 14.5–14.10、递归增删与再平衡，附习题 14.1、14.2 四次操作详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/350682484d6668fbcd3a23d0984f6498b50783a8/latex-editions/2026-12-02-ods-ch14-update/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/350682484d6668fbcd3a23d0984f6498b50783a8/latex-editions/2026-12-02-ods-ch14-update/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/350682484d6668fbcd3a23d0984f6498b50783a8/latex-editions/2026-12-02-ods-ch14-update/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/350682484d6668fbcd3a23d0984f6498b50783a8/latex-editions/2026-12-02-ods-ch14-update/original-and-edition.pdf"
       }
     ],
     "upload-735647630": [
