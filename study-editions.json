@@ -628,13 +628,13 @@
       },
       {
         "title": "Putnam《创造性解题》作业 4 · 第 50–59 题与附加题",
-        "scope": "2024 年秋季 · 周期积分、微分方程与反正弦级数，原书第 10–11 页及第 12 页附加题出处。第 52 题注明连续性证明范围。",
+        "scope": "2024 年秋季 · 原书第 10–11 页及第 12 页首出处。含第 50–59 题和三问附加题。第 52 题给出原条件反例及连续版证明。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/962d26bc8ddcbe39a6520986e1ab2980ee79112e/latex-editions/2026-12-02-qiuzhen-putnam-hw04-ode/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/962d26bc8ddcbe39a6520986e1ab2980ee79112e/latex-editions/2026-12-02-qiuzhen-putnam-hw04-ode/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/962d26bc8ddcbe39a6520986e1ab2980ee79112e/latex-editions/2026-12-02-qiuzhen-putnam-hw04-ode/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/962d26bc8ddcbe39a6520986e1ab2980ee79112e/latex-editions/2026-12-02-qiuzhen-putnam-hw04-ode/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/962d26bc8ddcbe39a6520986e1ab2980ee79112e/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B/Putnam/%E6%B1%82%E7%9C%9FPutnam%E8%AE%B2%E4%B9%89/homework_4_ymsc_creative_problem_solving__fall_202.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/eab9764c39ccf6208aee1c050af6dfdc23ecd90a/latex-editions/2026-12-02-qiuzhen-putnam-hw04-ode/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/eab9764c39ccf6208aee1c050af6dfdc23ecd90a/latex-editions/2026-12-02-qiuzhen-putnam-hw04-ode/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/eab9764c39ccf6208aee1c050af6dfdc23ecd90a/latex-editions/2026-12-02-qiuzhen-putnam-hw04-ode/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/eab9764c39ccf6208aee1c050af6dfdc23ecd90a/latex-editions/2026-12-02-qiuzhen-putnam-hw04-ode/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/eab9764c39ccf6208aee1c050af6dfdc23ecd90a/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B/Putnam/%E6%B1%82%E7%9C%9FPutnam%E8%AE%B2%E4%B9%89/homework_4_ymsc_creative_problem_solving__fall_202.pdf"
       },
       {
         "title": "求真 Physics-0 讲义 · 1.1.2 速度与加速度",
