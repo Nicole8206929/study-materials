@@ -1394,6 +1394,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3682131ae45901e3bb88e00b0a0e6e40f293f851/latex-editions/2026-12-02-gtm-003-prereq-b5-b9/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3682131ae45901e3bb88e00b0a0e6e40f293f851/latex-editions/2026-12-02-gtm-003-prereq-b5-b9/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3682131ae45901e3bb88e00b0a0e6e40f293f851/latex-editions/2026-12-02-gtm-003-prereq-b5-b9/original-and-edition.pdf"
+      },
+      {
+        "title": "《拓扑向量空间》预备知识 C.1–C.5 · 线性代数",
+        "scope": "第二版原书第 9–11 页 · 向量空间、商、代数对偶与赋值域，附典范分解、平衡和吸收的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f68fc22dfd38c01f191168b69e9a0dc6ddcdaa1b/latex-editions/2026-12-02-gtm-003-prereq-c/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f68fc22dfd38c01f191168b69e9a0dc6ddcdaa1b/latex-editions/2026-12-02-gtm-003-prereq-c/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f68fc22dfd38c01f191168b69e9a0dc6ddcdaa1b/latex-editions/2026-12-02-gtm-003-prereq-c/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f68fc22dfd38c01f191168b69e9a0dc6ddcdaa1b/latex-editions/2026-12-02-gtm-003-prereq-c/original-and-edition.pdf"
       }
     ],
     "cph-laaksonen": [
