@@ -1872,6 +1872,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d598b75386d893884e29298a40173751486f7468/latex-editions/2026-12-02-cph-ch05/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d598b75386d893884e29298a40173751486f7468/latex-editions/2026-12-02-cph-ch05/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d598b75386d893884e29298a40173751486f7468/latex-editions/2026-12-02-cph-ch05/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 6 章 · 贪心算法",
+        "scope": "2018 年 7 月 3 日稿第 57–64 页 · 全章中文译排，附硬币、调度、最小偏差与 Huffman 编码的证明。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7f91cf0c255ec3430fe331ea70fbaa01c84472fa/latex-editions/2026-12-02-cph-ch06/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7f91cf0c255ec3430fe331ea70fbaa01c84472fa/latex-editions/2026-12-02-cph-ch06/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7f91cf0c255ec3430fe331ea70fbaa01c84472fa/latex-editions/2026-12-02-cph-ch06/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7f91cf0c255ec3430fe331ea70fbaa01c84472fa/latex-editions/2026-12-02-cph-ch06/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
