@@ -91,6 +91,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-ods-ch09-representation/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-ods-ch09-representation/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d48ab41d8843e8383529753ab9c8b3e022edb05d/latex-editions/2026-12-02-ods-ch09-representation/original-and-edition.pdf"
+      },
+      {
+        "title": "第 9 章 · 红黑树的插入（9.2.3）",
+        "scope": "原书第 196–199 页至删除前 · 图 9.8 与完整插入代码，附习题 9.2 的逐步树图和 9.6 的极值构造。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/75601b6c18c4c3aab74e3b7b683fbbb68881733a/latex-editions/2026-12-02-ods-ch09-insertion/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/75601b6c18c4c3aab74e3b7b683fbbb68881733a/latex-editions/2026-12-02-ods-ch09-insertion/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/75601b6c18c4c3aab74e3b7b683fbbb68881733a/latex-editions/2026-12-02-ods-ch09-insertion/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/75601b6c18c4c3aab74e3b7b683fbbb68881733a/latex-editions/2026-12-02-ods-ch09-insertion/original-and-edition.pdf"
       }
     ],
     "upload-735647630": [
