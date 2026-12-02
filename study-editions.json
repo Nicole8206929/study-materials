@@ -136,6 +136,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/70c319fc66b5ec807fd0297d33d4e0e266756511/latex-editions/2026-12-02-ods-back-matter/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/70c319fc66b5ec807fd0297d33d4e0e266756511/latex-editions/2026-12-02-ods-back-matter/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/70c319fc66b5ec807fd0297d33d4e0e266756511/latex-editions/2026-12-02-ods-back-matter/original-and-edition.pdf"
+      },
+      {
+        "title": "《开放数据结构》· 封面、目录与前言",
+        "scope": "原书书前第 i–xiv 页 · 封面、目录 147 项、致谢、写作缘起和 C++ 版前言，附阅读说明。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/364b5c9c0c7deb406e4a1827cbeac1c55a8d249d/latex-editions/2026-12-02-ods-front-matter/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/364b5c9c0c7deb406e4a1827cbeac1c55a8d249d/latex-editions/2026-12-02-ods-front-matter/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/364b5c9c0c7deb406e4a1827cbeac1c55a8d249d/latex-editions/2026-12-02-ods-front-matter/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/364b5c9c0c7deb406e4a1827cbeac1c55a8d249d/latex-editions/2026-12-02-ods-front-matter/original-and-edition.pdf"
       }
     ],
     "upload-735647630": [
