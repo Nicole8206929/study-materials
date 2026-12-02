@@ -1928,6 +1928,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/54ac040958b4ba3d9ee14ca27ae7d544ee72a1a0/latex-editions/2026-12-02-ai-mml-ch02-matrices/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/54ac040958b4ba3d9ee14ca27ae7d544ee72a1a0/latex-editions/2026-12-02-ai-mml-ch02-matrices/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/54ac040958b4ba3d9ee14ca27ae7d544ee72a1a0/latex-editions/2026-12-02-ai-mml-ch02-matrices/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 2.3 节 · 求解线性方程组",
+        "scope": "2024 年 1 月 15 日稿第 27–35 页至 2.4 前 · 高斯消元、零空间与求逆，附习题 2.6、例 2.6–2.9 的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d6c8b3709d5e936e0d31aa35732db33fd208fa3d/latex-editions/2026-12-02-ai-mml-ch02-solving/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d6c8b3709d5e936e0d31aa35732db33fd208fa3d/latex-editions/2026-12-02-ai-mml-ch02-solving/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d6c8b3709d5e936e0d31aa35732db33fd208fa3d/latex-editions/2026-12-02-ai-mml-ch02-solving/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d6c8b3709d5e936e0d31aa35732db33fd208fa3d/latex-editions/2026-12-02-ai-mml-ch02-solving/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
