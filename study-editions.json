@@ -1550,6 +1550,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/360afe4767df1dc26185c473fe3512f56abf5f28/latex-editions/2026-12-02-cph-ch04/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/360afe4767df1dc26185c473fe3512f56abf5f28/latex-editions/2026-12-02-cph-ch04/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/360afe4767df1dc26185c473fe3512f56abf5f28/latex-editions/2026-12-02-cph-ch04/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 5 章 · 完全搜索",
+        "scope": "2018 年 7 月 3 日稿第 47–55 页 · 全章中文译排，附八皇后、网格剪枝证明和折半搜索的自学参考。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d598b75386d893884e29298a40173751486f7468/latex-editions/2026-12-02-cph-ch05/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d598b75386d893884e29298a40173751486f7468/latex-editions/2026-12-02-cph-ch05/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d598b75386d893884e29298a40173751486f7468/latex-editions/2026-12-02-cph-ch05/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d598b75386d893884e29298a40173751486f7468/latex-editions/2026-12-02-cph-ch05/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
