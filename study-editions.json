@@ -10,6 +10,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e284993bc7db378650ce8d50c2412b8592743cd6/latex-editions/2026-12-02-batch2/ods-cpp/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e284993bc7db378650ce8d50c2412b8592743cd6/latex-editions/2026-12-02-batch2/ods-cpp/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e284993bc7db378650ce8d50c2412b8592743cd6/latex-editions/2026-12-02-batch2/ods-cpp/original-and-edition.pdf"
+      },
+      {
+        "title": "第 2 章 · 基于数组的线性表",
+        "scope": "章首与 2.1–2.2 节 · 5 页中文重排，附习题 2.1、2.2 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bb4aa04fb0dee0048e78a68a7b69986bb3b4723d/latex-editions/2026-12-02-ods-ch02/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/bb4aa04fb0dee0048e78a68a7b69986bb3b4723d/latex-editions/2026-12-02-ods-ch02/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bb4aa04fb0dee0048e78a68a7b69986bb3b4723d/latex-editions/2026-12-02-ods-ch02/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/bb4aa04fb0dee0048e78a68a7b69986bb3b4723d/latex-editions/2026-12-02-ods-ch02/original-and-edition.pdf"
       }
     ],
     "upload-735647630": [
