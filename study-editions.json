@@ -291,6 +291,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/67b72077ae78ada5f972467ccb8826c435a48dd4/latex-editions/2026-12-02-gtm-001-ch03/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/67b72077ae78ada5f972467ccb8826c435a48dd4/latex-editions/2026-12-02-gtm-001-ch03/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/67b72077ae78ada5f972467ccb8826c435a48dd4/latex-editions/2026-12-02-gtm-001-ch03/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 4 章 · 类",
+        "scope": "第二版原书第 10–14 页 · 全章中文译排，附广义合式性判定、命题 4.7 三小问与 4.8 的证明。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/dbc20aaa206264cfaa32a4692d307fd721619c1a/latex-editions/2026-12-02-gtm-001-ch04/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/dbc20aaa206264cfaa32a4692d307fd721619c1a/latex-editions/2026-12-02-gtm-001-ch04/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/dbc20aaa206264cfaa32a4692d307fd721619c1a/latex-editions/2026-12-02-gtm-001-ch04/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/dbc20aaa206264cfaa32a4692d307fd721619c1a/latex-editions/2026-12-02-gtm-001-ch04/original-and-edition.pdf"
       }
     ]
   }
