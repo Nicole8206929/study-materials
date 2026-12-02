@@ -10242,6 +10242,150 @@
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/534368fa6e013b7bf7d21073c938ff6deab4c9ee/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/NotesOnDifferentialGeometry_LieGroups_Gallier.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/534368fa6e013b7bf7d21073c938ff6deab4c9ee/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/NotesOnDifferentialGeometry_LieGroups_Gallier.pdf"
       }
+    },
+    {
+      "id": "gtm-002",
+      "title": "Measure and Category – A Survey of the Analogies between Topological and Measure Spaces",
+      "author": "John C. Oxtoby",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第2卷：Measure and Category – A Survey of the Analogies between Topological and Measure Spaces。作者：John C. Oxtoby。",
+      "pages": 115,
+      "size": "12.2 MB",
+      "year": 1971,
+      "format": "PDF",
+      "bytes": 12242290,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 2",
+        "Measure and Category – A Survey of the Analogies between Topological and Measure Spaces",
+        "GTM002_Measure_And_Category_A_Survey_Of_The_Analogies.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-002/page-001.webp",
+          "previews/gtm-002/page-002.webp",
+          "previews/gtm-002/page-003.webp",
+          "previews/gtm-002/page-004.webp",
+          "previews/gtm-002/page-005.webp",
+          "previews/gtm-002/page-006.webp",
+          "previews/gtm-002/page-007.webp",
+          "previews/gtm-002/page-008.webp",
+          "previews/gtm-002/page-009.webp",
+          "previews/gtm-002/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 115
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/f2a88dcb96acf604df397f0f5279cdefd01b5342/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM002_Measure_And_Category_A_Survey_Of_The_Analogies.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/f2a88dcb96acf604df397f0f5279cdefd01b5342/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM002_Measure_And_Category_A_Survey_Of_The_Analogies.pdf"
+      }
+    },
+    {
+      "id": "gtm-003",
+      "title": "Topological Vector Spaces",
+      "author": "H. H. Schaefer, M. P. Wolff",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第3卷：Topological Vector Spaces。作者：H. H. Schaefer, M. P. Wolff。",
+      "pages": 362,
+      "size": "38.7 MB",
+      "year": 1971,
+      "format": "PDF",
+      "bytes": 38715099,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 3",
+        "Topological Vector Spaces",
+        "GTM003_Topological_Vector_Spaces.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-003/page-001.webp",
+          "previews/gtm-003/page-002.webp",
+          "previews/gtm-003/page-003.webp",
+          "previews/gtm-003/page-004.webp",
+          "previews/gtm-003/page-005.webp",
+          "previews/gtm-003/page-006.webp",
+          "previews/gtm-003/page-007.webp",
+          "previews/gtm-003/page-008.webp",
+          "previews/gtm-003/page-009.webp",
+          "previews/gtm-003/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 362
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/f2a88dcb96acf604df397f0f5279cdefd01b5342/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM003_Topological_Vector_Spaces.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/f2a88dcb96acf604df397f0f5279cdefd01b5342/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM003_Topological_Vector_Spaces.pdf"
+      }
+    },
+    {
+      "id": "gtm-004",
+      "title": "A Course in Homological Algebra",
+      "author": "Peter Hilton, Urs Stammbach",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第4卷：A Course in Homological Algebra。作者：Peter Hilton, Urs Stammbach。",
+      "pages": 350,
+      "size": "12.4 MB",
+      "year": 1971,
+      "format": "PDF",
+      "bytes": 12415222,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "algebra"
+      ],
+      "searchTitles": [
+        "GTM 4",
+        "A Course in Homological Algebra",
+        "GTM004_A_Course_In_Homological_Algebra.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-004/page-001.webp",
+          "previews/gtm-004/page-002.webp",
+          "previews/gtm-004/page-003.webp",
+          "previews/gtm-004/page-004.webp",
+          "previews/gtm-004/page-005.webp",
+          "previews/gtm-004/page-006.webp",
+          "previews/gtm-004/page-007.webp",
+          "previews/gtm-004/page-008.webp",
+          "previews/gtm-004/page-009.webp",
+          "previews/gtm-004/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 350
+      },
+      "subcats": [
+        "algebra"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/f2a88dcb96acf604df397f0f5279cdefd01b5342/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM004_A_Course_In_Homological_Algebra.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/f2a88dcb96acf604df397f0f5279cdefd01b5342/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM004_A_Course_In_Homological_Algebra.pdf"
+      }
     }
   ],
   "subcategories": [
