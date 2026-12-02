@@ -10142,6 +10142,106 @@
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/MathematicalPrinciples_TopologicalGeometricDataAnalysis_JoharinadJost.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/MathematicalPrinciples_TopologicalGeometricDataAnalysis_JoharinadJost.pdf"
       }
+    },
+    {
+      "id": "core-tao-measure",
+      "title": "An Introduction to Measure Theory（测度论导论）",
+      "author": "Terence Tao",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "陶哲轩测度论研究生教材（GSM 126）作者预印版：Lebesgue 测度与积分、可测函数与收敛定理、抽象测度与积分、Lp 空间、乘积测度与 Fubini 定理，习题丰富。",
+      "pages": 265,
+      "size": "1.3 MB",
+      "year": 2011,
+      "format": "PDF",
+      "bytes": 1338765,
+      "tags": [
+        "数学核心基础课",
+        "实分析",
+        "测度论",
+        "Tao",
+        "研究生教材"
+      ],
+      "searchTitles": [
+        "An Introduction to Measure Theory（测度论导论）",
+        "An Introduction to Measure Theory",
+        "Terence Tao",
+        "MeasureTheory_Tao.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/core-tao-measure/page-001.webp",
+          "previews/core-tao-measure/page-002.webp",
+          "previews/core-tao-measure/page-003.webp",
+          "previews/core-tao-measure/page-004.webp",
+          "previews/core-tao-measure/page-005.webp",
+          "previews/core-tao-measure/page-006.webp",
+          "previews/core-tao-measure/page-007.webp",
+          "previews/core-tao-measure/page-008.webp",
+          "previews/core-tao-measure/page-009.webp",
+          "previews/core-tao-measure/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 265
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/534368fa6e013b7bf7d21073c938ff6deab4c9ee/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/MeasureTheory_Tao.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/534368fa6e013b7bf7d21073c938ff6deab4c9ee/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/MeasureTheory_Tao.pdf"
+      }
+    },
+    {
+      "id": "core-gallier-notes",
+      "title": "Notes on Differential Geometry and Lie Groups（讲义版）",
+      "author": "Jean Gallier, Jocelyn Quaintance",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Gallier & Quaintance 微分几何与李群完整讲义（2016，1091 页），作为清单中《Differential Geometry and Lie Groups: A Computational Perspective》的替代版本：流形、切空间、李群与李代数、Riemann 度量及计算应用。",
+      "pages": 1091,
+      "size": "12.7 MB",
+      "year": 2016,
+      "format": "PDF",
+      "bytes": 12683677,
+      "tags": [
+        "数学核心基础课",
+        "微分几何",
+        "李群",
+        "流形优化",
+        "替代版本"
+      ],
+      "searchTitles": [
+        "Notes on Differential Geometry and Lie Groups（讲义版）",
+        "Notes on Differential Geometry and Lie Groups",
+        "Jean Gallier, Jocelyn Quaintance",
+        "NotesOnDifferentialGeometry_LieGroups_Gallier.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/core-gallier-notes/page-001.webp",
+          "previews/core-gallier-notes/page-002.webp",
+          "previews/core-gallier-notes/page-003.webp",
+          "previews/core-gallier-notes/page-004.webp",
+          "previews/core-gallier-notes/page-005.webp",
+          "previews/core-gallier-notes/page-006.webp",
+          "previews/core-gallier-notes/page-007.webp",
+          "previews/core-gallier-notes/page-008.webp",
+          "previews/core-gallier-notes/page-009.webp",
+          "previews/core-gallier-notes/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 1091
+      },
+      "subcats": [
+        "geometry-topology"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/534368fa6e013b7bf7d21073c938ff6deab4c9ee/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/NotesOnDifferentialGeometry_LieGroups_Gallier.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/534368fa6e013b7bf7d21073c938ff6deab4c9ee/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/NotesOnDifferentialGeometry_LieGroups_Gallier.pdf"
+      }
     }
   ],
   "subcategories": [
