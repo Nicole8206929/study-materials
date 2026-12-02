@@ -3,6 +3,15 @@
   "books": {
     "ods-cpp-morin": [
       {
+        "title": "《开放数据结构》· 中文译排与题解汇编",
+        "scope": "封面、目录、第 1–14 章、文献与索引 · 225 页译排、175 页题解。166 道原题全解，5.2(2) 和 5.11 为部分覆盖。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2d8df7b99b0829a73f6949722ac842fc8b28b11e/latex-editions/2026-12-02-ods-volume/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2d8df7b99b0829a73f6949722ac842fc8b28b11e/latex-editions/2026-12-02-ods-volume/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2d8df7b99b0829a73f6949722ac842fc8b28b11e/latex-editions/2026-12-02-ods-volume/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2d8df7b99b0829a73f6949722ac842fc8b28b11e/latex-editions/2026-12-02-ods-volume/original-and-edition.pdf"
+      },
+      {
         "title": "第 1 章绪论 · 完整中文译排",
         "scope": "原书第 1–28 页 · 13 页重排，附章末 7 题详解。",
         "sample": false,
