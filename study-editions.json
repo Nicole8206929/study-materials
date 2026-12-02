@@ -620,31 +620,13 @@
     ],
     "cph-laaksonen": [
       {
-        "title": "《算法竞赛手册》第 1 章 · 绪论（1.1–1.2）",
-        "scope": "2018 年 7 月 3 日稿第 3–6 页至 1.3 节前 · 中文译排，附 C++11 模板及输入输出示例核对。",
+        "title": "《算法竞赛手册》第 1 章 · 绪论",
+        "scope": "原书第 3–16 页 · 全章中文译排，附 C++11 原例实测、求和公式、集合、逻辑和进制位数详解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8eae94ef00119ef94039de63750e10ac9dbecf8f/latex-editions/2026-12-02-cph-ch01-start/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8eae94ef00119ef94039de63750e10ac9dbecf8f/latex-editions/2026-12-02-cph-ch01-start/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8eae94ef00119ef94039de63750e10ac9dbecf8f/latex-editions/2026-12-02-cph-ch01-start/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8eae94ef00119ef94039de63750e10ac9dbecf8f/latex-editions/2026-12-02-cph-ch01-start/original-and-edition.pdf"
-      },
-      {
-        "title": "《算法竞赛手册》第 1.3 节 · 数值处理",
-        "scope": "原书第 6–8 页至 1.4 节前 · 整数、模运算、浮点数，附 C++11 示例推导与实测。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/45a3483db458d92ff806a55952a9ce415a615b95/latex-editions/2026-12-02-cph-ch01-numbers/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/45a3483db458d92ff806a55952a9ce415a615b95/latex-editions/2026-12-02-cph-ch01-numbers/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/45a3483db458d92ff806a55952a9ce415a615b95/latex-editions/2026-12-02-cph-ch01-numbers/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/45a3483db458d92ff806a55952a9ce415a615b95/latex-editions/2026-12-02-cph-ch01-numbers/original-and-edition.pdf"
-      },
-      {
-        "title": "《算法竞赛手册》第 1.4 节 · 缩短代码",
-        "scope": "原书第 8–10 页至 1.5 节前 · 类型别名和宏，附原例推导与 C++11 实测。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/962665214daacd08fb15851cdb1e677b34535f27/latex-editions/2026-12-02-cph-ch01-shortening/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/962665214daacd08fb15851cdb1e677b34535f27/latex-editions/2026-12-02-cph-ch01-shortening/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/962665214daacd08fb15851cdb1e677b34535f27/latex-editions/2026-12-02-cph-ch01-shortening/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/962665214daacd08fb15851cdb1e677b34535f27/latex-editions/2026-12-02-cph-ch01-shortening/original-and-edition.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6f041cf02151b5dc0aa4095cbcaa67b46de14994/latex-editions/2026-12-02-cph-ch01/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6f041cf02151b5dc0aa4095cbcaa67b46de14994/latex-editions/2026-12-02-cph-ch01/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6f041cf02151b5dc0aa4095cbcaa67b46de14994/latex-editions/2026-12-02-cph-ch01/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6f041cf02151b5dc0aa4095cbcaa67b46de14994/latex-editions/2026-12-02-cph-ch01/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
