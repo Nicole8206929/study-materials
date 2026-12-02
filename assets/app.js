@@ -50,7 +50,7 @@ async function loadStudyEditions(signal) {
           if (typeof item.title !== 'string' || !item.title.trim() ||
               typeof item.scope !== 'string' || !item.scope.trim() || typeof item.sample !== 'boolean') continue;
           const links = {};
-          for (const key of ['preview','pdf','answers','source']) links[key] = protectedOwnerURL(item[key]);
+          for (const key of ['preview','pdf','answers']) links[key] = protectedOwnerURL(item[key]);
           for (const key of ['original','combined']) {
             if (item[key] !== undefined) links[key] = protectedOwnerURL(item[key]);
           }
@@ -313,7 +313,6 @@ function studyEditionSection(edition) {
   if (edition.links.combined) {
     extras.append(ownerLink(edition.links.combined, '下载原件与重排合订', '', edition.title));
   }
-  extras.append(ownerLink(edition.links.source, '下载 LaTeX 源码', '', edition.title));
   section.append(title, node('p', 'study-edition-scope', edition.scope), links, extras);
   return section;
 }

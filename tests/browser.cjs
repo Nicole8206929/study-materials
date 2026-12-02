@@ -79,7 +79,7 @@ const bookBySearchTitle = text => {
         assert.equal(await section.locator('.study-edition-sample').count(), Number(edition.sample));
         for (const [label, url] of [
           ['下载 LaTeX 重排', edition.pdf], ['下载参考答案', edition.answers],
-          ['预览重排', edition.preview], ['下载 LaTeX 源码', edition.source]
+          ['预览重排', edition.preview]
         ]) {
           const action = section.getByRole('link', {name: new RegExp(label)});
           assert.equal(await action.getAttribute('href'), url);
@@ -91,6 +91,7 @@ const bookBySearchTitle = text => {
         if (edition.original) {
           assert.equal(await section.getByRole('link', {name: /下载手稿原件/}).getAttribute('href'), edition.original);
         }
+        assert.equal(await section.getByRole('link', {name: /源码/}).count(), 0);
       }
       await details.locator('summary').click();
     }
