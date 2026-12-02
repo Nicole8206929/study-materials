@@ -118,6 +118,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3b7edd26d01b30454c8faaf46e917cc6df0d6738/latex-editions/2026-12-02-ods-ch13/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3b7edd26d01b30454c8faaf46e917cc6df0d6738/latex-editions/2026-12-02-ods-ch13/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3b7edd26d01b30454c8faaf46e917cc6df0d6738/latex-editions/2026-12-02-ods-ch13/original-and-edition.pdf"
+      },
+      {
+        "title": "第 14 章 · 外存查找与 B 树（至 14.2.1 节）",
+        "scope": "原书第 283–290 页至插入前 · 外存模型、块存储器、B 树查找和图 14.1–14.4，附习题 14.3 和 14.4 两小问。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/991280d5acc3c7afa592acea98313179c6dbb450/latex-editions/2026-12-02-ods-ch14-search/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/991280d5acc3c7afa592acea98313179c6dbb450/latex-editions/2026-12-02-ods-ch14-search/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/991280d5acc3c7afa592acea98313179c6dbb450/latex-editions/2026-12-02-ods-ch14-search/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/991280d5acc3c7afa592acea98313179c6dbb450/latex-editions/2026-12-02-ods-ch14-search/original-and-edition.pdf"
       }
     ],
     "upload-735647630": [
