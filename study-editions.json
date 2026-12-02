@@ -100,6 +100,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/75601b6c18c4c3aab74e3b7b683fbbb68881733a/latex-editions/2026-12-02-ods-ch09-insertion/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/75601b6c18c4c3aab74e3b7b683fbbb68881733a/latex-editions/2026-12-02-ods-ch09-insertion/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/75601b6c18c4c3aab74e3b7b683fbbb68881733a/latex-editions/2026-12-02-ods-ch09-insertion/original-and-edition.pdf"
+      },
+      {
+        "title": "第 9 章 · 红黑树的删除（9.2.4）",
+        "scope": "原书第 199–204 页 · 图 9.9、双重黑修复四种情形，附习题 9.3、9.7、9.9 的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9c239695ea8e887c3e0e853f824f7ad688c119f8/latex-editions/2026-12-02-ods-ch09-deletion/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9c239695ea8e887c3e0e853f824f7ad688c119f8/latex-editions/2026-12-02-ods-ch09-deletion/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9c239695ea8e887c3e0e853f824f7ad688c119f8/latex-editions/2026-12-02-ods-ch09-deletion/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9c239695ea8e887c3e0e853f824f7ad688c119f8/latex-editions/2026-12-02-ods-ch09-deletion/original-and-edition.pdf"
       }
     ],
     "upload-735647630": [
