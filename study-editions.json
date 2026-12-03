@@ -5995,6 +5995,18 @@
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/13bcbf2e9094f6e03dcbb72ce1d1df87d9a72e7d/latex-editions/2026-12-03-shifrin-differential-geometry-complete/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/13bcbf2e9094f6e03dcbb72ce1d1df87d9a72e7d/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E5%87%A0%E4%BD%95%E4%B8%8E%E6%8B%93%E6%89%91/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95/Differential%20Geometry%EF%BC%9AA%20First%20Course%20in%20Curves%20and%20Surfaces%20%28Theodore%20Shifrin%29.pdf"
       }
+    ],
+    "bd-c5e9b890eba7": [
+      {
+        "title": "Milne《代数数论》v3.08 · 卷首与导论",
+        "scope": "2020 年 7 月 19 日 v3.08。原书 PDF 1–15（印刷页 1–13 及无页码卷首），14 页中文译排。导论 0-1、0-2 两题见独立题解。合订 180 页。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2bc2000c9845cc0c1a7c56e65e6b514d05208960/latex-editions/2026-12-03-milne-algebraic-number-theory-introduction/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2bc2000c9845cc0c1a7c56e65e6b514d05208960/latex-editions/2026-12-03-milne-algebraic-number-theory-introduction/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2bc2000c9845cc0c1a7c56e65e6b514d05208960/latex-editions/2026-12-03-milne-algebraic-number-theory-introduction/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2bc2000c9845cc0c1a7c56e65e6b514d05208960/latex-editions/2026-12-03-milne-algebraic-number-theory-introduction/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/2bc2000c9845cc0c1a7c56e65e6b514d05208960/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
+      }
     ]
   }
 }
