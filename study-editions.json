@@ -2474,6 +2474,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a16fbadf13707d3b0e3e8d0ce26e3e09923c7eac/latex-editions/2026-12-03-gtm-001-ch10-cardinal-order-bounds/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-gtm-001-ch10-finite-sets/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a16fbadf13707d3b0e3e8d0ce26e3e09923c7eac/latex-editions/2026-12-03-gtm-001-ch10-cardinal-order-bounds/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 10 章 · 无穷基数的加法、乘法与乘方",
+        "scope": "第二版印刷页 94–95 · 命题 10.39 至 10.43，沿用首组习题 (1)–(10)。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8e2cc73b758cf2ffb2535ba85fee9ae8909fea89/latex-editions/2026-12-03-gtm-001-ch10-infinite-cardinal-arithmetic/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8e2cc73b758cf2ffb2535ba85fee9ae8909fea89/latex-editions/2026-12-03-gtm-001-ch10-infinite-cardinal-arithmetic/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-gtm-001-ch10-cantor-power-set/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8e2cc73b758cf2ffb2535ba85fee9ae8909fea89/latex-editions/2026-12-03-gtm-001-ch10-infinite-cardinal-arithmetic/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -3006,6 +3015,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a16fbadf13707d3b0e3e8d0ce26e3e09923c7eac/latex-editions/2026-12-03-ai-mml-ch04-svd-start/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a16fbadf13707d3b0e3e8d0ce26e3e09923c7eac/latex-editions/2026-12-03-ai-mml-ch04-svd-start/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 奇异值分解的几何直观",
+        "scope": "印刷页 120–122 · 4.5.1 节、例 4.12 和图 4.9，沿用习题 4.8–4.10 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8e2cc73b758cf2ffb2535ba85fee9ae8909fea89/latex-editions/2026-12-03-ai-mml-ch04-svd-geometry/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8e2cc73b758cf2ffb2535ba85fee9ae8909fea89/latex-editions/2026-12-03-ai-mml-ch04-svd-geometry/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8e2cc73b758cf2ffb2535ba85fee9ae8909fea89/latex-editions/2026-12-03-ai-mml-ch04-svd-geometry/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
