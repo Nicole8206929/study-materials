@@ -2224,6 +2224,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/14afca89f86ea3fdb77f5bd4c12b13a069547fdc/latex-editions/2026-12-03-gtm-001-ch09-supertransitive/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7a8b776f85164d3f9d00b8b68a1b882b594dd492/latex-editions/2026-12-03-gtm-001-ch09-relational-closure/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/14afca89f86ea3fdb77f5bd4c12b13a069547fdc/latex-editions/2026-12-03-gtm-001-ch09-supertransitive/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 9 章 · 秩函数与正则性",
+        "scope": "第二版印刷页 79–81 · 定义 9.14 至命题 9.22，附原书两道编号习题与命题 9.22 的证明。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/96dfd39e7872e75839e623161ebc202b720d05d4/latex-editions/2026-12-03-gtm-001-ch09-rank-function/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/96dfd39e7872e75839e623161ebc202b720d05d4/latex-editions/2026-12-03-gtm-001-ch09-rank-function/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/96dfd39e7872e75839e623161ebc202b720d05d4/latex-editions/2026-12-03-gtm-001-ch09-rank-function/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/96dfd39e7872e75839e623161ebc202b720d05d4/latex-editions/2026-12-03-gtm-001-ch09-rank-function/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2646,6 +2655,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/14afca89f86ea3fdb77f5bd4c12b13a069547fdc/latex-editions/2026-12-03-ai-mml-ch03-gram-schmidt-affine/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/14afca89f86ea3fdb77f5bd4c12b13a069547fdc/latex-editions/2026-12-03-ai-mml-ch03-gram-schmidt-affine/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 3 章 · 旋转与进一步阅读",
+        "scope": "印刷页 91–95 · 3.9 旋转与 3.10 进一步阅读，沿用已验收的习题 3.5–3.10 题解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/96dfd39e7872e75839e623161ebc202b720d05d4/latex-editions/2026-12-03-ai-mml-ch03-rotations/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/96dfd39e7872e75839e623161ebc202b720d05d4/latex-editions/2026-12-03-ai-mml-ch03-rotations/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/96dfd39e7872e75839e623161ebc202b720d05d4/latex-editions/2026-12-03-ai-mml-ch03-rotations/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
