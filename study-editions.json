@@ -3619,6 +3619,16 @@
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cbfac01d49250a55fc18b390ae983dcd0f697a9e/latex-editions/2026-12-03-capinski-math-finance-sec03.2-risk-neutral/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/cbfac01d49250a55fc18b390ae983dcd0f697a9e/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cbfac01d49250a55fc18b390ae983dcd0f697a9e/latex-editions/2026-12-03-capinski-math-finance-sec03.2-risk-neutral/answers.pdf"
+      },
+      {
+        "title": "《金融数学》· 3.3 三叉树与连续时间极限",
+        "scope": "印刷页 63–71（PDF 75–83）。三叉树、随机游走、Wiener 过程与对数正态股价。图 3.9–3.11，习题 3.20–3.25。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ade11cd7d44f731ecccfd9f9515634fac0ccaf47/latex-editions/2026-12-03-capinski-math-finance-sec03.3-other-models/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ade11cd7d44f731ecccfd9f9515634fac0ccaf47/latex-editions/2026-12-03-capinski-math-finance-sec03.3-other-models/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ade11cd7d44f731ecccfd9f9515634fac0ccaf47/latex-editions/2026-12-03-capinski-math-finance-sec03.3-other-models/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ade11cd7d44f731ecccfd9f9515634fac0ccaf47/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ade11cd7d44f731ecccfd9f9515634fac0ccaf47/latex-editions/2026-12-03-capinski-math-finance-sec03.3-other-models/answers.pdf"
       }
     ],
     "upload-735648158": [
