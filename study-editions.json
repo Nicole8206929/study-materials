@@ -6017,14 +6017,14 @@
     ],
     "bd-c5e9b890eba7": [
       {
-        "title": "Milne《代数数论》v3.08 · 卷首与导论",
-        "scope": "2020 年 7 月 19 日 v3.08。原书 PDF 1–15（印刷页 1–13 及无页码卷首），14 页中文译排。导论 0-1、0-2 两题见独立题解。合订 180 页。",
+        "title": "Milne《代数数论》v3.08 · 至第一章末",
+        "scope": "2020 年 v3.08 卷首、导论及第一章《交换代数预备知识》。原书 PDF 1–26（印刷页 1–24 及无页码卷首），27 页中文译排。3 道题及各小问见 2 页独立题解。合订 193 页。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2bc2000c9845cc0c1a7c56e65e6b514d05208960/latex-editions/2026-12-03-milne-algebraic-number-theory-introduction/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2bc2000c9845cc0c1a7c56e65e6b514d05208960/latex-editions/2026-12-03-milne-algebraic-number-theory-introduction/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2bc2000c9845cc0c1a7c56e65e6b514d05208960/latex-editions/2026-12-03-milne-algebraic-number-theory-introduction/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2bc2000c9845cc0c1a7c56e65e6b514d05208960/latex-editions/2026-12-03-milne-algebraic-number-theory-introduction/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/2bc2000c9845cc0c1a7c56e65e6b514d05208960/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6569d9cd3e320c49b8001bdb2f8cfaf8229025b6/latex-editions/2026-12-03-milne-algebraic-number-theory-chapter1/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6569d9cd3e320c49b8001bdb2f8cfaf8229025b6/latex-editions/2026-12-03-milne-algebraic-number-theory-chapter1/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6569d9cd3e320c49b8001bdb2f8cfaf8229025b6/latex-editions/2026-12-03-milne-algebraic-number-theory-chapter1/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6569d9cd3e320c49b8001bdb2f8cfaf8229025b6/latex-editions/2026-12-03-milne-algebraic-number-theory-chapter1/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6569d9cd3e320c49b8001bdb2f8cfaf8229025b6/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
       }
     ]
   }
