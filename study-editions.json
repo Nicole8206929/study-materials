@@ -5685,11 +5685,11 @@
     "bd-eb7d47b1ac45": [
       {
         "title": "Shifrin《微分几何：曲线与曲面初步》· 第 1 章第 1 节",
-        "scope": "2021 年 4 月版卷首与第 1 章第 1 节。原书 PDF 1–12，第 12 页至第 2 节标题前。12 页中文译排，复用习题 1.1 第 1、4、6 题选答。",
+        "scope": "2021 年 4 月版卷首与第 1 章第 1 节。原书 PDF 1–12，第 12 页至第 2 节标题前。12 页中文译排，习题 1.1 共 14 题及各小问已核，另有 4 页独立题解。",
         "sample": false,
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4146742fb1092b5afdcd1b3f113a58b0cc1f36a9/latex-editions/2026-12-03-shifrin-differential-geometry-1-1/edition.pdf",
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4146742fb1092b5afdcd1b3f113a58b0cc1f36a9/latex-editions/2026-12-03-shifrin-differential-geometry-1-1/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4146742fb1092b5afdcd1b3f113a58b0cc1f36a9/latex-editions/2026-12-03-shifrin-differential-geometry-1-1/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3ba0a50b9c80f30e3035b82445ef4e550c5d5540/latex-editions/2026-12-03-shifrin-differential-geometry-1-1/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4146742fb1092b5afdcd1b3f113a58b0cc1f36a9/latex-editions/2026-12-03-shifrin-differential-geometry-1-1/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/4146742fb1092b5afdcd1b3f113a58b0cc1f36a9/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E5%87%A0%E4%BD%95%E4%B8%8E%E6%8B%93%E6%89%91/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95/Differential%20Geometry%EF%BC%9AA%20First%20Course%20in%20Curves%20and%20Surfaces%20%28Theodore%20Shifrin%29.pdf"
       }
