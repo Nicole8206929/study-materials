@@ -5927,14 +5927,14 @@
     ],
     "bd-eb7d47b1ac45": [
       {
-        "title": "Shifrin《微分几何：曲线与曲面初步》· 至第三章第 3 节末",
-        "scope": "2021 年 4 月版卷首、第一章、第二章与第三章第 1–3 节。原书 PDF 1–108 全页及第 109 页至第 4 节标题前，共 130 页中文译排。习题 1.1–3.3 共 189 题及各小问见 48 页独立题解。",
+        "title": "Shifrin《微分几何：曲线与曲面初步》· 至第三章第 4 节正文末",
+        "scope": "2021 年 4 月版卷首、第一至三章，译校至第三章第 4 节《变分法与常平均曲率曲面》习题标题前。原书 PDF 1–113 全页及 114 页正文，共 136 页中文译排。已验习题 1.1–3.3 共 189 题及各小问见 48 页独立题解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5aa0bec98eb9bedb140001c8e44a246861aa5a9b/latex-editions/2026-12-03-shifrin-differential-geometry-3-3/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5aa0bec98eb9bedb140001c8e44a246861aa5a9b/latex-editions/2026-12-03-shifrin-differential-geometry-3-3/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5aa0bec98eb9bedb140001c8e44a246861aa5a9b/latex-editions/2026-12-03-shifrin-differential-geometry-3-3/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5aa0bec98eb9bedb140001c8e44a246861aa5a9b/latex-editions/2026-12-03-shifrin-differential-geometry-3-3/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/5aa0bec98eb9bedb140001c8e44a246861aa5a9b/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E5%87%A0%E4%BD%95%E4%B8%8E%E6%8B%93%E6%89%91/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95/Differential%20Geometry%EF%BC%9AA%20First%20Course%20in%20Curves%20and%20Surfaces%20%28Theodore%20Shifrin%29.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9e9f48c058e0e58371ff9925668372f6b0e94f6d/latex-editions/2026-12-03-shifrin-differential-geometry-3-4-body/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9e9f48c058e0e58371ff9925668372f6b0e94f6d/latex-editions/2026-12-03-shifrin-differential-geometry-3-4-body/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9e9f48c058e0e58371ff9925668372f6b0e94f6d/latex-editions/2026-12-03-shifrin-differential-geometry-3-4-body/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9e9f48c058e0e58371ff9925668372f6b0e94f6d/latex-editions/2026-12-03-shifrin-differential-geometry-3-4-body/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/9e9f48c058e0e58371ff9925668372f6b0e94f6d/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E5%87%A0%E4%BD%95%E4%B8%8E%E6%8B%93%E6%89%91/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95/Differential%20Geometry%EF%BC%9AA%20First%20Course%20in%20Curves%20and%20Surfaces%20%28Theodore%20Shifrin%29.pdf"
       }
     ]
   }
