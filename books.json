@@ -10434,6 +10434,726 @@
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/f47ff75aa5eb05b6769fc2966d7479e7657070f9/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM001_Introduction_To_Axiomatic_Set_Theory.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/f47ff75aa5eb05b6769fc2966d7479e7657070f9/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM001_Introduction_To_Axiomatic_Set_Theory.pdf"
       }
+    },
+    {
+      "id": "gtm-006",
+      "title": "Projective Planes",
+      "author": "Daniel R. Hughes, Fred C. Piper",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第6卷：Projective Planes。作者：Daniel R. Hughes, Fred C. Piper。",
+      "pages": 300,
+      "size": "11.6 MB",
+      "year": 1973,
+      "format": "PDF",
+      "bytes": 11559443,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 6",
+        "Projective Planes",
+        "GTM006_Projective_Planes.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-006/page-001.webp",
+          "previews/gtm-006/page-002.webp",
+          "previews/gtm-006/page-003.webp",
+          "previews/gtm-006/page-004.webp",
+          "previews/gtm-006/page-005.webp",
+          "previews/gtm-006/page-006.webp",
+          "previews/gtm-006/page-007.webp",
+          "previews/gtm-006/page-008.webp",
+          "previews/gtm-006/page-009.webp",
+          "previews/gtm-006/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 300
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM006_Projective_Planes.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM006_Projective_Planes.pdf"
+      }
+    },
+    {
+      "id": "gtm-007",
+      "title": "A Course in Arithmetic",
+      "author": "Jean-Pierre Serre",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第7卷：A Course in Arithmetic。作者：Jean-Pierre Serre。",
+      "pages": 124,
+      "size": "10.4 MB",
+      "year": 1973,
+      "format": "PDF",
+      "bytes": 10365299,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 7",
+        "A Course in Arithmetic",
+        "GTM007_A_Course_In_Arithmetic.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-007/page-001.webp",
+          "previews/gtm-007/page-002.webp",
+          "previews/gtm-007/page-003.webp",
+          "previews/gtm-007/page-004.webp",
+          "previews/gtm-007/page-005.webp",
+          "previews/gtm-007/page-006.webp",
+          "previews/gtm-007/page-007.webp",
+          "previews/gtm-007/page-008.webp",
+          "previews/gtm-007/page-009.webp",
+          "previews/gtm-007/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 124
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM007_A_Course_In_Arithmetic.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM007_A_Course_In_Arithmetic.pdf"
+      }
+    },
+    {
+      "id": "gtm-008",
+      "title": "Axiomatic Set Theory",
+      "author": "Gaisi Takeuti, Wilson M. Zaring",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第8卷：Axiomatic Set Theory。作者：Gaisi Takeuti, Wilson M. Zaring。",
+      "pages": 244,
+      "size": "13.9 MB",
+      "year": 1973,
+      "format": "PDF",
+      "bytes": 13879764,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 8",
+        "Axiomatic Set Theory",
+        "GTM008_Axiomatic_Set_Theory.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-008/page-001.webp",
+          "previews/gtm-008/page-002.webp",
+          "previews/gtm-008/page-003.webp",
+          "previews/gtm-008/page-004.webp",
+          "previews/gtm-008/page-005.webp",
+          "previews/gtm-008/page-006.webp",
+          "previews/gtm-008/page-007.webp",
+          "previews/gtm-008/page-008.webp",
+          "previews/gtm-008/page-009.webp",
+          "previews/gtm-008/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 244
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM008_Axiomatic_Set_Theory.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM008_Axiomatic_Set_Theory.pdf"
+      }
+    },
+    {
+      "id": "gtm-009",
+      "title": "Introduction to Lie Algebras and Representation Theory",
+      "author": "James E. Humphreys",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第9卷：Introduction to Lie Algebras and Representation Theory。作者：James E. Humphreys。",
+      "pages": 181,
+      "size": "47.3 MB",
+      "year": 1972,
+      "format": "PDF",
+      "bytes": 47258279,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "algebra"
+      ],
+      "searchTitles": [
+        "GTM 9",
+        "Introduction to Lie Algebras and Representation Theory",
+        "GTM009_Introduction_To_Lie_Algebras_And_Representation_Theory.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-009/page-001.webp",
+          "previews/gtm-009/page-002.webp",
+          "previews/gtm-009/page-003.webp",
+          "previews/gtm-009/page-004.webp",
+          "previews/gtm-009/page-005.webp",
+          "previews/gtm-009/page-006.webp",
+          "previews/gtm-009/page-007.webp",
+          "previews/gtm-009/page-008.webp",
+          "previews/gtm-009/page-009.webp",
+          "previews/gtm-009/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 181
+      },
+      "subcats": [
+        "algebra"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM009_Introduction_To_Lie_Algebras_And_Representation_Theory.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM009_Introduction_To_Lie_Algebras_And_Representation_Theory.pdf"
+      }
+    },
+    {
+      "id": "gtm-010",
+      "title": "A Course in Simple-Homotopy Theory",
+      "author": "Marshall. M. Cohen",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第10卷：A Course in Simple-Homotopy Theory。作者：Marshall. M. Cohen。",
+      "pages": 126,
+      "size": "4.6 MB",
+      "year": 1973,
+      "format": "PDF",
+      "bytes": 4577835,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "geometry-topology"
+      ],
+      "searchTitles": [
+        "GTM 10",
+        "A Course in Simple-Homotopy Theory",
+        "GTM010_A_Course_In_Simple_Homotopy_Theory.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-010/page-001.webp",
+          "previews/gtm-010/page-002.webp",
+          "previews/gtm-010/page-003.webp",
+          "previews/gtm-010/page-004.webp",
+          "previews/gtm-010/page-005.webp",
+          "previews/gtm-010/page-006.webp",
+          "previews/gtm-010/page-007.webp",
+          "previews/gtm-010/page-008.webp",
+          "previews/gtm-010/page-009.webp",
+          "previews/gtm-010/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 126
+      },
+      "subcats": [
+        "geometry-topology"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM010_A_Course_In_Simple_Homotopy_Theory.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM010_A_Course_In_Simple_Homotopy_Theory.pdf"
+      }
+    },
+    {
+      "id": "gtm-011",
+      "title": "Functions of One Complex Variable I",
+      "author": "John B. Conway",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第11卷：Functions of One Complex Variable I。作者：John B. Conway。",
+      "pages": 323,
+      "size": "26.4 MB",
+      "year": 1973,
+      "format": "PDF",
+      "bytes": 26399900,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 11",
+        "Functions of One Complex Variable I",
+        "GTM011_Functions_Of_One_Complex_Variable_I.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-011/page-001.webp",
+          "previews/gtm-011/page-002.webp",
+          "previews/gtm-011/page-003.webp",
+          "previews/gtm-011/page-004.webp",
+          "previews/gtm-011/page-005.webp",
+          "previews/gtm-011/page-006.webp",
+          "previews/gtm-011/page-007.webp",
+          "previews/gtm-011/page-008.webp",
+          "previews/gtm-011/page-009.webp",
+          "previews/gtm-011/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 323
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM011_Functions_Of_One_Complex_Variable_I.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM011_Functions_Of_One_Complex_Variable_I.pdf"
+      }
+    },
+    {
+      "id": "gtm-012",
+      "title": "Advanced Mathematical Analysis",
+      "author": "Richard Beals",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第12卷：Advanced Mathematical Analysis。作者：Richard Beals。",
+      "pages": 241,
+      "size": "15.0 MB",
+      "year": 1973,
+      "format": "PDF",
+      "bytes": 14989242,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 12",
+        "Advanced Mathematical Analysis",
+        "GTM012_Advanced_Mathematical_Analysis.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-012/page-001.webp",
+          "previews/gtm-012/page-002.webp",
+          "previews/gtm-012/page-003.webp",
+          "previews/gtm-012/page-004.webp",
+          "previews/gtm-012/page-005.webp",
+          "previews/gtm-012/page-006.webp",
+          "previews/gtm-012/page-007.webp",
+          "previews/gtm-012/page-008.webp",
+          "previews/gtm-012/page-009.webp",
+          "previews/gtm-012/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 241
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM012_Advanced_Mathematical_Analysis.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM012_Advanced_Mathematical_Analysis.pdf"
+      }
+    },
+    {
+      "id": "gtm-013",
+      "title": "Rings and Categories of Modules",
+      "author": "Frank W. Anderson, Kent R. Fuller",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第13卷：Rings and Categories of Modules。作者：Frank W. Anderson, Kent R. Fuller。",
+      "pages": 385,
+      "size": "26.9 MB",
+      "year": 1974,
+      "format": "PDF",
+      "bytes": 26887030,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "algebra"
+      ],
+      "searchTitles": [
+        "GTM 13",
+        "Rings and Categories of Modules",
+        "GTM013_Rings_And_Categories_Of_Modules.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-013/page-001.webp",
+          "previews/gtm-013/page-002.webp",
+          "previews/gtm-013/page-003.webp",
+          "previews/gtm-013/page-004.webp",
+          "previews/gtm-013/page-005.webp",
+          "previews/gtm-013/page-006.webp",
+          "previews/gtm-013/page-007.webp",
+          "previews/gtm-013/page-008.webp",
+          "previews/gtm-013/page-009.webp",
+          "previews/gtm-013/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 385
+      },
+      "subcats": [
+        "algebra"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM013_Rings_And_Categories_Of_Modules.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM013_Rings_And_Categories_Of_Modules.pdf"
+      }
+    },
+    {
+      "id": "gtm-015",
+      "title": "Lectures in Functional Analysis and Operator Theory",
+      "author": "Sterling K. Berberian",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第15卷：Lectures in Functional Analysis and Operator Theory。作者：Sterling K. Berberian。",
+      "pages": 364,
+      "size": "19.3 MB",
+      "year": 1974,
+      "format": "PDF",
+      "bytes": 19259968,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 15",
+        "Lectures in Functional Analysis and Operator Theory",
+        "GTM015_Lectures_In_Functional_Analysis_And_Operator_Theory.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-015/page-001.webp",
+          "previews/gtm-015/page-002.webp",
+          "previews/gtm-015/page-003.webp",
+          "previews/gtm-015/page-004.webp",
+          "previews/gtm-015/page-005.webp",
+          "previews/gtm-015/page-006.webp",
+          "previews/gtm-015/page-007.webp",
+          "previews/gtm-015/page-008.webp",
+          "previews/gtm-015/page-009.webp",
+          "previews/gtm-015/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 364
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM015_Lectures_In_Functional_Analysis_And_Operator_Theory.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM015_Lectures_In_Functional_Analysis_And_Operator_Theory.pdf"
+      }
+    },
+    {
+      "id": "gtm-016",
+      "title": "The Structure of Fields",
+      "author": "David J. Winter",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第16卷：The Structure of Fields。作者：David J. Winter。",
+      "pages": 215,
+      "size": "2.1 MB",
+      "year": 1974,
+      "format": "PDF",
+      "bytes": 2077276,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "algebra"
+      ],
+      "searchTitles": [
+        "GTM 16",
+        "The Structure of Fields",
+        "GTM016_The_Structure_Of_Fields.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-016/page-001.webp",
+          "previews/gtm-016/page-002.webp",
+          "previews/gtm-016/page-003.webp",
+          "previews/gtm-016/page-004.webp",
+          "previews/gtm-016/page-005.webp",
+          "previews/gtm-016/page-006.webp",
+          "previews/gtm-016/page-007.webp",
+          "previews/gtm-016/page-008.webp",
+          "previews/gtm-016/page-009.webp",
+          "previews/gtm-016/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 215
+      },
+      "subcats": [
+        "algebra"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM016_The_Structure_Of_Fields.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM016_The_Structure_Of_Fields.pdf"
+      }
+    },
+    {
+      "id": "gtm-017",
+      "title": "Random Processes",
+      "author": "Murray Rosenblatt",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第17卷：Random Processes。作者：Murray Rosenblatt。",
+      "pages": 239,
+      "size": "17.8 MB",
+      "year": 1974,
+      "format": "PDF",
+      "bytes": 17773486,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "probability-statistics"
+      ],
+      "searchTitles": [
+        "GTM 17",
+        "Random Processes",
+        "GTM017_Random_Processes.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-017/page-001.webp",
+          "previews/gtm-017/page-002.webp",
+          "previews/gtm-017/page-003.webp",
+          "previews/gtm-017/page-004.webp",
+          "previews/gtm-017/page-005.webp",
+          "previews/gtm-017/page-006.webp",
+          "previews/gtm-017/page-007.webp",
+          "previews/gtm-017/page-008.webp",
+          "previews/gtm-017/page-009.webp",
+          "previews/gtm-017/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 239
+      },
+      "subcats": [
+        "probability-statistics"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM017_Random_Processes.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM017_Random_Processes.pdf"
+      }
+    },
+    {
+      "id": "gtm-018",
+      "title": "Measure Theory",
+      "author": "Paul R. Halmos",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第18卷：Measure Theory。作者：Paul R. Halmos。",
+      "pages": 316,
+      "size": "9.1 MB",
+      "year": 1974,
+      "format": "PDF",
+      "bytes": 9108760,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 18",
+        "Measure Theory",
+        "GTM018_Measure_Theory.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-018/page-001.webp",
+          "previews/gtm-018/page-002.webp",
+          "previews/gtm-018/page-003.webp",
+          "previews/gtm-018/page-004.webp",
+          "previews/gtm-018/page-005.webp",
+          "previews/gtm-018/page-006.webp",
+          "previews/gtm-018/page-007.webp",
+          "previews/gtm-018/page-008.webp",
+          "previews/gtm-018/page-009.webp",
+          "previews/gtm-018/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 316
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM018_Measure_Theory.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM018_Measure_Theory.pdf"
+      }
+    },
+    {
+      "id": "gtm-020",
+      "title": "Fibre Bundles",
+      "author": "Dale Husemoller",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第20卷：Fibre Bundles。作者：Dale Husemoller。",
+      "pages": 313,
+      "size": "46.7 MB",
+      "year": 1975,
+      "format": "PDF",
+      "bytes": 46675212,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 20",
+        "Fibre Bundles",
+        "GTM020_Fibre_Bundles.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-020/page-001.webp",
+          "previews/gtm-020/page-002.webp",
+          "previews/gtm-020/page-003.webp",
+          "previews/gtm-020/page-004.webp",
+          "previews/gtm-020/page-005.webp",
+          "previews/gtm-020/page-006.webp",
+          "previews/gtm-020/page-007.webp",
+          "previews/gtm-020/page-008.webp",
+          "previews/gtm-020/page-009.webp",
+          "previews/gtm-020/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 313
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM020_Fibre_Bundles.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM020_Fibre_Bundles.pdf"
+      }
+    },
+    {
+      "id": "gtm-021",
+      "title": "Linear Algebraic Groups",
+      "author": "James E. Humphreys",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第21卷：Linear Algebraic Groups。作者：James E. Humphreys。",
+      "pages": 267,
+      "size": "10.3 MB",
+      "year": 1975,
+      "format": "PDF",
+      "bytes": 10312865,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "algebra"
+      ],
+      "searchTitles": [
+        "GTM 21",
+        "Linear Algebraic Groups",
+        "GTM021_Linear_Algebraic_Groups.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-021/page-001.webp",
+          "previews/gtm-021/page-002.webp",
+          "previews/gtm-021/page-003.webp",
+          "previews/gtm-021/page-004.webp",
+          "previews/gtm-021/page-005.webp",
+          "previews/gtm-021/page-006.webp",
+          "previews/gtm-021/page-007.webp",
+          "previews/gtm-021/page-008.webp",
+          "previews/gtm-021/page-009.webp",
+          "previews/gtm-021/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 267
+      },
+      "subcats": [
+        "algebra"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM021_Linear_Algebraic_Groups.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM021_Linear_Algebraic_Groups.pdf"
+      }
+    },
+    {
+      "id": "gtm-022",
+      "title": "An Algebraic Introduction to Mathematical Logic",
+      "author": "Donald W. Barnes, John M. Mack",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第22卷：An Algebraic Introduction to Mathematical Logic。作者：Donald W. Barnes, John M. Mack。",
+      "pages": 144,
+      "size": "8.4 MB",
+      "year": 1975,
+      "format": "PDF",
+      "bytes": 8382051,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "algebra"
+      ],
+      "searchTitles": [
+        "GTM 22",
+        "An Algebraic Introduction to Mathematical Logic",
+        "GTM022_An_Algebraic_Introduction_To_Mathematical_Logic.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-022/page-001.webp",
+          "previews/gtm-022/page-002.webp",
+          "previews/gtm-022/page-003.webp",
+          "previews/gtm-022/page-004.webp",
+          "previews/gtm-022/page-005.webp",
+          "previews/gtm-022/page-006.webp",
+          "previews/gtm-022/page-007.webp",
+          "previews/gtm-022/page-008.webp",
+          "previews/gtm-022/page-009.webp",
+          "previews/gtm-022/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 144
+      },
+      "subcats": [
+        "algebra"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM022_An_Algebraic_Introduction_To_Mathematical_Logic.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM022_An_Algebraic_Introduction_To_Mathematical_Logic.pdf"
+      }
     }
   ],
   "subcategories": [
