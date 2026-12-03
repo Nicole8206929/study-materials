@@ -2726,6 +2726,14 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-cph-ch09-prefix-fenwick/edition.pdf",
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-cph-ch09-prefix-fenwick/edition.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-cph-ch09-prefix-fenwick/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 9 章 · 线段树与区间修改",
+        "scope": "印刷页 89–94 · 数组实现、区间最值、下标压缩和差分数组。第 9 章全文已核，原章无编号课后题。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/31a1d74a5cd6057cd03f926b5d47cbcbb1d3abe9/latex-editions/2026-12-03-cph-ch09-segment-tree/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/31a1d74a5cd6057cd03f926b5d47cbcbb1d3abe9/latex-editions/2026-12-03-cph-ch09-segment-tree/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/31a1d74a5cd6057cd03f926b5d47cbcbb1d3abe9/latex-editions/2026-12-03-cph-ch09-segment-tree/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
