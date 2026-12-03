@@ -28,8 +28,8 @@ def check_owner_url(value):
 def check_study_editions():
     data = json.loads((ROOT / 'study-editions.json').read_text(encoding='utf-8'))
     assert set(data) == {'version', 'books'} and data['version'] == 1 and isinstance(data['books'], dict), 'Invalid study-edition catalogue'
-    required = {'title', 'scope', 'sample', 'preview', 'pdf', 'answers'}
-    optional = {'original', 'combined'}
+    required = {'title', 'scope', 'sample', 'preview', 'pdf'}
+    optional = {'original', 'combined', 'answers'}
     for book_id, editions in data['books'].items():
         assert re.fullmatch(r'[A-Za-z0-9_-]+', book_id) and isinstance(editions, list) and editions, 'Invalid study-edition book ID or entries'
         for edition in editions:

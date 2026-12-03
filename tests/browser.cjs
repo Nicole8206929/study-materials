@@ -77,10 +77,13 @@ const bookBySearchTitle = text => {
         const section = sections.nth(index);
         assert.equal(await section.locator('.study-edition-scope').innerText(), edition.scope);
         assert.equal(await section.locator('.study-edition-sample').count(), Number(edition.sample));
-        for (const [label, url] of [
-          ['下载 LaTeX 重排', edition.pdf], ['下载参考答案', edition.answers],
-          ['预览重排', edition.preview]
-        ]) {
+        const downloads = [['下载 LaTeX 重排', edition.pdf], ['预览重排', edition.preview]];
+        if (edition.answers) {
+          downloads.push(['下载参考答案', edition.answers]);
+        } else {
+          assert.equal(await section.getByRole('link', {name: /下载参考答案/}).count(), 0);
+        }
+        for (const [label, url] of downloads) {
           const action = section.getByRole('link', {name: new RegExp(label)});
           assert.equal(await action.getAttribute('href'), url);
           assert.equal(await action.getAttribute('rel'), 'noopener noreferrer');

@@ -2214,6 +2214,14 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f8a1d60fc1bc92264e65e15aeb12b3835f752976/latex-editions/2026-12-02-gtm-002-ch08/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f8a1d60fc1bc92264e65e15aeb12b3835f752976/latex-editions/2026-12-02-gtm-002-ch08/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f8a1d60fc1bc92264e65e15aeb12b3835f752976/latex-editions/2026-12-02-gtm-002-ch08/original-and-edition.pdf"
+      },
+      {
+        "title": "《测度与范畴》第 9 章 · 度量空间与拓扑空间",
+        "scope": "第二版印刷页 39–41 · 第 9 章全文及定理 9.1–9.2 的原书证明。本章无课后题。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-gtm-002-ch09-metric-spaces/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-gtm-002-ch09-metric-spaces/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-gtm-002-ch09-metric-spaces/original-and-edition.pdf"
       }
     ],
     "gtm-001": [
@@ -2513,6 +2521,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8e2cc73b758cf2ffb2535ba85fee9ae8909fea89/latex-editions/2026-12-03-gtm-001-ch10-infinite-cardinal-arithmetic/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-gtm-001-ch10-cantor-power-set/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8e2cc73b758cf2ffb2535ba85fee9ae8909fea89/latex-editions/2026-12-03-gtm-001-ch10-infinite-cardinal-arithmetic/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 10 章 · 函数集合与基数乘方",
+        "scope": "第二版印刷页 96–97 · 命题 10.44–10.45 及连续统基数说明，沿用首组习题 (1)–(10)。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-gtm-001-ch10-function-powers/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-gtm-001-ch10-function-powers/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-gtm-001-ch10-function-powers/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-gtm-001-ch10-cantor-power-set/answers.pdf"
       }
     ],
     "gtm-003": [
@@ -3054,6 +3071,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8e2cc73b758cf2ffb2535ba85fee9ae8909fea89/latex-editions/2026-12-03-ai-mml-ch04-svd-geometry/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8e2cc73b758cf2ffb2535ba85fee9ae8909fea89/latex-editions/2026-12-03-ai-mml-ch04-svd-geometry/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 奇异值分解的构造",
+        "scope": "印刷页 122–125 · 4.5.2 节开头至式 (4.80)，沿用习题 4.11–4.12 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-ai-mml-ch04-svd-construction/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-ai-mml-ch04-svd-construction/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-ai-mml-ch04-svd-construction/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-ai-mml-ch04-pagerank-cholesky/answers.pdf"
       }
     ],
     "upload-735648625": [
