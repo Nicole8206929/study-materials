@@ -2233,6 +2233,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/96dfd39e7872e75839e623161ebc202b720d05d4/latex-editions/2026-12-03-gtm-001-ch09-rank-function/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/96dfd39e7872e75839e623161ebc202b720d05d4/latex-editions/2026-12-03-gtm-001-ch09-rank-function/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/96dfd39e7872e75839e623161ebc202b720d05d4/latex-editions/2026-12-03-gtm-001-ch09-rank-function/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 10 章 · 等势、选择公理与良序定理",
+        "scope": "第二版印刷页 82–85 · 章首至良序定理 10.3 的说明，附命题 10.2 三项原书留证。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-gtm-001-ch10-choice-well-ordering/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-gtm-001-ch10-choice-well-ordering/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-gtm-001-ch10-choice-well-ordering/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-gtm-001-ch10-choice-well-ordering/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2664,6 +2673,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/96dfd39e7872e75839e623161ebc202b720d05d4/latex-editions/2026-12-03-ai-mml-ch03-rotations/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/96dfd39e7872e75839e623161ebc202b720d05d4/latex-editions/2026-12-03-ai-mml-ch03-rotations/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 行列式与迹",
+        "scope": "印刷页 98–105 · 第 4 章章首与 4.1 全节，附习题 4.1 和 4.2 的完整解答。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-ai-mml-ch04-determinants/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-ai-mml-ch04-determinants/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-ai-mml-ch04-determinants/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-ai-mml-ch04-determinants/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
