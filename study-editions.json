@@ -6017,14 +6017,14 @@
     ],
     "bd-c5e9b890eba7": [
       {
-        "title": "Milne《代数数论》v3.08 · 至第一章末",
-        "scope": "2020 年 v3.08 卷首、导论及第一章《交换代数预备知识》。原书 PDF 1–26（印刷页 1–24 及无页码卷首），27 页中文译排。3 道题及各小问见 2 页独立题解。合订 193 页。",
+        "title": "Milne《代数数论》v3.08 · 至第二章「整元素」末",
+        "scope": "2020 年 v3.08 卷首、导论、第一章及第二章至例 2.18。原书 PDF 1–32（印刷页 1–30 及无页码卷首），33 页中文译排。沿用已验 3 道题及各小问的 2 页独立题解。合订 199 页。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6569d9cd3e320c49b8001bdb2f8cfaf8229025b6/latex-editions/2026-12-03-milne-algebraic-number-theory-chapter1/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6569d9cd3e320c49b8001bdb2f8cfaf8229025b6/latex-editions/2026-12-03-milne-algebraic-number-theory-chapter1/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6569d9cd3e320c49b8001bdb2f8cfaf8229025b6/latex-editions/2026-12-03-milne-algebraic-number-theory-chapter1/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6569d9cd3e320c49b8001bdb2f8cfaf8229025b6/latex-editions/2026-12-03-milne-algebraic-number-theory-chapter1/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6569d9cd3e320c49b8001bdb2f8cfaf8229025b6/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/97dfad7ec3de29e2d07a4cf71818bdfcd91c8f32/latex-editions/2026-12-03-milne-algebraic-number-theory-integrality/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/97dfad7ec3de29e2d07a4cf71818bdfcd91c8f32/latex-editions/2026-12-03-milne-algebraic-number-theory-integrality/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/97dfad7ec3de29e2d07a4cf71818bdfcd91c8f32/latex-editions/2026-12-03-milne-algebraic-number-theory-integrality/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/97dfad7ec3de29e2d07a4cf71818bdfcd91c8f32/latex-editions/2026-12-03-milne-algebraic-number-theory-integrality/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/97dfad7ec3de29e2d07a4cf71818bdfcd91c8f32/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
       }
     ]
   }
