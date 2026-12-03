@@ -49,11 +49,11 @@ async function loadStudyEditions(signal) {
         try {
           if (typeof item.title !== 'string' || !item.title.trim() ||
               typeof item.scope !== 'string' || !item.scope.trim() || typeof item.sample !== 'boolean') continue;
-          const links = {};
-          for (const key of ['preview','pdf']) links[key] = protectedOwnerURL(item[key]);
-          for (const key of ['original','combined','answers']) {
+          const links = {preview: protectedOwnerURL(item.preview)};
+          for (const key of ['pdf','original','combined','answers']) {
             if (item[key] !== undefined) links[key] = protectedOwnerURL(item[key]);
           }
+          if (!links.pdf && (!links.answers || links.combined)) continue;
           validItems.push({title: item.title, scope: item.scope, sample: item.sample, links});
         } catch { /* A malformed attachment must not prevent access to the book. */ }
       }
@@ -304,12 +304,14 @@ function studyEditionSection(edition) {
   if (edition.links.original) {
     links.append(ownerLink(edition.links.original, '下载本份原件', '', edition.title));
   }
-  links.append(ownerLink(edition.links.pdf, '下载 LaTeX 重排', 'study-edition-primary', edition.title));
+  if (edition.links.pdf) {
+    links.append(ownerLink(edition.links.pdf, '下载 LaTeX 重排', 'study-edition-primary', edition.title));
+  }
   if (edition.links.answers) {
-    links.append(ownerLink(edition.links.answers, '下载参考答案', '', edition.title));
+    links.append(ownerLink(edition.links.answers, '下载参考答案', edition.links.pdf ? '' : 'study-edition-primary', edition.title));
   }
   const extras = node('div', 'study-edition-extras');
-  extras.append(ownerLink(edition.links.preview, '预览重排', '', edition.title));
+  extras.append(ownerLink(edition.links.preview, edition.links.pdf ? '预览重排' : '预览题解', '', edition.title));
   if (edition.links.combined) {
     extras.append(ownerLink(edition.links.combined, '下载原件与重排合订', '', edition.title));
   }

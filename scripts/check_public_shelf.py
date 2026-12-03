@@ -28,12 +28,13 @@ def check_owner_url(value):
 def check_study_editions():
     data = json.loads((ROOT / 'study-editions.json').read_text(encoding='utf-8'))
     assert set(data) == {'version', 'books'} and data['version'] == 1 and isinstance(data['books'], dict), 'Invalid study-edition catalogue'
-    required = {'title', 'scope', 'sample', 'preview', 'pdf'}
-    optional = {'original', 'combined', 'answers'}
+    required = {'title', 'scope', 'sample', 'preview'}
+    optional = {'pdf', 'original', 'combined', 'answers'}
     for book_id, editions in data['books'].items():
         assert re.fullmatch(r'[A-Za-z0-9_-]+', book_id) and isinstance(editions, list) and editions, 'Invalid study-edition book ID or entries'
         for edition in editions:
             assert required <= set(edition) <= required | optional, 'Invalid study-edition fields'
+            assert 'pdf' in edition or ('answers' in edition and 'combined' not in edition), 'Missing study-edition PDF or answers'
             assert all(isinstance(edition[key], str) and edition[key].strip() for key in ('title', 'scope')), 'Missing study-edition title or scope'
             assert isinstance(edition['sample'], bool), 'Missing study-edition sample flag'
             for key in set(edition) - {'title', 'scope', 'sample'}:

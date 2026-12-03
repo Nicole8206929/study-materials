@@ -77,7 +77,12 @@ const bookBySearchTitle = text => {
         const section = sections.nth(index);
         assert.equal(await section.locator('.study-edition-scope').innerText(), edition.scope);
         assert.equal(await section.locator('.study-edition-sample').count(), Number(edition.sample));
-        const downloads = [['下载 LaTeX 重排', edition.pdf], ['预览重排', edition.preview]];
+        const downloads = [[edition.pdf ? '预览重排' : '预览题解', edition.preview]];
+        if (edition.pdf) {
+          downloads.push(['下载 LaTeX 重排', edition.pdf]);
+        } else {
+          assert.equal(await section.getByRole('link', {name: /重排/}).count(), 0);
+        }
         if (edition.answers) {
           downloads.push(['下载参考答案', edition.answers]);
         } else {
