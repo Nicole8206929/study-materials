@@ -6047,14 +6047,14 @@
     ],
     "bd-c5e9b890eba7": [
       {
-        "title": "Milne《代数数论》v3.08 · 第二章完",
-        "scope": "2020 年 v3.08 卷首、导论及第一至二章。原书 PDF 1–47（印刷页 1–45 及无页码卷首），53 页中文译排。11 道题及各小问见 6 页独立题解。合订 219 页。",
+        "title": "Milne《代数数论》v3.08 · 至第三章「Dedekind 整环」末",
+        "scope": "2020 年 v3.08 卷首、导论、第一至二章及第三章离散赋值环与 Dedekind 整环。原书 PDF 1–50（印刷页 1–48 及无页码卷首），57 页中文译排。11 道题及各小问见 6 页独立题解。合订 223 页。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/453a30654315c210d5d3bcc830f9cd4a82fe85f0/latex-editions/2026-12-03-milne-algebraic-number-theory-chapter2/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/453a30654315c210d5d3bcc830f9cd4a82fe85f0/latex-editions/2026-12-03-milne-algebraic-number-theory-chapter2/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/453a30654315c210d5d3bcc830f9cd4a82fe85f0/latex-editions/2026-12-03-milne-algebraic-number-theory-chapter2/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/453a30654315c210d5d3bcc830f9cd4a82fe85f0/latex-editions/2026-12-03-milne-algebraic-number-theory-chapter2/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/453a30654315c210d5d3bcc830f9cd4a82fe85f0/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d70752539486a5e0e74e8c440e1cc7e089915a63/latex-editions/2026-12-03-milne-algebraic-number-theory-dedekind/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d70752539486a5e0e74e8c440e1cc7e089915a63/latex-editions/2026-12-03-milne-algebraic-number-theory-dedekind/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d70752539486a5e0e74e8c440e1cc7e089915a63/latex-editions/2026-12-03-milne-algebraic-number-theory-dedekind/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d70752539486a5e0e74e8c440e1cc7e089915a63/latex-editions/2026-12-03-milne-algebraic-number-theory-dedekind/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/d70752539486a5e0e74e8c440e1cc7e089915a63/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
       }
     ]
   }
