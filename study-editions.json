@@ -2195,6 +2195,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7a8b776f85164d3f9d00b8b68a1b882b594dd492/latex-editions/2026-12-03-gtm-001-ch09-relational-closure/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7a8b776f85164d3f9d00b8b68a1b882b594dd492/latex-editions/2026-12-03-gtm-001-ch09-relational-closure/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7a8b776f85164d3f9d00b8b68a1b882b594dd492/latex-editions/2026-12-03-gtm-001-ch09-relational-closure/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 9 章 · 超传递集与序数分层",
+        "scope": "第二版印刷页 76–78 · 定义 9.8 至命题 9.13、图 2 和图后说明，沿用本章已验收的关系闭包与良基递归题解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/14afca89f86ea3fdb77f5bd4c12b13a069547fdc/latex-editions/2026-12-03-gtm-001-ch09-supertransitive/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/14afca89f86ea3fdb77f5bd4c12b13a069547fdc/latex-editions/2026-12-03-gtm-001-ch09-supertransitive/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7a8b776f85164d3f9d00b8b68a1b882b594dd492/latex-editions/2026-12-03-gtm-001-ch09-relational-closure/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/14afca89f86ea3fdb77f5bd4c12b13a069547fdc/latex-editions/2026-12-03-gtm-001-ch09-supertransitive/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2608,6 +2617,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7a8b776f85164d3f9d00b8b68a1b882b594dd492/latex-editions/2026-12-03-ai-mml-ch03-general-subspaces/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7a8b776f85164d3f9d00b8b68a1b882b594dd492/latex-editions/2026-12-03-ai-mml-ch03-general-subspaces/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 3 章 · 格拉姆–施密特正交化与仿射投影",
+        "scope": "印刷页 89–90 · 3.8.3–3.8.4 全节、图 3.12–3.13 与例 3.12，沿用已验收的习题 3.5–3.10 题解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/14afca89f86ea3fdb77f5bd4c12b13a069547fdc/latex-editions/2026-12-03-ai-mml-ch03-gram-schmidt-affine/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/14afca89f86ea3fdb77f5bd4c12b13a069547fdc/latex-editions/2026-12-03-ai-mml-ch03-gram-schmidt-affine/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/14afca89f86ea3fdb77f5bd4c12b13a069547fdc/latex-editions/2026-12-03-ai-mml-ch03-gram-schmidt-affine/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
