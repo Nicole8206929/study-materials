@@ -2137,6 +2137,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-gtm-001-ch08-exponentiation/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-gtm-001-ch08-exponentiation/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-gtm-001-ch08-exponentiation/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 8 章 · 序数的幂和表示",
+        "scope": "第二版印刷页 70–72 · 命题 8.43 至推论 8.50，另附命题 8.44 后幂和表示唯一性的证明。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b0fc6bfa2024e989d24a41f306c25a00b4406e0a/latex-editions/2026-12-03-gtm-001-ch08-normal-forms/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b0fc6bfa2024e989d24a41f306c25a00b4406e0a/latex-editions/2026-12-03-gtm-001-ch08-normal-forms/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b0fc6bfa2024e989d24a41f306c25a00b4406e0a/latex-editions/2026-12-03-gtm-001-ch08-normal-forms/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b0fc6bfa2024e989d24a41f306c25a00b4406e0a/latex-editions/2026-12-03-gtm-001-ch08-normal-forms/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2532,6 +2541,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 3 章 · 直线上的正交投影",
+        "scope": "印刷页 81–85 · 3.8 引入与 3.8.1 全节，沿用已验收的习题 3.5–3.10 题解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b0fc6bfa2024e989d24a41f306c25a00b4406e0a/latex-editions/2026-12-03-ai-mml-ch03-line-projection/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b0fc6bfa2024e989d24a41f306c25a00b4406e0a/latex-editions/2026-12-03-ai-mml-ch03-line-projection/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b0fc6bfa2024e989d24a41f306c25a00b4406e0a/latex-editions/2026-12-03-ai-mml-ch03-line-projection/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
