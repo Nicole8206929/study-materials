@@ -2291,6 +2291,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b2a352b675c6d91ece0400a3d53f87b88f893a44/latex-editions/2026-12-03-gtm-001-ch10-cardinal-representatives/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-gtm-001-ch10-choice-well-ordering/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b2a352b675c6d91ece0400a3d53f87b88f893a44/latex-editions/2026-12-03-gtm-001-ch10-cardinal-representatives/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 10 章 · 康托尔–施罗德–伯恩斯坦定理",
+        "scope": "第二版印刷页 86–87 · 定理 10.14 及两种证明，沿用章内命题 10.2(1)–(3) 的题解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/25bb80fdf6cb6bec6c9fd5141553d891f602fcb4/latex-editions/2026-12-03-gtm-001-ch10-cantor-schroder-bernstein/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/25bb80fdf6cb6bec6c9fd5141553d891f602fcb4/latex-editions/2026-12-03-gtm-001-ch10-cantor-schroder-bernstein/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-gtm-001-ch10-choice-well-ordering/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/25bb80fdf6cb6bec6c9fd5141553d891f602fcb4/latex-editions/2026-12-03-gtm-001-ch10-cantor-schroder-bernstein/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2740,6 +2749,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b2a352b675c6d91ece0400a3d53f87b88f893a44/latex-editions/2026-12-03-ai-mml-ch04-eigenspaces/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b2a352b675c6d91ece0400a3d53f87b88f893a44/latex-editions/2026-12-03-ai-mml-ch04-eigenspaces/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b2a352b675c6d91ece0400a3d53f87b88f893a44/latex-editions/2026-12-03-ai-mml-ch04-eigenspaces/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 二维几何直观",
+        "scope": "印刷页 108–110 · 图 4.4 和五种二维线性变换，附习题 4.5 四个矩阵的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/25bb80fdf6cb6bec6c9fd5141553d891f602fcb4/latex-editions/2026-12-03-ai-mml-ch04-geometric-intuition/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/25bb80fdf6cb6bec6c9fd5141553d891f602fcb4/latex-editions/2026-12-03-ai-mml-ch04-geometric-intuition/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/25bb80fdf6cb6bec6c9fd5141553d891f602fcb4/latex-editions/2026-12-03-ai-mml-ch04-geometric-intuition/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/25bb80fdf6cb6bec6c9fd5141553d891f602fcb4/latex-editions/2026-12-03-ai-mml-ch04-geometric-intuition/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
