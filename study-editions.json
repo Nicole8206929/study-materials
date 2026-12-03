@@ -1938,6 +1938,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a22cccb64aeaa0287f4dc65b680df87b4364a040/latex-editions/2026-12-03-cph-ch07/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a22cccb64aeaa0287f4dc65b680df87b4364a040/latex-editions/2026-12-03-cph-ch07/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a22cccb64aeaa0287f4dc65b680df87b4364a040/latex-editions/2026-12-03-cph-ch07/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 8 章 · 摊还分析",
+        "scope": "印刷页 77–82 · 全章译排，含双指针、单调栈、滑动窗口最小值及原书三数和思考题详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-cph-ch08/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-cph-ch08/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-cph-ch08/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-cph-ch08/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
@@ -2092,6 +2101,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d6c8b3709d5e936e0d31aa35732db33fd208fa3d/latex-editions/2026-12-02-ai-mml-ch02-solving/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d6c8b3709d5e936e0d31aa35732db33fd208fa3d/latex-editions/2026-12-02-ai-mml-ch02-solving/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d6c8b3709d5e936e0d31aa35732db33fd208fa3d/latex-editions/2026-12-02-ai-mml-ch02-solving/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》2.4 节 · 向量空间",
+        "scope": "印刷页 35–40 · 群、向量空间和子空间，另附印刷页 66 的习题 2.9(a)–(d)。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
