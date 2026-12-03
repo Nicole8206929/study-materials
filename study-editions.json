@@ -3071,6 +3071,14 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6df7bc7335a658cf395cbc8ec1f0fbe9f2f6f114/latex-editions/2026-12-03-cph-ch10-bit-optimizations/edition.pdf",
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6df7bc7335a658cf395cbc8ec1f0fbe9f2f6f114/latex-editions/2026-12-03-cph-ch10-bit-optimizations/edition.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6df7bc7335a658cf395cbc8ec1f0fbe9f2f6f114/latex-editions/2026-12-03-cph-ch10-bit-optimizations/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 10 章 · 子集状态的动态规划",
+        "scope": "印刷页 102–106 · 最优购买、电梯问题与子集和。第 10 章已完整译排，无编号课后题。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6ae44a2731692b2c0547d991da7c5b42652925d1/latex-editions/2026-12-03-cph-ch10-subset-dp/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6ae44a2731692b2c0547d991da7c5b42652925d1/latex-editions/2026-12-03-cph-ch10-subset-dp/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6ae44a2731692b2c0547d991da7c5b42652925d1/latex-editions/2026-12-03-cph-ch10-subset-dp/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
@@ -3822,6 +3830,14 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6df7bc7335a658cf395cbc8ec1f0fbe9f2f6f114/latex-editions/2026-12-03-ai-mml-ch05-taylor/edition.pdf",
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6df7bc7335a658cf395cbc8ec1f0fbe9f2f6f114/latex-editions/2026-12-03-ai-mml-ch05-taylor/edition.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6df7bc7335a658cf395cbc8ec1f0fbe9f2f6f114/latex-editions/2026-12-03-ai-mml-ch05-taylor/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 5 章 · 求导法则",
+        "scope": "印刷页 145–146 · 5.1.2 全节、式 (5.29)–(5.38) 及例 5.5。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6ae44a2731692b2c0547d991da7c5b42652925d1/latex-editions/2026-12-03-ai-mml-ch05-differentiation-rules/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6ae44a2731692b2c0547d991da7c5b42652925d1/latex-editions/2026-12-03-ai-mml-ch05-differentiation-rules/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6ae44a2731692b2c0547d991da7c5b42652925d1/latex-editions/2026-12-03-ai-mml-ch05-differentiation-rules/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
