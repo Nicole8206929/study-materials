@@ -2329,6 +2329,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-gtm-001-ch10-cantor-power-set/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-gtm-001-ch10-cantor-power-set/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-gtm-001-ch10-cantor-power-set/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 10 章 · Hartogs 数",
+        "scope": "第二版印刷页 89 · 定理 10.19 及前后说明，附基数类是真类的原书留证。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-gtm-001-ch10-hartogs/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-gtm-001-ch10-hartogs/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-gtm-001-ch10-hartogs/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-gtm-001-ch10-hartogs/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2806,6 +2815,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-ai-mml-ch04-neural-eigenspectrum/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-ai-mml-ch04-neural-eigenspectrum/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-ai-mml-ch04-neural-eigenspectrum/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 特征向量与谱定理",
+        "scope": "印刷页 111–112 · 定理 4.12 至例 4.8，附习题 4.7(a)–(d) 的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-ai-mml-ch04-spectral-theorem/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-ai-mml-ch04-spectral-theorem/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-ai-mml-ch04-spectral-theorem/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-ai-mml-ch04-spectral-theorem/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
