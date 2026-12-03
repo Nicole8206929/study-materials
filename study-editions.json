@@ -1826,6 +1826,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e4fbfc56b779a9abc94e8b229b30ed22a3b59dd6/latex-editions/2026-12-03-gtm-001-ch07-ordinals/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e4fbfc56b779a9abc94e8b229b30ed22a3b59dd6/latex-editions/2026-12-03-gtm-001-ch07-ordinals/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e4fbfc56b779a9abc94e8b229b30ed22a3b59dd6/latex-editions/2026-12-03-gtm-001-ch07-ordinals/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 7 章 · 序数的并、后继和极限序数",
+        "scope": "第二版印刷页 40–42 · 命题 7.19 至第二组习题，含原题 (1)–(9) 的逐题证明。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b214a527bc4fb4ff4c1d2a9e95efba2d88a3c372/latex-editions/2026-12-03-gtm-001-ch07-limits/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b214a527bc4fb4ff4c1d2a9e95efba2d88a3c372/latex-editions/2026-12-03-gtm-001-ch07-limits/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b214a527bc4fb4ff4c1d2a9e95efba2d88a3c372/latex-editions/2026-12-03-gtm-001-ch07-limits/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b214a527bc4fb4ff4c1d2a9e95efba2d88a3c372/latex-editions/2026-12-03-gtm-001-ch07-limits/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2110,6 +2119,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d90984f7245b8e439460dd7efed246b9fa45c5ea/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d90984f7245b8e439460dd7efed246b9fa45c5ea/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d90984f7245b8e439460dd7efed246b9fa45c5ea/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》2.5 节 · 线性无关性",
+        "scope": "印刷页 40–44 · 定义、图 2.7 与例 2.13–2.15。另附印刷页 66 的习题 2.7、2.8(a–b)、2.10(a–b)、2.11 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b214a527bc4fb4ff4c1d2a9e95efba2d88a3c372/latex-editions/2026-12-03-ai-mml-ch02-independence/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b214a527bc4fb4ff4c1d2a9e95efba2d88a3c372/latex-editions/2026-12-03-ai-mml-ch02-independence/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b214a527bc4fb4ff4c1d2a9e95efba2d88a3c372/latex-editions/2026-12-03-ai-mml-ch02-independence/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b214a527bc4fb4ff4c1d2a9e95efba2d88a3c372/latex-editions/2026-12-03-ai-mml-ch02-independence/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
