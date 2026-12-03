@@ -3055,6 +3055,14 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/31a1d74a5cd6057cd03f926b5d47cbcbb1d3abe9/latex-editions/2026-12-03-cph-ch09-segment-tree/edition.pdf",
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/31a1d74a5cd6057cd03f926b5d47cbcbb1d3abe9/latex-editions/2026-12-03-cph-ch09-segment-tree/edition.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/31a1d74a5cd6057cd03f926b5d47cbcbb1d3abe9/latex-editions/2026-12-03-cph-ch09-segment-tree/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 10 章 · 整数的位表示与集合掩码",
+        "scope": "印刷页 95–99 · 补码、位计数、集合运算及子集枚举。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9f74689ceabe0afbacbc9a31bc70637998ba1c98/latex-editions/2026-12-03-cph-ch10-bitmasks/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9f74689ceabe0afbacbc9a31bc70637998ba1c98/latex-editions/2026-12-03-cph-ch10-bitmasks/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9f74689ceabe0afbacbc9a31bc70637998ba1c98/latex-editions/2026-12-03-cph-ch10-bitmasks/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
@@ -3772,6 +3780,14 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-phylogeny/edition.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-phylogeny/original-and-edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-phylogeny/answers.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 5 章 · 向量微积分与导数",
+        "scope": "印刷页 139–141 · 章首、图 5.1–5.3、例 5.1、定义 5.1–5.2。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9f74689ceabe0afbacbc9a31bc70637998ba1c98/latex-editions/2026-12-03-ai-mml-ch05-opening/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9f74689ceabe0afbacbc9a31bc70637998ba1c98/latex-editions/2026-12-03-ai-mml-ch05-opening/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9f74689ceabe0afbacbc9a31bc70637998ba1c98/latex-editions/2026-12-03-ai-mml-ch05-opening/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
