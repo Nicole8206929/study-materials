@@ -1962,6 +1962,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-gtm-001-ch07-transfinite-recursion/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-gtm-001-ch07-transfinite-recursion/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-gtm-001-ch07-transfinite-recursion/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 7 章 · 递归应用与序数函数",
+        "scope": "第二版印刷页 48–50 · 有限递归、序数函数与第八组四道原题的证明，含原印第 (2) 题的反例及更正。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/168841828badbef33c7fd73783cfb4a31cad19e3/latex-editions/2026-12-03-gtm-001-ch07-recursion-applications/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/168841828badbef33c7fd73783cfb4a31cad19e3/latex-editions/2026-12-03-gtm-001-ch07-recursion-applications/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/168841828badbef33c7fd73783cfb4a31cad19e3/latex-editions/2026-12-03-gtm-001-ch07-recursion-applications/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/168841828badbef33c7fd73783cfb4a31cad19e3/latex-editions/2026-12-03-gtm-001-ch07-recursion-applications/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2292,6 +2301,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-ai-mml-ch02-matrix-representation/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-ai-mml-ch02-matrix-representation/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-ai-mml-ch02-matrix-representation/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》2.7.2 · 换基",
+        "scope": "印刷页 53–58 · 换基定理、图 2.11、等价与相似及两个换基算例。参考答案沿用同版习题 2.20 的全部小问详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/168841828badbef33c7fd73783cfb4a31cad19e3/latex-editions/2026-12-03-ai-mml-ch02-basis-change/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/168841828badbef33c7fd73783cfb4a31cad19e3/latex-editions/2026-12-03-ai-mml-ch02-basis-change/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-ai-mml-ch02-matrix-representation/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/168841828badbef33c7fd73783cfb4a31cad19e3/latex-editions/2026-12-03-ai-mml-ch02-basis-change/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
