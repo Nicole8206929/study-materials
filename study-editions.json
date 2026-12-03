@@ -1933,6 +1933,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-gtm-001-ch07-ordinal-bounds/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-gtm-001-ch07-ordinal-bounds/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-gtm-001-ch07-ordinal-bounds/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 7 章 · 良序的序数表示与超限递归",
+        "scope": "第二版印刷页 45–48 · 定义 7.38 至推论 7.42 后的说明，含第七组两题和推论 7.42 的证明。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-gtm-001-ch07-transfinite-recursion/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-gtm-001-ch07-transfinite-recursion/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-gtm-001-ch07-transfinite-recursion/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-gtm-001-ch07-transfinite-recursion/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2254,6 +2263,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-ai-mml-ch02-linear-mappings/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-ai-mml-ch02-linear-mappings/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-ai-mml-ch02-linear-mappings/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》2.7.1 · 线性映射的矩阵表示",
+        "scope": "印刷页 50–53 · 坐标、变换矩阵、图 2.9–2.10。另附印刷页 68–69 的习题 2.20(a–f) 全部小问详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-ai-mml-ch02-matrix-representation/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-ai-mml-ch02-matrix-representation/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-ai-mml-ch02-matrix-representation/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-ai-mml-ch02-matrix-representation/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
