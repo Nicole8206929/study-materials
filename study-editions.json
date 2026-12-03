@@ -2020,6 +2020,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6a5b83a81f3be1d50b2cbb424b8861b1c9bb04d6/latex-editions/2026-12-03-gtm-001-ch07-well-order-types/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6a5b83a81f3be1d50b2cbb424b8861b1c9bb04d6/latex-editions/2026-12-03-gtm-001-ch07-well-order-types/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6a5b83a81f3be1d50b2cbb424b8861b1c9bb04d6/latex-editions/2026-12-03-gtm-001-ch07-well-order-types/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 8 章 · 序数加法与减法",
+        "scope": "第二版印刷页 56–62 · 章首至加减法结尾，另附第一组 (1)–(10) 全部原题证明。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-gtm-001-ch08-addition/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-gtm-001-ch08-addition/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-gtm-001-ch08-addition/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-gtm-001-ch08-addition/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2368,6 +2377,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6a5b83a81f3be1d50b2cbb424b8861b1c9bb04d6/latex-editions/2026-12-03-ai-mml-ch02-closing/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-ai-mml-ch02-linear-mappings/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6a5b83a81f3be1d50b2cbb424b8861b1c9bb04d6/latex-editions/2026-12-03-ai-mml-ch02-closing/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 3 章 · 范数与内积",
+        "scope": "印刷页 70–74 · 第 3 章章首、3.1 范数与 3.2 内积。另附印刷页 96 的习题 3.1、3.2 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-ai-mml-ch03-inner-products/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-ai-mml-ch03-inner-products/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-ai-mml-ch03-inner-products/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-ai-mml-ch03-inner-products/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
