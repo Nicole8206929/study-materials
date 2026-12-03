@@ -2252,6 +2252,14 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-gtm-002-ch09-metric-spaces/edition.pdf",
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-gtm-002-ch09-metric-spaces/edition.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-gtm-002-ch09-metric-spaces/original-and-edition.pdf"
+      },
+      {
+        "title": "《测度与范畴》第 10 章 · 度量空间的例子",
+        "scope": "第二版印刷页 42–44 · 第 10 章全文。原章无课后题。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/025b9fabebbcf00ae21cc9cfd703864dbb76beb2/latex-editions/2026-12-03-gtm-002-ch10-metric-examples/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/025b9fabebbcf00ae21cc9cfd703864dbb76beb2/latex-editions/2026-12-03-gtm-002-ch10-metric-examples/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/025b9fabebbcf00ae21cc9cfd703864dbb76beb2/latex-editions/2026-12-03-gtm-002-ch10-metric-examples/original-and-edition.pdf"
       }
     ],
     "gtm-001": [
@@ -2560,6 +2568,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-gtm-001-ch10-function-powers/edition.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-gtm-001-ch10-function-powers/original-and-edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-gtm-001-ch10-cantor-power-set/answers.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 10 章 · 选择函数与并集的基数",
+        "scope": "第二版印刷页 97–99 · 定理 10.46–10.47 与命题 10.48。答案含第 10 章 23 道编号习题及 6 项留证。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/025b9fabebbcf00ae21cc9cfd703864dbb76beb2/latex-editions/2026-12-03-gtm-001-ch10-choice-unions/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/025b9fabebbcf00ae21cc9cfd703864dbb76beb2/latex-editions/2026-12-03-gtm-001-ch10-choice-unions/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/025b9fabebbcf00ae21cc9cfd703864dbb76beb2/latex-editions/2026-12-03-gtm-001-ch10-choice-unions/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/025b9fabebbcf00ae21cc9cfd703864dbb76beb2/latex-editions/2026-12-03-gtm-001-ch10-choice-unions/answers.pdf"
       }
     ],
     "gtm-003": [
@@ -3120,6 +3137,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-ai-mml-ch04-svd-construction/edition.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-ai-mml-ch04-svd-construction/original-and-edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-ai-mml-ch04-pagerank-cholesky/answers.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 例 4.13 奇异值分解",
+        "scope": "印刷页 125–126 · 例 4.13 及式 (4.81)–(4.88)，沿用习题 4.8–4.10 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/025b9fabebbcf00ae21cc9cfd703864dbb76beb2/latex-editions/2026-12-03-ai-mml-ch04-svd-example/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/025b9fabebbcf00ae21cc9cfd703864dbb76beb2/latex-editions/2026-12-03-ai-mml-ch04-svd-example/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/025b9fabebbcf00ae21cc9cfd703864dbb76beb2/latex-editions/2026-12-03-ai-mml-ch04-svd-example/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/answers.pdf"
       }
     ],
     "upload-735648625": [
