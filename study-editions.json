@@ -2596,6 +2596,16 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8f494efc7c645766d11d85092aabb4c2b40c8257/latex-editions/2026-12-03-lisi-em-coulomb-ampere-biot-savart/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8f494efc7c645766d11d85092aabb4c2b40c8257/latex-editions/2026-12-03-lisi-em-coulomb-ampere-biot-savart/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/8f494efc7c645766d11d85092aabb4c2b40c8257/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E5%9B%9B%E5%A4%A7%E5%8A%9B%E5%AD%A6/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2_%E6%9D%8E%E6%80%9D%E8%AE%B2%E4%B9%89-Electromagnetism%20and%20Geometry.pdf"
+      },
+      {
+        "title": "李思《电磁与几何》 · 1.7–1.9 环绕数与电磁感应",
+        "scope": "印刷页 19–22 至 1.10 前，四处原图。附环绕数定向、磁通和连续性方程校证。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/16b16383618abf39d3961ff93a8359d3a25a23e0/latex-editions/2026-12-03-lisi-electromagnetism-linking-induction/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/16b16383618abf39d3961ff93a8359d3a25a23e0/latex-editions/2026-12-03-lisi-electromagnetism-linking-induction/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/16b16383618abf39d3961ff93a8359d3a25a23e0/latex-editions/2026-12-03-lisi-electromagnetism-linking-induction/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/16b16383618abf39d3961ff93a8359d3a25a23e0/latex-editions/2026-12-03-lisi-electromagnetism-linking-induction/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/16b16383618abf39d3961ff93a8359d3a25a23e0/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E5%9B%9B%E5%A4%A7%E5%8A%9B%E5%AD%A6/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2_%E6%9D%8E%E6%80%9D%E8%AE%B2%E4%B9%89-Electromagnetism%20and%20Geometry.pdf"
       }
     ],
     "ai-mml": [
@@ -2918,6 +2928,18 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/0ce9117d1af54d80ba69fdec2e5589b48656bec3/latex-editions/2026-12-03-luenberger-investment-science-intro-interest/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/0ce9117d1af54d80ba69fdec2e5589b48656bec3/latex-editions/2026-12-03-luenberger-investment-science-intro-interest/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/0ce9117d1af54d80ba69fdec2e5589b48656bec3/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf"
+      }
+    ],
+    "bd-8395f525eab9": [
+      {
+        "title": "Young–Freedman《大学物理学（含近代物理）》第 13 版 · 1.1–1.3",
+        "scope": "印刷页 1–6 的章首与 1.1–1.3，章首图和图 1.1–1.6、表 1.1。复用章首问原解，补 Q1.1、Q1.5–Q1.8。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/16b16383618abf39d3961ff93a8359d3a25a23e0/latex-editions/2026-12-03-young-freedman-13e-ch01-standards/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/16b16383618abf39d3961ff93a8359d3a25a23e0/latex-editions/2026-12-03-young-freedman-13e-ch01-standards/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/16b16383618abf39d3961ff93a8359d3a25a23e0/latex-editions/2026-12-03-young-freedman-13e-ch01-standards/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/16b16383618abf39d3961ff93a8359d3a25a23e0/latex-editions/2026-12-03-young-freedman-13e-ch01-standards/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/16b16383618abf39d3961ff93a8359d3a25a23e0/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf"
       }
     ]
   }
