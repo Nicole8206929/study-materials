@@ -5087,18 +5087,18 @@
     "bd-267d789c5c6c": [
       {
         "title": "《数学分析习题课讲义》第 2 版 上册 · 补解汇编",
-        "scope": "第一章已核题段、第二至第七章习题、第二章四次习题课及 §8.1，共 110 页补解。",
+        "scope": "第一章已核题段、第二至第七章习题、第二章四次习题课及 §8.1–8.3，共 117 页补解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/61ece93f2bb8582c2c9ada6f9ea2666809cf288d/latex-editions/2026-12-03-xie-analysis-upper-supplement-collection-limit-implicit-exercises/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/61ece93f2bb8582c2c9ada6f9ea2666809cf288d/latex-editions/2026-12-03-xie-analysis-upper-supplement-collection-limit-implicit-exercises/answers.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a613010a992e7428a9ff4a86d058f365d54fbc0d/latex-editions/2026-12-03-xie-analysis-upper-supplement-collection-extrema-coordinate/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a613010a992e7428a9ff4a86d058f365d54fbc0d/latex-editions/2026-12-03-xie-analysis-upper-supplement-collection-extrema-coordinate/answers.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E4%B9%A0%E9%A2%98%E9%9B%86/%E8%B0%A2%E6%83%A0%E6%B0%91%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89%E4%B8%8A%E5%86%8C%20%282018%2C%20%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE%29%20-%20libgen.li.pdf"
       },
       {
         "title": "《数学分析习题课讲义》第 2 版 下册 · 补解汇编",
-        "scope": "第 13–19 章纸书习题及 §20.1–20.2，共 108 页补解。",
+        "scope": "第 13–19 章纸书习题及 §20.1–20.3，共 112 页补解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/61ece93f2bb8582c2c9ada6f9ea2666809cf288d/latex-editions/2026-12-03-xie-analysis-lower-supplement-collection-limit-implicit-exercises/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/61ece93f2bb8582c2c9ada6f9ea2666809cf288d/latex-editions/2026-12-03-xie-analysis-lower-supplement-collection-limit-implicit-exercises/answers.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a613010a992e7428a9ff4a86d058f365d54fbc0d/latex-editions/2026-12-03-xie-analysis-lower-supplement-collection-extrema-coordinate/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a613010a992e7428a9ff4a86d058f365d54fbc0d/latex-editions/2026-12-03-xie-analysis-lower-supplement-collection-extrema-coordinate/answers.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E4%B9%A0%E9%A2%98%E9%9B%86/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89%EF%BC%88%E8%B0%A2%E6%83%A0%E6%B0%91%EF%BC%89.%E4%B8%8B%E5%86%8C.pdf"
       },
       {
