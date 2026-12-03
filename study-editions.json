@@ -4918,18 +4918,18 @@
     "bd-267d789c5c6c": [
       {
         "title": "《数学分析习题课讲义》第 2 版 上册 · 补解汇编",
-        "scope": "第一章已核题段、第二至第五章习题、第二章四次习题课和 §6.1–6.3 及 §6.4.2 第一组参考题，共 75 页补解。",
+        "scope": "第一章已核题段、第二至第六章习题和第二章四次习题课，共 79 页补解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/554c03321a972543ee733242eb6bb4fa38119471/latex-editions/2026-12-03-xie-analysis-upper-supplement-collection-differentials-multivariable-continuity/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/554c03321a972543ee733242eb6bb4fa38119471/latex-editions/2026-12-03-xie-analysis-upper-supplement-collection-differentials-multivariable-continuity/answers.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/947b23a8dddc6748f29ab303493e42e7a893e2d1/latex-editions/2026-12-03-xie-analysis-upper-supplement-collection-chapters-six-eighteen/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/947b23a8dddc6748f29ab303493e42e7a893e2d1/latex-editions/2026-12-03-xie-analysis-upper-supplement-collection-chapters-six-eighteen/answers.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E4%B9%A0%E9%A2%98%E9%9B%86/%E8%B0%A2%E6%83%A0%E6%B0%91%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89%E4%B8%8A%E5%86%8C%20%282018%2C%20%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE%29%20-%20libgen.li.pdf"
       },
       {
         "title": "《数学分析习题课讲义》第 2 版 下册 · 补解汇编",
-        "scope": "第 13–17 章纸书习题和 §18.1–18.2 思考题及练习，共 78 页补解。",
+        "scope": "第 13–18 章纸书习题，共 83 页补解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/554c03321a972543ee733242eb6bb4fa38119471/latex-editions/2026-12-03-xie-analysis-lower-supplement-collection-differentials-multivariable-continuity/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/554c03321a972543ee733242eb6bb4fa38119471/latex-editions/2026-12-03-xie-analysis-lower-supplement-collection-differentials-multivariable-continuity/answers.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/947b23a8dddc6748f29ab303493e42e7a893e2d1/latex-editions/2026-12-03-xie-analysis-lower-supplement-collection-chapters-six-eighteen/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/947b23a8dddc6748f29ab303493e42e7a893e2d1/latex-editions/2026-12-03-xie-analysis-lower-supplement-collection-chapters-six-eighteen/answers.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E4%B9%A0%E9%A2%98%E9%9B%86/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89%EF%BC%88%E8%B0%A2%E6%83%A0%E6%B0%91%EF%BC%89.%E4%B8%8B%E5%86%8C.pdf"
       },
       {
