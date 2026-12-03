@@ -2708,6 +2708,14 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-cph-ch08/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-cph-ch08/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-cph-ch08/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 9 章 · 静态区间查询与树状数组",
+        "scope": "印刷页 83–88 · 前缀和、静态区间最小值和树状数组。本段无编号课后题。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-cph-ch09-prefix-fenwick/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-cph-ch09-prefix-fenwick/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-cph-ch09-prefix-fenwick/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
@@ -3165,6 +3173,33 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/025b9fabebbcf00ae21cc9cfd703864dbb76beb2/latex-editions/2026-12-03-ai-mml-ch04-svd-example/edition.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/025b9fabebbcf00ae21cc9cfd703864dbb76beb2/latex-editions/2026-12-03-ai-mml-ch04-svd-example/original-and-edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/answers.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 特征分解、SVD 与电影评分",
+        "scope": "印刷页 126–129 · 4.5.3 至 4.5 节末，图 4.10、例 4.14 和式 (4.89)。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-svd-comparison/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-svd-comparison/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-svd-comparison/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-phylogeny/answers.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 矩阵近似",
+        "scope": "印刷页 129–133 · 4.6 全节，图 4.11–4.12、例 4.15 和式 (4.90)–(4.103)。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-low-rank/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-low-rank/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-low-rank/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-phylogeny/answers.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 矩阵分类与延伸阅读",
+        "scope": "印刷页 134–136 · 4.7–4.8，重绘图 4.13。附习题 4.1–4.12 的参考答案。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-phylogeny/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-phylogeny/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-phylogeny/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-phylogeny/answers.pdf"
       }
     ],
     "upload-735648625": [
