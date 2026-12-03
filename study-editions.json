@@ -2262,6 +2262,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-gtm-001-ch10-choice-well-ordering/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-gtm-001-ch10-choice-well-ordering/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-gtm-001-ch10-choice-well-ordering/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 10 章 · 基数的代表元与大小",
+        "scope": "第二版印刷页 85–86 · 定义 10.4 至命题 10.13，附前段命题 10.2(1)–(3) 的题解入口。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b2a352b675c6d91ece0400a3d53f87b88f893a44/latex-editions/2026-12-03-gtm-001-ch10-cardinal-representatives/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b2a352b675c6d91ece0400a3d53f87b88f893a44/latex-editions/2026-12-03-gtm-001-ch10-cardinal-representatives/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-gtm-001-ch10-choice-well-ordering/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b2a352b675c6d91ece0400a3d53f87b88f893a44/latex-editions/2026-12-03-gtm-001-ch10-cardinal-representatives/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2702,6 +2711,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-ai-mml-ch04-determinants/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-ai-mml-ch04-determinants/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-ai-mml-ch04-determinants/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 特征值与特征空间",
+        "scope": "印刷页 105–108 · 4.2 节开头至例 4.6，附习题 4.3(a)、4.3(b) 和 4.4 的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b2a352b675c6d91ece0400a3d53f87b88f893a44/latex-editions/2026-12-03-ai-mml-ch04-eigenspaces/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b2a352b675c6d91ece0400a3d53f87b88f893a44/latex-editions/2026-12-03-ai-mml-ch04-eigenspaces/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b2a352b675c6d91ece0400a3d53f87b88f893a44/latex-editions/2026-12-03-ai-mml-ch04-eigenspaces/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b2a352b675c6d91ece0400a3d53f87b88f893a44/latex-editions/2026-12-03-ai-mml-ch04-eigenspaces/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
