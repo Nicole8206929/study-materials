@@ -1874,6 +1874,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/28a1b44cc18a470fadb14308d17e117d7936c881/latex-editions/2026-12-03-gtm-001-ch07-natural-numbers/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/28a1b44cc18a470fadb14308d17e117d7936c881/latex-editions/2026-12-03-gtm-001-ch07-natural-numbers/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/28a1b44cc18a470fadb14308d17e117d7936c881/latex-editions/2026-12-03-gtm-001-ch07-natural-numbers/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 7 章 · 类的交、上确界和下确界",
+        "scope": "第二版印刷页 44–45 · 定义 7.35–7.37 与第四至第六组全部 19 题，附原式反例和更正证明。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-gtm-001-ch07-ordinal-bounds/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-gtm-001-ch07-ordinal-bounds/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-gtm-001-ch07-ordinal-bounds/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-gtm-001-ch07-ordinal-bounds/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2186,6 +2195,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/28a1b44cc18a470fadb14308d17e117d7936c881/latex-editions/2026-12-03-ai-mml-ch02-basis-rank/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/28a1b44cc18a470fadb14308d17e117d7936c881/latex-editions/2026-12-03-ai-mml-ch02-basis-rank/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/28a1b44cc18a470fadb14308d17e117d7936c881/latex-editions/2026-12-03-ai-mml-ch02-basis-rank/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》2.7 节开头 · 线性映射与同构",
+        "scope": "印刷页 48–50 · 线性、单射、满射、双射、同构及图 2.8。另附印刷页 67–68 的习题 2.16–2.19 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-ai-mml-ch02-linear-mappings/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-ai-mml-ch02-linear-mappings/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-ai-mml-ch02-linear-mappings/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-ai-mml-ch02-linear-mappings/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
