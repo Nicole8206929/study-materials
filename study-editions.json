@@ -2104,12 +2104,12 @@
       },
       {
         "title": "《机器学习的数学》2.4 节 · 向量空间",
-        "scope": "印刷页 35–40 · 群、向量空间和子空间，另附印刷页 66 的习题 2.9(a)–(d)。",
+        "scope": "印刷页 35–40 · 群、向量空间和子空间，另附印刷页 64、66 的习题 2.1(a–b)、2.2(a–d)、2.9(a–d) 详解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/original-and-edition.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d90984f7245b8e439460dd7efed246b9fa45c5ea/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d90984f7245b8e439460dd7efed246b9fa45c5ea/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d90984f7245b8e439460dd7efed246b9fa45c5ea/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d90984f7245b8e439460dd7efed246b9fa45c5ea/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
