@@ -1922,13 +1922,13 @@
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7f91cf0c255ec3430fe331ea70fbaa01c84472fa/latex-editions/2026-12-02-cph-ch06/original-and-edition.pdf"
       },
       {
-        "title": "《算法竞赛手册》第 7 章 · 动态规划与最长递增子序列",
-        "scope": "印刷页 65–71 至网格路径前 · 硬币问题与最长递增子序列，含 O(n log n) 思考题详解。",
+        "title": "《算法竞赛手册》第 7 章 · 动态规划",
+        "scope": "印刷页 65–76 · 全章译排，含网格路径、背包、编辑距离与骨牌铺法。附原书最长递增子序列思考题详解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5e6df4669d3b9de742abf2b3201f815cb82e90fb/latex-editions/2026-12-03-cph-ch07-lis/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5e6df4669d3b9de742abf2b3201f815cb82e90fb/latex-editions/2026-12-03-cph-ch07-lis/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5e6df4669d3b9de742abf2b3201f815cb82e90fb/latex-editions/2026-12-03-cph-ch07-lis/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5e6df4669d3b9de742abf2b3201f815cb82e90fb/latex-editions/2026-12-03-cph-ch07-lis/original-and-edition.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a22cccb64aeaa0287f4dc65b680df87b4364a040/latex-editions/2026-12-03-cph-ch07/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a22cccb64aeaa0287f4dc65b680df87b4364a040/latex-editions/2026-12-03-cph-ch07/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a22cccb64aeaa0287f4dc65b680df87b4364a040/latex-editions/2026-12-03-cph-ch07/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a22cccb64aeaa0287f4dc65b680df87b4364a040/latex-editions/2026-12-03-cph-ch07/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
