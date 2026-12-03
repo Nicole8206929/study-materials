@@ -1808,6 +1808,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5615f1fb2881ad80542f04424072545ef9c95896/latex-editions/2026-12-02-gtm-001-ch06-relations/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5615f1fb2881ad80542f04424072545ef9c95896/latex-editions/2026-12-02-gtm-001-ch06-relations/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5615f1fb2881ad80542f04424072545ef9c95896/latex-editions/2026-12-02-gtm-001-ch06-relations/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 6 章 · 关系系统的同构",
+        "scope": "第二版印刷页 32–34 · 定义 6.28 至章末，含章末题解和命题 6.30、6.32、6.33 的证明。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5e6df4669d3b9de742abf2b3201f815cb82e90fb/latex-editions/2026-12-03-gtm-001-ch06-isomorphism/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5e6df4669d3b9de742abf2b3201f815cb82e90fb/latex-editions/2026-12-03-gtm-001-ch06-isomorphism/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5e6df4669d3b9de742abf2b3201f815cb82e90fb/latex-editions/2026-12-03-gtm-001-ch06-isomorphism/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5e6df4669d3b9de742abf2b3201f815cb82e90fb/latex-editions/2026-12-03-gtm-001-ch06-isomorphism/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -1911,6 +1920,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7f91cf0c255ec3430fe331ea70fbaa01c84472fa/latex-editions/2026-12-02-cph-ch06/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7f91cf0c255ec3430fe331ea70fbaa01c84472fa/latex-editions/2026-12-02-cph-ch06/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7f91cf0c255ec3430fe331ea70fbaa01c84472fa/latex-editions/2026-12-02-cph-ch06/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 7 章 · 动态规划与最长递增子序列",
+        "scope": "印刷页 65–71 至网格路径前 · 硬币问题与最长递增子序列，含 O(n log n) 思考题详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5e6df4669d3b9de742abf2b3201f815cb82e90fb/latex-editions/2026-12-03-cph-ch07-lis/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5e6df4669d3b9de742abf2b3201f815cb82e90fb/latex-editions/2026-12-03-cph-ch07-lis/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5e6df4669d3b9de742abf2b3201f815cb82e90fb/latex-editions/2026-12-03-cph-ch07-lis/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5e6df4669d3b9de742abf2b3201f815cb82e90fb/latex-editions/2026-12-03-cph-ch07-lis/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
