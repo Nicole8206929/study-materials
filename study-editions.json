@@ -2358,6 +2358,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-gtm-001-ch10-hartogs/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-gtm-001-ch10-hartogs/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-gtm-001-ch10-hartogs/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 10 章 · 有限基数与阿列夫数",
+        "scope": "第二版印刷页 90–91 · 命题 10.20 至定义 10.28，附推论 10.21 留证和首组四题详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-gtm-001-ch10-finite-infinite-cardinals/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-gtm-001-ch10-finite-infinite-cardinals/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-gtm-001-ch10-finite-infinite-cardinals/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-gtm-001-ch10-finite-infinite-cardinals/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2844,6 +2853,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-ai-mml-ch04-spectral-theorem/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-ai-mml-ch04-spectral-theorem/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-ai-mml-ch04-spectral-theorem/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 行列式、迹与特征值",
+        "scope": "印刷页 112–113 · 定理 4.16–4.17 和图 4.6，附习题 4.8–4.10 的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
