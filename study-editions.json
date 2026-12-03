@@ -2069,6 +2069,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-gtm-001-ch08-addition/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-gtm-001-ch08-addition/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-gtm-001-ch08-addition/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 8 章 · 序数乘法",
+        "scope": "第二版印刷页 62–67 · 定义 8.15 至乘法结语。另附第二组 (1)–(6) 详解，含第 (2) 题原式的反例。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bdfa98dc3a05897b88d1ffaaf56480d7dd325f4a/latex-editions/2026-12-03-gtm-001-ch08-multiplication/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/bdfa98dc3a05897b88d1ffaaf56480d7dd325f4a/latex-editions/2026-12-03-gtm-001-ch08-multiplication/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bdfa98dc3a05897b88d1ffaaf56480d7dd325f4a/latex-editions/2026-12-03-gtm-001-ch08-multiplication/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/bdfa98dc3a05897b88d1ffaaf56480d7dd325f4a/latex-editions/2026-12-03-gtm-001-ch08-multiplication/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2426,6 +2435,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-ai-mml-ch03-inner-products/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-ai-mml-ch03-inner-products/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-ai-mml-ch03-inner-products/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 3 章 · 长度、距离与正交",
+        "scope": "印刷页 75–78 · 3.3 长度与距离、3.4 夹角与正交。另附习题 3.3(a–b)、3.4(a–b) 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bdfa98dc3a05897b88d1ffaaf56480d7dd325f4a/latex-editions/2026-12-03-ai-mml-ch03-lengths-angles/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/bdfa98dc3a05897b88d1ffaaf56480d7dd325f4a/latex-editions/2026-12-03-ai-mml-ch03-lengths-angles/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bdfa98dc3a05897b88d1ffaaf56480d7dd325f4a/latex-editions/2026-12-03-ai-mml-ch03-lengths-angles/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/bdfa98dc3a05897b88d1ffaaf56480d7dd325f4a/latex-editions/2026-12-03-ai-mml-ch03-lengths-angles/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
