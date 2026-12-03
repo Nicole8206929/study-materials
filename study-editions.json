@@ -1991,6 +1991,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/168841828badbef33c7fd73783cfb4a31cad19e3/latex-editions/2026-12-03-gtm-001-ch07-recursion-applications/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/168841828badbef33c7fd73783cfb4a31cad19e3/latex-editions/2026-12-03-gtm-001-ch07-recursion-applications/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/168841828badbef33c7fd73783cfb4a31cad19e3/latex-editions/2026-12-03-gtm-001-ch07-recursion-applications/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 7 章 · 良序型与序数对的排序",
+        "scope": "第二版印刷页 50–55 · 第八组后的说明至章末定义 7.59，附命题 7.53、7.56(1)、7.58(1) 的原书留证。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6a5b83a81f3be1d50b2cbb424b8861b1c9bb04d6/latex-editions/2026-12-03-gtm-001-ch07-well-order-types/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6a5b83a81f3be1d50b2cbb424b8861b1c9bb04d6/latex-editions/2026-12-03-gtm-001-ch07-well-order-types/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6a5b83a81f3be1d50b2cbb424b8861b1c9bb04d6/latex-editions/2026-12-03-gtm-001-ch07-well-order-types/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6a5b83a81f3be1d50b2cbb424b8861b1c9bb04d6/latex-editions/2026-12-03-gtm-001-ch07-well-order-types/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2330,6 +2339,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/168841828badbef33c7fd73783cfb4a31cad19e3/latex-editions/2026-12-03-ai-mml-ch02-basis-change/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-ai-mml-ch02-matrix-representation/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/168841828badbef33c7fd73783cfb4a31cad19e3/latex-editions/2026-12-03-ai-mml-ch02-basis-change/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 2 章 · 像、核与仿射空间",
+        "scope": "印刷页 58–63 · 2.7.3–2.9、图 2.12–2.13 与章末延伸阅读。参考答案沿用同版习题 2.16–2.19。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6a5b83a81f3be1d50b2cbb424b8861b1c9bb04d6/latex-editions/2026-12-03-ai-mml-ch02-closing/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6a5b83a81f3be1d50b2cbb424b8861b1c9bb04d6/latex-editions/2026-12-03-ai-mml-ch02-closing/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-ai-mml-ch02-linear-mappings/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6a5b83a81f3be1d50b2cbb424b8861b1c9bb04d6/latex-editions/2026-12-03-ai-mml-ch02-closing/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
