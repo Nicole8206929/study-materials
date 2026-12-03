@@ -2377,6 +2377,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-gtm-001-ch10-finite-infinite-cardinals/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-gtm-001-ch10-finite-infinite-cardinals/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-gtm-001-ch10-finite-infinite-cardinals/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 10 章 · 有限集与无穷集",
+        "scope": "第二版印刷页 91 · 定义 10.29、命题 10.30，附本页第二组九题详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-gtm-001-ch10-finite-sets/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-gtm-001-ch10-finite-sets/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-gtm-001-ch10-finite-sets/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-gtm-001-ch10-finite-sets/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2872,6 +2881,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · PageRank 与乔列斯基分解",
+        "scope": "印刷页 113–115 · 例 4.9 与 4.3 节全文，附习题 4.11–4.12 的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-ai-mml-ch04-pagerank-cholesky/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-ai-mml-ch04-pagerank-cholesky/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-ai-mml-ch04-pagerank-cholesky/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-ai-mml-ch04-pagerank-cholesky/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
