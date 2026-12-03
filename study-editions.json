@@ -1480,23 +1480,13 @@
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/23a223a930a29b90409e00817b46ff816baba4a4/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture4.pdf"
       },
       {
-        "title": "求真 Putnam · 课程说明与实数不等式",
-        "scope": "合订原件 PDF 第 1–5、55–59 页。课程说明、两条三次不等式、Schur 与 Bernoulli。四份作业沿用已有成品。",
+        "title": "求真 Putnam · 课程大纲",
+        "scope": "合订原件 PDF 第 1–5 页为新译排。随附第 55–59 页不等式与已上架《初等代数》相同，第 55–87 页及第 88–120 页均可沿用该分册。",
         "sample": false,
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/822d755150bd1eee8550586c891901aa216523f9/latex-editions/2026-12-03-qiuzhen-combined-syllabus-inequalities/edition.pdf",
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/822d755150bd1eee8550586c891901aa216523f9/latex-editions/2026-12-03-qiuzhen-combined-syllabus-inequalities/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/822d755150bd1eee8550586c891901aa216523f9/latex-editions/2026-12-03-qiuzhen-combined-syllabus-inequalities/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/822d755150bd1eee8550586c891901aa216523f9/latex-editions/2026-12-03-qiuzhen-combined-syllabus-inequalities/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/overlimit-large-20261115/math-docs-combined.pdf"
-      },
-      {
-        "title": "求真 Putnam · 不等式与六道应用",
-        "scope": "合订原件 PDF 第 60–68 页。III.4–8 及应用 1–6，含 2023 IMO 与原稿指定 x₂₀₂₄ 的取整递推。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ed45b7eadb980111671c8c48634b3a7d92181916/latex-editions/2026-12-03-qiuzhen-combined-inequality-applications/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ed45b7eadb980111671c8c48634b3a7d92181916/latex-editions/2026-12-03-qiuzhen-combined-inequality-applications/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ed45b7eadb980111671c8c48634b3a7d92181916/latex-editions/2026-12-03-qiuzhen-combined-inequality-applications/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ed45b7eadb980111671c8c48634b3a7d92181916/latex-editions/2026-12-03-qiuzhen-combined-inequality-applications/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/overlimit-large-20261115/math-docs-combined.pdf"
       }
     ],
