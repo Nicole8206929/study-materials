@@ -2406,6 +2406,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-gtm-001-ch10-finite-sets/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-gtm-001-ch10-finite-sets/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-gtm-001-ch10-finite-sets/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 10 章 · 有限集的积与基数比较",
+        "scope": "第二版印刷页 91–93 · 命题 10.31–10.35，沿用印刷页 91 第二组九题。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2c42d1d9c5ee79a3beec8a11cd59dead9572c449/latex-editions/2026-12-03-gtm-001-ch10-cardinal-products/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2c42d1d9c5ee79a3beec8a11cd59dead9572c449/latex-editions/2026-12-03-gtm-001-ch10-cardinal-products/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-gtm-001-ch10-finite-sets/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2c42d1d9c5ee79a3beec8a11cd59dead9572c449/latex-editions/2026-12-03-gtm-001-ch10-cardinal-products/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2920,6 +2929,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-ai-mml-ch04-pagerank-cholesky/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-ai-mml-ch04-pagerank-cholesky/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-ai-mml-ch04-pagerank-cholesky/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 特征分解与对角化",
+        "scope": "印刷页 115–119 · 4.4 节全文，含图 4.7 与例 4.11，沿用习题 4.7 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2c42d1d9c5ee79a3beec8a11cd59dead9572c449/latex-editions/2026-12-03-ai-mml-ch04-diagonalization/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2c42d1d9c5ee79a3beec8a11cd59dead9572c449/latex-editions/2026-12-03-ai-mml-ch04-diagonalization/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-ai-mml-ch04-spectral-theorem/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2c42d1d9c5ee79a3beec8a11cd59dead9572c449/latex-editions/2026-12-03-ai-mml-ch04-diagonalization/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
