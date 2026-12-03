@@ -5513,18 +5513,18 @@
     "bd-267d789c5c6c": [
       {
         "title": "《数学分析习题课讲义》第 2 版 上册 · 补解汇编",
-        "scope": "第一至十二章已核习题、上册卷首及附录、第二章部分正文与例题，共 239 页补解。",
+        "scope": "全册 442 页原件与同版习题已核。第一至十二章、卷首和参考题附录，共 246 页补解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b4f98eccf753028377b3023fa72b01f90e3745cc/latex-editions/2026-12-03-xie-analysis-upper-supplement-collection-early-limits-and-surface-integrals/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b4f98eccf753028377b3023fa72b01f90e3745cc/latex-editions/2026-12-03-xie-analysis-upper-supplement-collection-early-limits-and-surface-integrals/answers.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9082e3a87aeba748a64d70a92186d43d1b1c3a74/latex-editions/2026-12-03-xie-analysis-upper-supplement-collection-completeness-and-stokes/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9082e3a87aeba748a64d70a92186d43d1b1c3a74/latex-editions/2026-12-03-xie-analysis-upper-supplement-collection-completeness-and-stokes/answers.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E4%B9%A0%E9%A2%98%E9%9B%86/%E8%B0%A2%E6%83%A0%E6%B0%91%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89%E4%B8%8A%E5%86%8C%20%282018%2C%20%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE%29%20-%20libgen.li.pdf"
       },
       {
         "title": "《数学分析习题课讲义》第 2 版 下册 · 补解汇编",
-        "scope": "第 13–24 章纸书习题及 §25.1–25.2，共 231 页补解。§23.2.6 第 1 题原条件的尾部证明待核。",
+        "scope": "第 13–24 章纸书习题及 §25.1–25.3.3，共 237 页补解。§23.2.6 第 1 题原条件的尾部证明待核。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b4f98eccf753028377b3023fa72b01f90e3745cc/latex-editions/2026-12-03-xie-analysis-lower-supplement-collection-early-limits-and-surface-integrals/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b4f98eccf753028377b3023fa72b01f90e3745cc/latex-editions/2026-12-03-xie-analysis-lower-supplement-collection-early-limits-and-surface-integrals/answers.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9082e3a87aeba748a64d70a92186d43d1b1c3a74/latex-editions/2026-12-03-xie-analysis-lower-supplement-collection-completeness-and-stokes/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9082e3a87aeba748a64d70a92186d43d1b1c3a74/latex-editions/2026-12-03-xie-analysis-lower-supplement-collection-completeness-and-stokes/answers.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E4%B9%A0%E9%A2%98%E9%9B%86/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89%EF%BC%88%E8%B0%A2%E6%83%A0%E6%B0%91%EF%BC%89.%E4%B8%8B%E5%86%8C.pdf"
       },
       {
