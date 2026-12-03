@@ -2320,6 +2320,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/25bb80fdf6cb6bec6c9fd5141553d891f602fcb4/latex-editions/2026-12-03-gtm-001-ch10-cantor-schroder-bernstein/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-gtm-001-ch10-choice-well-ordering/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/25bb80fdf6cb6bec6c9fd5141553d891f602fcb4/latex-editions/2026-12-03-gtm-001-ch10-cantor-schroder-bernstein/original-and-edition.pdf"
+      },
+      {
+        "title": "《公理集合论导论》第 10 章 · 康托尔定理与较大的基数",
+        "scope": "第二版印刷页 87–89 · 命题 10.15 至定理 10.18，附首组习题 (1)–(10) 的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-gtm-001-ch10-cantor-power-set/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-gtm-001-ch10-cantor-power-set/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-gtm-001-ch10-cantor-power-set/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-gtm-001-ch10-cantor-power-set/original-and-edition.pdf"
       }
     ],
     "gtm-003": [
@@ -2778,6 +2787,15 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/25bb80fdf6cb6bec6c9fd5141553d891f602fcb4/latex-editions/2026-12-03-ai-mml-ch04-geometric-intuition/edition.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/25bb80fdf6cb6bec6c9fd5141553d891f602fcb4/latex-editions/2026-12-03-ai-mml-ch04-geometric-intuition/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/25bb80fdf6cb6bec6c9fd5141553d891f602fcb4/latex-editions/2026-12-03-ai-mml-ch04-geometric-intuition/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 生物神经网络的特征谱",
+        "scope": "印刷页 110 · 例 4.7 和图 4.5，附习题 4.6(a)、(b) 的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-ai-mml-ch04-neural-eigenspectrum/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-ai-mml-ch04-neural-eigenspectrum/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-ai-mml-ch04-neural-eigenspectrum/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-ai-mml-ch04-neural-eigenspectrum/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
