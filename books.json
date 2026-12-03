@@ -11154,6 +11154,198 @@
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM022_An_Algebraic_Introduction_To_Mathematical_Logic.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM022_An_Algebraic_Introduction_To_Mathematical_Logic.pdf"
       }
+    },
+    {
+      "id": "gtm-023",
+      "title": "Linear Algebra",
+      "author": "Werner H. Greub",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第23卷：Linear Algebra。作者：Werner H. Greub。",
+      "pages": 470,
+      "size": "5.4 MB",
+      "year": 1975,
+      "format": "PDF",
+      "bytes": 5421058,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "algebra"
+      ],
+      "searchTitles": [
+        "GTM 23",
+        "Linear Algebra",
+        "GTM023_Linear_Algebra.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-023/page-001.webp",
+          "previews/gtm-023/page-002.webp",
+          "previews/gtm-023/page-003.webp",
+          "previews/gtm-023/page-004.webp",
+          "previews/gtm-023/page-005.webp",
+          "previews/gtm-023/page-006.webp",
+          "previews/gtm-023/page-007.webp",
+          "previews/gtm-023/page-008.webp",
+          "previews/gtm-023/page-009.webp",
+          "previews/gtm-023/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 470
+      },
+      "subcats": [
+        "algebra"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM023_Linear_Algebra.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM023_Linear_Algebra.pdf"
+      }
+    },
+    {
+      "id": "gtm-024",
+      "title": "Geometric Functional Analysis and Its Applications",
+      "author": "Richard B. Holmes",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第24卷：Geometric Functional Analysis and Its Applications。作者：Richard B. Holmes。",
+      "pages": 264,
+      "size": "15.0 MB",
+      "year": 1975,
+      "format": "PDF",
+      "bytes": 14999721,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 24",
+        "Geometric Functional Analysis and Its Applications",
+        "GTM024_Geometric_Functional_Analysis_And_Its_Applications.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-024/page-001.webp",
+          "previews/gtm-024/page-002.webp",
+          "previews/gtm-024/page-003.webp",
+          "previews/gtm-024/page-004.webp",
+          "previews/gtm-024/page-005.webp",
+          "previews/gtm-024/page-006.webp",
+          "previews/gtm-024/page-007.webp",
+          "previews/gtm-024/page-008.webp",
+          "previews/gtm-024/page-009.webp",
+          "previews/gtm-024/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 264
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM024_Geometric_Functional_Analysis_And_Its_Applications.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM024_Geometric_Functional_Analysis_And_Its_Applications.pdf"
+      }
+    },
+    {
+      "id": "gtm-025",
+      "title": "Real and Abstract Analysis",
+      "author": "Edwin Hewitt, Karl Stromberg",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第25卷：Real and Abstract Analysis。作者：Edwin Hewitt, Karl Stromberg。",
+      "pages": 486,
+      "size": "17.8 MB",
+      "year": 1975,
+      "format": "PDF",
+      "bytes": 17833672,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 25",
+        "Real and Abstract Analysis",
+        "GTM025_Real_And_Abstract_Analysis.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-025/page-001.webp",
+          "previews/gtm-025/page-002.webp",
+          "previews/gtm-025/page-003.webp",
+          "previews/gtm-025/page-004.webp",
+          "previews/gtm-025/page-005.webp",
+          "previews/gtm-025/page-006.webp",
+          "previews/gtm-025/page-007.webp",
+          "previews/gtm-025/page-008.webp",
+          "previews/gtm-025/page-009.webp",
+          "previews/gtm-025/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 486
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM025_Real_And_Abstract_Analysis.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM025_Real_And_Abstract_Analysis.pdf"
+      }
+    },
+    {
+      "id": "gtm-026",
+      "title": "Algebraic Theories",
+      "author": "Ernest G. Manes",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第26卷：Algebraic Theories。作者：Ernest G. Manes。",
+      "pages": 364,
+      "size": "46.9 MB",
+      "year": 1976,
+      "format": "PDF",
+      "bytes": 46919887,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "algebra"
+      ],
+      "searchTitles": [
+        "GTM 26",
+        "Algebraic Theories",
+        "GTM026_Algebraic_Theories.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-026/page-001.webp",
+          "previews/gtm-026/page-002.webp",
+          "previews/gtm-026/page-003.webp",
+          "previews/gtm-026/page-004.webp",
+          "previews/gtm-026/page-005.webp",
+          "previews/gtm-026/page-006.webp",
+          "previews/gtm-026/page-007.webp",
+          "previews/gtm-026/page-008.webp",
+          "previews/gtm-026/page-009.webp",
+          "previews/gtm-026/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 364
+      },
+      "subcats": [
+        "algebra"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM026_Algebraic_Theories.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM026_Algebraic_Theories.pdf"
+      }
     }
   ],
   "subcategories": [
