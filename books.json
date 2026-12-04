@@ -12018,6 +12018,102 @@
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM052_Algebraic_Geometry.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM052_Algebraic_Geometry.pdf"
       }
+    },
+    {
+      "id": "gtm-054",
+      "title": "Combinatorics with Emphasis on the Theory of Graphs",
+      "author": "Mark E. Watkins, Jack E. Graver",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第54卷：Combinatorics with Emphasis on the Theory of Graphs。作者：Mark E. Watkins, Jack E. Graver。",
+      "pages": 155,
+      "size": "98.1 MB",
+      "year": 1977,
+      "format": "PDF",
+      "bytes": 98069309,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 54",
+        "Combinatorics with Emphasis on the Theory of Graphs",
+        "GTM054_Combinatorics_With_Emphasis_On_The_Theory_Of_Graphs.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-054/page-001.webp",
+          "previews/gtm-054/page-002.webp",
+          "previews/gtm-054/page-003.webp",
+          "previews/gtm-054/page-004.webp",
+          "previews/gtm-054/page-005.webp",
+          "previews/gtm-054/page-006.webp",
+          "previews/gtm-054/page-007.webp",
+          "previews/gtm-054/page-008.webp",
+          "previews/gtm-054/page-009.webp",
+          "previews/gtm-054/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 155
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/daeda06160896e310b2587b74fec22d8d8bf8ddc/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM054_Combinatorics_With_Emphasis_On_The_Theory_Of_Graphs.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/daeda06160896e310b2587b74fec22d8d8bf8ddc/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM054_Combinatorics_With_Emphasis_On_The_Theory_Of_Graphs.pdf"
+      }
+    },
+    {
+      "id": "gtm-055",
+      "title": "Introduction to Operator Theory I: Elements of Functional Analysis",
+      "author": "Arlen Brown, Carl Pearcy",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第55卷：Introduction to Operator Theory I: Elements of Functional Analysis。作者：Arlen Brown, Carl Pearcy。",
+      "pages": 489,
+      "size": "15.8 MB",
+      "year": 1977,
+      "format": "PDF",
+      "bytes": 15769797,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 55",
+        "Introduction to Operator Theory I: Elements of Functional Analysis",
+        "GTM055_Introduction_To_Operator_Theory_I_Elements_Of_Functional.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-055/page-001.webp",
+          "previews/gtm-055/page-002.webp",
+          "previews/gtm-055/page-003.webp",
+          "previews/gtm-055/page-004.webp",
+          "previews/gtm-055/page-005.webp",
+          "previews/gtm-055/page-006.webp",
+          "previews/gtm-055/page-007.webp",
+          "previews/gtm-055/page-008.webp",
+          "previews/gtm-055/page-009.webp",
+          "previews/gtm-055/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 489
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/daeda06160896e310b2587b74fec22d8d8bf8ddc/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM055_Introduction_To_Operator_Theory_I_Elements_Of_Functional.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/daeda06160896e310b2587b74fec22d8d8bf8ddc/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM055_Introduction_To_Operator_Theory_I_Elements_Of_Functional.pdf"
+      }
     }
   ],
   "subcategories": [
