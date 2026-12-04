@@ -11346,6 +11346,678 @@
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM026_Algebraic_Theories.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM026_Algebraic_Theories.pdf"
       }
+    },
+    {
+      "id": "gtm-028",
+      "title": "Commutative Algebra I",
+      "author": "Oscar Zariski, Pierre Samuel",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第28卷：Commutative Algebra I。作者：Oscar Zariski, Pierre Samuel。",
+      "pages": 339,
+      "size": "15.3 MB",
+      "year": 1975,
+      "format": "PDF",
+      "bytes": 15310787,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "algebra"
+      ],
+      "searchTitles": [
+        "GTM 28",
+        "Commutative Algebra I",
+        "GTM028_Commutative_Algebra_I.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-028/page-001.webp",
+          "previews/gtm-028/page-002.webp",
+          "previews/gtm-028/page-003.webp",
+          "previews/gtm-028/page-004.webp",
+          "previews/gtm-028/page-005.webp",
+          "previews/gtm-028/page-006.webp",
+          "previews/gtm-028/page-007.webp",
+          "previews/gtm-028/page-008.webp",
+          "previews/gtm-028/page-009.webp",
+          "previews/gtm-028/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 339
+      },
+      "subcats": [
+        "algebra"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM028_Commutative_Algebra_I.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM028_Commutative_Algebra_I.pdf"
+      }
+    },
+    {
+      "id": "gtm-029",
+      "title": "Commutative Algebra II",
+      "author": "Oscar Zariski, Pierre Samuel",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第29卷：Commutative Algebra II。作者：Oscar Zariski, Pierre Samuel。",
+      "pages": 426,
+      "size": "8.8 MB",
+      "year": 1975,
+      "format": "PDF",
+      "bytes": 8816756,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "algebra"
+      ],
+      "searchTitles": [
+        "GTM 29",
+        "Commutative Algebra II",
+        "GTM029_Commutative_Algebra_Ii.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-029/page-001.webp",
+          "previews/gtm-029/page-002.webp",
+          "previews/gtm-029/page-003.webp",
+          "previews/gtm-029/page-004.webp",
+          "previews/gtm-029/page-005.webp",
+          "previews/gtm-029/page-006.webp",
+          "previews/gtm-029/page-007.webp",
+          "previews/gtm-029/page-008.webp",
+          "previews/gtm-029/page-009.webp",
+          "previews/gtm-029/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 426
+      },
+      "subcats": [
+        "algebra"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM029_Commutative_Algebra_Ii.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM029_Commutative_Algebra_Ii.pdf"
+      }
+    },
+    {
+      "id": "gtm-033",
+      "title": "Differential Topology",
+      "author": "Morris W. Hirsch",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第33卷：Differential Topology。作者：Morris W. Hirsch。",
+      "pages": 233,
+      "size": "8.7 MB",
+      "year": 1976,
+      "format": "PDF",
+      "bytes": 8718157,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "geometry-topology"
+      ],
+      "searchTitles": [
+        "GTM 33",
+        "Differential Topology",
+        "GTM033_Differential_Topology.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-033/page-001.webp",
+          "previews/gtm-033/page-002.webp",
+          "previews/gtm-033/page-003.webp",
+          "previews/gtm-033/page-004.webp",
+          "previews/gtm-033/page-005.webp",
+          "previews/gtm-033/page-006.webp",
+          "previews/gtm-033/page-007.webp",
+          "previews/gtm-033/page-008.webp",
+          "previews/gtm-033/page-009.webp",
+          "previews/gtm-033/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 233
+      },
+      "subcats": [
+        "geometry-topology"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM033_Differential_Topology.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM033_Differential_Topology.pdf"
+      }
+    },
+    {
+      "id": "gtm-034",
+      "title": "Principles of Random Walk",
+      "author": "Frank Spitzer",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第34卷：Principles of Random Walk。作者：Frank Spitzer。",
+      "pages": 427,
+      "size": "6.8 MB",
+      "year": 1976,
+      "format": "PDF",
+      "bytes": 6786160,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "probability-statistics"
+      ],
+      "searchTitles": [
+        "GTM 34",
+        "Principles of Random Walk",
+        "GTM034_Principles_Of_Random_Walk.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-034/page-001.webp",
+          "previews/gtm-034/page-002.webp",
+          "previews/gtm-034/page-003.webp",
+          "previews/gtm-034/page-004.webp",
+          "previews/gtm-034/page-005.webp",
+          "previews/gtm-034/page-006.webp",
+          "previews/gtm-034/page-007.webp",
+          "previews/gtm-034/page-008.webp",
+          "previews/gtm-034/page-009.webp",
+          "previews/gtm-034/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 427
+      },
+      "subcats": [
+        "probability-statistics"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM034_Principles_Of_Random_Walk.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM034_Principles_Of_Random_Walk.pdf"
+      }
+    },
+    {
+      "id": "gtm-036",
+      "title": "Linear Topological Spaces",
+      "author": "John L. Kelley, Isaac Namioka",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第36卷：Linear Topological Spaces。作者：John L. Kelley, Isaac Namioka。",
+      "pages": 280,
+      "size": "15.6 MB",
+      "year": 1982,
+      "format": "PDF",
+      "bytes": 15637606,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 36",
+        "Linear Topological Spaces",
+        "GTM036_Linear_Topological_Spaces.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-036/page-001.webp",
+          "previews/gtm-036/page-002.webp",
+          "previews/gtm-036/page-003.webp",
+          "previews/gtm-036/page-004.webp",
+          "previews/gtm-036/page-005.webp",
+          "previews/gtm-036/page-006.webp",
+          "previews/gtm-036/page-007.webp",
+          "previews/gtm-036/page-008.webp",
+          "previews/gtm-036/page-009.webp",
+          "previews/gtm-036/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 280
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM036_Linear_Topological_Spaces.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM036_Linear_Topological_Spaces.pdf"
+      }
+    },
+    {
+      "id": "gtm-037",
+      "title": "Mathematical Logic",
+      "author": "J. Donald Monk",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第37卷：Mathematical Logic。作者：J. Donald Monk。",
+      "pages": 552,
+      "size": "30.0 MB",
+      "year": 1976,
+      "format": "PDF",
+      "bytes": 29960144,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 37",
+        "Mathematical Logic",
+        "GTM037_Mathematical_Logic.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-037/page-001.webp",
+          "previews/gtm-037/page-002.webp",
+          "previews/gtm-037/page-003.webp",
+          "previews/gtm-037/page-004.webp",
+          "previews/gtm-037/page-005.webp",
+          "previews/gtm-037/page-006.webp",
+          "previews/gtm-037/page-007.webp",
+          "previews/gtm-037/page-008.webp",
+          "previews/gtm-037/page-009.webp",
+          "previews/gtm-037/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 552
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM037_Mathematical_Logic.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM037_Mathematical_Logic.pdf"
+      }
+    },
+    {
+      "id": "gtm-039",
+      "title": "An Invitation to C∗-Algebras",
+      "author": "William Arveson",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第39卷：An Invitation to C∗-Algebras。作者：William Arveson。",
+      "pages": 128,
+      "size": "6.8 MB",
+      "year": 1976,
+      "format": "PDF",
+      "bytes": 6794429,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "algebra"
+      ],
+      "searchTitles": [
+        "GTM 39",
+        "An Invitation to C∗-Algebras",
+        "GTM039_An_Invitation_To_C_Algebras.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-039/page-001.webp",
+          "previews/gtm-039/page-002.webp",
+          "previews/gtm-039/page-003.webp",
+          "previews/gtm-039/page-004.webp",
+          "previews/gtm-039/page-005.webp",
+          "previews/gtm-039/page-006.webp",
+          "previews/gtm-039/page-007.webp",
+          "previews/gtm-039/page-008.webp",
+          "previews/gtm-039/page-009.webp",
+          "previews/gtm-039/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 128
+      },
+      "subcats": [
+        "algebra"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM039_An_Invitation_To_C_Algebras.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM039_An_Invitation_To_C_Algebras.pdf"
+      }
+    },
+    {
+      "id": "gtm-042",
+      "title": "Linear Representations of Finite Groups",
+      "author": "Jean-Pierre Serre, Leonhard L. Scott",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第42卷：Linear Representations of Finite Groups。作者：Jean-Pierre Serre, Leonhard L. Scott。",
+      "pages": 180,
+      "size": "5.4 MB",
+      "year": 1977,
+      "format": "PDF",
+      "bytes": 5387551,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "algebra"
+      ],
+      "searchTitles": [
+        "GTM 42",
+        "Linear Representations of Finite Groups",
+        "GTM042_Linear_Representations_Of_Finite_Groups.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-042/page-001.webp",
+          "previews/gtm-042/page-002.webp",
+          "previews/gtm-042/page-003.webp",
+          "previews/gtm-042/page-004.webp",
+          "previews/gtm-042/page-005.webp",
+          "previews/gtm-042/page-006.webp",
+          "previews/gtm-042/page-007.webp",
+          "previews/gtm-042/page-008.webp",
+          "previews/gtm-042/page-009.webp",
+          "previews/gtm-042/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 180
+      },
+      "subcats": [
+        "algebra"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM042_Linear_Representations_Of_Finite_Groups.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM042_Linear_Representations_Of_Finite_Groups.pdf"
+      }
+    },
+    {
+      "id": "gtm-043",
+      "title": "Rings of Continuous Functions",
+      "author": "Leonard Gillman, Meyer Jerison",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第43卷：Rings of Continuous Functions。作者：Leonard Gillman, Meyer Jerison。",
+      "pages": 307,
+      "size": "25.4 MB",
+      "year": 1976,
+      "format": "PDF",
+      "bytes": 25360230,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "algebra"
+      ],
+      "searchTitles": [
+        "GTM 43",
+        "Rings of Continuous Functions",
+        "GTM043_Rings_Of_Continuous_Functions.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-043/page-001.webp",
+          "previews/gtm-043/page-002.webp",
+          "previews/gtm-043/page-003.webp",
+          "previews/gtm-043/page-004.webp",
+          "previews/gtm-043/page-005.webp",
+          "previews/gtm-043/page-006.webp",
+          "previews/gtm-043/page-007.webp",
+          "previews/gtm-043/page-008.webp",
+          "previews/gtm-043/page-009.webp",
+          "previews/gtm-043/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 307
+      },
+      "subcats": [
+        "algebra"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM043_Rings_Of_Continuous_Functions.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM043_Rings_Of_Continuous_Functions.pdf"
+      }
+    },
+    {
+      "id": "gtm-044",
+      "title": "Elementary Algebraic Geometry",
+      "author": "Keith Kendig",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第44卷：Elementary Algebraic Geometry。作者：Keith Kendig。",
+      "pages": 315,
+      "size": "10.7 MB",
+      "year": 1977,
+      "format": "PDF",
+      "bytes": 10720446,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "algebra"
+      ],
+      "searchTitles": [
+        "GTM 44",
+        "Elementary Algebraic Geometry",
+        "GTM044_Elementary_Algebraic_Geometry.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-044/page-001.webp",
+          "previews/gtm-044/page-002.webp",
+          "previews/gtm-044/page-003.webp",
+          "previews/gtm-044/page-004.webp",
+          "previews/gtm-044/page-005.webp",
+          "previews/gtm-044/page-006.webp",
+          "previews/gtm-044/page-007.webp",
+          "previews/gtm-044/page-008.webp",
+          "previews/gtm-044/page-009.webp",
+          "previews/gtm-044/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 315
+      },
+      "subcats": [
+        "algebra"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM044_Elementary_Algebraic_Geometry.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM044_Elementary_Algebraic_Geometry.pdf"
+      }
+    },
+    {
+      "id": "gtm-048",
+      "title": "General Relativity for Mathematicians",
+      "author": "R. K. Sachs, H. Wu",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第48卷：General Relativity for Mathematicians。作者：R. K. Sachs, H. Wu。",
+      "pages": 301,
+      "size": "6.8 MB",
+      "year": 1983,
+      "format": "PDF",
+      "bytes": 6825335,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "analysis"
+      ],
+      "searchTitles": [
+        "GTM 48",
+        "General Relativity for Mathematicians",
+        "GTM048_General_Relativity_For_Mathematicians.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-048/page-001.webp",
+          "previews/gtm-048/page-002.webp",
+          "previews/gtm-048/page-003.webp",
+          "previews/gtm-048/page-004.webp",
+          "previews/gtm-048/page-005.webp",
+          "previews/gtm-048/page-006.webp",
+          "previews/gtm-048/page-007.webp",
+          "previews/gtm-048/page-008.webp",
+          "previews/gtm-048/page-009.webp",
+          "previews/gtm-048/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 301
+      },
+      "subcats": [
+        "analysis"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM048_General_Relativity_For_Mathematicians.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM048_General_Relativity_For_Mathematicians.pdf"
+      }
+    },
+    {
+      "id": "gtm-049",
+      "title": "Linear Geometry",
+      "author": "K. W. Gruenberg, A. J. Weir",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第49卷：Linear Geometry。作者：K. W. Gruenberg, A. J. Weir。",
+      "pages": 105,
+      "size": "9.1 MB",
+      "year": 1977,
+      "format": "PDF",
+      "bytes": 9054833,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "geometry-topology"
+      ],
+      "searchTitles": [
+        "GTM 49",
+        "Linear Geometry",
+        "GTM049_Linear_Geometry.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-049/page-001.webp",
+          "previews/gtm-049/page-002.webp",
+          "previews/gtm-049/page-003.webp",
+          "previews/gtm-049/page-004.webp",
+          "previews/gtm-049/page-005.webp",
+          "previews/gtm-049/page-006.webp",
+          "previews/gtm-049/page-007.webp",
+          "previews/gtm-049/page-008.webp",
+          "previews/gtm-049/page-009.webp",
+          "previews/gtm-049/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 105
+      },
+      "subcats": [
+        "geometry-topology"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM049_Linear_Geometry.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM049_Linear_Geometry.pdf"
+      }
+    },
+    {
+      "id": "gtm-050",
+      "title": "Fermat's Last Theorem: A Genetic Introduction to Algebraic Number Theory",
+      "author": "Harold M. Edwards",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第50卷：Fermat's Last Theorem: A Genetic Introduction to Algebraic Number Theory。作者：Harold M. Edwards。",
+      "pages": 428,
+      "size": "14.7 MB",
+      "year": 2000,
+      "format": "PDF",
+      "bytes": 14736545,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "algebra"
+      ],
+      "searchTitles": [
+        "GTM 50",
+        "Fermat's Last Theorem: A Genetic Introduction to Algebraic Number Theory",
+        "GTM050_Fermat_S_Last_Theorem_A_Genetic_Introduction_To.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-050/page-001.webp",
+          "previews/gtm-050/page-002.webp",
+          "previews/gtm-050/page-003.webp",
+          "previews/gtm-050/page-004.webp",
+          "previews/gtm-050/page-005.webp",
+          "previews/gtm-050/page-006.webp",
+          "previews/gtm-050/page-007.webp",
+          "previews/gtm-050/page-008.webp",
+          "previews/gtm-050/page-009.webp",
+          "previews/gtm-050/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 428
+      },
+      "subcats": [
+        "algebra"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM050_Fermat_S_Last_Theorem_A_Genetic_Introduction_To.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM050_Fermat_S_Last_Theorem_A_Genetic_Introduction_To.pdf"
+      }
+    },
+    {
+      "id": "gtm-052",
+      "title": "Algebraic Geometry",
+      "author": "Robin Hartshorne",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "Springer Graduate Texts in Mathematics 第52卷：Algebraic Geometry。作者：Robin Hartshorne。",
+      "pages": 514,
+      "size": "22.8 MB",
+      "year": 2010,
+      "format": "PDF",
+      "bytes": 22824451,
+      "tags": [
+        "GTM",
+        "Springer",
+        "研究生教材",
+        "algebra"
+      ],
+      "searchTitles": [
+        "GTM 52",
+        "Algebraic Geometry",
+        "GTM052_Algebraic_Geometry.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/gtm-052/page-001.webp",
+          "previews/gtm-052/page-002.webp",
+          "previews/gtm-052/page-003.webp",
+          "previews/gtm-052/page-004.webp",
+          "previews/gtm-052/page-005.webp",
+          "previews/gtm-052/page-006.webp",
+          "previews/gtm-052/page-007.webp",
+          "previews/gtm-052/page-008.webp",
+          "previews/gtm-052/page-009.webp",
+          "previews/gtm-052/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 514
+      },
+      "subcats": [
+        "algebra"
+      ],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM052_Algebraic_Geometry.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM052_Algebraic_Geometry.pdf"
+      }
     }
   ],
   "subcategories": [
