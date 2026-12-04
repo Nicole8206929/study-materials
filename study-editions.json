@@ -6144,14 +6144,14 @@
     ],
     "bd-c5e9b890eba7": [
       {
-        "title": "Milne《代数数论》v3.08 · 至第四章「类数的有限性」证明末",
-        "scope": "2020 年 v3.08 卷首至第四章类数有限性的证明（注 4.28）。原书 PDF 1–82 全页及第 83 页至注 4.28（印刷页 81），89 页中文译排。15 道题及各小问见 8 页独立题解。合订 255 页。",
+        "title": "Milne《代数数论》v3.08 · 第四章完",
+        "scope": "2020 年 v3.08 卷首、导论及第一至四章。原书 PDF 1–86（印刷页 1–84 及无页码卷首），91 页中文译排。22 道题及各小问见 11 页独立题解。合订 257 页。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/0a92e0514ba6f2543188ea2c108b8ec1be09507b/latex-editions/2026-12-04-milne-algebraic-number-theory-class-number-proof/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/0a92e0514ba6f2543188ea2c108b8ec1be09507b/latex-editions/2026-12-04-milne-algebraic-number-theory-class-number-proof/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/0a92e0514ba6f2543188ea2c108b8ec1be09507b/latex-editions/2026-12-04-milne-algebraic-number-theory-class-number-proof/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/0a92e0514ba6f2543188ea2c108b8ec1be09507b/latex-editions/2026-12-04-milne-algebraic-number-theory-class-number-proof/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/0a92e0514ba6f2543188ea2c108b8ec1be09507b/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/180a6f0344f80e6bcfecfb6b83263e6899043d84/latex-editions/2026-12-04-milne-algebraic-number-theory-chapter4/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/180a6f0344f80e6bcfecfb6b83263e6899043d84/latex-editions/2026-12-04-milne-algebraic-number-theory-chapter4/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/180a6f0344f80e6bcfecfb6b83263e6899043d84/latex-editions/2026-12-04-milne-algebraic-number-theory-chapter4/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/180a6f0344f80e6bcfecfb6b83263e6899043d84/latex-editions/2026-12-04-milne-algebraic-number-theory-chapter4/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/180a6f0344f80e6bcfecfb6b83263e6899043d84/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
       }
     ]
   }
