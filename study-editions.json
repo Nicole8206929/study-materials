@@ -6203,14 +6203,14 @@
     ],
     "bd-c5e9b890eba7": [
       {
-        "title": "Milne《代数数论》v3.08 · 至第七章「完备化」末",
-        "scope": "2020 年 v3.08 卷首至第七章一般完备化。原书 PDF 1–117（印刷页 1–115 及无页码卷首），116 页中文译排。28 道题及各小问见 14 页独立题解。合订 282 页。",
+        "title": "Milne《代数数论》v3.08 · 至第七章「Newton 引理」末",
+        "scope": "2020 年 v3.08 卷首至第七章 Newton 与 Hensel 引理（注 7.37）。原书 PDF 1–124 全页及第 125 页至注 7.37（印刷页 123），121 页中文译排。28 道题及各小问见 14 页独立题解。合订 287 页。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bf71097d6fedd1c263256d5c7e587cce3118554a/latex-editions/2026-12-04-milne-algebraic-number-theory-completions/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/bf71097d6fedd1c263256d5c7e587cce3118554a/latex-editions/2026-12-04-milne-algebraic-number-theory-completions/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bf71097d6fedd1c263256d5c7e587cce3118554a/latex-editions/2026-12-04-milne-algebraic-number-theory-completions/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/bf71097d6fedd1c263256d5c7e587cce3118554a/latex-editions/2026-12-04-milne-algebraic-number-theory-completions/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/bf71097d6fedd1c263256d5c7e587cce3118554a/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/712b63292edcac0d527b427d869701ded86e354f/latex-editions/2026-12-04-milne-algebraic-number-theory-newton-hensel/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/712b63292edcac0d527b427d869701ded86e354f/latex-editions/2026-12-04-milne-algebraic-number-theory-newton-hensel/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/712b63292edcac0d527b427d869701ded86e354f/latex-editions/2026-12-04-milne-algebraic-number-theory-newton-hensel/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/712b63292edcac0d527b427d869701ded86e354f/latex-editions/2026-12-04-milne-algebraic-number-theory-newton-hensel/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/712b63292edcac0d527b427d869701ded86e354f/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
       }
     ]
   }
