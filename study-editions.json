@@ -6116,14 +6116,14 @@
     ],
     "bd-c5e9b890eba7": [
       {
-        "title": "Milne《代数数论》v3.08 · 至第四章「主定理的陈述及推论」末",
-        "scope": "2020 年 v3.08 卷首至第四章主定理及推论（注 4.12）。原书 PDF 1–74 全页及第 75 页至注 4.12（印刷页 73），81 页中文译排。15 道题及各小问见 8 页独立题解。合订 247 页。",
+        "title": "Milne《代数数论》v3.08 · 至第四章「格」末",
+        "scope": "2020 年 v3.08 卷首至第四章格（注 4.20）。原书 PDF 1–78 全页及第 79 页至注 4.20（印刷页 77），85 页中文译排。15 道题及各小问见 8 页独立题解。合订 251 页。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e30c2148f98890e1423d49d2a3264cbeec27b149/latex-editions/2026-12-04-milne-algebraic-number-theory-main-class-number/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e30c2148f98890e1423d49d2a3264cbeec27b149/latex-editions/2026-12-04-milne-algebraic-number-theory-main-class-number/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e30c2148f98890e1423d49d2a3264cbeec27b149/latex-editions/2026-12-04-milne-algebraic-number-theory-main-class-number/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e30c2148f98890e1423d49d2a3264cbeec27b149/latex-editions/2026-12-04-milne-algebraic-number-theory-main-class-number/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e30c2148f98890e1423d49d2a3264cbeec27b149/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/26df121c2eb4a1445f2cbd23e5617b971be3b4ef/latex-editions/2026-12-04-milne-algebraic-number-theory-lattices/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/26df121c2eb4a1445f2cbd23e5617b971be3b4ef/latex-editions/2026-12-04-milne-algebraic-number-theory-lattices/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/26df121c2eb4a1445f2cbd23e5617b971be3b4ef/latex-editions/2026-12-04-milne-algebraic-number-theory-lattices/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/26df121c2eb4a1445f2cbd23e5617b971be3b4ef/latex-editions/2026-12-04-milne-algebraic-number-theory-lattices/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/26df121c2eb4a1445f2cbd23e5617b971be3b4ef/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
       }
     ]
   }
