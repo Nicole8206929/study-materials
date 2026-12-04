@@ -6067,14 +6067,14 @@
     ],
     "bd-c5e9b890eba7": [
       {
-        "title": "Milne《代数数论》v3.08 · 至第三章「理想类群」末",
-        "scope": "2020 年 v3.08 卷首至第三章理想类群（注 3.25）。原书 PDF 1–56 全页及第 57 页上半（印刷页 55），63 页中文译排。11 道题及各小问见 6 页独立题解。合订 229 页。",
+        "title": "Milne《代数数论》v3.08 · 至第三章「Dedekind 整环上的模」末",
+        "scope": "2020 年 v3.08 卷首至第三章 Dedekind 整环上的模。原书 PDF 1–60（印刷页 1–58 及无页码卷首），66 页中文译排。11 道题及各小问见 6 页独立题解。合订 232 页。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/aa504e0b387330ffa1b85b6a10ad5fc60c1ef160/latex-editions/2026-12-04-milne-algebraic-number-theory-ideal-class-group/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/aa504e0b387330ffa1b85b6a10ad5fc60c1ef160/latex-editions/2026-12-04-milne-algebraic-number-theory-ideal-class-group/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/aa504e0b387330ffa1b85b6a10ad5fc60c1ef160/latex-editions/2026-12-04-milne-algebraic-number-theory-ideal-class-group/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/aa504e0b387330ffa1b85b6a10ad5fc60c1ef160/latex-editions/2026-12-04-milne-algebraic-number-theory-ideal-class-group/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/aa504e0b387330ffa1b85b6a10ad5fc60c1ef160/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f0c8be28c3ba6d868f41e0699ebbff3d778ae64a/latex-editions/2026-12-04-milne-algebraic-number-theory-dedekind-modules/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f0c8be28c3ba6d868f41e0699ebbff3d778ae64a/latex-editions/2026-12-04-milne-algebraic-number-theory-dedekind-modules/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f0c8be28c3ba6d868f41e0699ebbff3d778ae64a/latex-editions/2026-12-04-milne-algebraic-number-theory-dedekind-modules/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f0c8be28c3ba6d868f41e0699ebbff3d778ae64a/latex-editions/2026-12-04-milne-algebraic-number-theory-dedekind-modules/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/f0c8be28c3ba6d868f41e0699ebbff3d778ae64a/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
       }
     ]
   }
