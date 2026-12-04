@@ -6164,14 +6164,14 @@
     ],
     "bd-c5e9b890eba7": [
       {
-        "title": "Milne《代数数论》v3.08 · 第五章完",
-        "scope": "2020 年 v3.08 卷首、导论及第一至五章。原书 PDF 1–96（印刷页 1–94 及无页码卷首），100 页中文译排。25 道题及各小问见 12 页独立题解。合订 266 页。",
+        "title": "Milne《代数数论》v3.08 · 至第六章命题 6.2 末",
+        "scope": "2020 年 v3.08 卷首至第六章命题 6.2。原书 PDF 1–100（印刷页 1–98 及无页码卷首），103 页中文译排。25 道题及各小问见 12 页独立题解。合订 269 页。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/37f554dcd0dc89e654f02c6f49267e4f46beaa10/latex-editions/2026-12-04-milne-algebraic-number-theory-chapter5/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/37f554dcd0dc89e654f02c6f49267e4f46beaa10/latex-editions/2026-12-04-milne-algebraic-number-theory-chapter5/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/37f554dcd0dc89e654f02c6f49267e4f46beaa10/latex-editions/2026-12-04-milne-algebraic-number-theory-chapter5/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/37f554dcd0dc89e654f02c6f49267e4f46beaa10/latex-editions/2026-12-04-milne-algebraic-number-theory-chapter5/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/37f554dcd0dc89e654f02c6f49267e4f46beaa10/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4b40324c2e0ccab1923ce3cbec2c372dbd5bdc94/latex-editions/2026-12-04-milne-algebraic-number-theory-cyclotomic-prime-power/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4b40324c2e0ccab1923ce3cbec2c372dbd5bdc94/latex-editions/2026-12-04-milne-algebraic-number-theory-cyclotomic-prime-power/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4b40324c2e0ccab1923ce3cbec2c372dbd5bdc94/latex-editions/2026-12-04-milne-algebraic-number-theory-cyclotomic-prime-power/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4b40324c2e0ccab1923ce3cbec2c372dbd5bdc94/latex-editions/2026-12-04-milne-algebraic-number-theory-cyclotomic-prime-power/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/4b40324c2e0ccab1923ce3cbec2c372dbd5bdc94/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/ANT.pdf"
       }
     ]
   }
