@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "excluded": {
+    "bd-04b7943ff8eb": {},
+    "hsp-research-gasmusic": {},
+    "rosenberg-nvc": {},
+    "gtm-042": {
+      "replacement": "upload-737626449",
+      "location": "GTM 第 42 卷 · 合订本第 1681–1858 页",
+      "view": "https://github.com/Nicole8206929/study-materials-originals/blob/6c416e613fd1e262c128e442d825c65201dcd0b2/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E7%BE%A4%E8%A1%A8%E7%A4%BA%E8%AE%BA/%28GTM042%29Linear%20Representations%20of%20Finite%20Groups.pdf"
+    }
+  }
+}

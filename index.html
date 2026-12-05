@@ -9,8 +9,8 @@
   <meta name="theme-color" content="#040c1b">
   <title>Nicole 的学习书架</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/styles.css?v=study-editions-20261202">
-  <script type="module" src="assets/app.js?v=source-download-20261205"></script>
+  <link rel="stylesheet" href="assets/styles.css?v=catalogue-20261205">
+  <script type="module" src="assets/app.js?v=catalogue-20261205"></script>
 </head>
 <body class="shelf-page">
   <noscript><p class="notice">本页需要 JavaScript 才能搜索和查看试读内容，请在浏览器中启用 JavaScript。</p></noscript>
@@ -50,7 +50,6 @@
           <summary><span>学科索引</span><span id="currentCategory">全部资料</span><span class="subject-switch">切换</span></summary>
           <div id="categories" class="categories" role="group" aria-label="学科分类"></div>
         </details>
-        <p class="nav-note">跨学科资料可在多个分类找到，书架只保留一条书目。</p>
       </aside>
       <div class="catalog-content">
         <section class="filters" aria-label="查找资料">
@@ -61,14 +60,21 @@
             <label class="tag-search-label" for="tagSearch">查找标签<input type="search" id="tagSearch" placeholder="例如：九学、微分几何" autocomplete="off"></label>
             <div class="tag-filter" id="tagFilter" role="group" aria-label="主题标签"></div>
           </details>
-          <div class="filter-row"><div class="selects"><label for="format">格式 <select id="format"><option value="all">全部格式</option><option value="pdf">PDF</option><option value="epub">EPUB</option></select></label><label for="sort">排序 <select id="sort"><option value="default">按学科与书名</option><option value="title">书名 A–Z</option><option value="year">年份由新到旧</option><option value="size">文件由小到大</option></select></label></div><button type="button" id="resetFilters" class="text-button">重置筛选</button></div>
+          <div class="filter-row">
+            <div class="selects">
+              <label for="edition">学习版 <select id="edition"><option value="all">不限</option><option value="retypeset">有 LaTeX 重排</option><option value="answers">有参考答案</option></select></label>
+              <label for="format">格式 <select id="format"><option value="all">全部格式</option><option value="pdf">PDF</option><option value="epub">EPUB</option></select></label>
+              <label for="sort">排序 <select id="sort"><option value="default">按学科与书名</option><option value="title">按书名</option><option value="year">年份由新到旧</option><option value="size">文件由小到大</option></select></label>
+              <button type="button" id="resetFilters" class="text-button">重置筛选</button>
+            </div>
+          </div>
           <div id="activeFilters" class="active-filters" aria-label="当前筛选" hidden></div>
         </section>
         <div class="results-heading"><div><h2 id="resultsTitle" tabindex="-1">全部资料</h2><p id="stats" role="status" aria-live="polite" aria-atomic="true">正在加载资料…</p></div><div class="shelf-management"><button id="manageShelf" type="button" aria-pressed="false" hidden>管理书架</button><button id="openTrash" type="button" hidden>回收站</button></div></div>
         <p id="managementNotice" class="management-notice" role="status" aria-live="polite" hidden></p>
         <div id="loadError" class="empty-state" role="alert" hidden><h3>书架暂时没有加载成功</h3><p>请检查网络后重试。</p><button id="retryLoad" class="primary" type="button">重新加载</button></div>
         <div id="emptyState" class="empty-state" hidden><h3 id="emptyStateTitle">还没有找到匹配的资料</h3><p id="emptyStateHint">试试更短的关键词，或重置分类、格式和标签。</p><button id="emptyReset" type="button" class="primary">查看全部资料</button></div>
-        <div class="books" id="books" aria-busy="true"></div>
+        <div id="books" aria-busy="true"></div>
       </div>
     </main>
     <footer><p>访客可直接试读，每本最多 10 页。书架主人可用有权限的 GitHub 账号查看和下载完整原件。</p><p>各资料的权利归原作者或出版方所有，仓库代码许可不代表书籍授权。<a href="https://github.com/Nicole8206929/study-materials/issues/new">反馈问题 ↗</a></p></footer>

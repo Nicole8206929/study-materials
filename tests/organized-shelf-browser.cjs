@@ -1,11 +1,14 @@
 const assert=require('node:assert/strict'),{spawn}=require('node:child_process'),path=require('node:path'),{chromium,firefox}=require('playwright'),{AxeBuilder}=require('@axe-core/playwright');
 const data=require('../books.json');
+const studyEditions=require('../study-editions.json').books;
 (async()=>{const server=spawn('python3',['-m','http.server','8782','--bind','127.0.0.1'],{cwd:path.join(__dirname,'..'),stdio:'ignore'});try{
  for(let n=0;n<30;n++){try{if((await fetch('http://127.0.0.1:8782/')).ok)break;}catch{}await new Promise(r=>setTimeout(r,100));}
  for(const [engine,type]of Object.entries({chromium,firefox})){
   const browser=await type.launch({headless:true});try{
    const context=await browser.newContext({viewport:{width:390,height:844}}),page=await context.newPage(),errors=[];
    await context.route('**/upload-service.json',r=>r.fulfill({json:{version:1,ready:false}}));page.on('pageerror',e=>errors.push(e.message));
+   // Keep the catalogue regression fixtures stable when the published curation changes.
+   await context.route('**/shelf-curation.json',r=>r.fulfill({status:404}));
    await page.goto('http://127.0.0.1:8782/');await page.waitForSelector('.book');
    assert.equal(await page.locator('#subjectDetails').getAttribute('open'),null);
    const hub = page.locator('.subject-hub[data-group="mathematics"]');
@@ -49,6 +52,39 @@ const data=require('../books.json');
    assert(await page.locator('#uploadCategories input[value="university-math"]').isChecked());assert(await page.locator('#uploadSubcategories input[value="probability-statistics"]').isChecked());
    await page.goto('http://127.0.0.1:8782/upload.html?legacyUpload=1&cat=artificial-intelligence');await page.waitForSelector('#uploadCategories input[value="artificial-intelligence"]');
    assert.equal(new URL(page.url()).searchParams.get('cat'),'artificial-intelligence');assert(await page.locator('#uploadCategories input[value="artificial-intelligence"]').isChecked());
+   // Curated entries are absent in results and tag counts; duplicate names still lead to the retained work.
+   const retained = data.books.find(book => book.id === 'bd-ac70ba6c42a2');
+   const duplicate = {...retained, id:'shelf-test-old-edition', title:'历史版测试书目', searchTitles:['obsolete-textbook-filename.pdf'], tags:['历史版测试标签']};
+   const unrelated = {...retained, id:'shelf-test-excluded', title:'无关内容测试条目', searchTitles:[], tags:[]};
+   await page.route('**/books.json', route => route.fulfill({json:{...data, books:[...data.books, duplicate, unrelated]}}));
+   const view = duplicate.ownerAccess.view;
+   await page.route('**/shelf-curation.json', route => route.fulfill({json:{version:1, excluded:{[duplicate.id]:{replacement:retained.id, location:'合订本第 11–22 页', view}, [unrelated.id]:{}}}}));
+   await page.goto('http://127.0.0.1:8782/'); await page.waitForSelector('.book');
+   const displayedIds = await page.locator('.book').evaluateAll(cards => cards.map(card => card.dataset.id));
+   assert.equal(displayedIds.length, data.books.length);
+   assert.equal(displayedIds.length, new Set(displayedIds).size);
+   assert(await page.locator('.result-section').count() > 1);
+   await page.locator('#search').fill('obsolete-textbook-filename.pdf');
+   assert.deepEqual(await page.locator('.book').evaluateAll(cards => cards.map(card => card.dataset.id)), [retained.id]);
+   assert.equal(await page.locator('.result-section').count(), 0);
+   await page.locator('.owner-originals summary').click();
+   const locations = page.getByRole('list',{name:'收录位置'});
+   assert.match(await locations.innerText(), /历史版测试书目.*\n合订本第 11–22 页/);
+   assert.equal(await locations.getByRole('link',{name:/单独查看/}).getAttribute('href'), view);
+   await page.locator('#search').fill('无关内容测试条目');
+   assert(await page.locator('#emptyState').isVisible());
+   await page.locator('#resetFilters').click();
+   await page.locator('#edition').selectOption('answers');
+   const expected = data.books.filter(book => book.ownerAccess && studyEditions[book.id]?.some(entry => entry.answers)).map(book => book.id).sort();
+   assert(expected.length > 0);
+   assert.deepEqual(await page.locator('.book').evaluateAll(cards => cards.map(card => card.dataset.id).sort()), expected);
+   assert.equal(new URL(page.url()).searchParams.get('edition'), 'answers');
+   await page.reload(); await page.waitForSelector('.book');
+   assert.equal(await page.locator('#edition').inputValue(), 'answers');
+   await page.locator('.active-filter[data-value="edition"]').click();
+   assert.equal(await page.locator('.book').count(), data.books.length);
+   await page.route('**/shelf-curation.json', route => route.fulfill({status:500}));
+   await page.reload(); await page.locator('#loadError:not([hidden])').waitFor();
    assert.deepEqual(errors,[]);console.log('PASS '+engine+': organized mobile catalogue, legacy URLs, contextual tags, unique search, original download, preview, upload aliases and accessibility.');
   }finally{await browser.close();}
  }

@@ -5,12 +5,14 @@ import {createCatalogueModel} from '../tools/catalogue-model.mjs?v=20261123';
 const $ = id => document.getElementById(id);
 let books = [];
 let allBooks = [];
+let curatedOut = new Set();
+let replacementLocations = new Map();
 let studyEditions = new Map();
 let management;
 let managementReady;
 let currentCards = new WeakMap();
 const getManagement=()=>managementReady||=initializeShelfManagement({
-  onChange:removed=>{books=allBooks.filter(book=>!removed.has(book.id));refreshCatalogue();},
+  onChange:removed=>{setVisibleBooks(removed);refreshCatalogue();},
   onModeChange:()=>{currentCards = new WeakMap(); if(loaded)render();}
 }).then(value=>management=value);
 let model;
@@ -19,7 +21,9 @@ let categories = new Map();
 let subcategories = [];
 let loaded = false;
 let loading = false;
-let state = { q: "", group: "", cat: "all", subcat: "", tag: "", format: "all", sort: "default" };
+const editionLabels = new Map([["retypeset", "有 LaTeX 重排"], ["answers", "有参考答案"]]);
+const allFilters = () => ({ q: "", group: "", cat: "all", subcat: "", tag: "", edition: "all", format: "all", sort: "default" });
+let state = allFilters();
 const bookCategories=book=>book.cats||[book.cat];
 const bookSubcategories=book=>book.subcats||(book.subcat?[book.subcat]:[]);
 const inCategory=(book,cat)=>cat==='all'||bookCategories(book).includes(cat);
@@ -94,6 +98,52 @@ function validateBook(book) {
   return { ...book, format: book.format.toLowerCase(), previewImages: book.preview.images.map(previewURL) };
 }
 
+async function loadCuration(signal) {
+  const response = await fetch("shelf-curation.json", { signal, cache: "no-cache" });
+  if (response.status === 404) return {};
+  if (!response.ok) throw new Error("Unable to load shelf curation");
+  const { version, excluded } = await response.json();
+  if (version !== 1 || !excluded || typeof excluded !== "object" || Array.isArray(excluded)) {
+    throw new Error("Invalid shelf curation");
+  }
+  return excluded;
+}
+
+function applyCuration(records, excluded) {
+  const byId = new Map(records.map(book => [book.id, book]));
+  const locations = new Map();
+  if (byId.size !== records.length) throw new Error("Duplicate IDs");
+  for (const [id, entry] of Object.entries(excluded)) {
+    if (!entry || typeof entry !== "object" || Array.isArray(entry)) throw new Error("Invalid curation entry");
+    if (entry.replacement !== undefined && (typeof entry.replacement !== "string" || !entry.replacement.trim())) {
+      throw new Error("Invalid curation replacement");
+    }
+    if (entry.location !== undefined && (typeof entry.location !== "string" || !entry.location.trim() || !entry.replacement)) {
+      throw new Error("Invalid curation location");
+    }
+    const original = byId.get(id);
+    const target = byId.get(entry.replacement);
+    if (!original || !target || Object.hasOwn(excluded, entry.replacement)) continue;
+    target.searchTitles = [...new Set([
+      ...(target.searchTitles || []), original.title, ...(original.searchTitles || []),
+    ])];
+    if (entry.location) {
+      if (!locations.has(target.id)) locations.set(target.id, []);
+      let view;
+      try {
+        if (entry.view !== undefined) view = protectedOwnerURL(entry.view);
+      } catch { /* Keep the location usable if its optional private shortcut is invalid. */ }
+      locations.get(target.id).push({ title: original.title, location: entry.location, view });
+    }
+  }
+  curatedOut = new Set(Object.keys(excluded));
+  replacementLocations = locations;
+}
+
+function setVisibleBooks(removed) {
+  books = allBooks.filter(book => !removed.has(book.id) && !curatedOut.has(book.id));
+}
+
 async function loadBooks() {
   if (loading) return;
   loading = true;
@@ -104,17 +154,20 @@ async function loadBooks() {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 15000);
   try {
-    const editionsRequest = loadStudyEditions(controller.signal);
-    const response = await fetch("books.json", { signal: controller.signal, cache: "no-cache" });
+    const [response, editions, curation] = await Promise.all([
+      fetch("books.json", { signal: controller.signal, cache: "no-cache" }),
+      loadStudyEditions(controller.signal),
+      loadCuration(controller.signal),
+    ]);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (!Array.isArray(data.books)) throw new Error("Invalid catalogue");
     allBooks = data.books.map(validateBook);
-    studyEditions = await editionsRequest;
+    applyCuration(allBooks, curation);
+    studyEditions = editions;
     await getManagement();
     const removed=await management.visibility();
-    books = allBooks.filter(book=>!removed.has(book.id));
-    if (new Set(books.map(book => book.id)).size !== books.length) throw new Error("Duplicate IDs");
+    setVisibleBooks(removed);
     model=createCatalogueModel(data);
     categoryGroups=data.categoryGroups||[];
     const declared = data.categories || [];
@@ -165,12 +218,19 @@ function validTag() {
 
 function readState() {
   const params = new URL(location.href).searchParams;
-  state = { q: params.get("q") || "", group: params.get("group") || "", cat: params.get("cat") || "all", subcat: params.get('subcat') || '', tag: params.get("tag") || "", format: params.get("format") || "all", sort: params.get("sort") || "default" };
-  state=model.normalizeState(state);
+  state = allFilters();
+  for (const key of Object.keys(state)) {
+    if (params.has(key)) state[key] = params.get(key);
+  }
+  state = model.normalizeState(state);
+  if (!editionLabels.has(state.edition)) state.edition = "all";
   if (!validTag()) state.tag = "";
+  syncControls();
+}
+
+function syncControls() {
   $("search").value = state.q;
-  $("format").value = state.format;
-  $("sort").value = state.sort;
+  for (const id of ["edition", "format", "sort"]) $(id).value = state[id];
 }
 
 function saveState(push = false) {
@@ -262,8 +322,9 @@ function renderSubcategories() {
 
 function renderTags() {
   const query = $("tagSearch").value.trim();
-  const allGroups = model.tagGroups(books, state);
-  const groups = query ? model.tagGroups(books, state, query) : allGroups;
+  const candidates = books.filter(matchesEdition);
+  const allGroups = model.tagGroups(candidates, state);
+  const groups = query ? model.tagGroups(candidates, state, query) : allGroups;
   const allCount = allGroups.reduce((n, g) => n + g.tags.length, 0);
   $("tagSummary").textContent="按标签细分（"+allCount+"）";
   $("selectedTag").textContent=state.tag||"机构、主题、用途";
@@ -323,6 +384,18 @@ function studyEditionSection(edition) {
   return section;
 }
 
+function editionAvailability(book) {
+  const editions = (book.ownerAccess && studyEditions.get(book.id)) || [];
+  return {
+    retypeset: editions.some(edition => edition.links.pdf),
+    answers: editions.some(edition => edition.links.answers),
+  };
+}
+
+function matchesEdition(book) {
+  return state.edition === "all" || editionAvailability(book)[state.edition];
+}
+
 function bookCard(book) {
   const card = node("article", "book");
   card.dataset.id = book.id;
@@ -334,6 +407,11 @@ function bookCard(book) {
   if (Number.isInteger(book.pages) && book.pages > 0 && book.format === "pdf") labels.push(`${book.pages} 页`);
   if (book.year) labels.push(String(book.year));
   meta.append(...labels.filter(Boolean).map(label => node("span", "", label)));
+  const editionStatus = node("p", "book-edition-status");
+  const availability = editionAvailability(book);
+  for (const [key, label] of editionLabels) {
+    if (availability[key]) editionStatus.append(node("span", "", label));
+  }
   const actions = node("div", "actions");
   const preview = node("button", "view", book.preview.kind === "title-card" ? "查看题名卡" : `试读 ${book.previewImages.length} 页`);
   preview.type = "button";
@@ -352,6 +430,19 @@ function bookCard(book) {
       ownerLink(book.ownerAccess.download, sourcesOnly ? '下载PDF' : editions.length ? '下载原书' : '本人下载', 'owner-download', book.title)
     );
     originals.append(links, ...editions.map(studyEditionSection));
+    const locations = replacementLocations.get(book.id);
+    if (locations?.length) {
+      const list = node("ul", "replacement-locations");
+      list.setAttribute("role", "list");
+      list.setAttribute("aria-label", "收录位置");
+      for (const { title, location, view } of locations) {
+        const item = node("li", "", "《" + title + "》");
+        item.append(node("span", "", location));
+        if (view) item.append(ownerLink(view, "单独查看", "", title));
+        list.append(item);
+      }
+      originals.append(list);
+    }
     if (editions.length) actions.classList.add('has-study-editions');
     actions.append(originals);
   }
@@ -401,30 +492,73 @@ function bookCard(book) {
   cover.src = book.previewImages[0];
   const identity = node("div", "book-identity");
   identity.append(heading, cover);
-  card.append(identity, meta, details, access, actions);
+  card.append(identity, meta);
+  if (editionStatus.childElementCount) card.append(editionStatus);
+  card.append(details, access, actions);
 
   return card;
 }
 
-function render() {
-  if (!loaded) return;
-  const filtered = books.filter(model.filterFor(state));
-  if(state.sort==='default'){
-    const rank=[...categories.keys()];
-    filtered.sort((a,b)=>(state.cat==='all'?rank.indexOf(a.cat)-rank.indexOf(b.cat):0)||a.title.localeCompare(b.title,'zh-CN'));
-  }
-  if (state.sort === "title") filtered.sort((a, b) => a.title.localeCompare(b.title, "zh-CN"));
-  if (state.sort === "year") filtered.sort((a, b) => (b.year || 0) - (a.year || 0));
-  if (state.sort === "size") filtered.sort((a, b) => sizeBytes(a) - sizeBytes(b));
-  $("books").replaceChildren(...filtered.map(book => {
+function bookGrid(orderedBooks) {
+  const grid = node("div", "books");
+  grid.append(...orderedBooks.map(book => {
     if (!currentCards.has(book)) currentCards.set(book, bookCard(book));
     return currentCards.get(book);
   }));
+  return grid;
+}
+
+function bookGroups(filtered) {
+  if (!filtered.length) return [];
+  if (state.sort !== "default" || state.q.trim() || state.tag || state.subcat) return [bookGrid(filtered)];
+
+  const group = model.groups.get(state.group);
+  const scopedCategories = group?.ids || [...categories.keys()];
+  const subdivisions = state.cat === "all" ? [] : subcategories.filter(item => item.parent === state.cat);
+  if (state.cat !== "all" && !subdivisions.length) return [bookGrid(filtered)];
+
+  const names = state.cat === "all"
+    ? new Map(scopedCategories.map(id => [id, categories.get(id)]))
+    : new Map(subdivisions.map(({ id, name }) => [id, name]));
+  const grouped = new Map([...names.keys()].map(id => [id, []]));
+  const unclassified = [];
+  for (const book of filtered) {
+    // A cross-listed work appears once in this view, under its first matching classification.
+    const memberships = state.cat === "all" ? bookCategories(book) : bookSubcategories(book);
+    const key = memberships.find(id => grouped.has(id));
+    (grouped.get(key) || unclassified).push(book);
+  }
+  if (unclassified.length) {
+    grouped.set("general", unclassified);
+    names.set("general", "其他资料");
+  }
+  const populated = [...grouped].filter(([, items]) => items.length);
+  if (populated.length < 2) return [bookGrid(filtered)];
+  return populated.map(([key, items]) => {
+    const section = node("div", "result-section");
+    const header = node("div", "result-section-heading");
+    const label = node("p", "", names.get(key));
+    label.id = "result-section-" + key;
+    section.setAttribute("role", "group");
+    section.setAttribute("aria-labelledby", label.id);
+    header.append(label, node("span", "", items.length + " 份"));
+    section.append(header, bookGrid(items));
+    return section;
+  });
+}
+
+function render() {
+  if (!loaded) return;
+  const filtered = books.filter(model.filterFor(state)).filter(matchesEdition);
+  if (state.sort === "default" || state.sort === "title") filtered.sort((a, b) => a.title.localeCompare(b.title, "zh-CN"));
+  if (state.sort === "year") filtered.sort((a, b) => (b.year || 0) - (a.year || 0));
+  if (state.sort === "size") filtered.sort((a, b) => sizeBytes(a) - sizeBytes(b));
+  $("books").replaceChildren(...bookGroups(filtered));
   $("emptyState").hidden = filtered.length !== 0;
   const emptyCategory = state.cat !== "all" && !books.some(book => inCategory(book,state.cat));
   const emptySubcategory=state.subcat&&!books.some(b=>inCategory(b,state.cat)&&bookSubcategories(b).includes(state.subcat));
   $("emptyStateTitle").textContent = emptySubcategory ? `${subcategories.find(s=>s.id===state.subcat)?.name}暂未添加书籍` : emptyCategory ? `${categories.get(state.cat)}暂未添加书籍` : "还没有找到匹配的资料";
-  $("emptyStateHint").textContent = emptyCategory ? "分类已建立，添加对应书籍后会显示在这里。" : "试试更短的关键词，或重置分类、格式和标签。";
+  $("emptyStateHint").textContent = emptyCategory ? "分类已建立，添加对应书籍后会显示在这里。" : "试试更短的关键词，或清除部分筛选。";
   $("stats").textContent = filtered.length === books.length ? "共 " + books.length + " 份" : filtered.length + " 份结果，共 " + books.length + " 份资料";
   const categoryName = model.groups.get(state.group)?.name || categories.get(state.cat) || '全部资料';
   $("currentCategory").textContent=categoryName;
@@ -435,9 +569,9 @@ function render() {
   $("resultsTitle").textContent=state.subcat?categoryName+" / "+subcategories.find(s=>s.id===state.subcat).name:categoryName;
   const active=[];
   const add=(label,key)=>active.push(filterButton(label+" ×",key,'active-filter',false,()=>{
-    state[key]=key==='cat'||key==='format'?'all':key==='sort'?'default':'';
+    state[key]=allFilters()[key];
     if(key==='cat'){state.subcat='';state.tag='';}if(key==='subcat')state.tag='';
-    $("search").value=state.q;$("format").value=state.format;$("sort").value=state.sort;
+    syncControls();
     renderCategories();renderSubcategories();renderTags();render();saveState();focusResults();
   }));
   if (state.group) add(model.groups.get(state.group).name, 'group');
@@ -445,6 +579,7 @@ function render() {
   if (state.subcat) add(subcategories.find(s => s.id === state.subcat).name, 'subcat');
   if(state.q)add("搜索："+state.q,'q');
   if(state.tag)add(state.tag,'tag');
+  if (state.edition !== 'all') add(editionLabels.get(state.edition), 'edition');
   if(state.format!=='all')add(state.format.toUpperCase(),'format');
   $("activeFilters").replaceChildren(...active);$("activeFilters").hidden=!active.length;
 }
@@ -486,14 +621,12 @@ $("catalogSearch").addEventListener("submit", event => {
   focusResults();
 });
 $("clearSearch").addEventListener("click", () => { state.q = ""; $("search").value = ""; renderTags();render(); saveState(); $("search").focus(); });
-for (const id of ["format", "sort"]) $(id).addEventListener("change", event => { state[id] = event.target.value; renderTags();render(); saveState(); });
+for (const id of ["edition", "format", "sort"]) $(id).addEventListener("change", event => { state[id] = event.target.value; renderTags();render(); saveState(); });
 $("tagSearch").addEventListener("input",renderTags);
 function resetFilters() {
   $("tagSearch").value="";
-  state = { q: "", group: "", cat: "all", subcat: "", tag: "", format: "all", sort: "default" };
-  $("search").value = "";
-  $("format").value = "all";
-  $("sort").value = "default";
+  state = allFilters();
+  syncControls();
   renderCategories(); renderSubcategories();renderTags(); render(); saveState(); $("search").focus();
 }
 $("resetFilters").addEventListener("click", resetFilters);

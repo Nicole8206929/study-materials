@@ -20,7 +20,7 @@
 | [语言与心理](https://nicole8206929.github.io/study-materials/?group=humanities) | [英语](https://nicole8206929.github.io/study-materials/?cat=english)、[心理](https://nicole8206929.github.io/study-materials/?cat=psych) |
 | [经济与管理](https://nicole8206929.github.io/study-materials/?group=business) | [经济](https://nicole8206929.github.io/study-materials/?cat=econ)、[金融](https://nicole8206929.github.io/study-materials/?cat=finance) |
 
-进入分类后可继续输入书名、作者或主题词。手机浏览器可将当前筛选结果存为书签。
+默认按分类分段显示，标题旁列出该段的书目数。进入分类后可继续搜索书名、作者或主题词。需要译排或参考答案时，可切到「学习版」。手机浏览器可将当前筛选结果存为书签。
 
 ## 上传并自动分类
 
@@ -73,6 +73,10 @@ npm test
 ## 本人书架管理
 
 在原书架点“管理书架”，复用本人上传时的 GitHub 登录。管理模式下，每张书卡提供“删除书籍”；确认后会从所有访客的书架隐藏，也可在“回收站”恢复。私有原件保留，访客仍只能查看有限试读页。删除和恢复均由服务验证本人会话，浏览器中的标记不能赋予管理权限。
+
+### 固定书架陈列
+
+`shelf-curation.json` 记录这次整理后移出陈列的书目。写有 `replacement` 的条目，会让旧书名或文件名搜到保留的书卡。原目录和有限试读仍供系统核对，私有原件保留原位置。如果要恢复某张书卡，移除其中对应书目 ID 的记录并重新发布。需要通过网页临时移出或恢复资料时，仍使用上面的「管理书架」和「回收站」。
 
 ### 分类与检索
 

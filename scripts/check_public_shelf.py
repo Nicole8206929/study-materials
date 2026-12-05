@@ -41,8 +41,29 @@ def check_study_editions():
                 check_owner_url(edition[key])
 
 
+def check_shelf_curation():
+    path = ROOT / 'shelf-curation.json'
+    if not path.exists():
+        return
+    data = json.loads(path.read_text(encoding='utf-8'))
+    assert set(data) == {'version', 'excluded'} and data['version'] == 1, 'Invalid shelf curation version'
+    exclusions = data['excluded']
+    assert isinstance(exclusions, dict), 'Invalid shelf exclusions'
+    for book_id, entry in exclusions.items():
+        assert re.fullmatch(r'[A-Za-z0-9_-]+', book_id), 'Invalid archived shelf ID'
+        assert isinstance(entry, dict) and set(entry) <= {'replacement', 'location', 'view'}, 'Invalid shelf entry'
+        if 'replacement' in entry:
+            assert isinstance(entry['replacement'], str) and re.fullmatch(r'[A-Za-z0-9_-]+', entry['replacement']), 'Invalid replacement ID'
+            assert entry['replacement'] not in exclusions, 'Replacement card is archived'
+        if 'location' in entry:
+            assert 'replacement' in entry and isinstance(entry['location'], str) and entry['location'].strip(), 'Invalid replacement location'
+        if 'view' in entry:
+            assert 'replacement' in entry and 'location' in entry, 'Missing replacement location for shortcut'
+            check_owner_url(entry['view'])
+
 def validate():
     check_study_editions()
+    check_shelf_curation()
     data = json.loads((ROOT / 'books.json').read_text(encoding='utf-8'))
     assert data['access'] == 'public-preview-only'
     assert 1 <= data['previewLimit'] <= 20
