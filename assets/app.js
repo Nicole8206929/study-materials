@@ -50,10 +50,10 @@ async function loadStudyEditions(signal) {
           if (typeof item.title !== 'string' || !item.title.trim() ||
               typeof item.scope !== 'string' || !item.scope.trim() || typeof item.sample !== 'boolean') continue;
           const links = {preview: protectedOwnerURL(item.preview)};
-          for (const key of ['pdf','original','combined','answers']) {
+          for (const key of ['pdf','original','combined','answers','source']) {
             if (item[key] !== undefined) links[key] = protectedOwnerURL(item[key]);
           }
-          if (!links.pdf && (!links.answers || links.combined)) continue;
+          if (!links.pdf && (!links.answers || links.combined) && !links.source) continue;
           validItems.push({title: item.title, scope: item.scope, sample: item.sample, links});
         } catch { /* A malformed attachment must not prevent access to the book. */ }
       }
@@ -310,8 +310,12 @@ function studyEditionSection(edition) {
   if (edition.links.answers) {
     links.append(ownerLink(edition.links.answers, '下载参考答案', edition.links.pdf ? '' : 'study-edition-primary', edition.title));
   }
+  if (edition.links.source) {
+    links.append(ownerLink(edition.links.source, '下载源码（ZIP）', edition.links.pdf || edition.links.answers ? '' : 'study-edition-primary', edition.title));
+  }
   const extras = node('div', 'study-edition-extras');
-  extras.append(ownerLink(edition.links.preview, edition.links.pdf ? '预览重排' : '预览题解', '', edition.title));
+  const previewLabel = edition.links.pdf ? '预览重排' : edition.links.answers ? '预览题解' : '查看文件目录';
+  extras.append(ownerLink(edition.links.preview, previewLabel, '', edition.title));
   if (edition.links.combined) {
     extras.append(ownerLink(edition.links.combined, '下载原件与重排合订', '', edition.title));
   }
@@ -338,13 +342,14 @@ function bookCard(book) {
   actions.append(preview);
   if (book.ownerAccess) {
     const editions = studyEditions.get(book.id) || [];
+    const sourcesOnly = editions.length > 0 && editions.every(edition => edition.links.source && !edition.links.pdf && !edition.links.answers);
     const originals = node("details", "owner-originals");
     originals.open = Boolean(management?.canManage);
-    originals.append(node("summary", "", editions.length ? "本人原件与学习版" : "本人原件"));
+    originals.append(node("summary", "", sourcesOnly ? "本人PDF与源码" : editions.length ? "本人原件与学习版" : "本人原件"));
     const links = node("div", "owner-links");
     links.append(
       ownerLink(book.ownerAccess.view, '查看原件', 'owner-view', book.title),
-      ownerLink(book.ownerAccess.download, editions.length ? '下载原书' : '本人下载', 'owner-download', book.title)
+      ownerLink(book.ownerAccess.download, sourcesOnly ? '下载PDF' : editions.length ? '下载原书' : '本人下载', 'owner-download', book.title)
     );
     originals.append(links, ...editions.map(studyEditionSection));
     if (editions.length) actions.classList.add('has-study-editions');

@@ -69,7 +69,8 @@ const bookBySearchTitle = text => {
     for (const book of matchingBooks) {
       const card = page.locator('.book[data-id="'+book.id+'"]');
       const details = card.locator('.owner-originals');
-      await details.getByText('本人原件与学习版', {exact: true}).click();
+      const sourcesOnly = studyEditions[book.id].every(edition => edition.source && !edition.pdf && !edition.answers);
+      await details.getByText(sourcesOnly ? '本人PDF与源码' : '本人原件与学习版', {exact: true}).click();
       assert.equal(await details.locator('.owner-download').getAttribute('href'), book.ownerAccess.download);
       const sections = details.locator('.study-edition');
       assert.equal(await sections.count(), studyEditions[book.id].length);
@@ -77,7 +78,7 @@ const bookBySearchTitle = text => {
         const section = sections.nth(index);
         assert.equal(await section.locator('.study-edition-scope').innerText(), edition.scope);
         assert.equal(await section.locator('.study-edition-sample').count(), Number(edition.sample));
-        const downloads = [[edition.pdf ? '预览重排' : '预览题解', edition.preview]];
+        const downloads = [[edition.pdf ? '预览重排' : edition.answers ? '预览题解' : '查看文件目录', edition.preview]];
         if (edition.pdf) {
           downloads.push(['下载 LaTeX 重排', edition.pdf]);
         } else {
@@ -99,10 +100,29 @@ const bookBySearchTitle = text => {
         if (edition.original) {
           assert.equal(await section.getByRole('link', {name: /下载本份原件/}).getAttribute('href'), edition.original);
         }
-        assert.equal(await section.getByRole('link', {name: /源码/}).count(), 0);
+        if (edition.source) {
+          const action = section.getByRole('link', {name: /下载源码/});
+          assert.equal(await action.getAttribute('href'), edition.source);
+          assert.equal(await action.getAttribute('rel'), 'noopener noreferrer');
+          assert.equal(await action.getAttribute('target'), '_blank');
+        } else {
+          assert.equal(await section.getByRole('link', {name: /源码/}).count(), 0);
+        }
       }
       await details.locator('summary').click();
     }
+    // A malformed source attachment must not hide the book's valid PDF.
+    const sourceBook = matchingBooks.find(book => studyEditions[book.id].some(edition => edition.source));
+    assert(sourceBook, 'Missing source-download fixture');
+    const unsafeEditions = structuredClone(studyEditions);
+    unsafeEditions[sourceBook.id] = unsafeEditions[sourceBook.id].map(edition => ({...edition, source:'https://example.com/source.zip'}));
+    await page.route('**/study-editions.json', route => route.fulfill({json:{version:1, books:unsafeEditions}}));
+    await page.reload(); await page.waitForSelector('.book');
+    const sourceCard = page.locator('.book[data-id="'+sourceBook.id+'"]');
+    assert.equal(await sourceCard.getByRole('link', {name:/下载源码/}).count(), 0);
+    assert.equal(await sourceCard.locator('.owner-download').getAttribute('href'), sourceBook.ownerAccess.download);
+    await page.unroute('**/study-editions.json');
+    await page.reload(); await page.waitForSelector('.book');
     assert.equal(await page.locator('[data-id="robbins-ob"] .book-top span').first().innerText(),'管理');
     await page.locator('#search').fill('宏观经济学原理');
     assert(await page.locator(`[data-id="${bookBySearchTitle('宏观经济学原理')}"]`).isVisible());
@@ -141,6 +161,13 @@ const bookBySearchTitle = text => {
     await page.reload(); await page.waitForSelector('.book');
     assert.equal(await page.locator('#tagDetails').getAttribute('open'),null);
     await page.screenshot({path:'/tmp/locked-shelf-mobile.png',fullPage:true});
+    await page.locator('#search').fill(sourceBook.title);
+    await sourceCard.locator('.owner-originals > summary').click();
+    assert(await sourceCard.getByRole('link', {name:/下载源码/}).isVisible());
+    assert(await sourceCard.getByRole('link', {name:/下载PDF/}).isVisible());
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    await sourceCard.screenshot({path:'/tmp/vocabulary-source-mobile.png'});
+    await page.locator('#resetFilters').click();
     await page.route('**/books.json',route=>route.fulfill({status:500,body:'error'}));
     await page.reload(); await page.waitForSelector('#loadError:not([hidden])');
     await page.route('**/books.json',route=>route.fulfill({json:catalog}));

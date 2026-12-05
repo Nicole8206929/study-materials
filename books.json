@@ -90,7 +90,7 @@
       "cats": [
         "english"
       ],
-      "desc": "A4词汇书：4500主词头、1500备查词，180个新学日与14日尾部复习，完整合订本1274页。点击“本人下载”取得整本PDF；“查看原件”提供28个独立周包、全部周包ZIP及打印清单。分周版本用于独立打印，集中在这一书目下。",
+      "desc": "A4词汇书：4500主词头、1500备查词，180个新学日与14日尾部复习，合订本1274页。展开“本人PDF与源码”，可分别下载全书PDF与完整LaTeX源码；“查看原件”提供第1—28周独立PDF、打印清单及保存核验记录。源码包含221个文件，支持继续编写与重建。",
       "pages": 1274,
       "size": "23.5 MB",
       "year": 2026,
@@ -197,12 +197,15 @@
         "词汇与用法｜第28周（第190—194日）",
         "W28-D190-194.pdf",
         "vocabulary-usage-a4-w28",
-        "自编教材/词汇与用法-A4-20261115/Vocabulary-Usage-A4-Full.pdf"
+        "自编教材/词汇与用法-A4-20261115/Vocabulary-Usage-A4-Full.pdf",
+        "词汇与用法 源码",
+        "Vocabulary-Usage-A4-Source.zip",
+        "词汇与用法 LaTeX"
       ],
       "ownerAccess": {
         "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/3a1fe2608c7b4d031f0617ab3796be6b43507b9c/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E8%AF%8D%E6%B1%87%E4%B8%8E%E7%94%A8%E6%B3%95-A4-20261115/README.md",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/3a1fe2608c7b4d031f0617ab3796be6b43507b9c/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E8%AF%8D%E6%B1%87%E4%B8%8E%E7%94%A8%E6%B3%95-A4-20261115/Vocabulary-Usage-A4-Full.pdf"
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/e179e2df8a20d39dcf71b241285a2c88ef496df4/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E8%AF%8D%E6%B1%87%E4%B8%8E%E7%94%A8%E6%B3%95-A4-%E5%A4%87%E4%BB%BD-20261205/README.md",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/e179e2df8a20d39dcf71b241285a2c88ef496df4/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E8%AF%8D%E6%B1%87%E4%B8%8E%E7%94%A8%E6%B3%95-A4-%E5%A4%87%E4%BB%BD-20261205/Vocabulary-Usage-A4-Full.pdf"
       },
       "preview": {
         "images": [
