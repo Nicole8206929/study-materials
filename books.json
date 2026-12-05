@@ -12114,6 +12114,617 @@
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/daeda06160896e310b2587b74fec22d8d8bf8ddc/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM055_Introduction_To_Operator_Theory_I_Elements_Of_Functional.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/daeda06160896e310b2587b74fec22d8d8bf8ddc/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM055_Introduction_To_Operator_Theory_I_Elements_Of_Functional.pdf"
       }
+    },
+    {
+      "id": "p101-001",
+      "title": "数学分析（上册）",
+      "author": "楼红卫、杨家忠、梅加强",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：数学分析（上册）。作者：楼红卫、杨家忠、梅加强。",
+      "pages": 377,
+      "size": "58.0 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 58009377,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 数学分析（上册）",
+        "数学分析（上册）",
+        "P101-001_数学分析_上册.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-001/page-001.webp",
+          "previews/p101-001/page-002.webp",
+          "previews/p101-001/page-003.webp",
+          "previews/p101-001/page-004.webp",
+          "previews/p101-001/page-005.webp",
+          "previews/p101-001/page-006.webp",
+          "previews/p101-001/page-007.webp",
+          "previews/p101-001/page-008.webp",
+          "previews/p101-001/page-009.webp",
+          "previews/p101-001/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 377
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-001_%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90_%E4%B8%8A%E5%86%8C.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-001_%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90_%E4%B8%8A%E5%86%8C.pdf"
+      },
+      "subcats": [
+        "analysis"
+      ]
+    },
+    {
+      "id": "p101-002",
+      "title": "数学分析（中册）",
+      "author": "楼红卫、杨家忠、梅加强",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：数学分析（中册）。作者：楼红卫、杨家忠、梅加强。",
+      "pages": 331,
+      "size": "37.2 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 37208758,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 数学分析（中册）",
+        "数学分析（中册）",
+        "P101-002_数学分析_中册.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-002/page-001.webp",
+          "previews/p101-002/page-002.webp",
+          "previews/p101-002/page-003.webp",
+          "previews/p101-002/page-004.webp",
+          "previews/p101-002/page-005.webp",
+          "previews/p101-002/page-006.webp",
+          "previews/p101-002/page-007.webp",
+          "previews/p101-002/page-008.webp",
+          "previews/p101-002/page-009.webp",
+          "previews/p101-002/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 331
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-002_%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90_%E4%B8%AD%E5%86%8C.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-002_%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90_%E4%B8%AD%E5%86%8C.pdf"
+      },
+      "subcats": [
+        "analysis"
+      ]
+    },
+    {
+      "id": "p101-003",
+      "title": "数学分析（下册）",
+      "author": "梅加强、楼红卫、杨家忠",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：数学分析（下册）。作者：梅加强、楼红卫、杨家忠。",
+      "pages": 216,
+      "size": "22.7 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 22683361,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 数学分析（下册）",
+        "数学分析（下册）",
+        "P101-003_数学分析_下册.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-003/page-001.webp",
+          "previews/p101-003/page-002.webp",
+          "previews/p101-003/page-003.webp",
+          "previews/p101-003/page-004.webp",
+          "previews/p101-003/page-005.webp",
+          "previews/p101-003/page-006.webp",
+          "previews/p101-003/page-007.webp",
+          "previews/p101-003/page-008.webp",
+          "previews/p101-003/page-009.webp",
+          "previews/p101-003/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 216
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-003_%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90_%E4%B8%8B%E5%86%8C.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-003_%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90_%E4%B8%8B%E5%86%8C.pdf"
+      },
+      "subcats": [
+        "analysis"
+      ]
+    },
+    {
+      "id": "p101-004",
+      "title": "基础复分析",
+      "author": "崔贵珍、高延",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：基础复分析。作者：崔贵珍、高延。",
+      "pages": 216,
+      "size": "55.3 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 55320385,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 基础复分析",
+        "基础复分析",
+        "P101-004_基础复分析.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-004/page-001.webp",
+          "previews/p101-004/page-002.webp",
+          "previews/p101-004/page-003.webp",
+          "previews/p101-004/page-004.webp",
+          "previews/p101-004/page-005.webp",
+          "previews/p101-004/page-006.webp",
+          "previews/p101-004/page-007.webp",
+          "previews/p101-004/page-008.webp",
+          "previews/p101-004/page-009.webp",
+          "previews/p101-004/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 216
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-004_%E5%9F%BA%E7%A1%80%E5%A4%8D%E5%88%86%E6%9E%90.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-004_%E5%9F%BA%E7%A1%80%E5%A4%8D%E5%88%86%E6%9E%90.pdf"
+      },
+      "subcats": [
+        "analysis"
+      ]
+    },
+    {
+      "id": "p101-005",
+      "title": "代数学（一）",
+      "author": "李方、邓少强、冯荣权、刘东文",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：代数学（一）。作者：李方、邓少强、冯荣权、刘东文。",
+      "pages": 247,
+      "size": "71.3 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 71298619,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 代数学（一）",
+        "代数学（一）",
+        "P101-005_代数学_一_compressed.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-005/page-001.webp",
+          "previews/p101-005/page-002.webp",
+          "previews/p101-005/page-003.webp",
+          "previews/p101-005/page-004.webp",
+          "previews/p101-005/page-005.webp",
+          "previews/p101-005/page-006.webp",
+          "previews/p101-005/page-007.webp",
+          "previews/p101-005/page-008.webp",
+          "previews/p101-005/page-009.webp",
+          "previews/p101-005/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 247
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-005_%E4%BB%A3%E6%95%B0%E5%AD%A6_%E4%B8%80_compressed.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-005_%E4%BB%A3%E6%95%B0%E5%AD%A6_%E4%B8%80_compressed.pdf"
+      },
+      "subcats": [
+        "algebra"
+      ]
+    },
+    {
+      "id": "p101-006",
+      "title": "代数学（二）",
+      "author": "李方、邓少强、冯荣权、刘东文",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：代数学（二）。作者：李方、邓少强、冯荣权、刘东文。",
+      "pages": 245,
+      "size": "69.1 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 69139069,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 代数学（二）",
+        "代数学（二）",
+        "P101-006_代数学_二_compressed.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-006/page-001.webp",
+          "previews/p101-006/page-002.webp",
+          "previews/p101-006/page-003.webp",
+          "previews/p101-006/page-004.webp",
+          "previews/p101-006/page-005.webp",
+          "previews/p101-006/page-006.webp",
+          "previews/p101-006/page-007.webp",
+          "previews/p101-006/page-008.webp",
+          "previews/p101-006/page-009.webp",
+          "previews/p101-006/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 245
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-006_%E4%BB%A3%E6%95%B0%E5%AD%A6_%E4%BA%8C_compressed.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-006_%E4%BB%A3%E6%95%B0%E5%AD%A6_%E4%BA%8C_compressed.pdf"
+      },
+      "subcats": [
+        "algebra"
+      ]
+    },
+    {
+      "id": "p101-007",
+      "title": "代数学（三）",
+      "author": "冯荣权、邓少强、李方、徐彬斌",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：代数学（三）。作者：冯荣权、邓少强、李方、徐彬斌。",
+      "pages": 261,
+      "size": "80.5 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 80517249,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 代数学（三）",
+        "代数学（三）",
+        "P101-007_代数学_三_compressed.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-007/page-001.webp",
+          "previews/p101-007/page-002.webp",
+          "previews/p101-007/page-003.webp",
+          "previews/p101-007/page-004.webp",
+          "previews/p101-007/page-005.webp",
+          "previews/p101-007/page-006.webp",
+          "previews/p101-007/page-007.webp",
+          "previews/p101-007/page-008.webp",
+          "previews/p101-007/page-009.webp",
+          "previews/p101-007/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 261
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-007_%E4%BB%A3%E6%95%B0%E5%AD%A6_%E4%B8%89_compressed.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-007_%E4%BB%A3%E6%95%B0%E5%AD%A6_%E4%B8%89_compressed.pdf"
+      },
+      "subcats": [
+        "algebra"
+      ]
+    },
+    {
+      "id": "p101-008",
+      "title": "代数学（四）",
+      "author": "冯荣权、邓少强、李方、徐彬斌",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：代数学（四）。作者：冯荣权、邓少强、李方、徐彬斌。",
+      "pages": 256,
+      "size": "87.4 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 87402176,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 代数学（四）",
+        "代数学（四）",
+        "P101-008_代数学_四.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-008/page-001.webp",
+          "previews/p101-008/page-002.webp",
+          "previews/p101-008/page-003.webp",
+          "previews/p101-008/page-004.webp",
+          "previews/p101-008/page-005.webp",
+          "previews/p101-008/page-006.webp",
+          "previews/p101-008/page-007.webp",
+          "previews/p101-008/page-008.webp",
+          "previews/p101-008/page-009.webp",
+          "previews/p101-008/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 256
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-008_%E4%BB%A3%E6%95%B0%E5%AD%A6_%E5%9B%9B.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-008_%E4%BB%A3%E6%95%B0%E5%AD%A6_%E5%9B%9B.pdf"
+      },
+      "subcats": [
+        "algebra"
+      ]
+    },
+    {
+      "id": "p101-009",
+      "title": "代数学（五）",
+      "author": "邓少强、李方、冯荣权、常亮",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：代数学（五）。作者：邓少强、李方、冯荣权、常亮。",
+      "pages": 190,
+      "size": "89.7 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 89670363,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 代数学（五）",
+        "代数学（五）",
+        "P101-009_代数学_五.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-009/page-001.webp",
+          "previews/p101-009/page-002.webp",
+          "previews/p101-009/page-003.webp",
+          "previews/p101-009/page-004.webp",
+          "previews/p101-009/page-005.webp",
+          "previews/p101-009/page-006.webp",
+          "previews/p101-009/page-007.webp",
+          "previews/p101-009/page-008.webp",
+          "previews/p101-009/page-009.webp",
+          "previews/p101-009/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 190
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-009_%E4%BB%A3%E6%95%B0%E5%AD%A6_%E4%BA%94.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-009_%E4%BB%A3%E6%95%B0%E5%AD%A6_%E4%BA%94.pdf"
+      },
+      "subcats": [
+        "algebra"
+      ]
+    },
+    {
+      "id": "p101-010",
+      "title": "实变函数",
+      "author": "程伟、吕勇、尹会成",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：实变函数。作者：程伟、吕勇、尹会成。",
+      "pages": 242,
+      "size": "27.9 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 27861113,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 实变函数",
+        "实变函数",
+        "P101-010_实变函数.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-010/page-001.webp",
+          "previews/p101-010/page-002.webp",
+          "previews/p101-010/page-003.webp",
+          "previews/p101-010/page-004.webp",
+          "previews/p101-010/page-005.webp",
+          "previews/p101-010/page-006.webp",
+          "previews/p101-010/page-007.webp",
+          "previews/p101-010/page-008.webp",
+          "previews/p101-010/page-009.webp",
+          "previews/p101-010/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 242
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-010_%E5%AE%9E%E5%8F%98%E5%87%BD%E6%95%B0.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-010_%E5%AE%9E%E5%8F%98%E5%87%BD%E6%95%B0.pdf"
+      },
+      "subcats": [
+        "analysis"
+      ]
+    },
+    {
+      "id": "p101-012",
+      "title": "微分几何",
+      "author": "黎俊彬、袁伟、张会春",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：微分几何。作者：黎俊彬、袁伟、张会春。",
+      "pages": 171,
+      "size": "55.5 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 55501769,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 微分几何",
+        "微分几何",
+        "P101-012_微分几何.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-012/page-001.webp",
+          "previews/p101-012/page-002.webp",
+          "previews/p101-012/page-003.webp",
+          "previews/p101-012/page-004.webp",
+          "previews/p101-012/page-005.webp",
+          "previews/p101-012/page-006.webp",
+          "previews/p101-012/page-007.webp",
+          "previews/p101-012/page-008.webp",
+          "previews/p101-012/page-009.webp",
+          "previews/p101-012/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 171
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-012_%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-012_%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95.pdf"
+      },
+      "subcats": [
+        "geometry-topology"
+      ]
+    },
+    {
+      "id": "p101-013",
+      "title": "数学物理方程",
+      "author": "雷震、王志强、华波波、曲鹏、黄耿耿",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：数学物理方程。作者：雷震、王志强、华波波、曲鹏、黄耿耿。",
+      "pages": 175,
+      "size": "20.6 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 20628081,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 数学物理方程",
+        "数学物理方程",
+        "P101-013_数学物理方程.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-013/page-001.webp",
+          "previews/p101-013/page-002.webp",
+          "previews/p101-013/page-003.webp",
+          "previews/p101-013/page-004.webp",
+          "previews/p101-013/page-005.webp",
+          "previews/p101-013/page-006.webp",
+          "previews/p101-013/page-007.webp",
+          "previews/p101-013/page-008.webp",
+          "previews/p101-013/page-009.webp",
+          "previews/p101-013/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 175
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-013_%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E7%A8%8B.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-013_%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E7%A8%8B.pdf"
+      },
+      "subcats": [
+        "analysis"
+      ]
+    },
+    {
+      "id": "p101-014",
+      "title": "数理统计",
+      "author": "王兆军、邹长亮、周永道、冯龙",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：数理统计。作者：王兆军、邹长亮、周永道、冯龙。",
+      "pages": 222,
+      "size": "76.8 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 76835460,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 数理统计",
+        "数理统计",
+        "P101-014_数理统计.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-014/page-001.webp",
+          "previews/p101-014/page-002.webp",
+          "previews/p101-014/page-003.webp",
+          "previews/p101-014/page-004.webp",
+          "previews/p101-014/page-005.webp",
+          "previews/p101-014/page-006.webp",
+          "previews/p101-014/page-007.webp",
+          "previews/p101-014/page-008.webp",
+          "previews/p101-014/page-009.webp",
+          "previews/p101-014/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 222
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-014_%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-014_%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1.pdf"
+      },
+      "subcats": [
+        "probability-statistics"
+      ]
     }
   ],
   "subcategories": [
