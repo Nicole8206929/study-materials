@@ -12725,6 +12725,60 @@
       "subcats": [
         "probability-statistics"
       ]
+    },
+    {
+      "id": "ai-dls",
+      "title": "深度学习入门：基于Python的理论与实现",
+      "author": "斋藤康毅（著）；陆宇杰（译）",
+      "cat": "computer-science",
+      "catName": "计算机科学",
+      "desc": "“鱼书”中文版：只用微积分与线性代数即可读懂，不依赖框架，从感知机、反向传播一路手写到卷积网络；每段原理都配可运行代码与示意图，是深度学习零基础的第一本书。",
+      "pages": 314,
+      "size": "11.4 MB",
+      "year": 2018,
+      "format": "PDF",
+      "bytes": 11350763,
+      "tags": [
+        "深度学习",
+        "机器学习",
+        "零基础",
+        "Python",
+        "中文版",
+        "从零实现"
+      ],
+      "searchTitles": [
+        "深度学习入门",
+        "深度学习入门：基于Python的理论与实现",
+        "鱼书",
+        "Deep Learning from Scratch",
+        "斋藤康毅"
+      ],
+      "preview": {
+        "images": [
+          "previews/ai-dls/page-001.webp",
+          "previews/ai-dls/page-002.webp",
+          "previews/ai-dls/page-003.webp",
+          "previews/ai-dls/page-004.webp",
+          "previews/ai-dls/page-005.webp",
+          "previews/ai-dls/page-006.webp",
+          "previews/ai-dls/page-007.webp",
+          "previews/ai-dls/page-008.webp",
+          "previews/ai-dls/page-009.webp",
+          "previews/ai-dls/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 314
+      },
+      "subcats": [],
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/fab782724f672250d91d633d4d654e637617d2d9/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/DeepLearningFromScratch_Saito.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/fab782724f672250d91d633d4d654e637617d2d9/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/DeepLearningFromScratch_Saito.pdf"
+      },
+      "cats": [
+        "computer-science",
+        "artificial-intelligence"
+      ]
     }
   ],
   "subcategories": [
