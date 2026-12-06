@@ -1243,12 +1243,12 @@
     ],
     "p101-011": [
       {
-        "title": "《泛函分析》数学 101 计划 · 习题补解至 2.4",
-        "scope": "第一章全部习题与第二章 2.1–2.4，新增原题印刷页 72–73、80–82、87–89、94–96。沿用印刷页 236 的五条原提示，139 道详解 53 页。",
+        "title": "《泛函分析》数学 101 计划 · 第 1–2 章习题补解",
+        "scope": "第 1–2 章全部习题，第二章题面印刷页 72–73、80–82、87–89、94–96、107–109。沿用印刷页 236 的七条原提示，163 道详解 62 页。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-011_%E6%B3%9B%E5%87%BD%E5%88%86%E6%9E%90.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6bdfb4bfe0013b2fe817599ab65631b62d2bc595/latex-editions/2026-12-06-p101-011-functional-analysis-through-2-4-supplement/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6bdfb4bfe0013b2fe817599ab65631b62d2bc595/latex-editions/2026-12-06-p101-011-functional-analysis-through-2-4-supplement/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c862c52d51290ae4e8ea121d97e5db2db7ff0ba0/latex-editions/2026-12-06-p101-011-functional-analysis-chapter-2-supplement/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c862c52d51290ae4e8ea121d97e5db2db7ff0ba0/latex-editions/2026-12-06-p101-011-functional-analysis-chapter-2-supplement/answers.pdf"
       }
     ]
   }
