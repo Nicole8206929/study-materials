@@ -1285,11 +1285,11 @@
       {
         "title": "《算法竞赛入门经典——训练指南》 · 至第 2.8 节 LaTeX 重排",
         "sample": false,
-        "scope": "已重排第 1 章至第 2.8 节，核对了 60 个例题、101 幅图，附第 1 章 105 道练习详解。第 1 章还有两道表列练习待核原题。 重排 126 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8b13d4ebcbd91966528838bcea874ad8961d9b7e/latex-editions/2026-12-06-liu-training-ch02f/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8b13d4ebcbd91966528838bcea874ad8961d9b7e/latex-editions/2026-12-06-liu-training-ch02f/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8b13d4ebcbd91966528838bcea874ad8961d9b7e/latex-editions/2026-12-06-liu-training-ch02f/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8b13d4ebcbd91966528838bcea874ad8961d9b7e/latex-editions/2026-12-06-liu-training-ch02f/original-and-edition.pdf"
+        "scope": "已重排第 1 章至第 2 章习题的组合计数部分，核对了 60 个例题、107 幅图。附第 1 章 105 道和第 2 章 14 道练习详解。 重排 130 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/89b859a92f0d3216f023a489a52ca9e3ce857fce/latex-editions/2026-12-06-liu-training-ch02g/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/89b859a92f0d3216f023a489a52ca9e3ce857fce/latex-editions/2026-12-06-liu-training-ch02g/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/89b859a92f0d3216f023a489a52ca9e3ce857fce/latex-editions/2026-12-06-liu-training-ch02g/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/89b859a92f0d3216f023a489a52ca9e3ce857fce/latex-editions/2026-12-06-liu-training-ch02g/original-and-edition.pdf"
       }
     ],
     "p101-002": [
