@@ -1001,13 +1001,13 @@
     ],
     "ai-mml": [
       {
-        "title": "《机器学习的数学》 · 卷首至 9.2 中文连续版",
+        "title": "《机器学习的数学》 · 卷首与第 1–9 章中文连续版",
         "sample": false,
-        "scope": "卷首、第 1–8 章及第 9 章至 9.2.4。新增线性回归的问题表述、最大似然、最大后验与正则化。独立题解已经覆盖此前所有原题。 正文 190 页，题解 39 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bd0f1d345e085f2de7a69aa1f443af922365fb6f/latex-editions/2026-12-06-mml-linear-estimation/mml/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/bd0f1d345e085f2de7a69aa1f443af922365fb6f/latex-editions/2026-12-06-mml-linear-estimation/mml/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bd0f1d345e085f2de7a69aa1f443af922365fb6f/latex-editions/2026-12-06-mml-linear-estimation/mml/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/bd0f1d345e085f2de7a69aa1f443af922365fb6f/latex-editions/2026-12-06-mml-linear-estimation/mml/original-and-edition.pdf"
+        "scope": "卷首与第 1–9 章，含线性回归全章及第 9 章独立算例校核。独立题解保留第 2–7 章原题。 正文 198 页，题解 40 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/25e978dfa741216c201de4dc5f58dc8842ca6c59/latex-editions/2026-12-06-mml-linear-regression/mml/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/25e978dfa741216c201de4dc5f58dc8842ca6c59/latex-editions/2026-12-06-mml-linear-regression/mml/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/25e978dfa741216c201de4dc5f58dc8842ca6c59/latex-editions/2026-12-06-mml-linear-regression/mml/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/25e978dfa741216c201de4dc5f58dc8842ca6c59/latex-editions/2026-12-06-mml-linear-regression/mml/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
