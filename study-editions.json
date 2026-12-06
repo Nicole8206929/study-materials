@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 3 章习题 41 中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 3 章中文连续版",
         "sample": false,
-        "scope": "卷首、第 0–2 章及第 3 章全部正文，加上第 3 章习题 1–41 与独立题解。新增旅行商路线、编辑半径、汉诺塔、表达式、闸刀分割和平衡搜索树。第 1 章 19(c–e) 保留待补。 正文 69 页，题解 52 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bb89f9bb1d1e20b23510a84e3bc0b8dc42c32361/latex-editions/2026-12-06-erickson-dp-tours/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/bb89f9bb1d1e20b23510a84e3bc0b8dc42c32361/latex-editions/2026-12-06-erickson-dp-tours/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bb89f9bb1d1e20b23510a84e3bc0b8dc42c32361/latex-editions/2026-12-06-erickson-dp-tours/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/bb89f9bb1d1e20b23510a84e3bc0b8dc42c32361/latex-editions/2026-12-06-erickson-dp-tours/erickson/original-and-edition.pdf"
+        "scope": "卷首、第 0–2 章及第 3 章全部正文，加上第 3 章 54 道习题及其全部小问。新增平衡括号、文法编辑距离、树上规划和公共有根子式。第 54(f) 按原定义给出 NP 难依据及精确算法。第 1 章 19(c–e) 保留待补。 正文 73 页，题解 60 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e16632d384d5e26230c67275be744cc7f658b84b/latex-editions/2026-12-06-erickson-dp-chapter/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e16632d384d5e26230c67275be744cc7f658b84b/latex-editions/2026-12-06-erickson-dp-chapter/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e16632d384d5e26230c67275be744cc7f658b84b/latex-editions/2026-12-06-erickson-dp-chapter/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e16632d384d5e26230c67275be744cc7f658b84b/latex-editions/2026-12-06-erickson-dp-chapter/erickson/original-and-edition.pdf"
       }
     ]
   }
