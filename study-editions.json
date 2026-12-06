@@ -478,24 +478,24 @@
     ],
     "upload-735637065": [
       {
-        "title": "OpenStax《金融学原理》第二版 · 既有译稿连续版",
-        "scope": "印刷页 7–350 及第 351 页至 §12.1 公司债券市场前，原件 PDF 21–365。",
+        "title": "OpenStax《金融学原理》第二版 · 至 12.1 公司债券市场",
+        "scope": "新增印刷页 351–353 的公司债券市场、表 12.2、脚注 4–5 及第 12 章复习题 4。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ef0a781ed435c749d43b9238946c50527f0116d4/latex-editions/2026-12-06-finance-existing-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ef0a781ed435c749d43b9238946c50527f0116d4/latex-editions/2026-12-06-finance-existing-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ef0a781ed435c749d43b9238946c50527f0116d4/latex-editions/2026-12-06-finance-existing-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ef0a781ed435c749d43b9238946c50527f0116d4/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/PrinciplesFinance2e_OpenStax.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ef0a781ed435c749d43b9238946c50527f0116d4/latex-editions/2026-12-06-finance-existing-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-finance-corporate-bond-markets-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-finance-corporate-bond-markets-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-finance-corporate-bond-markets-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/PrinciplesFinance2e_OpenStax.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-finance-corporate-bond-markets-continuous/answers.pdf"
       },
       {
-        "title": "OpenStax《心理学》第二版 · 既有译稿连续版",
-        "scope": "印刷页 7–308 的既有译稿及第 309 页青少年期，原件 PDF 19–321 分项。",
+        "title": "OpenStax《心理学》第二版 · 至 9.3 成年初显期",
+        "scope": "新增印刷页 309–310 的成年初显期与第 9 章批判性思考 27。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ef0a781ed435c749d43b9238946c50527f0116d4/latex-editions/2026-12-06-psychology-existing-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ef0a781ed435c749d43b9238946c50527f0116d4/latex-editions/2026-12-06-psychology-existing-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ef0a781ed435c749d43b9238946c50527f0116d4/latex-editions/2026-12-06-psychology-existing-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ef0a781ed435c749d43b9238946c50527f0116d4/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/Psychology2e_OpenStax.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ef0a781ed435c749d43b9238946c50527f0116d4/latex-editions/2026-12-06-psychology-existing-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-psychology-emerging-adulthood-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-psychology-emerging-adulthood-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-psychology-emerging-adulthood-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/Psychology2e_OpenStax.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-psychology-emerging-adulthood-continuous/answers.pdf"
       }
     ],
     "gtm-002": [
@@ -977,14 +977,14 @@
     ],
     "qf-mathfinance": [
       {
-        "title": "Capiński、Zastawniak《金融数学：金融工程导论》第一版 · 既有译稿连续版",
-        "scope": "原件 PDF 13–108 与第 109 页 §5.2.1 前，印刷页 1–96 与第 97 页相应部分。",
+        "title": "Capiński、Zastawniak《金融数学：金融工程导论》第一版 · 至练习 5.9",
+        "scope": "新增 5.2.1 起始至印刷页 102 的练习 5.9，含例 5.5–5.8、定理 5.2、命题 5.3–5.4 及图 5.1。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ef0a781ed435c749d43b9238946c50527f0116d4/latex-editions/2026-12-06-capinski-existing-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ef0a781ed435c749d43b9238946c50527f0116d4/latex-editions/2026-12-06-capinski-existing-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ef0a781ed435c749d43b9238946c50527f0116d4/latex-editions/2026-12-06-capinski-existing-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ef0a781ed435c749d43b9238946c50527f0116d4/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ef0a781ed435c749d43b9238946c50527f0116d4/latex-editions/2026-12-06-capinski-existing-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-capinski-through-exercise-5.9-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-capinski-through-exercise-5.9-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-capinski-through-exercise-5.9-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-capinski-through-exercise-5.9-continuous/answers.pdf"
       }
     ],
     "upload-735648158": [
@@ -1082,14 +1082,14 @@
     ],
     "qf-investmentscience": [
       {
-        "title": "Luenberger《投资科学》第二版 · 既有译稿连续版",
-        "scope": "原件 PDF 29–100 及第 101 页至第 3 章习题 15，印刷页 1–72 及第 73 页相应部分。",
+        "title": "Luenberger《投资科学》第二版 · 第 3 章末",
+        "scope": "续排第 3 章习题 16–20、表 3.9 及 13 条参考文献，正文和章末习题均到第 3 章末。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ef0a781ed435c749d43b9238946c50527f0116d4/latex-editions/2026-12-06-luenberger-existing-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ef0a781ed435c749d43b9238946c50527f0116d4/latex-editions/2026-12-06-luenberger-existing-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ef0a781ed435c749d43b9238946c50527f0116d4/latex-editions/2026-12-06-luenberger-existing-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ef0a781ed435c749d43b9238946c50527f0116d4/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ef0a781ed435c749d43b9238946c50527f0116d4/latex-editions/2026-12-06-luenberger-existing-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-luenberger-ch03-exercises-through-20-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-luenberger-ch03-exercises-through-20-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-luenberger-ch03-exercises-through-20-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-luenberger-ch03-exercises-through-20-continuous/answers.pdf"
       }
     ],
     "bd-8395f525eab9": [
