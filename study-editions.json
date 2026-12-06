@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 7 章正文中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 7 章中文连续版",
         "sample": false,
-        "scope": "新增第 7 章正文及图 7.1–7.6，覆盖最小生成树的唯一性、割性质、Borůvka、Jarník（Prim）和 Kruskal 算法。第 7 章习题待补。 正文 122 页，题解 93 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/19efeb65adf4b725e3c03750d13e74c3d57dc884/latex-editions/2026-12-06-erickson-mst-body/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/19efeb65adf4b725e3c03750d13e74c3d57dc884/latex-editions/2026-12-06-erickson-mst-body/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/19efeb65adf4b725e3c03750d13e74c3d57dc884/latex-editions/2026-12-06-erickson-mst-body/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/19efeb65adf4b725e3c03750d13e74c3d57dc884/latex-editions/2026-12-06-erickson-mst-body/erickson/original-and-edition.pdf"
+        "scope": "第 7 章正文、图 7.1–7.7、瓶颈距离示意图及习题 1–10 和全部小问译排、详解齐全。题解包含生成树唯一性、第二小与前 k 小生成树、线性时间瓶颈路径以及并查集变体的反例。 正文 125 页，题解 98 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6a529af7017fc6795fd09dba4aefd648239eaf17/latex-editions/2026-12-06-erickson-mst-complete/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6a529af7017fc6795fd09dba4aefd648239eaf17/latex-editions/2026-12-06-erickson-mst-complete/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6a529af7017fc6795fd09dba4aefd648239eaf17/latex-editions/2026-12-06-erickson-mst-complete/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6a529af7017fc6795fd09dba4aefd648239eaf17/latex-editions/2026-12-06-erickson-mst-complete/erickson/original-and-edition.pdf"
       }
     ]
   }
