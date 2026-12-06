@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 8 章正文中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 8 章习题 10 中文连续版",
         "sample": false,
-        "scope": "新增第 8.5–8.7 节，涵盖有向无环图动态规划、Dijkstra、Bellman–Ford 与 Moore 队列算法。第 8 章全部正文及图 8.1–8.17 已排，习题待补。 正文 137 页，题解 98 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e9f9bf27088f6545d7f2d169719d7b1f7fc5e813/latex-editions/2026-12-06-erickson-shortest-body/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e9f9bf27088f6545d7f2d169719d7b1f7fc5e813/latex-editions/2026-12-06-erickson-shortest-body/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e9f9bf27088f6545d7f2d169719d7b1f7fc5e813/latex-editions/2026-12-06-erickson-shortest-body/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e9f9bf27088f6545d7f2d169719d7b1f7fc5e813/latex-editions/2026-12-06-erickson-shortest-body/erickson/original-and-edition.pdf"
+        "scope": "新增第 8 章习题 0–10 及全部小问。题解覆盖替代路径、负环查找和传播、Dijkstra 的指数下界，并附 Ford 任意选边与整批出边扫描的严格区分与构造验证。 正文 139 页，题解 105 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b5f67fafd7963ebab67097218791c74c2a2f3bd6/latex-editions/2026-12-06-erickson-shortest-exercises-a/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b5f67fafd7963ebab67097218791c74c2a2f3bd6/latex-editions/2026-12-06-erickson-shortest-exercises-a/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b5f67fafd7963ebab67097218791c74c2a2f3bd6/latex-editions/2026-12-06-erickson-shortest-exercises-a/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b5f67fafd7963ebab67097218791c74c2a2f3bd6/latex-editions/2026-12-06-erickson-shortest-exercises-a/erickson/original-and-edition.pdf"
       }
     ],
     "p101-011": [
