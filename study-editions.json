@@ -1283,13 +1283,13 @@
     ],
     "algo-competition-training-guide": [
       {
-        "title": "《算法竞赛入门经典——训练指南》 · LaTeX 第 1–6 章重排",
+        "title": "《算法竞赛入门经典——训练指南》 · LaTeX 正文与附录重排",
         "sample": false,
-        "scope": "第 1–6 章重排，含 159 个例题与 312 幅原编号图。已辨认全书 392 个独立题号，383 道有详解，3 道有原理说明；第 6 章 67 道有 66 道详解。 重排 307 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6ce155662df987bd3bb89afa5b77d4531c500c20/latex-editions/2026-12-06-liu-training-ch06-complete-body/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6ce155662df987bd3bb89afa5b77d4531c500c20/latex-editions/2026-12-06-liu-training-ch06-complete-body/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6ce155662df987bd3bb89afa5b77d4531c500c20/latex-editions/2026-12-06-liu-training-ch06-complete-body/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6ce155662df987bd3bb89afa5b77d4531c500c20/latex-editions/2026-12-06-liu-training-ch06-complete-body/original-and-edition.pdf"
+        "scope": "正文与附录重排，含 159 个例题与 312 幅原编号图。已辨认全书 392 个独立题号，389 道有详解，3 道有原理说明；第 6 章 67 道全部详解。 重排 338 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4760da03ad2bf7a9f77a6b9d277e2500ba942a6d/latex-editions/2026-12-06-liu-training-reflow-and-appendices/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4760da03ad2bf7a9f77a6b9d277e2500ba942a6d/latex-editions/2026-12-06-liu-training-reflow-and-appendices/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4760da03ad2bf7a9f77a6b9d277e2500ba942a6d/latex-editions/2026-12-06-liu-training-reflow-and-appendices/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4760da03ad2bf7a9f77a6b9d277e2500ba942a6d/latex-editions/2026-12-06-liu-training-reflow-and-appendices/original-and-edition.pdf"
       }
     ],
     "p101-002": [
