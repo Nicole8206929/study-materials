@@ -1283,13 +1283,13 @@
     ],
     "algo-competition-training-guide": [
       {
-        "title": "《算法竞赛入门经典——训练指南》 · 至第 2.8 节 LaTeX 重排",
+        "title": "《算法竞赛入门经典——训练指南》 · 第 1、2 章 LaTeX 重排",
         "sample": false,
-        "scope": "已重排第 1 章至第 2 章习题的组合游戏部分，核对了 60 个例题、109 幅图。附第 1 章 105 道和第 2 章 57 道练习详解。第 2 章两条安全相关题目给出数学原理或防御说明。 重排 133 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/807e5e4698ec9bdc9de579e0bc887336c1bfffd6/latex-editions/2026-12-06-liu-training-ch02i/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/807e5e4698ec9bdc9de579e0bc887336c1bfffd6/latex-editions/2026-12-06-liu-training-ch02i/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/807e5e4698ec9bdc9de579e0bc887336c1bfffd6/latex-editions/2026-12-06-liu-training-ch02i/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/807e5e4698ec9bdc9de579e0bc887336c1bfffd6/latex-editions/2026-12-06-liu-training-ch02i/original-and-edition.pdf"
+        "scope": "第 1、2 章正文已重排，保留 60 个例题与 113 幅原编号图。195 道独立练习中 190 道有详解，两题附安全原理或防御说明，三题待核完整竞赛题面。 重排 137 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/abb479b734fcfa6c4e5a0858ccd90315013aaf41/latex-editions/2026-12-06-liu-training-ch02-complete/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/abb479b734fcfa6c4e5a0858ccd90315013aaf41/latex-editions/2026-12-06-liu-training-ch02-complete/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/abb479b734fcfa6c4e5a0858ccd90315013aaf41/latex-editions/2026-12-06-liu-training-ch02-complete/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/abb479b734fcfa6c4e5a0858ccd90315013aaf41/latex-editions/2026-12-06-liu-training-ch02-complete/original-and-edition.pdf"
       }
     ],
     "p101-002": [
