@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 8 章习题 10 中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 8 章中文连续版",
         "sample": false,
-        "scope": "新增第 8 章习题 0–10 及全部小问。题解覆盖替代路径、负环查找和传播、Dijkstra 的指数下界，并附 Ford 任意选边与整批出边扫描的严格区分与构造验证。 正文 139 页，题解 105 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b5f67fafd7963ebab67097218791c74c2a2f3bd6/latex-editions/2026-12-06-erickson-shortest-exercises-a/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b5f67fafd7963ebab67097218791c74c2a2f3bd6/latex-editions/2026-12-06-erickson-shortest-exercises-a/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b5f67fafd7963ebab67097218791c74c2a2f3bd6/latex-editions/2026-12-06-erickson-shortest-exercises-a/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b5f67fafd7963ebab67097218791c74c2a2f3bd6/latex-editions/2026-12-06-erickson-shortest-exercises-a/erickson/original-and-edition.pdf"
+        "scope": "第 8 章全部正文、图 8.1–8.18、习题 0–26 及全部小问译排、详解齐全。新增习题 11–26，含有限状态路径、公交时刻、乘积概率与期望，以及两幅锐角迷宫路线。 正文 142 页，题解 110 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/82978d69ad3721ac4abcb06eb804c50f0e10bbca/latex-editions/2026-12-06-erickson-shortest-complete/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/82978d69ad3721ac4abcb06eb804c50f0e10bbca/latex-editions/2026-12-06-erickson-shortest-complete/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/82978d69ad3721ac4abcb06eb804c50f0e10bbca/latex-editions/2026-12-06-erickson-shortest-complete/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/82978d69ad3721ac4abcb06eb804c50f0e10bbca/latex-editions/2026-12-06-erickson-shortest-complete/erickson/original-and-edition.pdf"
       }
     ],
     "p101-011": [
