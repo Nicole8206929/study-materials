@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 前言与第 0 章中文译排",
+        "title": "《算法（Jeff Erickson）》 · 卷首至 1.6 中文连续版",
         "sample": false,
-        "scope": "版权页、题献、前言及第 0 章全章。涵盖格子乘法、倍增折半、尺规乘除、席位分配、规格说明和复杂度分析。五道原题及全部小问详解。 正文 14 页，题解 3 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e0b776303418d22b6b955ce719ba0b5706feaa1f/latex-editions/2026-12-06-erickson-introduction/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e0b776303418d22b6b955ce719ba0b5706feaa1f/latex-editions/2026-12-06-erickson-introduction/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e0b776303418d22b6b955ce719ba0b5706feaa1f/latex-editions/2026-12-06-erickson-introduction/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e0b776303418d22b6b955ce719ba0b5706feaa1f/latex-editions/2026-12-06-erickson-introduction/erickson/original-and-edition.pdf"
+        "scope": "版权、题献、前言、第 0 章全章与第 1 章 1.1–1.6。新增河内塔、归并排序、快速排序与分治的一般模式，题解含逐步循环不变量证明。 正文 19 页，题解 4 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/772d31892f3496cc38af0c5d8973075ce7695613/latex-editions/2026-12-06-erickson-recursion-part-one/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/772d31892f3496cc38af0c5d8973075ce7695613/latex-editions/2026-12-06-erickson-recursion-part-one/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/772d31892f3496cc38af0c5d8973075ce7695613/latex-editions/2026-12-06-erickson-recursion-part-one/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/772d31892f3496cc38af0c5d8973075ce7695613/latex-editions/2026-12-06-erickson-recursion-part-one/erickson/original-and-edition.pdf"
       }
     ]
   }
