@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 4 章中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 5 章正文中文连续版",
         "sample": false,
-        "scope": "卷首、第 0–4 章和独立题解。第 4 章的 25 道题均覆盖各小问，原题中的比例阈值及滑雪板代价含义已校注。第 1 章 19(c–e) 紧界保留待补。第 1 章 19(c–e) 保留待补。 正文 86 页，题解 70 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/067d2230c2400d23434d681674cd9a46181fb02e/latex-editions/2026-12-06-erickson-greedy-chapter/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/067d2230c2400d23434d681674cd9a46181fb02e/latex-editions/2026-12-06-erickson-greedy-chapter/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/067d2230c2400d23434d681674cd9a46181fb02e/latex-editions/2026-12-06-erickson-greedy-chapter/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/067d2230c2400d23434d681674cd9a46181fb02e/latex-editions/2026-12-06-erickson-greedy-chapter/erickson/original-and-edition.pdf"
+        "scope": "卷首、第 0–4 章及第 5 章正文，含图 5.1–5.13、数据结构对照表、搜索和图归约。独立题解覆盖第 0–4 章。第 1 章 19(c–e) 保留待补。 正文 95 页，题解 70 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bbe6af396da85cc294056fac9c84516039c3e82f/latex-editions/2026-12-06-erickson-graph-body/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/bbe6af396da85cc294056fac9c84516039c3e82f/latex-editions/2026-12-06-erickson-graph-body/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bbe6af396da85cc294056fac9c84516039c3e82f/latex-editions/2026-12-06-erickson-graph-body/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/bbe6af396da85cc294056fac9c84516039c3e82f/latex-editions/2026-12-06-erickson-graph-body/erickson/original-and-edition.pdf"
       }
     ]
   }
