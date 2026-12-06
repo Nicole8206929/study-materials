@@ -1001,13 +1001,13 @@
     ],
     "ai-mml": [
       {
-        "title": "《机器学习的数学》 · 卷首至 12.2 中文连续版",
+        "title": "《机器学习的数学》 · 全册中文译排",
         "sample": false,
-        "scope": "卷首、第 1–11 章与第 12 章至 12.2.5。新增分离超平面、两种间隔归一方式、硬间隔与软间隔。 正文 233 页，题解 41 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c7725750123dff8ecf8df7dacede4f0bb026e763/latex-editions/2026-12-06-mml-primal-svm/mml/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c7725750123dff8ecf8df7dacede4f0bb026e763/latex-editions/2026-12-06-mml-primal-svm/mml/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c7725750123dff8ecf8df7dacede4f0bb026e763/latex-editions/2026-12-06-mml-primal-svm/mml/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c7725750123dff8ecf8df7dacede4f0bb026e763/latex-editions/2026-12-06-mml-primal-svm/mml/original-and-edition.pdf"
+        "scope": "卷首、全 12 章、261 条参考文献、460 条双语索引。第 2–7 章全部编号习题，其他各章含例题或概念验算。 正文 265 页，题解 42 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2e711f684f2d940e138cc94033a1fc19804cf150/latex-editions/2026-12-06-mml-complete/mml/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2e711f684f2d940e138cc94033a1fc19804cf150/latex-editions/2026-12-06-mml-complete/mml/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2e711f684f2d940e138cc94033a1fc19804cf150/latex-editions/2026-12-06-mml-complete/mml/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2e711f684f2d940e138cc94033a1fc19804cf150/latex-editions/2026-12-06-mml-complete/mml/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
