@@ -954,13 +954,13 @@
     ],
     "cph-laaksonen": [
       {
-        "title": "《算法竞赛手册》 · 卷首与第 1–20 章中文连续版",
+        "title": "《算法竞赛手册》 · 卷首与第 1–21 章中文连续版",
         "sample": false,
-        "scope": "卷首、原书目录和第 1–20 章，附原例与思考题详解。第 20 章含最大流最小割、不相交路径、二分匹配和两种路径覆盖。 正文 120 页，题解 29 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/32d1c7d3cb3abf46208b32a99fc9cf3be83b7c75/latex-editions/2026-12-06-computing-flow-and-optimization/cph/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/32d1c7d3cb3abf46208b32a99fc9cf3be83b7c75/latex-editions/2026-12-06-computing-flow-and-optimization/cph/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/32d1c7d3cb3abf46208b32a99fc9cf3be83b7c75/latex-editions/2026-12-06-computing-flow-and-optimization/cph/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/32d1c7d3cb3abf46208b32a99fc9cf3be83b7c75/latex-editions/2026-12-06-computing-flow-and-optimization/cph/original-and-edition.pdf"
+        "scope": "卷首、原书目录和第 1–21 章，附原例与思考题详解。第 21 章含素数与因子、模运算、不定方程和中国剩余定理。 正文 125 页，题解 30 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4c4abf93d78b1f6a179d67f4499e7528e66a8683/latex-editions/2026-12-06-computing-number-theory-lagrange/cph/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4c4abf93d78b1f6a179d67f4499e7528e66a8683/latex-editions/2026-12-06-computing-number-theory-lagrange/cph/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4c4abf93d78b1f6a179d67f4499e7528e66a8683/latex-editions/2026-12-06-computing-number-theory-lagrange/cph/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4c4abf93d78b1f6a179d67f4499e7528e66a8683/latex-editions/2026-12-06-computing-number-theory-lagrange/cph/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
@@ -1001,13 +1001,13 @@
     ],
     "ai-mml": [
       {
-        "title": "《机器学习的数学》 · 卷首至 7.1 中文连续版",
+        "title": "《机器学习的数学》 · 卷首至 7.2 中文连续版",
         "sample": false,
-        "scope": "卷首、第 1–6 章和第 7 章章首至 7.1。独立题解补齐 7.1–7.11 全部原题及小问。 正文 150 页，题解 39 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/32d1c7d3cb3abf46208b32a99fc9cf3be83b7c75/latex-editions/2026-12-06-computing-flow-and-optimization/mml/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/32d1c7d3cb3abf46208b32a99fc9cf3be83b7c75/latex-editions/2026-12-06-computing-flow-and-optimization/mml/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/32d1c7d3cb3abf46208b32a99fc9cf3be83b7c75/latex-editions/2026-12-06-computing-flow-and-optimization/mml/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/32d1c7d3cb3abf46208b32a99fc9cf3be83b7c75/latex-editions/2026-12-06-computing-flow-and-optimization/mml/original-and-edition.pdf"
+        "scope": "卷首、第 1–6 章和第 7 章章首至 7.2。独立题解覆盖 7.1–7.11 全部原题及小问。 正文 153 页，题解 39 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4c4abf93d78b1f6a179d67f4499e7528e66a8683/latex-editions/2026-12-06-computing-number-theory-lagrange/mml/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4c4abf93d78b1f6a179d67f4499e7528e66a8683/latex-editions/2026-12-06-computing-number-theory-lagrange/mml/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4c4abf93d78b1f6a179d67f4499e7528e66a8683/latex-editions/2026-12-06-computing-number-theory-lagrange/mml/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4c4abf93d78b1f6a179d67f4499e7528e66a8683/latex-editions/2026-12-06-computing-number-theory-lagrange/mml/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
