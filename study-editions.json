@@ -1229,6 +1229,17 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/391b3d9e93d5b295832b4da67f341b3793bbfa1a/latex-editions/2026-12-06-axler-5a-continuous/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/391b3d9e93d5b295832b4da67f341b3793bbfa1a/latex-editions/2026-12-06-axler-5a-continuous/original-and-edition.pdf"
       }
+    ],
+    "algo-erickson": [
+      {
+        "title": "《算法（Jeff Erickson）》 · 前言与第 0 章中文译排",
+        "sample": false,
+        "scope": "版权页、题献、前言及第 0 章全章。涵盖格子乘法、倍增折半、尺规乘除、席位分配、规格说明和复杂度分析。五道原题及全部小问详解。 正文 14 页，题解 3 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e0b776303418d22b6b955ce719ba0b5706feaa1f/latex-editions/2026-12-06-erickson-introduction/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e0b776303418d22b6b955ce719ba0b5706feaa1f/latex-editions/2026-12-06-erickson-introduction/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e0b776303418d22b6b955ce719ba0b5706feaa1f/latex-editions/2026-12-06-erickson-introduction/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e0b776303418d22b6b955ce719ba0b5706feaa1f/latex-editions/2026-12-06-erickson-introduction/erickson/original-and-edition.pdf"
+      }
     ]
   }
 }
