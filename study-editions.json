@@ -954,13 +954,13 @@
     ],
     "cph-laaksonen": [
       {
-        "title": "《算法竞赛手册》 · 卷首与第 1–16 章中文连续版",
+        "title": "《算法竞赛手册》 · 卷首与第 1–17 章中文连续版",
         "sample": false,
-        "scope": "卷首、原书目录和第 1–16 章，附原例与思考题详解。第 16 章含拓扑排序、无环图上的动态规划、后继路径与判环。 正文 100 页，题解 24 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e065f83a3d4d697ccd580c821c0b12d90f9d0a2a/latex-editions/2026-12-06-computing-directed-graphs-statistics/cph/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e065f83a3d4d697ccd580c821c0b12d90f9d0a2a/latex-editions/2026-12-06-computing-directed-graphs-statistics/cph/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e065f83a3d4d697ccd580c821c0b12d90f9d0a2a/latex-editions/2026-12-06-computing-directed-graphs-statistics/cph/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e065f83a3d4d697ccd580c821c0b12d90f9d0a2a/latex-editions/2026-12-06-computing-directed-graphs-statistics/cph/original-and-edition.pdf"
+        "scope": "卷首、原书目录和第 1–17 章，附原例与思考题详解。第 17 章含强连通分量、Kosaraju 算法与 2SAT。 正文 103 页，题解 25 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/fcf94f857014c2f9b7d4152f2d466e9e5a8682ea/latex-editions/2026-12-06-computing-connectivity-gaussians/cph/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/fcf94f857014c2f9b7d4152f2d466e9e5a8682ea/latex-editions/2026-12-06-computing-connectivity-gaussians/cph/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/fcf94f857014c2f9b7d4152f2d466e9e5a8682ea/latex-editions/2026-12-06-computing-connectivity-gaussians/cph/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/fcf94f857014c2f9b7d4152f2d466e9e5a8682ea/latex-editions/2026-12-06-computing-connectivity-gaussians/cph/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
@@ -1001,13 +1001,13 @@
     ],
     "ai-mml": [
       {
-        "title": "《机器学习的数学》 · 卷首至 6.4 中文连续版",
+        "title": "《机器学习的数学》 · 卷首至 6.5 中文连续版",
         "sample": false,
-        "scope": "卷首、第 1–5 章与第 6 章章首至 6.4。独立题解收录第 6 章 6.1–6.13 的全部原题及小问。 正文 127 页，题解 35 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e065f83a3d4d697ccd580c821c0b12d90f9d0a2a/latex-editions/2026-12-06-computing-directed-graphs-statistics/mml/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e065f83a3d4d697ccd580c821c0b12d90f9d0a2a/latex-editions/2026-12-06-computing-directed-graphs-statistics/mml/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e065f83a3d4d697ccd580c821c0b12d90f9d0a2a/latex-editions/2026-12-06-computing-directed-graphs-statistics/mml/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e065f83a3d4d697ccd580c821c0b12d90f9d0a2a/latex-editions/2026-12-06-computing-directed-graphs-statistics/mml/original-and-edition.pdf"
+        "scope": "卷首、第 1–5 章与第 6 章章首至 6.5。独立题解收录第 6 章 6.1–6.13 的全部原题及小问。 正文 133 页，题解 35 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/fcf94f857014c2f9b7d4152f2d466e9e5a8682ea/latex-editions/2026-12-06-computing-connectivity-gaussians/mml/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/fcf94f857014c2f9b7d4152f2d466e9e5a8682ea/latex-editions/2026-12-06-computing-connectivity-gaussians/mml/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/fcf94f857014c2f9b7d4152f2d466e9e5a8682ea/latex-editions/2026-12-06-computing-connectivity-gaussians/mml/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/fcf94f857014c2f9b7d4152f2d466e9e5a8682ea/latex-editions/2026-12-06-computing-connectivity-gaussians/mml/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
