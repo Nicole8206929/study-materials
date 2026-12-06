@@ -3864,64 +3864,14 @@
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/f44d3838255eb4b43ec25e65697cf2858b9bd652/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
       },
       {
-        "title": "Stein《傅里叶分析导论》 · 第 4 章第 1 节",
-        "scope": "原书 PDF 117–121、122 至第 2 节前，章首页及印刷页 101–105。等周不等式、原图 1、式 (1)–(4) 和取等补证。",
+        "title": "Stein《傅里叶分析导论》 · 第 4 章连续版",
+        "scope": "原书 PDF 117–145。连续译排 16 页，独立题解 15 页，含 13 道习题、6 道问题及各小问和 10 项正文补证。合订 342 页。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/754e690ed6cc96b157d9c98a0ac6080675e00a91/latex-editions/2026-12-03-stein-fourier-chapter4-isoperimetric/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/754e690ed6cc96b157d9c98a0ac6080675e00a91/latex-editions/2026-12-03-stein-fourier-chapter4-isoperimetric/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/754e690ed6cc96b157d9c98a0ac6080675e00a91/latex-editions/2026-12-03-stein-fourier-chapter4-isoperimetric/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/754e690ed6cc96b157d9c98a0ac6080675e00a91/latex-editions/2026-12-03-stein-fourier-chapter4-isoperimetric/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/754e690ed6cc96b157d9c98a0ac6080675e00a91/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
-      },
-      {
-        "title": "Stein《傅里叶分析导论》 · 第 4 章第 2 节",
-        "scope": "原书 PDF 122 第 2 节起至 130 第 3 节前，印刷页 105–113。Weyl 等分布定理、判据、图 2–4 与正文留问补证。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5920e8b4e60bdd54d2345b13d38f542718ca3a5c/latex-editions/2026-12-03-stein-fourier-chapter4-weyl/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5920e8b4e60bdd54d2345b13d38f542718ca3a5c/latex-editions/2026-12-03-stein-fourier-chapter4-weyl/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5920e8b4e60bdd54d2345b13d38f542718ca3a5c/latex-editions/2026-12-03-stein-fourier-chapter4-weyl/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5920e8b4e60bdd54d2345b13d38f542718ca3a5c/latex-editions/2026-12-03-stein-fourier-chapter4-weyl/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/5920e8b4e60bdd54d2345b13d38f542718ca3a5c/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
-      },
-      {
-        "title": "Stein《傅里叶分析导论》 · 第 4 章第 3 节",
-        "scope": "原书 PDF 130 第 3 节起至 135 第 4 节前，印刷页 113–118。间隙级数、原图 5、延迟平均与处处不可微的证明。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3aa12b59e06cd9ca632e1518b8d9b178200827c3/latex-editions/2026-12-03-stein-fourier-chapter4-nowhere/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3aa12b59e06cd9ca632e1518b8d9b178200827c3/latex-editions/2026-12-03-stein-fourier-chapter4-nowhere/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3aa12b59e06cd9ca632e1518b8d9b178200827c3/latex-editions/2026-12-03-stein-fourier-chapter4-nowhere/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3aa12b59e06cd9ca632e1518b8d9b178200827c3/latex-editions/2026-12-03-stein-fourier-chapter4-nowhere/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/3aa12b59e06cd9ca632e1518b8d9b178200827c3/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
-      },
-      {
-        "title": "Stein《傅里叶分析导论》 · 第 4 章第 4 节",
-        "scope": "原书 PDF 135 第 4 节起至 137 第 5 节前，印刷页 118–120。圆周热方程、分离变量、热核与卷积，附周期模式补证。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c3821a96f14795965efe483f14f665e8e9041a04/latex-editions/2026-12-03-stein-fourier-chapter4-heat/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c3821a96f14795965efe483f14f665e8e9041a04/latex-editions/2026-12-03-stein-fourier-chapter4-heat/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c3821a96f14795965efe483f14f665e8e9041a04/latex-editions/2026-12-03-stein-fourier-chapter4-heat/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c3821a96f14795965efe483f14f665e8e9041a04/latex-editions/2026-12-03-stein-fourier-chapter4-heat/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c3821a96f14795965efe483f14f665e8e9041a04/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
-      },
-      {
-        "title": "Stein《傅里叶分析导论》 · 第 4 章习题 1–13",
-        "scope": "原书 PDF 137 第 5 节起至 142 第 6 节前，印刷页 120–125。全部 13 题、小问、图 6、脚注 1 与独立题解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/0c72e9ea1ab9b1f6c29ed31f3097c860008ec880/latex-editions/2026-12-03-stein-fourier-chapter4-exercises/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/0c72e9ea1ab9b1f6c29ed31f3097c860008ec880/latex-editions/2026-12-03-stein-fourier-chapter4-exercises/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/0c72e9ea1ab9b1f6c29ed31f3097c860008ec880/latex-editions/2026-12-03-stein-fourier-chapter4-exercises/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/0c72e9ea1ab9b1f6c29ed31f3097c860008ec880/latex-editions/2026-12-03-stein-fourier-chapter4-exercises/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/0c72e9ea1ab9b1f6c29ed31f3097c860008ec880/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
-      },
-      {
-        "title": "Stein《傅里叶分析导论》 · 第 4 章问题 1–6",
-        "scope": "原书 PDF 142 第 6 节起至 145 章末，印刷页 125–128。六道问题及全部小问，含三道带星题、图 7、延迟平均及完整补解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3e959762511c67505c54f9b29e62a821e792c29d/latex-editions/2026-12-03-stein-fourier-chapter4-problems/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3e959762511c67505c54f9b29e62a821e792c29d/latex-editions/2026-12-03-stein-fourier-chapter4-problems/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3e959762511c67505c54f9b29e62a821e792c29d/latex-editions/2026-12-03-stein-fourier-chapter4-problems/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3e959762511c67505c54f9b29e62a821e792c29d/latex-editions/2026-12-03-stein-fourier-chapter4-problems/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/3e959762511c67505c54f9b29e62a821e792c29d/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/10c5822a62c70ab6da11830292b80342dee9c90a/latex-editions/2026-12-06-stein-fourier-chapter4-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/10c5822a62c70ab6da11830292b80342dee9c90a/latex-editions/2026-12-06-stein-fourier-chapter4-continuous/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/10c5822a62c70ab6da11830292b80342dee9c90a/latex-editions/2026-12-06-stein-fourier-chapter4-continuous/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/10c5822a62c70ab6da11830292b80342dee9c90a/latex-editions/2026-12-06-stein-fourier-chapter4-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/10c5822a62c70ab6da11830292b80342dee9c90a/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
       },
       {
         "title": "Stein《傅里叶分析导论》 · 第 5 章开篇及第 1.1–1.2 节",
