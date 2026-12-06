@@ -1001,13 +1001,13 @@
     ],
     "ai-mml": [
       {
-        "title": "《机器学习的数学》 · 卷首与第 1–9 章中文连续版",
+        "title": "《机器学习的数学》 · 卷首至 10.3 中文连续版",
         "sample": false,
-        "scope": "卷首与第 1–9 章，含线性回归全章及第 9 章独立算例校核。独立题解保留第 2–7 章原题。 正文 198 页，题解 40 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/25e978dfa741216c201de4dc5f58dc8842ca6c59/latex-editions/2026-12-06-mml-linear-regression/mml/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/25e978dfa741216c201de4dc5f58dc8842ca6c59/latex-editions/2026-12-06-mml-linear-regression/mml/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/25e978dfa741216c201de4dc5f58dc8842ca6c59/latex-editions/2026-12-06-mml-linear-regression/mml/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/25e978dfa741216c201de4dc5f58dc8842ca6c59/latex-editions/2026-12-06-mml-linear-regression/mml/original-and-edition.pdf"
+        "scope": "卷首、第 1–9 章与第 10 章至 10.3。新增主成分分析的最大方差与最小重构误差两种推导。 正文 206 页，题解 40 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f2996c5529740e9134d849a78bfc73d19acca6e4/latex-editions/2026-12-06-mml-principal-subspace/mml/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f2996c5529740e9134d849a78bfc73d19acca6e4/latex-editions/2026-12-06-mml-principal-subspace/mml/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f2996c5529740e9134d849a78bfc73d19acca6e4/latex-editions/2026-12-06-mml-principal-subspace/mml/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f2996c5529740e9134d849a78bfc73d19acca6e4/latex-editions/2026-12-06-mml-principal-subspace/mml/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
