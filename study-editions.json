@@ -1082,14 +1082,14 @@
     ],
     "qf-investmentscience": [
       {
-        "title": "Luenberger《投资科学》第 2 版 · 中文连续版至 4.2",
-        "scope": "新增第 4 章章首、4.1 收益率曲线、4.2 期限结构及第 4 章习题 3。",
+        "title": "Luenberger《投资科学》第 2 版 · 中文连续版至 4.3",
+        "scope": "新增 4.3「远期利率」、脚注、例 4.4、第 4 章习题 1–2。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f6f833a14ce906135ab4a1d88072f30fca69e5e1/latex-editions/2026-12-06-luenberger-through-section-4.2-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f6f833a14ce906135ab4a1d88072f30fca69e5e1/latex-editions/2026-12-06-luenberger-through-section-4.2-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f6f833a14ce906135ab4a1d88072f30fca69e5e1/latex-editions/2026-12-06-luenberger-through-section-4.2-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/f6f833a14ce906135ab4a1d88072f30fca69e5e1/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f6f833a14ce906135ab4a1d88072f30fca69e5e1/latex-editions/2026-12-06-luenberger-through-section-4.2-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e7f9dc2e652cc04053bfe4ee601507d135e9ccfe/latex-editions/2026-12-06-luenberger-through-section-4.3-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e7f9dc2e652cc04053bfe4ee601507d135e9ccfe/latex-editions/2026-12-06-luenberger-through-section-4.3-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e7f9dc2e652cc04053bfe4ee601507d135e9ccfe/latex-editions/2026-12-06-luenberger-through-section-4.3-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e7f9dc2e652cc04053bfe4ee601507d135e9ccfe/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e7f9dc2e652cc04053bfe4ee601507d135e9ccfe/latex-editions/2026-12-06-luenberger-through-section-4.3-continuous/answers.pdf"
       }
     ],
     "bd-8395f525eab9": [
