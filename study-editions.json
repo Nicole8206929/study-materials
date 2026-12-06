@@ -1220,14 +1220,14 @@
     ],
     "bd-27c9e8e282ec": [
       {
-        "title": "Axler《Linear Algebra Done Right》第四版 · 第 1–3 章连续版",
-        "scope": "原书 PDF 第 15–132 页、印刷页 1–118。正文 77 页，241 道原题详解 74 页，合订 481 页。",
+        "title": "Axler《Linear Algebra Done Right》第四版 · 第 1–4 章连续版",
+        "scope": "原书 PDF 第 15–145 页、印刷页 1–131。正文 85 页，255 道原题详解 79 页，合订 489 页。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/60686b75f2eb43902312b939ecb3b9b78fcd4147/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/%E5%9F%BA%E7%A1%80%E7%AF%87/LADR4e.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9519a718c54c049724d3c3df50f7e3a8312ce0e9/latex-editions/2026-12-06-axler-3f-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9519a718c54c049724d3c3df50f7e3a8312ce0e9/latex-editions/2026-12-06-axler-3f-continuous/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9519a718c54c049724d3c3df50f7e3a8312ce0e9/latex-editions/2026-12-06-axler-3f-continuous/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9519a718c54c049724d3c3df50f7e3a8312ce0e9/latex-editions/2026-12-06-axler-3f-continuous/original-and-edition.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/22ce7a9af55c6ffeb76d47354c8942f6123fe9d4/latex-editions/2026-12-06-axler-4-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/22ce7a9af55c6ffeb76d47354c8942f6123fe9d4/latex-editions/2026-12-06-axler-4-continuous/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/22ce7a9af55c6ffeb76d47354c8942f6123fe9d4/latex-editions/2026-12-06-axler-4-continuous/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/22ce7a9af55c6ffeb76d47354c8942f6123fe9d4/latex-editions/2026-12-06-axler-4-continuous/original-and-edition.pdf"
       }
     ]
   }
