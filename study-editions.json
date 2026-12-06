@@ -3,13 +3,13 @@
   "books": {
     "ods-cpp-morin": [
       {
-        "title": "《开放数据结构》· 中文连续重排与题解",
-        "scope": "C++ 版卷首、第 1–14 章、文献与索引。题解保留 166 道全解和 5.2(2)、5.11 两处部分解答。 正文 181 页，题解 136 页。",
+        "title": "《开放数据结构》 · C++ 版全卷正文及题解补充",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cf2a9a5503f3f13b3694f5ce0ffcaaf3091d6e87/latex-editions/2026-12-06-computing-reflow/ods/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cf2a9a5503f3f13b3694f5ce0ffcaaf3091d6e87/latex-editions/2026-12-06-computing-reflow/ods/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cf2a9a5503f3f13b3694f5ce0ffcaaf3091d6e87/latex-editions/2026-12-06-computing-reflow/ods/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cf2a9a5503f3f13b3694f5ce0ffcaaf3091d6e87/latex-editions/2026-12-06-computing-reflow/ods/original-and-edition.pdf"
+        "scope": "卷首、第 1–14 章、参考文献与索引。166 道原题全解。5.2(2) 增补四位数模型，5.11 增补抽象桶长实验及防护复核。 正文 181 页，题解 137 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/ods/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/ods/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/ods/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/ods/original-and-edition.pdf"
       }
     ],
     "upload-735647630": [
@@ -954,13 +954,13 @@
     ],
     "cph-laaksonen": [
       {
-        "title": "《算法竞赛手册》 · 第 1–12 章中文连续版",
+        "title": "《算法竞赛手册》 · 书前与第 1–13 章中文连续版",
         "sample": false,
-        "scope": "第二部分题页及印刷页 3–122 的第 1–12 章已译范围。题解含原例复核及此前两道无编号思考题。 正文 77 页，题解 20 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a5bca2e27e2c520e1af4234e4f7f22e6a40a0069/latex-editions/2026-12-06-computing-continuation/cph/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a5bca2e27e2c520e1af4234e4f7f22e6a40a0069/latex-editions/2026-12-06-computing-continuation/cph/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a5bca2e27e2c520e1af4234e4f7f22e6a40a0069/latex-editions/2026-12-06-computing-continuation/cph/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a5bca2e27e2c520e1af4234e4f7f22e6a40a0069/latex-editions/2026-12-06-computing-continuation/cph/original-and-edition.pdf"
+        "scope": "含前言、原书目录、第一及第二部分题页和第 1–13 章。第 13 章为 Bellman–Ford、Dijkstra 和 Floyd–Warshall。 正文 86 页，题解 21 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/cph/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/cph/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/cph/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/cph/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
@@ -1001,13 +1001,13 @@
     ],
     "ai-mml": [
       {
-        "title": "《机器学习的数学》 · 中文连续版至 5.3",
+        "title": "《机器学习的数学》 · 卷首至第 5 章中文连续版",
         "sample": false,
-        "scope": "已译正文至第 5.3 节末，印刷页 11–154。独立题解含第 2–4 章 42 道题和第 5 章 5.1–5.9 及各小问。 正文 97 页，题解 30 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a5bca2e27e2c520e1af4234e4f7f22e6a40a0069/latex-editions/2026-12-06-computing-continuation/mml/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a5bca2e27e2c520e1af4234e4f7f22e6a40a0069/latex-editions/2026-12-06-computing-continuation/mml/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a5bca2e27e2c520e1af4234e4f7f22e6a40a0069/latex-editions/2026-12-06-computing-continuation/mml/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a5bca2e27e2c520e1af4234e4f7f22e6a40a0069/latex-editions/2026-12-06-computing-continuation/mml/original-and-edition.pdf"
+        "scope": "卷首至第 5 章，含序言、符号表、缩写表和第 5 章向量微积分全章。题解已含第 2–5 章 51 道原题及各小问。 正文 114 页，题解 30 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/mml/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/mml/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/mml/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/mml/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
