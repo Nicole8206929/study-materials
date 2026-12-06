@@ -1325,11 +1325,11 @@
     "p101-005": [
       {
         "title": "《代数学（一）》· 习题补解",
-        "scope": "第一至第四章全部 175 道及原书小问，成品 44 页。题面印刷页 3、6、8、11、13–16、21–24、29–30、36、39、42–43、50、55、59、61–62、65–66、72–76、78–80、82、88–90、95–98。",
+        "scope": "第一至第五章全部 225 道及原书小问，成品 58 页。题面印刷页 3、6、8、11、13–16、21–24、29–30、36、39、42–43、50、55、59、61–62、65–66、72–76、78–80、82、88–90、95–98、103–104、106–107、110–113、115–116、118。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-005_%E4%BB%A3%E6%95%B0%E5%AD%A6_%E4%B8%80_compressed.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ac5a0ca774e2903de784b9453c87e3dab5bcd63a/latex-editions/2026-12-06-p101-005-algebra-i-up-through-4-7/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ac5a0ca774e2903de784b9453c87e3dab5bcd63a/latex-editions/2026-12-06-p101-005-algebra-i-up-through-4-7/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/dc661c32f77afd18bce37bde082ab0c416d40354/latex-editions/2026-12-06-p101-005-algebra-i-up-through-5-6/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/dc661c32f77afd18bce37bde082ab0c416d40354/latex-editions/2026-12-06-p101-005-algebra-i-up-through-5-6/answers.pdf"
       }
     ]
   }
