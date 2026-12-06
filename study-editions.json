@@ -1243,12 +1243,12 @@
     ],
     "p101-011": [
       {
-        "title": "《泛函分析》数学 101 计划 · 习题补解至 4.4",
-        "scope": "第 1–3 章及习题 4.1–4.4，第四章本批题面印刷页 152–154、161–162、168–169、176–177。沿用印刷页 236 的十二条原提示，262 道详解 94 页。",
+        "title": "《泛函分析》数学 101 计划 · 第 1–4 章习题补解",
+        "scope": "第 1–4 章全部习题，第四章题面印刷页 152–154、161–162、168–169、176–177、184、192–193。沿用印刷页 236 的十二条原提示，283 道详解 101 页。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-011_%E6%B3%9B%E5%87%BD%E5%88%86%E6%9E%90.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b0046de58853148d0a0d37cc8b7eae296c14fd73/latex-editions/2026-12-06-p101-011-functional-analysis-through-4-4-supplement/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b0046de58853148d0a0d37cc8b7eae296c14fd73/latex-editions/2026-12-06-p101-011-functional-analysis-through-4-4-supplement/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8b67b7b93e73b11c6ff2104763c0e241e486faee/latex-editions/2026-12-06-p101-011-functional-analysis-chapter-4-supplement/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8b67b7b93e73b11c6ff2104763c0e241e486faee/latex-editions/2026-12-06-p101-011-functional-analysis-chapter-4-supplement/answers.pdf"
       }
     ]
   }
