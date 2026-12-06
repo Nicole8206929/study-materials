@@ -965,26 +965,26 @@
     ],
     "upload-750427450": [
       {
-        "title": "《数学与物理积木》 · 原书与 2.6 节末的定向及曲率校注",
-        "scope": "第 153 页及 154 页 §2.6 末八组积木与六组推导。",
+        "title": "《数学与物理积木》 · 原书与第 155 页前的连续校注",
+        "scope": "§2.7 九组积木及六组推导，至印刷页 155。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5ffdbdfa5d9abce9b58b804c876c48d32d70b67a/latex-editions/2026-12-06-math-physics-blocks-through-section-2.6-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5ffdbdfa5d9abce9b58b804c876c48d32d70b67a/latex-editions/2026-12-06-math-physics-blocks-through-section-2.6-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5ffdbdfa5d9abce9b58b804c876c48d32d70b67a/latex-editions/2026-12-06-math-physics-blocks-through-section-2.6-continuous/original-and-edition.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/63000f89498c9941d586ef1ff4c3da3ea5c82a17/latex-editions/2026-12-06-math-physics-blocks-through-p155-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/63000f89498c9941d586ef1ff4c3da3ea5c82a17/latex-editions/2026-12-06-math-physics-blocks-through-p155-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/63000f89498c9941d586ef1ff4c3da3ea5c82a17/latex-editions/2026-12-06-math-physics-blocks-through-p155-continuous/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5ffdbdfa5d9abce9b58b804c876c48d32d70b67a/latex-editions/2026-12-06-math-physics-blocks-through-section-2.6-continuous/answers.pdf"
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/63000f89498c9941d586ef1ff4c3da3ea5c82a17/latex-editions/2026-12-06-math-physics-blocks-through-p155-continuous/answers.pdf"
       }
     ],
     "qf-mathfinance": [
       {
-        "title": "Capiński《金融数学》 · 中文连续版至练习 5.15",
-        "scope": "5.3.2 有效前沿全节，两幅原图和练习 5.15。",
+        "title": "Capiński《金融数学》 · 中文连续版至第 5 章末",
+        "scope": "5.4 资本资产定价模型、三幅原图和练习 5.16–5.19。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f8dce66eedde85d0cda0225ba3f2873ec441e26e/latex-editions/2026-12-06-capinski-through-exercise-5.15-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f8dce66eedde85d0cda0225ba3f2873ec441e26e/latex-editions/2026-12-06-capinski-through-exercise-5.15-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f8dce66eedde85d0cda0225ba3f2873ec441e26e/latex-editions/2026-12-06-capinski-through-exercise-5.15-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/f8dce66eedde85d0cda0225ba3f2873ec441e26e/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f8dce66eedde85d0cda0225ba3f2873ec441e26e/latex-editions/2026-12-06-capinski-through-exercise-5.15-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/63000f89498c9941d586ef1ff4c3da3ea5c82a17/latex-editions/2026-12-06-capinski-through-chapter-5-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/63000f89498c9941d586ef1ff4c3da3ea5c82a17/latex-editions/2026-12-06-capinski-through-chapter-5-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/63000f89498c9941d586ef1ff4c3da3ea5c82a17/latex-editions/2026-12-06-capinski-through-chapter-5-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/63000f89498c9941d586ef1ff4c3da3ea5c82a17/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/63000f89498c9941d586ef1ff4c3da3ea5c82a17/latex-editions/2026-12-06-capinski-through-chapter-5-continuous/answers.pdf"
       }
     ],
     "upload-735648158": [
