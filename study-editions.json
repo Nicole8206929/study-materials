@@ -488,14 +488,14 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/868b75ab08f2f019578242b8ff1ae73d6c2c41e6/latex-editions/2026-12-06-finance-through-section-13.2-continuous/answers.pdf"
       },
       {
-        "title": "OpenStax《心理学》第二版 · 中文连续版至第 10 章末",
-        "scope": "第 10 章 45 个要点术语、四节小结与 28 题索引。",
+        "title": "OpenStax《心理学》第二版 · 中文连续版至 11.1",
+        "scope": "第 11 章章首、11.1 人格定义与早期理论、图 11.1–11.4 和复习 1–4。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6bf7157e1f4c5d5092c5763aef13f39edca9fd14/latex-editions/2026-12-06-psychology-through-chapter-10-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6bf7157e1f4c5d5092c5763aef13f39edca9fd14/latex-editions/2026-12-06-psychology-through-chapter-10-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6bf7157e1f4c5d5092c5763aef13f39edca9fd14/latex-editions/2026-12-06-psychology-through-chapter-10-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6bf7157e1f4c5d5092c5763aef13f39edca9fd14/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/Psychology2e_OpenStax.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6bf7157e1f4c5d5092c5763aef13f39edca9fd14/latex-editions/2026-12-06-psychology-through-chapter-10-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/df61fcae3f39c6096984ba6d8e6b07462aea9062/latex-editions/2026-12-06-psychology-through-section-11.1-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/df61fcae3f39c6096984ba6d8e6b07462aea9062/latex-editions/2026-12-06-psychology-through-section-11.1-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/df61fcae3f39c6096984ba6d8e6b07462aea9062/latex-editions/2026-12-06-psychology-through-section-11.1-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/df61fcae3f39c6096984ba6d8e6b07462aea9062/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/Psychology2e_OpenStax.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/df61fcae3f39c6096984ba6d8e6b07462aea9062/latex-editions/2026-12-06-psychology-through-section-11.1-continuous/answers.pdf"
       }
     ],
     "gtm-002": [
@@ -977,14 +977,14 @@
     ],
     "qf-mathfinance": [
       {
-        "title": "Capiński《金融数学》 · 中文连续版至 6.1.1 末",
-        "scope": "第 6 章章首、6.1.1 远期价格、图 6.1、定理 6.1–6.3 和练习 6.1–6.5。",
+        "title": "Capiński《金融数学》 · 中文连续版至 6.1.2",
+        "scope": "6.1.2 远期合约价值、定理 6.4、式 (6.8)–(6.10) 和练习 6.6–6.7。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6bf7157e1f4c5d5092c5763aef13f39edca9fd14/latex-editions/2026-12-06-capinski-through-section-6.1.1-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6bf7157e1f4c5d5092c5763aef13f39edca9fd14/latex-editions/2026-12-06-capinski-through-section-6.1.1-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6bf7157e1f4c5d5092c5763aef13f39edca9fd14/latex-editions/2026-12-06-capinski-through-section-6.1.1-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6bf7157e1f4c5d5092c5763aef13f39edca9fd14/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6bf7157e1f4c5d5092c5763aef13f39edca9fd14/latex-editions/2026-12-06-capinski-through-section-6.1.1-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/df61fcae3f39c6096984ba6d8e6b07462aea9062/latex-editions/2026-12-06-capinski-through-section-6.1.2-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/df61fcae3f39c6096984ba6d8e6b07462aea9062/latex-editions/2026-12-06-capinski-through-section-6.1.2-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/df61fcae3f39c6096984ba6d8e6b07462aea9062/latex-editions/2026-12-06-capinski-through-section-6.1.2-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/df61fcae3f39c6096984ba6d8e6b07462aea9062/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/df61fcae3f39c6096984ba6d8e6b07462aea9062/latex-editions/2026-12-06-capinski-through-section-6.1.2-continuous/answers.pdf"
       }
     ],
     "upload-735648158": [
