@@ -90,12 +90,12 @@
       "cats": [
         "english"
       ],
-      "desc": "A4词汇书：4500主词头、1500备查词，180个新学日与14日尾部复习，合订本1274页。展开“本人PDF与源码”，可分别下载全书PDF与完整LaTeX源码；“查看原件”提供第1—28周独立PDF、打印清单及保存核验记录。源码包含221个文件，支持继续编写与重建。",
-      "pages": 1274,
-      "size": "23.5 MB",
+      "desc": "2026-12-06排版修订：1344页，A4紧凑双栏与浅灰词头；释义、搭配、例句、译文、用法和词族分行。保留4500主词头、1500备查词、原课文题答及180个新学日与14日尾部复习。展开“本人PDF与源码”下载同版全书和完整源码；“查看文件目录”逐一列出28个独立周包及打印清单。",
+      "pages": 1344,
+      "size": "23.8 MB",
       "year": 2026,
       "format": "PDF",
-      "bytes": 24634504,
+      "bytes": 24938016,
       "tags": [
         "英语词汇",
         "词根词缀",
@@ -200,12 +200,14 @@
         "自编教材/词汇与用法-A4-20261115/Vocabulary-Usage-A4-Full.pdf",
         "词汇与用法 源码",
         "Vocabulary-Usage-A4-Source.zip",
-        "词汇与用法 LaTeX"
+        "词汇与用法 LaTeX",
+        "词汇与用法 A4分栏背诵版",
+        "词汇与用法 排版修订 20261206"
       ],
       "ownerAccess": {
         "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/e179e2df8a20d39dcf71b241285a2c88ef496df4/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E8%AF%8D%E6%B1%87%E4%B8%8E%E7%94%A8%E6%B3%95-A4-%E5%A4%87%E4%BB%BD-20261205/README.md",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/e179e2df8a20d39dcf71b241285a2c88ef496df4/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E8%AF%8D%E6%B1%87%E4%B8%8E%E7%94%A8%E6%B3%95-A4-%E5%A4%87%E4%BB%BD-20261205/Vocabulary-Usage-A4-Full.pdf"
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/087e5da371cf8621ff2e11ff6628dbf082e78bdf/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E8%AF%8D%E6%B1%87%E4%B8%8E%E7%94%A8%E6%B3%95-A4-%E6%8E%92%E7%89%88%E4%BF%AE%E8%AE%A2-20261206/README.md",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/087e5da371cf8621ff2e11ff6628dbf082e78bdf/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E8%AF%8D%E6%B1%87%E4%B8%8E%E7%94%A8%E6%B3%95-A4-%E6%8E%92%E7%89%88%E4%BF%AE%E8%AE%A2-20261206/Vocabulary-Usage-A4-Full.pdf"
       },
       "preview": {
         "images": [
@@ -221,7 +223,7 @@
           "previews/vocabulary-usage-a4-full/page-010.webp"
         ],
         "pageCount": 10,
-        "sourcePageCount": 1274
+        "sourcePageCount": 1344
       }
     },
     {

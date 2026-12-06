@@ -1176,10 +1176,10 @@
     "vocabulary-usage-a4-full": [
       {
         "title": "完整 LaTeX 源码与编写数据",
-        "scope": "源码ZIP共221个文件，含词条、课文、复习题、答案、排版文件和编译脚本。与1274页PDF同版，已保存至私有GitHub固定版本。",
+        "scope": "2026-12-06排版修订源码，共228个文件；含原词条、课文、复习题、答案、LaTeX版式与重建脚本。与1344页PDF同版；学习内容、词号和复习日期沿用原版。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e179e2df8a20d39dcf71b241285a2c88ef496df4/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E8%AF%8D%E6%B1%87%E4%B8%8E%E7%94%A8%E6%B3%95-A4-%E5%A4%87%E4%BB%BD-20261205/README.md",
-        "source": "https://github.com/Nicole8206929/study-materials-originals/raw/e179e2df8a20d39dcf71b241285a2c88ef496df4/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E8%AF%8D%E6%B1%87%E4%B8%8E%E7%94%A8%E6%B3%95-A4-%E5%A4%87%E4%BB%BD-20261205/Vocabulary-Usage-A4-Source.zip"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/087e5da371cf8621ff2e11ff6628dbf082e78bdf/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E8%AF%8D%E6%B1%87%E4%B8%8E%E7%94%A8%E6%B3%95-A4-%E6%8E%92%E7%89%88%E4%BF%AE%E8%AE%A2-20261206/README.md",
+        "source": "https://github.com/Nicole8206929/study-materials-originals/raw/087e5da371cf8621ff2e11ff6628dbf082e78bdf/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E8%AF%8D%E6%B1%87%E4%B8%8E%E7%94%A8%E6%B3%95-A4-%E6%8E%92%E7%89%88%E4%BF%AE%E8%AE%A2-20261206/Vocabulary-Usage-A4-Source.zip"
       }
     ],
     "informatics-competition-handbook": [
