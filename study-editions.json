@@ -1285,11 +1285,11 @@
       {
         "title": "《算法竞赛入门经典——训练指南》 · 第 1 章 LaTeX 重排",
         "sample": false,
-        "scope": "第 1 章正文完整重排，核对了 32 个例题、64 幅图，附 86 道练习的详解。另有 21 道题在原书表 1-10 只列题号。 重排 74 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/769b5246698ea5bb5b960615c703adfaac52c844/latex-editions/2026-12-06-liu-training-ch01a/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/769b5246698ea5bb5b960615c703adfaac52c844/latex-editions/2026-12-06-liu-training-ch01a/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/769b5246698ea5bb5b960615c703adfaac52c844/latex-editions/2026-12-06-liu-training-ch01a/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/769b5246698ea5bb5b960615c703adfaac52c844/latex-editions/2026-12-06-liu-training-ch01a/original-and-edition.pdf"
+        "scope": "第 1 章正文完整重排，核对了 32 个例题、64 幅图，附 94 道练习的详解。另有 13 道表列习题待补详解。 重排 75 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5e8485949267eeb97704c5a53d92ef061208ad09/latex-editions/2026-12-06-liu-training-ch01b/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5e8485949267eeb97704c5a53d92ef061208ad09/latex-editions/2026-12-06-liu-training-ch01b/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5e8485949267eeb97704c5a53d92ef061208ad09/latex-editions/2026-12-06-liu-training-ch01b/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5e8485949267eeb97704c5a53d92ef061208ad09/latex-editions/2026-12-06-liu-training-ch01b/original-and-edition.pdf"
       }
     ]
   }
