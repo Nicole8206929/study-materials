@@ -4513,24 +4513,14 @@
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/266c55c15238db07d35a3c3699b114329479683f/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
       },
       {
-        "title": "Stein《傅里叶分析导论》 · 书前与第 1 章开篇",
-        "scope": "原书 PDF 第 1–23 页，书前至印刷页 6 图 5。含第 1 章习题 1–7、9 与问题 1 比较部分的补解。",
+        "title": "Stein《傅里叶分析导论》 · 书前与第 1 章连续版",
+        "scope": "原书 PDF 1–45，书前与第 1 章全章。连续译排 23 页，独立详解 9 页，含 11 道习题、1 道问题及各小问。合订 349 页。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/38813c2e474b3ae92e765a6b934b7e696d1a1f53/latex-editions/2026-12-03-stein-fourier-opening/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/38813c2e474b3ae92e765a6b934b7e696d1a1f53/latex-editions/2026-12-03-stein-fourier-opening/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/38813c2e474b3ae92e765a6b934b7e696d1a1f53/latex-editions/2026-12-03-stein-fourier-opening/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/38813c2e474b3ae92e765a6b934b7e696d1a1f53/latex-editions/2026-12-03-stein-fourier-opening/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/38813c2e474b3ae92e765a6b934b7e696d1a1f53/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
-      },
-      {
-        "title": "Stein《傅里叶分析导论》 · 第 1 章续篇",
-        "scope": "原书 PDF 第 24–45 页、印刷页 7–28，波动方程、圆盘热方程及第 1 章全部习题与问题。沿用首段补解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/32fc2974b0150a0fa514f4649255ef520cbfeeb2/latex-editions/2026-12-03-stein-fourier-chapter1/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/32fc2974b0150a0fa514f4649255ef520cbfeeb2/latex-editions/2026-12-03-stein-fourier-chapter1/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/38813c2e474b3ae92e765a6b934b7e696d1a1f53/latex-editions/2026-12-03-stein-fourier-opening/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/32fc2974b0150a0fa514f4649255ef520cbfeeb2/latex-editions/2026-12-03-stein-fourier-chapter1/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/32fc2974b0150a0fa514f4649255ef520cbfeeb2/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/457d5dd737912aa1205e933d4a4db92eecac326c/latex-editions/2026-12-06-stein-fourier-chapter1-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/457d5dd737912aa1205e933d4a4db92eecac326c/latex-editions/2026-12-06-stein-fourier-chapter1-continuous/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/457d5dd737912aa1205e933d4a4db92eecac326c/latex-editions/2026-12-06-stein-fourier-chapter1-continuous/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/457d5dd737912aa1205e933d4a4db92eecac326c/latex-editions/2026-12-06-stein-fourier-chapter1-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/457d5dd737912aa1205e933d4a4db92eecac326c/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
       },
       {
         "title": "Stein《傅里叶分析导论》 · 第 2 章第 1–2 节",
