@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 9 章正文中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 9 章中文连续版",
         "sample": false,
-        "scope": "新增第 9 章全部正文和图 9.1–9.3，包含重新赋权、Johnson 算法、最小加法矩阵乘法和 Floyd–Warshall，习题待补。 正文 147 页，题解 110 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/528b4a0ceb34f95f05f3ea49a21491a9cffff081/latex-editions/2026-12-06-erickson-apsp-body/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/528b4a0ceb34f95f05f3ea49a21491a9cffff081/latex-editions/2026-12-06-erickson-apsp-body/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/528b4a0ceb34f95f05f3ea49a21491a9cffff081/latex-editions/2026-12-06-erickson-apsp-body/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/528b4a0ceb34f95f05f3ea49a21491a9cffff081/latex-editions/2026-12-06-erickson-apsp-body/erickson/original-and-edition.pdf"
+        "scope": "第 9 章正文、图 9.1–9.3、习题 1–13 及全部小问译排、详解齐全。新增前驱恢复、负环、块 Floyd–Warshall、Seidel 与 Yuval 编码的题解。 正文 150 页，题解 117 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7efc27cc31f94fc297d8ef2d935bcbe8765d8b16/latex-editions/2026-12-06-erickson-apsp-complete/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7efc27cc31f94fc297d8ef2d935bcbe8765d8b16/latex-editions/2026-12-06-erickson-apsp-complete/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7efc27cc31f94fc297d8ef2d935bcbe8765d8b16/latex-editions/2026-12-06-erickson-apsp-complete/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7efc27cc31f94fc297d8ef2d935bcbe8765d8b16/latex-editions/2026-12-06-erickson-apsp-complete/erickson/original-and-edition.pdf"
       }
     ],
     "p101-011": [
