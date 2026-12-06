@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 8 章广度优先搜索中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 8 章正文中文连续版",
         "sample": false,
-        "scope": "新增第 8 章导言与 8.1–8.4 节，涵盖最短路径树、负权边、单源最短路径的松弛框架和无权图的广度优先搜索。含图 8.1–8.6。 正文 129 页，题解 98 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b3b8baae37ebc219ee76cb1ad7775ab01c79c923/latex-editions/2026-12-06-erickson-shortest-foundations/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b3b8baae37ebc219ee76cb1ad7775ab01c79c923/latex-editions/2026-12-06-erickson-shortest-foundations/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b3b8baae37ebc219ee76cb1ad7775ab01c79c923/latex-editions/2026-12-06-erickson-shortest-foundations/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b3b8baae37ebc219ee76cb1ad7775ab01c79c923/latex-editions/2026-12-06-erickson-shortest-foundations/erickson/original-and-edition.pdf"
+        "scope": "新增第 8.5–8.7 节，涵盖有向无环图动态规划、Dijkstra、Bellman–Ford 与 Moore 队列算法。第 8 章全部正文及图 8.1–8.17 已排，习题待补。 正文 137 页，题解 98 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e9f9bf27088f6545d7f2d169719d7b1f7fc5e813/latex-editions/2026-12-06-erickson-shortest-body/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e9f9bf27088f6545d7f2d169719d7b1f7fc5e813/latex-editions/2026-12-06-erickson-shortest-body/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e9f9bf27088f6545d7f2d169719d7b1f7fc5e813/latex-editions/2026-12-06-erickson-shortest-body/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e9f9bf27088f6545d7f2d169719d7b1f7fc5e813/latex-editions/2026-12-06-erickson-shortest-body/erickson/original-and-edition.pdf"
       }
     ]
   }
