@@ -954,13 +954,13 @@
     ],
     "cph-laaksonen": [
       {
-        "title": "《算法竞赛手册》 · 卷首与第 1–18 章中文连续版",
+        "title": "《算法竞赛手册》 · 卷首与第 1–19 章中文连续版",
         "sample": false,
-        "scope": "卷首、原书目录和第 1–18 章，附原例与思考题详解。第 18 章含倍增、子树及路径查询、最近公共祖先和离线并查集。 正文 108 页，题解 26 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5b49e0b60a8f802a0a5d2180b19189e21094b3ca/latex-editions/2026-12-06-computing-tree-queries-exponential-family/cph/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5b49e0b60a8f802a0a5d2180b19189e21094b3ca/latex-editions/2026-12-06-computing-tree-queries-exponential-family/cph/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5b49e0b60a8f802a0a5d2180b19189e21094b3ca/latex-editions/2026-12-06-computing-tree-queries-exponential-family/cph/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5b49e0b60a8f802a0a5d2180b19189e21094b3ca/latex-editions/2026-12-06-computing-tree-queries-exponential-family/cph/original-and-edition.pdf"
+        "scope": "卷首、原书目录和第 1–19 章，附原例与思考题详解。第 19 章含 Euler 路径、Hamilton 路径、de Bruijn 序列和骑士周游。 正文 112 页，题解 27 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3dbb31bd443e0370434384b5c8e94087e9ca1d7b/latex-editions/2026-12-06-computing-circuits-and-probability/cph/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3dbb31bd443e0370434384b5c8e94087e9ca1d7b/latex-editions/2026-12-06-computing-circuits-and-probability/cph/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3dbb31bd443e0370434384b5c8e94087e9ca1d7b/latex-editions/2026-12-06-computing-circuits-and-probability/cph/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3dbb31bd443e0370434384b5c8e94087e9ca1d7b/latex-editions/2026-12-06-computing-circuits-and-probability/cph/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
@@ -1001,13 +1001,13 @@
     ],
     "ai-mml": [
       {
-        "title": "《机器学习的数学》 · 卷首至 6.6 中文连续版",
+        "title": "《机器学习的数学》 · 卷首与第 1–6 章中文连续版",
         "sample": false,
-        "scope": "卷首、第 1–5 章与第 6 章章首至 6.6。独立题解收录第 6 章 6.1–6.13 的全部原题及小问。 正文 139 页，题解 35 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5b49e0b60a8f802a0a5d2180b19189e21094b3ca/latex-editions/2026-12-06-computing-tree-queries-exponential-family/mml/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5b49e0b60a8f802a0a5d2180b19189e21094b3ca/latex-editions/2026-12-06-computing-tree-queries-exponential-family/mml/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5b49e0b60a8f802a0a5d2180b19189e21094b3ca/latex-editions/2026-12-06-computing-tree-queries-exponential-family/mml/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5b49e0b60a8f802a0a5d2180b19189e21094b3ca/latex-editions/2026-12-06-computing-tree-queries-exponential-family/mml/original-and-edition.pdf"
+        "scope": "卷首与第 1–6 章。第 6 章正文及全部 13 道原题齐全，独立题解覆盖全部小问。 正文 145 页，题解 35 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3dbb31bd443e0370434384b5c8e94087e9ca1d7b/latex-editions/2026-12-06-computing-circuits-and-probability/mml/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3dbb31bd443e0370434384b5c8e94087e9ca1d7b/latex-editions/2026-12-06-computing-circuits-and-probability/mml/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3dbb31bd443e0370434384b5c8e94087e9ca1d7b/latex-editions/2026-12-06-computing-circuits-and-probability/mml/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3dbb31bd443e0370434384b5c8e94087e9ca1d7b/latex-editions/2026-12-06-computing-circuits-and-probability/mml/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
