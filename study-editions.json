@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 1 章习题 10 中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 1 章习题 21 中文连续版",
         "sample": false,
-        "scope": "卷首、第 0 章、第 1 章正文及习题 1–10。新增河内塔、九连环、比萨塔、多柱路径问题、递归式与两类排序题的详细解答。 正文 28 页，题解 11 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d86bcd63fa333cb5bc9943200bf08add432af3b2/latex-editions/2026-12-06-erickson-recursion-problems-01-10/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d86bcd63fa333cb5bc9943200bf08add432af3b2/latex-editions/2026-12-06-erickson-recursion-problems-01-10/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d86bcd63fa333cb5bc9943200bf08add432af3b2/latex-editions/2026-12-06-erickson-recursion-problems-01-10/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d86bcd63fa333cb5bc9943200bf08add432af3b2/latex-editions/2026-12-06-erickson-recursion-problems-01-10/erickson/original-and-edition.pdf"
+        "scope": "卷首、第 0 章、第 1 章正文及习题 1–21。新增排序、线段与弦相交、局部排序窗口及多行有序选择。19(c–e) 给出可证范围，原版紧界待补。 正文 31 页，题解 17 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/adfb25c4bb45371993d9d0d6158beb99bb7f7597/latex-editions/2026-12-06-erickson-recursion-problems-11-21/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/adfb25c4bb45371993d9d0d6158beb99bb7f7597/latex-editions/2026-12-06-erickson-recursion-problems-11-21/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/adfb25c4bb45371993d9d0d6158beb99bb7f7597/latex-editions/2026-12-06-erickson-recursion-problems-11-21/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/adfb25c4bb45371993d9d0d6158beb99bb7f7597/latex-editions/2026-12-06-erickson-recursion-problems-11-21/erickson/original-and-edition.pdf"
       }
     ]
   }
