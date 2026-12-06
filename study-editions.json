@@ -1283,13 +1283,13 @@
     ],
     "algo-competition-training-guide": [
       {
-        "title": "《算法竞赛入门经典——训练指南》 · LaTeX 重排至第 5.3 节",
+        "title": "《算法竞赛入门经典——训练指南》 · LaTeX 重排至第 5.5 节",
         "sample": false,
-        "scope": "重排至第 5.3 节，含 120 个例题与 237 幅原编号图。271 道独立练习中 263 道有详解，3 道有数学原理或防御说明，5 道待补完整竞赛题面。 重排 258 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7d0bc40860b6c19b52362cf4217411bd01d6def5/latex-editions/2026-12-06-liu-training-ch05-shortest-path/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7d0bc40860b6c19b52362cf4217411bd01d6def5/latex-editions/2026-12-06-liu-training-ch05-shortest-path/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7d0bc40860b6c19b52362cf4217411bd01d6def5/latex-editions/2026-12-06-liu-training-ch05-shortest-path/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7d0bc40860b6c19b52362cf4217411bd01d6def5/latex-editions/2026-12-06-liu-training-ch05-shortest-path/original-and-edition.pdf"
+        "scope": "重排至第 5.5 节，含 130 个例题与 242 幅原编号图。271 道独立练习中 263 道有详解，3 道有数学原理或防御说明，5 道待补完整竞赛题面。 重排 264 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/15c67428278740dcbae1b3f683432b7cb93870bc/latex-editions/2026-12-06-liu-training-ch05-matching/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/15c67428278740dcbae1b3f683432b7cb93870bc/latex-editions/2026-12-06-liu-training-ch05-matching/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/15c67428278740dcbae1b3f683432b7cb93870bc/latex-editions/2026-12-06-liu-training-ch05-matching/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/15c67428278740dcbae1b3f683432b7cb93870bc/latex-editions/2026-12-06-liu-training-ch05-matching/original-and-edition.pdf"
       }
     ],
     "p101-002": [
