@@ -1035,14 +1035,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《力学篇》第 2 版 · 习题 2-18、2-21、2-22 连续版",
-        "scope": "新增 2-18、2-21、2-22 及同版原图，2-15–2-17、2-19–2-20 登记留缺。",
+        "title": "程稼夫《力学篇》第 2 版 · 至习题 2-27 连续版",
+        "scope": "新增 2-23–2-27、五幅原图和六个解答项，核同版选答。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ba4c3ef906521c3ce37470a4afbcd8de75d338ce/latex-editions/2026-12-06-cheng-mechanics-through-exercise-2-22-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ba4c3ef906521c3ce37470a4afbcd8de75d338ce/latex-editions/2026-12-06-cheng-mechanics-through-exercise-2-22-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ba4c3ef906521c3ce37470a4afbcd8de75d338ce/latex-editions/2026-12-06-cheng-mechanics-through-exercise-2-22-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ba4c3ef906521c3ce37470a4afbcd8de75d338ce/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ba4c3ef906521c3ce37470a4afbcd8de75d338ce/latex-editions/2026-12-06-cheng-mechanics-through-exercise-2-22-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6f00c54d1547639451966c780339cdc7af373c84/latex-editions/2026-12-06-cheng-mechanics-through-exercise-2-27-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6f00c54d1547639451966c780339cdc7af373c84/latex-editions/2026-12-06-cheng-mechanics-through-exercise-2-27-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6f00c54d1547639451966c780339cdc7af373c84/latex-editions/2026-12-06-cheng-mechanics-through-exercise-2-27-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6f00c54d1547639451966c780339cdc7af373c84/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6f00c54d1547639451966c780339cdc7af373c84/latex-editions/2026-12-06-cheng-mechanics-through-exercise-2-27-continuous/answers.pdf"
       }
     ],
     "upload-737626449": [
@@ -1070,14 +1070,14 @@
     ],
     "bd-eb3158191de1": [
       {
-        "title": "Kardar《粒子统计物理》 · 中文连续版至 6.5 节",
-        "scope": "第 6 章正文已译齐。本批新增 6.4–6.5 与第 6 章题 3(a–h)。",
+        "title": "Kardar《粒子统计物理》 · 中文连续版至第 6 章末",
+        "scope": "第 6 章全节、图 6.1–6.7、共 10 道题 42 问。新增习题 4–10 的逐问详解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/687ecc9dc0a816e8869e5d01d613d1928214b879/latex-editions/2026-12-06-kardar-through-6.5-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/687ecc9dc0a816e8869e5d01d613d1928214b879/latex-editions/2026-12-06-kardar-through-6.5-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/687ecc9dc0a816e8869e5d01d613d1928214b879/latex-editions/2026-12-06-kardar-through-6.5-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/687ecc9dc0a816e8869e5d01d613d1928214b879/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E5%9B%9B%E5%A4%A7%E5%8A%9B%E5%AD%A6/%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E5%8F%82%E8%80%83%E4%B9%A62.Statistical%20Physics%20of%20Particles%20-%20Mehran%20Kardar.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/687ecc9dc0a816e8869e5d01d613d1928214b879/latex-editions/2026-12-06-kardar-through-6.5-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6f00c54d1547639451966c780339cdc7af373c84/latex-editions/2026-12-06-kardar-chapter-6-complete-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6f00c54d1547639451966c780339cdc7af373c84/latex-editions/2026-12-06-kardar-chapter-6-complete-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6f00c54d1547639451966c780339cdc7af373c84/latex-editions/2026-12-06-kardar-chapter-6-complete-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6f00c54d1547639451966c780339cdc7af373c84/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E5%9B%9B%E5%A4%A7%E5%8A%9B%E5%AD%A6/%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E5%8F%82%E8%80%83%E4%B9%A62.Statistical%20Physics%20of%20Particles%20-%20Mehran%20Kardar.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6f00c54d1547639451966c780339cdc7af373c84/latex-editions/2026-12-06-kardar-chapter-6-complete-continuous/answers.pdf"
       }
     ],
     "qf-investmentscience": [
