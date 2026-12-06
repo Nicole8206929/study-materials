@@ -3443,11 +3443,11 @@
     ],
     "upload-735649051": [
       {
-        "title": "《计算应用数学专题训练》第一至八章 · 补充题解",
-        "scope": "学生题册 16 页、79 题及小问已核。同版答案复用 72 题，4 页补解覆盖 4.12、5.9、6.7、7.5、7.6、8.2、8.4。",
+        "title": "《计算应用数学专题训练》第一至八章 · 连续补解",
+        "scope": "学生题册 16 页，79 题及小问已核。同版答案沿用 72 题，连续补解 5 页覆盖 4.12、5.9、6.7、7.5、7.6、8.2、8.4。合订 21 页。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ba4e5329d9f92f0bd50be6d6c511689ab0632f3b/latex-editions/2026-12-03-ruan-numerical-training-supplement/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ba4e5329d9f92f0bd50be6d6c511689ab0632f3b/latex-editions/2026-12-03-ruan-numerical-training-supplement/answers.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/af44ba676a96db86dfb727a38ae4a7389434ead3/latex-editions/2026-12-06-ruan-numerical-continuous-supplement/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/af44ba676a96db86dfb727a38ae4a7389434ead3/latex-editions/2026-12-06-ruan-numerical-continuous-supplement/answers.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%98%AE%E8%80%81%E5%B8%88ai%E8%87%AA%E5%AD%A6%E8%AE%B2%E4%B9%89/%E8%AE%A1%E7%AE%97%E5%BA%94%E7%94%A8%E6%95%B0%E5%AD%A6%E4%B8%93%E9%A2%98%E8%AE%AD%E7%BB%83_%E7%AC%AC%E4%B8%80%E8%87%B3%E5%85%AB%E7%AB%A0_%E5%AD%A6%E7%94%9F%E9%A2%98%E5%86%8C.pdf"
       }
     ],
