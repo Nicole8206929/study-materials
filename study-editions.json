@@ -1012,14 +1012,14 @@
     ],
     "upload-735648625": [
       {
-        "title": "清华《大学物理》习题库 · 光学至章末与热学至 417",
-        "scope": "第六章光学计算题 405–407 每问已核至章末，第七章热学选择题 408–417 已编。",
+        "title": "清华《大学物理》习题库 · 热学选择题至 428",
+        "scope": "第七章热学选择题 418–428 的题面、原图、选项和详解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b3490cdf42185100d6e4df451aad624caab95686/latex-editions/2026-12-06-tsinghua-bank-through-417-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b3490cdf42185100d6e4df451aad624caab95686/latex-editions/2026-12-06-tsinghua-bank-through-417-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b3490cdf42185100d6e4df451aad624caab95686/latex-editions/2026-12-06-tsinghua-bank-through-417-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/b3490cdf42185100d6e4df451aad624caab95686/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E3%80%8A%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E3%80%8B%E9%A2%98%E5%BA%93-%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%281%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b3490cdf42185100d6e4df451aad624caab95686/latex-editions/2026-12-06-tsinghua-bank-through-417-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/68028d147e89083e110feb39057f286740bbe5a5/latex-editions/2026-12-06-tsinghua-bank-through-428-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/68028d147e89083e110feb39057f286740bbe5a5/latex-editions/2026-12-06-tsinghua-bank-through-428-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/68028d147e89083e110feb39057f286740bbe5a5/latex-editions/2026-12-06-tsinghua-bank-through-428-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/68028d147e89083e110feb39057f286740bbe5a5/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E3%80%8A%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E3%80%8B%E9%A2%98%E5%BA%93-%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%281%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/68028d147e89083e110feb39057f286740bbe5a5/latex-editions/2026-12-06-tsinghua-bank-through-428-continuous/answers.pdf"
       }
     ],
     "gtm-004": [
@@ -1035,14 +1035,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《中学奥林匹克竞赛物理教程·力学篇》第 2 版 · 连续版至第 2 章习题 2-7",
-        "scope": "核例题 2-15、图 2-例 15 和两种解法。新增同版习题 2-1–2-7 逐题题解。",
+        "title": "程稼夫《中学奥林匹克竞赛物理教程·力学篇》第 2 版 · 连续版至第 2 章习题 2-14",
+        "scope": "第 2 章例题至 2-15，习题至 2-14。本批新增 2-8–2-14 的题面、原图与详解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/faab4fee988279b49c26c854de7287a357e6bfb9/latex-editions/2026-12-06-cheng-mechanics-through-example-2-15-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/faab4fee988279b49c26c854de7287a357e6bfb9/latex-editions/2026-12-06-cheng-mechanics-through-example-2-15-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/faab4fee988279b49c26c854de7287a357e6bfb9/latex-editions/2026-12-06-cheng-mechanics-through-example-2-15-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/faab4fee988279b49c26c854de7287a357e6bfb9/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/faab4fee988279b49c26c854de7287a357e6bfb9/latex-editions/2026-12-06-cheng-mechanics-through-example-2-15-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/68028d147e89083e110feb39057f286740bbe5a5/latex-editions/2026-12-06-cheng-mechanics-through-exercise-2-14-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/68028d147e89083e110feb39057f286740bbe5a5/latex-editions/2026-12-06-cheng-mechanics-through-exercise-2-14-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/68028d147e89083e110feb39057f286740bbe5a5/latex-editions/2026-12-06-cheng-mechanics-through-exercise-2-14-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/68028d147e89083e110feb39057f286740bbe5a5/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/68028d147e89083e110feb39057f286740bbe5a5/latex-editions/2026-12-06-cheng-mechanics-through-exercise-2-14-continuous/answers.pdf"
       }
     ],
     "upload-737626449": [
