@@ -186,84 +186,54 @@
     ],
     "upload-735644213": [
       {
-        "title": "《预科物理》第 1–2 章 · 测量、单位与直线运动",
-        "scope": "原件第 1–4 页及第 5 页至第 3 章前 · 附同资料包的运动学作业详解。",
+        "title": "预科物理 · 连续版",
+        "scope": "原件 PDF 1–54，第 1–16 章连续正文及既有推导。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/99035db87640ea0e2e22f447902732aabbd85d76/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch01-02/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/99035db87640ea0e2e22f447902732aabbd85d76/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch01-02/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/99035db87640ea0e2e22f447902732aabbd85d76/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch01-02/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/99035db87640ea0e2e22f447902732aabbd85d76/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch01-02/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/99035db87640ea0e2e22f447902732aabbd85d76/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/%E9%A2%84%E7%A7%91%E7%89%A9%E7%90%86.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-prelim-physics-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-prelim-physics-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-prelim-physics-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/%E9%A2%84%E7%A7%91%E7%89%A9%E7%90%86.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-prelim-physics-continuous/answers.pdf"
       },
       {
-        "title": "第 1 次作业 · 运动学",
-        "scope": "双语原件 2 页全部重排 · 第 1–4 题及全部小问详解。",
+        "title": "求真讲义 第 1 次作业（运动学） · 连续版",
+        "scope": "原件 PDF 1–2，原编号 1–4 题面及配套题解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/99035db87640ea0e2e22f447902732aabbd85d76/latex-editions/2026-12-02-qiuzhen-kinematics-hw01/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/99035db87640ea0e2e22f447902732aabbd85d76/latex-editions/2026-12-02-qiuzhen-kinematics-hw01/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/99035db87640ea0e2e22f447902732aabbd85d76/latex-editions/2026-12-02-qiuzhen-kinematics-hw01/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/99035db87640ea0e2e22f447902732aabbd85d76/latex-editions/2026-12-02-qiuzhen-kinematics-hw01/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/99035db87640ea0e2e22f447902732aabbd85d76/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw01.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw01-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw01-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw01-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw01.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw01-continuous/answers.pdf"
       },
       {
-        "title": "《预科物理》第 3 章 · 二维与三维运动",
-        "scope": "原件第 5 页第 3 章起至第 10 页第 4 章前 · 全章译排，附第 2 次作业详解。",
+        "title": "求真讲义 第 2 次作业（运动学与动力学） · 连续版",
+        "scope": "原件 PDF 1–2，原编号 1–4 题面及配套题解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b38fc3f10425dae086fd209e0a0cca6357e2b8dc/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch03/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b38fc3f10425dae086fd209e0a0cca6357e2b8dc/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch03/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b38fc3f10425dae086fd209e0a0cca6357e2b8dc/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch03/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b38fc3f10425dae086fd209e0a0cca6357e2b8dc/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch03/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/b38fc3f10425dae086fd209e0a0cca6357e2b8dc/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/%E9%A2%84%E7%A7%91%E7%89%A9%E7%90%86.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw02-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw02-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw02-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw02.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw02-continuous/answers.pdf"
       },
       {
-        "title": "第 2 次作业 · 运动学与动力学",
-        "scope": "双语原件 2 页全部重排 · 保留原图与分值，附第 1–4 题及全部小问详解。",
+        "title": "求真讲义 第 3 次作业（能量与动量） · 连续版",
+        "scope": "原件 PDF 1–2，原编号 1–4 题面及配套题解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b38fc3f10425dae086fd209e0a0cca6357e2b8dc/latex-editions/2026-12-02-qiuzhen-dynamics-hw02/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b38fc3f10425dae086fd209e0a0cca6357e2b8dc/latex-editions/2026-12-02-qiuzhen-dynamics-hw02/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b38fc3f10425dae086fd209e0a0cca6357e2b8dc/latex-editions/2026-12-02-qiuzhen-dynamics-hw02/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b38fc3f10425dae086fd209e0a0cca6357e2b8dc/latex-editions/2026-12-02-qiuzhen-dynamics-hw02/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/b38fc3f10425dae086fd209e0a0cca6357e2b8dc/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw02.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw03-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw03-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw03-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw03.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw03-continuous/answers.pdf"
       },
       {
-        "title": "《预科物理》第 4 章 · 力和运动 I",
-        "scope": "原件第 10 页第 4 章起至第 13 页章末 · 原文推导详解，标注 4.5.4 仅有标题。",
+        "title": "求真讲义 第 4 次作业（引力） · 连续版",
+        "scope": "原件 PDF 1–2，原编号 1–4 题面及配套题解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/fdcdc999969039f8608350639bc3703f0777b27b/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch04/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/fdcdc999969039f8608350639bc3703f0777b27b/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch04/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/fdcdc999969039f8608350639bc3703f0777b27b/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch04/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/fdcdc999969039f8608350639bc3703f0777b27b/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch04/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/fdcdc999969039f8608350639bc3703f0777b27b/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/%E9%A2%84%E7%A7%91%E7%89%A9%E7%90%86.pdf"
-      },
-      {
-        "title": "第 3 次作业 · 能量与动量",
-        "scope": "双语原件 2 页全部重排 · 第 1–4 题及全部小问详解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/fdcdc999969039f8608350639bc3703f0777b27b/latex-editions/2026-12-02-qiuzhen-energy-hw03/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/fdcdc999969039f8608350639bc3703f0777b27b/latex-editions/2026-12-02-qiuzhen-energy-hw03/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/fdcdc999969039f8608350639bc3703f0777b27b/latex-editions/2026-12-02-qiuzhen-energy-hw03/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/fdcdc999969039f8608350639bc3703f0777b27b/latex-editions/2026-12-02-qiuzhen-energy-hw03/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/fdcdc999969039f8608350639bc3703f0777b27b/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw03.pdf"
-      },
-      {
-        "title": "《预科物理》第 5–6 章 · 力和运动 II 与基本相互作用",
-        "scope": "原件第 14 页至第 18 页第 7 章前 · 续排第 5–6 章及独立推导，标注 5.2 原例占位。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/973b789b013c2ecae33323f4139dbd679d1cfc5b/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch05-06/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/973b789b013c2ecae33323f4139dbd679d1cfc5b/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch05-06/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/973b789b013c2ecae33323f4139dbd679d1cfc5b/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch05-06/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/973b789b013c2ecae33323f4139dbd679d1cfc5b/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch05-06/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/973b789b013c2ecae33323f4139dbd679d1cfc5b/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/%E9%A2%84%E7%A7%91%E7%89%A9%E7%90%86.pdf"
-      },
-      {
-        "title": "第 4 次作业 · 引力",
-        "scope": "原件第 1–2 页 · 保留隧道原图、分值和提示，第 1–4 题及所有小问详解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/973b789b013c2ecae33323f4139dbd679d1cfc5b/latex-editions/2026-12-02-qiuzhen-gravity-hw04/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/973b789b013c2ecae33323f4139dbd679d1cfc5b/latex-editions/2026-12-02-qiuzhen-gravity-hw04/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/973b789b013c2ecae33323f4139dbd679d1cfc5b/latex-editions/2026-12-02-qiuzhen-gravity-hw04/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/973b789b013c2ecae33323f4139dbd679d1cfc5b/latex-editions/2026-12-02-qiuzhen-gravity-hw04/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/973b789b013c2ecae33323f4139dbd679d1cfc5b/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw04.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw04-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw04-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw04-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw04.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw04-continuous/answers.pdf"
       },
       {
         "title": "Putnam《创造性解题》作业 1",
@@ -276,24 +246,14 @@
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/330e4e4d397f3f0d1e71ff6125fad0d2d9a89cb0/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B/Putnam/%E6%B1%82%E7%9C%9FPutnam%E8%AE%B2%E4%B9%89/homework_1_ymsc_creative_problem_solving__fall_202-2.pdf"
       },
       {
-        "title": "《预科物理》第 7–8 章 · 动能、功与能量守恒",
-        "scope": "原件第 18 页第 7 章至第 25 页第 9 章前 · 续排功和势能的推导、平衡原图及独立详解。",
+        "title": "求真讲义 第 5 次作业（变分法） · 连续版",
+        "scope": "原件 PDF 1–1，原编号 1–2 题面及配套题解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3721de6ac64488d0bce7d026552904038b3e6d0d/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch07-08/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3721de6ac64488d0bce7d026552904038b3e6d0d/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch07-08/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3721de6ac64488d0bce7d026552904038b3e6d0d/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch07-08/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3721de6ac64488d0bce7d026552904038b3e6d0d/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch07-08/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/3721de6ac64488d0bce7d026552904038b3e6d0d/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/%E9%A2%84%E7%A7%91%E7%89%A9%E7%90%86.pdf"
-      },
-      {
-        "title": "第 5 次作业 · 变分法",
-        "scope": "原件第 1 页全部重排 · 保留原图和分值，详解最速降线与含二阶导数泛函。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3721de6ac64488d0bce7d026552904038b3e6d0d/latex-editions/2026-12-02-qiuzhen-variational-hw05/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3721de6ac64488d0bce7d026552904038b3e6d0d/latex-editions/2026-12-02-qiuzhen-variational-hw05/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3721de6ac64488d0bce7d026552904038b3e6d0d/latex-editions/2026-12-02-qiuzhen-variational-hw05/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3721de6ac64488d0bce7d026552904038b3e6d0d/latex-editions/2026-12-02-qiuzhen-variational-hw05/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/3721de6ac64488d0bce7d026552904038b3e6d0d/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw05.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw05-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw05-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw05-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw05.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw05-continuous/answers.pdf"
       },
       {
         "title": "Putnam 第 1 周《初等代数》· 实数与基本不等式",
@@ -326,24 +286,14 @@
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/a62dd784c11a7830288bd30675413837f0d4fac9/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B/Putnam/%E6%B1%82%E7%9C%9FPutnam%E8%AE%B2%E4%B9%89/week-1-elementary-algebra-1.pdf"
       },
       {
-        "title": "预科物理 · 第 9–10 章：质心、动量与转动",
-        "scope": "原件第 25 页第 9 章标题至第 33 页第 11 章标题前，附质心、碰撞和定轴转动的推导详解。",
+        "title": "Homework 6: Analytical Mechanics · 连续版",
+        "scope": "原件 PDF 1–2，原编号 1–4 题面及配套题解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/547142c3a91f024e748c8b27f3db288d36e9cf52/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch09-10/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/547142c3a91f024e748c8b27f3db288d36e9cf52/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch09-10/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/547142c3a91f024e748c8b27f3db288d36e9cf52/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch09-10/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/547142c3a91f024e748c8b27f3db288d36e9cf52/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch09-10/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/547142c3a91f024e748c8b27f3db288d36e9cf52/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/%E9%A2%84%E7%A7%91%E7%89%A9%E7%90%86.pdf"
-      },
-      {
-        "title": "求真讲义 · 第 6 次作业：分析力学",
-        "scope": "原件第 1–2 页 · 四道原题及全部小问，附悬链线、行星运动、双摆和 Ehrenfest 摆详解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/547142c3a91f024e748c8b27f3db288d36e9cf52/latex-editions/2026-12-02-qiuzhen-analytical-hw06/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/547142c3a91f024e748c8b27f3db288d36e9cf52/latex-editions/2026-12-02-qiuzhen-analytical-hw06/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/547142c3a91f024e748c8b27f3db288d36e9cf52/latex-editions/2026-12-02-qiuzhen-analytical-hw06/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/547142c3a91f024e748c8b27f3db288d36e9cf52/latex-editions/2026-12-02-qiuzhen-analytical-hw06/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/547142c3a91f024e748c8b27f3db288d36e9cf52/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw06.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw06-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw06-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw06-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw06.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw06-continuous/answers.pdf"
       },
       {
         "title": "Putnam《创造性解题》作业 2 · 第 1–22 题",
@@ -356,24 +306,14 @@
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/890171e546afead477e0d749b936296fc73a0eb8/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B/Putnam/%E6%B1%82%E7%9C%9FPutnam%E8%AE%B2%E4%B9%89/homework_2_ymsc_creative_problem_solving__fall_202-1.pdf"
       },
       {
-        "title": "预科物理 · 第 11–12 章：滚动、角动量与振动",
-        "scope": "原件第 33 页第 11 章标题至第 39 页第 13 章标题前，附斜面纯滚动、摆的周期、阻尼和共振推导。",
+        "title": "Homework 7: Electrostatics · 连续版",
+        "scope": "原件 PDF 1–1，原编号 1–4 题面及配套题解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4ce83a20f4469b5174892882e17d3fd55717b3ae/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch11-12/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4ce83a20f4469b5174892882e17d3fd55717b3ae/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch11-12/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4ce83a20f4469b5174892882e17d3fd55717b3ae/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch11-12/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4ce83a20f4469b5174892882e17d3fd55717b3ae/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch11-12/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/4ce83a20f4469b5174892882e17d3fd55717b3ae/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/%E9%A2%84%E7%A7%91%E7%89%A9%E7%90%86.pdf"
-      },
-      {
-        "title": "求真讲义 · 第 7 次作业：静电学",
-        "scope": "原件第 1 页 · 四道原题，附无限带电平面、球壳、实心球和库仑定律扭秤实验详解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4ce83a20f4469b5174892882e17d3fd55717b3ae/latex-editions/2026-12-02-qiuzhen-electrostatics-hw07/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4ce83a20f4469b5174892882e17d3fd55717b3ae/latex-editions/2026-12-02-qiuzhen-electrostatics-hw07/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4ce83a20f4469b5174892882e17d3fd55717b3ae/latex-editions/2026-12-02-qiuzhen-electrostatics-hw07/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4ce83a20f4469b5174892882e17d3fd55717b3ae/latex-editions/2026-12-02-qiuzhen-electrostatics-hw07/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/4ce83a20f4469b5174892882e17d3fd55717b3ae/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw07.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw07-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw07-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw07-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw07.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw07-continuous/answers.pdf"
       },
       {
         "title": "Putnam《创造性解题》作业 2 · 第 23–42 题",
@@ -386,16 +326,6 @@
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/171fe3a94f5496e700fed37c971e204319f946e2/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B/Putnam/%E6%B1%82%E7%9C%9FPutnam%E8%AE%B2%E4%B9%89/homework_2_ymsc_creative_problem_solving__fall_202-1.pdf"
       },
       {
-        "title": "预科物理 · 第 13–16 章：万有引力与静电场",
-        "scope": "原件第 39 页第 13 章标题至第 54 页末，附开普勒定律、轴向电场与高斯定律的推导详解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/32c0813f74b03ecbb05441a4243f3eafdc5dd073/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch13-16/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/32c0813f74b03ecbb05441a4243f3eafdc5dd073/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch13-16/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/32c0813f74b03ecbb05441a4243f3eafdc5dd073/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch13-16/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/32c0813f74b03ecbb05441a4243f3eafdc5dd073/latex-editions/2026-12-02-qiuzhen-prelim-physics-ch13-16/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/32c0813f74b03ecbb05441a4243f3eafdc5dd073/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/%E9%A2%84%E7%A7%91%E7%89%A9%E7%90%86.pdf"
-      },
-      {
         "title": "Putnam 第 2 周《几何与三角》· 三角形几何的基本定理",
         "scope": "原件 PDF 第 1–5 页 · 海伦公式、三角形的垂心、重心、内心与外心、Stewart、Menelaus 与 Ceva 等，含原图重绘与独立详解。",
         "sample": false,
@@ -406,34 +336,34 @@
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/fb3bba8350ed9be6b5e0e9d029e8e977d2454da2/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B/Putnam/%E6%B1%82%E7%9C%9FPutnam%E8%AE%B2%E4%B9%89/week-2-geometry-and-trigonometry-1.pdf"
       },
       {
-        "title": "求真讲义 · 第 8 次作业：静电学（续）",
-        "scope": "原件第 1 页 · 四道原题，附无限长线与圆柱、电子的小角偏转、线偶极和半球面电场详解。",
+        "title": "Homework 8: Electrostatics - Part 2 · 连续版",
+        "scope": "原件 PDF 1–1，原编号 1–4 题面及配套题解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/316a214a232f4db81fc6bbdedbd5a089caa1a824/latex-editions/2026-12-02-qiuzhen-electrostatics-hw08/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/316a214a232f4db81fc6bbdedbd5a089caa1a824/latex-editions/2026-12-02-qiuzhen-electrostatics-hw08/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/316a214a232f4db81fc6bbdedbd5a089caa1a824/latex-editions/2026-12-02-qiuzhen-electrostatics-hw08/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/316a214a232f4db81fc6bbdedbd5a089caa1a824/latex-editions/2026-12-02-qiuzhen-electrostatics-hw08/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/316a214a232f4db81fc6bbdedbd5a089caa1a824/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw08.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw08-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw08-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw08-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw08.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw08-continuous/answers.pdf"
       },
       {
-        "title": "求真讲义 · 第 9 次作业：电容",
-        "scope": "原件第 1 页 · 两道原题及图 1，附插入带电板的多种边界条件及同轴圆柱的电容详解。",
+        "title": "Homework 9: Capacity · 连续版",
+        "scope": "原件 PDF 1–1，原编号 1–2 题面及配套题解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/316a214a232f4db81fc6bbdedbd5a089caa1a824/latex-editions/2026-12-02-qiuzhen-capacitance-hw09/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/316a214a232f4db81fc6bbdedbd5a089caa1a824/latex-editions/2026-12-02-qiuzhen-capacitance-hw09/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/316a214a232f4db81fc6bbdedbd5a089caa1a824/latex-editions/2026-12-02-qiuzhen-capacitance-hw09/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/316a214a232f4db81fc6bbdedbd5a089caa1a824/latex-editions/2026-12-02-qiuzhen-capacitance-hw09/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/316a214a232f4db81fc6bbdedbd5a089caa1a824/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw09.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw09-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw09-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw09-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw09.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw09-continuous/answers.pdf"
       },
       {
-        "title": "求真讲义 · 第 10 次作业：磁学",
-        "scope": "原件第 1–2 页 · 四道原题及全部小问，附惯性系场变换、载流平面、螺线管和圆环轴场详解。",
+        "title": "Homework 10: Magnetism · 连续版",
+        "scope": "原件 PDF 1–2，原编号 1–4 题面及配套题解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/316a214a232f4db81fc6bbdedbd5a089caa1a824/latex-editions/2026-12-02-qiuzhen-magnetism-hw10/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/316a214a232f4db81fc6bbdedbd5a089caa1a824/latex-editions/2026-12-02-qiuzhen-magnetism-hw10/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/316a214a232f4db81fc6bbdedbd5a089caa1a824/latex-editions/2026-12-02-qiuzhen-magnetism-hw10/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/316a214a232f4db81fc6bbdedbd5a089caa1a824/latex-editions/2026-12-02-qiuzhen-magnetism-hw10/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/316a214a232f4db81fc6bbdedbd5a089caa1a824/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw10.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw10-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw10-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw10-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw10.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw10-continuous/answers.pdf"
       },
       {
         "title": "Putnam 第 2 周《几何与三角》· 欧氏几何题 1–6",
@@ -566,14 +496,14 @@
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/704770264049b5673127d763d0d247f986940cff/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B/Putnam/%E6%B1%82%E7%9C%9FPutnam%E8%AE%B2%E4%B9%89/homework_3_ymsc_creative_problem_solving__fall_202.pdf"
       },
       {
-        "title": "求真 Physics 0 手写讲义 · Lecture 1 物理学简史与运动学",
-        "scope": "手写原件 13 页全讲，保留原图、定义 1 的三项和两处同为例 1 的原编号，附独立详解。",
+        "title": "求真物理手写讲义 Lecture 1：物理学简史与基础概念 · 连续版",
+        "scope": "原件 PDF 1–13，全册手写讲义既有译排。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ec10d22ca9dc3da3adc9e2e7186a5beb6eaedd47/latex-editions/2026-12-02-qiuzhen-physics0-lecture01/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ec10d22ca9dc3da3adc9e2e7186a5beb6eaedd47/latex-editions/2026-12-02-qiuzhen-physics0-lecture01/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ec10d22ca9dc3da3adc9e2e7186a5beb6eaedd47/latex-editions/2026-12-02-qiuzhen-physics0-lecture01/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ec10d22ca9dc3da3adc9e2e7186a5beb6eaedd47/latex-editions/2026-12-02-qiuzhen-physics0-lecture01/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ec10d22ca9dc3da3adc9e2e7186a5beb6eaedd47/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture1.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-01-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-01-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-01-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture1.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-01-continuous/answers.pdf"
       },
       {
         "title": "Putnam 第 3 周《组合数学》· 二项式与恒等式",
@@ -1156,14 +1086,14 @@
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/651cfc86c19dadf3df4c9e9ba4e1374b186d58ba/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B/Putnam/%E6%B1%82%E7%9C%9FPutnam%E8%AE%B2%E4%B9%89/week-13-real-analysis-iii.pdf"
       },
       {
-        "title": "求真 Physics 0 手写讲义 Lecture 2 · 牛顿定律与二维运动",
-        "scope": "独立底本 PDF 第 1–12 页全讲，保留 11 幅原图，附测量问题、四例、弹簧初值问题和两项二维运动证明的详解。",
+        "title": "求真物理手写讲义 Lecture 2：牛顿定律与惯性参考系 · 连续版",
+        "scope": "原件 PDF 1–12，全册手写讲义既有译排。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/0271b4b1a39f6951fa7251d518510d5dc32f1fba/latex-editions/2026-12-02-qiuzhen-physics0-lecture02/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/0271b4b1a39f6951fa7251d518510d5dc32f1fba/latex-editions/2026-12-02-qiuzhen-physics0-lecture02/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/0271b4b1a39f6951fa7251d518510d5dc32f1fba/latex-editions/2026-12-02-qiuzhen-physics0-lecture02/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/0271b4b1a39f6951fa7251d518510d5dc32f1fba/latex-editions/2026-12-02-qiuzhen-physics0-lecture02/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/0271b4b1a39f6951fa7251d518510d5dc32f1fba/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture2.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-02-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-02-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-02-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture2.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-02-continuous/answers.pdf"
       },
       {
         "title": "Putnam 第 13 周《实分析 III》 · 积分不等式",
@@ -1276,24 +1206,24 @@
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/069bfe064321ae422a687cc62716ec6adec45465/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B/Putnam/%E6%B1%82%E7%9C%9FPutnam%E8%AE%B2%E4%B9%89/week-13-real-analysis-iii.pdf"
       },
       {
-        "title": "求真 Physics 0 手写讲义 Lecture 3 · 摩擦、圆周运动与功",
-        "scope": "独立底本 PDF 第 1–12 页全讲，保留九幅手绘图，复用已有推导，补齐例 7、例 8(a) 与第 4.1 节的推导缺口。",
+        "title": "求真物理手写讲义 Lecture 3：支持力和摩擦 · 连续版",
+        "scope": "原件 PDF 1–12，全册手写讲义既有译排。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/10ed0639ac2146b8d623881dcca3dd2278882118/latex-editions/2026-12-03-qiuzhen-physics0-lecture03/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/10ed0639ac2146b8d623881dcca3dd2278882118/latex-editions/2026-12-03-qiuzhen-physics0-lecture03/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/10ed0639ac2146b8d623881dcca3dd2278882118/latex-editions/2026-12-03-qiuzhen-physics0-lecture03/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/10ed0639ac2146b8d623881dcca3dd2278882118/latex-editions/2026-12-03-qiuzhen-physics0-lecture03/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/10ed0639ac2146b8d623881dcca3dd2278882118/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture3.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-03-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-03-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-03-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture3.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-03-continuous/answers.pdf"
       },
       {
-        "title": "求真 Physics 0 手写讲义 Lecture 4 · 能量与动量守恒",
-        "scope": "独立底本 PDF 第 1–14 页全讲，保留十幅手绘图、保守力证明与两道分小问的原例。补核弹簧、单摆与曲线积分。",
+        "title": "求真物理手写讲义 Lecture 4：机械能与能量守恒 · 连续版",
+        "scope": "原件 PDF 1–14，全册手写讲义既有译排。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/23a223a930a29b90409e00817b46ff816baba4a4/latex-editions/2026-12-03-qiuzhen-physics0-lecture04/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/23a223a930a29b90409e00817b46ff816baba4a4/latex-editions/2026-12-03-qiuzhen-physics0-lecture04/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/23a223a930a29b90409e00817b46ff816baba4a4/latex-editions/2026-12-03-qiuzhen-physics0-lecture04/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/23a223a930a29b90409e00817b46ff816baba4a4/latex-editions/2026-12-03-qiuzhen-physics0-lecture04/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/23a223a930a29b90409e00817b46ff816baba4a4/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture4.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-04-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-04-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-04-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture4.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-04-continuous/answers.pdf"
       },
       {
         "title": "求真 Putnam · 课程大纲",
@@ -1366,44 +1296,34 @@
         "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/overlimit-large-20261115/math-docs-combined.pdf"
       },
       {
-        "title": "求真 Physics 0 手写讲义 Lecture 5 · 开普勒问题",
-        "scope": "独立底本 PDF 第 1–12 页全讲，保留四幅手绘图与三条命题。第 5、8 页两处原作业均有详解。",
+        "title": "求真物理手写讲义 Lecture 5：开普勒问题 · 连续版",
+        "scope": "原件 PDF 1–12，全册手写讲义既有译排。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1b77557f06c577aa620b59d62fb6dd0ff6462e57/latex-editions/2026-12-03-qiuzhen-physics0-lecture05/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1b77557f06c577aa620b59d62fb6dd0ff6462e57/latex-editions/2026-12-03-qiuzhen-physics0-lecture05/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1b77557f06c577aa620b59d62fb6dd0ff6462e57/latex-editions/2026-12-03-qiuzhen-physics0-lecture05/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1b77557f06c577aa620b59d62fb6dd0ff6462e57/latex-editions/2026-12-03-qiuzhen-physics0-lecture05/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/1b77557f06c577aa620b59d62fb6dd0ff6462e57/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture5.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-05-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-05-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-05-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture5.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-05-continuous/answers.pdf"
       },
       {
-        "title": "求真 Physics 0 手写讲义 Lecture 6 · 力学的变分原理",
-        "scope": "独立 PDF 第 1–13 页全讲，四幅手绘图。补例 1 最速降线的摆线、端点条件、用时和最小性。",
+        "title": "求真物理手写讲义 Lecture 6：力学变分原理 · 连续版",
+        "scope": "原件 PDF 1–13，全册手写讲义既有译排。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/da273315d14b4a44ecd906c044d63c0fca55ca4b/latex-editions/2026-12-03-qiuzhen-physics0-lecture06/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/da273315d14b4a44ecd906c044d63c0fca55ca4b/latex-editions/2026-12-03-qiuzhen-physics0-lecture06/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/da273315d14b4a44ecd906c044d63c0fca55ca4b/latex-editions/2026-12-03-qiuzhen-physics0-lecture06/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/da273315d14b4a44ecd906c044d63c0fca55ca4b/latex-editions/2026-12-03-qiuzhen-physics0-lecture06/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/da273315d14b4a44ecd906c044d63c0fca55ca4b/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture6.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-06-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-06-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-06-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture6.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-06-continuous/answers.pdf"
       },
       {
-        "title": "求真 Physics 0 手写讲义 Lecture 7 · 7.2–7.3 虚功与达朗贝尔原理",
-        "scope": "独立 PDF 第 1–6 页，挂链原图、例 2、引理 2、定义 1。续解原稿挂链作业，包括端点与极小性。",
+        "title": "求真物理手写讲义 Lecture 7：虚功原理 · 连续版",
+        "scope": "原件 PDF 1–14，全册手写讲义既有译排。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/26d7a21db0605a79ded3b978727912c346d28305/latex-editions/2026-12-03-qiuzhen-physics0-lecture07-sec72-73/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/26d7a21db0605a79ded3b978727912c346d28305/latex-editions/2026-12-03-qiuzhen-physics0-lecture07-sec72-73/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/26d7a21db0605a79ded3b978727912c346d28305/latex-editions/2026-12-03-qiuzhen-physics0-lecture07-sec72-73/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/26d7a21db0605a79ded3b978727912c346d28305/latex-editions/2026-12-03-qiuzhen-physics0-lecture07-sec72-73/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/26d7a21db0605a79ded3b978727912c346d28305/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture7.pdf"
-      },
-      {
-        "title": "求真 Physics 0 手写讲义 Lecture 7 · 7.4 拉格朗日运动方程",
-        "scope": "独立 PDF 第 7–14 页至讲末，四幅手绘图。例 3 单摆的同版原解在 PDF 11–12，译排校正一处偏导。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/49dfb15fad30c235cdacb8d26b23b6a4dfbe482f/latex-editions/2026-12-03-qiuzhen-physics0-lecture07-sec74/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/49dfb15fad30c235cdacb8d26b23b6a4dfbe482f/latex-editions/2026-12-03-qiuzhen-physics0-lecture07-sec74/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/49dfb15fad30c235cdacb8d26b23b6a4dfbe482f/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture7.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/49dfb15fad30c235cdacb8d26b23b6a4dfbe482f/latex-editions/2026-12-03-qiuzhen-physics0-lecture07-sec74/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/49dfb15fad30c235cdacb8d26b23b6a4dfbe482f/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture7.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-07-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-07-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-07-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture7.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-07-continuous/answers.pdf"
       }
     ],
     "upload-735637065": [
@@ -3035,142 +2955,14 @@
     ],
     "upload-750427450": [
       {
-        "title": "数学与物理积木 · 卷首、目录及 1.1 核心积木",
-        "scope": "原件第 1–9 页及第 10 页 1.2 节标题前，含六页卷首和目录、17 条核心积木及逐条推导。",
+        "title": "《数学与物理积木》 · 既有排版与校注连续版",
+        "scope": "旧稿覆盖卷首及 PDF 7–15 的 1.1–1.3，另汇集 PDF 112–145 的已有校注。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4d5e391ebcd17a760916dfddc68a9f19a2de8360/latex-editions/2026-12-02-math-physics-blocks-front-sec01.1/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4d5e391ebcd17a760916dfddc68a9f19a2de8360/latex-editions/2026-12-02-math-physics-blocks-front-sec01.1/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4d5e391ebcd17a760916dfddc68a9f19a2de8360/latex-editions/2026-12-02-math-physics-blocks-front-sec01.1/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4d5e391ebcd17a760916dfddc68a9f19a2de8360/latex-editions/2026-12-02-math-physics-blocks-front-sec01.1/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf"
-      },
-      {
-        "title": "数学与物理积木 · 第 1 章 1.2 实分析与级数进阶",
-        "scope": "原件第 10 页 1.2 节起至第 13 页 1.3 节标题前，重排 15 条积木，附逐条推导。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3e84a8f1776c12f1b6157cc95b56354800807d67/latex-editions/2026-12-02-math-physics-blocks-sec01.2/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3e84a8f1776c12f1b6157cc95b56354800807d67/latex-editions/2026-12-02-math-physics-blocks-sec01.2/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3e84a8f1776c12f1b6157cc95b56354800807d67/latex-editions/2026-12-02-math-physics-blocks-sec01.2/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3e84a8f1776c12f1b6157cc95b56354800807d67/latex-editions/2026-12-02-math-physics-blocks-sec01.2/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf"
-      },
-      {
-        "title": "数学与物理积木 · 第 1 章 1.3 复分析",
-        "scope": "原件第 13 页的 1.3 节标题起至第 15 页的 1.4 节前。重排 13 条积木与原红框，附逐条推导。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/01d75ecf8b5220918f59c191f77334b5b8a0f569/latex-editions/2026-12-02-math-physics-blocks-sec01.3/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/01d75ecf8b5220918f59c191f77334b5b8a0f569/latex-editions/2026-12-02-math-physics-blocks-sec01.3/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/01d75ecf8b5220918f59c191f77334b5b8a0f569/latex-editions/2026-12-02-math-physics-blocks-sec01.3/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/01d75ecf8b5220918f59c191f77334b5b8a0f569/latex-editions/2026-12-02-math-physics-blocks-sec01.3/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf"
-      },
-      {
-        "title": "《数学与物理积木》 · 补充线性代数 2.1–2.20 校注",
-        "scope": "印刷/PDF 112–115，18 条线性代数积木按原版逐条核对，附条件、反例和公式校注。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ebb62044cb9d41df9f329eaad5463c69cfa49d6e/latex-editions/2026-12-03-math-physics-blocks-supplement-linear-01-20/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ebb62044cb9d41df9f329eaad5463c69cfa49d6e/latex-editions/2026-12-03-math-physics-blocks-supplement-linear-01-20/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ebb62044cb9d41df9f329eaad5463c69cfa49d6e/latex-editions/2026-12-03-math-physics-blocks-supplement-linear-01-20/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf"
-      },
-      {
-        "title": "《数学与物理积木》 · 补充线性代数 2.21–2.38 校注",
-        "scope": "印刷/PDF 115–118，16 条原积木核到补充线性代数末，附 Jordan 块、交换子与 Smith 标准形校注。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f88f1e5b7fb1262f30ae5545071abea607af9f76/latex-editions/2026-12-03-math-physics-blocks-supplement-linear-21-38/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f88f1e5b7fb1262f30ae5545071abea607af9f76/latex-editions/2026-12-03-math-physics-blocks-supplement-linear-21-38/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f88f1e5b7fb1262f30ae5545071abea607af9f76/latex-editions/2026-12-03-math-physics-blocks-supplement-linear-21-38/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf"
-      },
-      {
-        "title": "《数学与物理积木》 · 补充抽象代数 3.1–3.9 校注",
-        "scope": "印刷/PDF 第 118–119 页，九条原积木，校注 A₇ 类分裂、立方体面染色、正规 Sylow 子群、Cayley 图同构与三角群。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b6cf8c17ba59846c83128c23301e9e0aeda6c651/latex-editions/2026-12-03-math-physics-blocks-supplement-algebra-01-09/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b6cf8c17ba59846c83128c23301e9e0aeda6c651/latex-editions/2026-12-03-math-physics-blocks-supplement-algebra-01-09/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b6cf8c17ba59846c83128c23301e9e0aeda6c651/latex-editions/2026-12-03-math-physics-blocks-supplement-algebra-01-09/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf"
-      },
-      {
-        "title": "《数学与物理积木》 · 补充抽象代数 3.10–3.21 校注",
-        "scope": "印刷/PDF 第 120–121 页，十二条积木，补置换群、射影提升、连续同态、有限域和平方类。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8d427897ff0b22333530ed2266949283f4e43402/latex-editions/2026-12-03-math-physics-blocks-supplement-algebra-10-21/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8d427897ff0b22333530ed2266949283f4e43402/latex-editions/2026-12-03-math-physics-blocks-supplement-algebra-10-21/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8d427897ff0b22333530ed2266949283f4e43402/latex-editions/2026-12-03-math-physics-blocks-supplement-algebra-10-21/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf"
-      },
-      {
-        "title": "《数学与物理积木》 · 补充组合与数论 7.1–7.14 校注",
-        "scope": "印刷/PDF 第 122–124 页，十四条积木，完成补充组合与数论，校核计数、递推与初等数论。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/43829cd8ecccb86d179a452bdea843ad53c1c023/latex-editions/2026-12-03-math-physics-blocks-supplement-combinatorics-01-14/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/43829cd8ecccb86d179a452bdea843ad53c1c023/latex-editions/2026-12-03-math-physics-blocks-supplement-combinatorics-01-14/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/43829cd8ecccb86d179a452bdea843ad53c1c023/latex-editions/2026-12-03-math-physics-blocks-supplement-combinatorics-01-14/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf"
-      },
-      {
-        "title": "《数学与物理积木》 · 速查 1.26 行列式与矩阵运算",
-        "scope": "印刷/PDF 第 124–126 页，速查 1.26 第 1–8 条，附低秩更新、Schur 补及单对矩阵的校注。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/42d41fb6d2f365e4db40eaffacfcb026cb2d298e/latex-editions/2026-12-03-math-physics-blocks-quick-reference-determinants/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/42d41fb6d2f365e4db40eaffacfcb026cb2d298e/latex-editions/2026-12-03-math-physics-blocks-quick-reference-determinants/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/42d41fb6d2f365e4db40eaffacfcb026cb2d298e/latex-editions/2026-12-03-math-physics-blocks-quick-reference-determinants/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf"
-      },
-      {
-        "title": "《数学与物理积木》 · 速查 1.27–1.28 Jordan 型与矩阵函数",
-        "scope": "印刷/PDF 第 126–128 页，速查第 9–17 条，附 Jordan 块、交换子和矩阵函数校注。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7023ff4ac1a61641c162ca58f699bbf16db59a2f/latex-editions/2026-12-03-math-physics-blocks-quick-reference-jordan/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7023ff4ac1a61641c162ca58f699bbf16db59a2f/latex-editions/2026-12-03-math-physics-blocks-quick-reference-jordan/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7023ff4ac1a61641c162ca58f699bbf16db59a2f/latex-editions/2026-12-03-math-physics-blocks-quick-reference-jordan/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf"
-      },
-      {
-        "title": "《数学与物理积木》 · 速查 1.29–1.32 矩阵算子与计数",
-        "scope": "印刷/PDF 第 128–133 页，第 18–24、26–32 条及章末参考书列，第一章验至末。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/fc891db07dac6480e6e88f2b5b113e8ae47570ff/latex-editions/2026-12-03-math-physics-blocks-quick-reference-operators/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/fc891db07dac6480e6e88f2b5b113e8ae47570ff/latex-editions/2026-12-03-math-physics-blocks-quick-reference-operators/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/fc891db07dac6480e6e88f2b5b113e8ae47570ff/latex-editions/2026-12-03-math-physics-blocks-quick-reference-operators/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf"
-      },
-      {
-        "title": "《数学与物理积木》 · 2.1 几何与拓扑核心积木",
-        "scope": "印刷/PDF 第 134–136 页，第 2 章和 2.1 全部 15 条，Euler 示性数至 Cartan 公式。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bdeaf8c08cfb823d67b9f54d9c350c8528e5555b/latex-editions/2026-12-04-math-physics-blocks-core-geometry-topology/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/bdeaf8c08cfb823d67b9f54d9c350c8528e5555b/latex-editions/2026-12-04-math-physics-blocks-core-geometry-topology/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/bdeaf8c08cfb823d67b9f54d9c350c8528e5555b/latex-editions/2026-12-04-math-physics-blocks-core-geometry-topology/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf"
-      },
-      {
-        "title": "《数学与物理积木》 · 2.2 微分几何进阶",
-        "scope": "印刷/PDF 第 136–138 页，2.2 全部 13 条积木。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cbf62ecebae4e769ec2d0d6ba3eff71f6e1a3f90/latex-editions/2026-12-04-math-physics-blocks-differential-geometry/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cbf62ecebae4e769ec2d0d6ba3eff71f6e1a3f90/latex-editions/2026-12-04-math-physics-blocks-differential-geometry/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cbf62ecebae4e769ec2d0d6ba3eff71f6e1a3f90/latex-editions/2026-12-04-math-physics-blocks-differential-geometry/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf"
-      },
-      {
-        "title": "《数学与物理积木》 · 2.3 拓扑进阶",
-        "scope": "印刷/PDF 第 139–141 页，2.3 全部 13 条积木。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/604e9e4447a014a1116c41e8ef97782186f3fe01/latex-editions/2026-12-04-math-physics-blocks-topology/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/604e9e4447a014a1116c41e8ef97782186f3fe01/latex-editions/2026-12-04-math-physics-blocks-topology/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/604e9e4447a014a1116c41e8ef97782186f3fe01/latex-editions/2026-12-04-math-physics-blocks-topology/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf"
-      },
-      {
-        "title": "《数学与物理积木》 · 2.4 解析几何与经典几何",
-        "scope": "印刷/PDF 第 141–145 页，2.4 全部 26 条积木。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/fe66feecb4bd234852322b553f8903d5035db347/latex-editions/2026-12-04-math-physics-blocks-analytic-geometry/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/fe66feecb4bd234852322b553f8903d5035db347/latex-editions/2026-12-04-math-physics-blocks-analytic-geometry/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/fe66feecb4bd234852322b553f8903d5035db347/latex-editions/2026-12-04-math-physics-blocks-analytic-geometry/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-math-physics-blocks-notes-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-math-physics-blocks-notes-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-math-physics-blocks-notes-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-math-physics-blocks-notes-continuous/answers.pdf"
       }
     ],
     "qf-mathfinance": [
