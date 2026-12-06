@@ -1283,13 +1283,13 @@
     ],
     "algo-competition-training-guide": [
       {
-        "title": "《算法竞赛入门经典——训练指南》 · LaTeX 重排至第 3.2.4 节",
+        "title": "《算法竞赛入门经典——训练指南》 · LaTeX 重排至第 3.3 节",
         "sample": false,
-        "scope": "已重排第 1、2 章及第 3 章至 3.2.4 节，保留 70 个例题与 129 幅原编号图。195 道独立练习中 190 道有详解，两题附安全原理或防御说明，三题待核完整竞赛题面。 重排 157 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ca695052950abe560be8aaae62ac27b41b48bced/latex-editions/2026-12-06-liu-training-ch03-segment-trees/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ca695052950abe560be8aaae62ac27b41b48bced/latex-editions/2026-12-06-liu-training-ch03-segment-trees/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ca695052950abe560be8aaae62ac27b41b48bced/latex-editions/2026-12-06-liu-training-ch03-segment-trees/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ca695052950abe560be8aaae62ac27b41b48bced/latex-editions/2026-12-06-liu-training-ch03-segment-trees/original-and-edition.pdf"
+        "scope": "已重排第 1、2 章及第 3 章至 3.3 节，保留 76 个例题与 138 幅原编号图。195 道独立练习中 190 道有详解，两题附安全原理或防御说明，三题待核完整竞赛题面。 重排 168 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5326be3310287a378293cf41f59d6902c459299d/latex-editions/2026-12-06-liu-training-ch03-strings/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5326be3310287a378293cf41f59d6902c459299d/latex-editions/2026-12-06-liu-training-ch03-strings/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5326be3310287a378293cf41f59d6902c459299d/latex-editions/2026-12-06-liu-training-ch03-strings/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5326be3310287a378293cf41f59d6902c459299d/latex-editions/2026-12-06-liu-training-ch03-strings/original-and-edition.pdf"
       }
     ],
     "p101-002": [
