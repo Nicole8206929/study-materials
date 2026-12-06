@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 12.10 节中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 12 章正文中文连续版",
         "sample": false,
-        "scope": "新增第 12 章第 12.1–12.10 节及图 12.1–12.15。涵盖 P、NP、coNP 和 Cook–Levin 定理，给出 SAT、3SAT、独立集、团、最小顶点覆盖及三着色的归约。 正文 185 页，题解 136 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e31fb3769d0916605743210d1c21305203865f4a/latex-editions/2026-12-06-erickson-np-hardness-a/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e31fb3769d0916605743210d1c21305203865f4a/latex-editions/2026-12-06-erickson-np-hardness-a/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e31fb3769d0916605743210d1c21305203865f4a/latex-editions/2026-12-06-erickson-np-hardness-a/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e31fb3769d0916605743210d1c21305203865f4a/latex-editions/2026-12-06-erickson-np-hardness-a/erickson/original-and-edition.pdf"
+        "scope": "第 12 章正文 12.1–12.16 及图 12.1–12.25 齐全。新增哈密顿环、子集和、国际跳棋的复杂性归约与更高复杂性类。第 12 章习题待排。 正文 194 页，题解 136 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f06f40ee7abb64a05a8e1be16e0d6703f40ee30b/latex-editions/2026-12-06-erickson-np-hardness-body/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f06f40ee7abb64a05a8e1be16e0d6703f40ee30b/latex-editions/2026-12-06-erickson-np-hardness-body/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f06f40ee7abb64a05a8e1be16e0d6703f40ee30b/latex-editions/2026-12-06-erickson-np-hardness-body/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f06f40ee7abb64a05a8e1be16e0d6703f40ee30b/latex-editions/2026-12-06-erickson-np-hardness-body/erickson/original-and-edition.pdf"
       }
     ],
     "p101-011": [
