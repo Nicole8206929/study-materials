@@ -977,14 +977,14 @@
     ],
     "qf-mathfinance": [
       {
-        "title": "Capiński、Zastawniak《金融数学：金融工程导论》第一版 · 至练习 5.9",
-        "scope": "新增 5.2.1 起始至印刷页 102 的练习 5.9，含例 5.5–5.8、定理 5.2、命题 5.3–5.4 及图 5.1。",
+        "title": "Capiński《金融数学》 · 中文连续版至 5.2 末",
+        "scope": "两证券组合最低方差、推论 5.6、例 5.9、练习 5.10、无风险证券，至 5.2 末。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-capinski-through-exercise-5.9-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-capinski-through-exercise-5.9-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-capinski-through-exercise-5.9-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/da804da5322e43ad484eaf9d67e894c1ceae4a33/latex-editions/2026-12-06-capinski-through-exercise-5.9-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1f2c1b1a05802e24e10a6c2b93c4cfed1a717acf/latex-editions/2026-12-06-capinski-through-section-5.2-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1f2c1b1a05802e24e10a6c2b93c4cfed1a717acf/latex-editions/2026-12-06-capinski-through-section-5.2-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1f2c1b1a05802e24e10a6c2b93c4cfed1a717acf/latex-editions/2026-12-06-capinski-through-section-5.2-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/1f2c1b1a05802e24e10a6c2b93c4cfed1a717acf/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1f2c1b1a05802e24e10a6c2b93c4cfed1a717acf/latex-editions/2026-12-06-capinski-through-section-5.2-continuous/answers.pdf"
       }
     ],
     "upload-735648158": [
