@@ -1001,13 +1001,13 @@
     ],
     "ai-mml": [
       {
-        "title": "《机器学习的数学》 · 卷首至 11.2 中文连续版",
+        "title": "《机器学习的数学》 · 卷首与第 1–11 章中文连续版",
         "sample": false,
-        "scope": "卷首、第 1–10 章与第 11 章至 11.2.4，含高斯混合模型的责任度以及三类参数的更新。 正文 222 页，题解 40 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/281815f80c41f129e005f7a9a56d13e59a859673/latex-editions/2026-12-06-mml-gaussian-mixture-parameters/mml/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/281815f80c41f129e005f7a9a56d13e59a859673/latex-editions/2026-12-06-mml-gaussian-mixture-parameters/mml/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/281815f80c41f129e005f7a9a56d13e59a859673/latex-editions/2026-12-06-mml-gaussian-mixture-parameters/mml/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/281815f80c41f129e005f7a9a56d13e59a859673/latex-editions/2026-12-06-mml-gaussian-mixture-parameters/mml/original-and-edition.pdf"
+        "scope": "卷首与第 1–11 章。包括高斯混合模型及 EM 全章，独立册附七点原例的数值验算与似然单调性证明。 正文 227 页，题解 41 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f0ebaeb08c4fa8cab71de13fe631d1b59aa60f9d/latex-editions/2026-12-06-mml-gaussian-mixture-chapter/mml/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f0ebaeb08c4fa8cab71de13fe631d1b59aa60f9d/latex-editions/2026-12-06-mml-gaussian-mixture-chapter/mml/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f0ebaeb08c4fa8cab71de13fe631d1b59aa60f9d/latex-editions/2026-12-06-mml-gaussian-mixture-chapter/mml/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f0ebaeb08c4fa8cab71de13fe631d1b59aa60f9d/latex-editions/2026-12-06-mml-gaussian-mixture-chapter/mml/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
