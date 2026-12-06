@@ -1012,14 +1012,14 @@
     ],
     "upload-735648625": [
       {
-        "title": "清华《大学物理》习题库 · 热学章完，电学至 496",
-        "scope": "热学末三道计算题与电学选择题 494–496，两幅循环图与一幅四选项原图。",
+        "title": "清华《大学物理》习题库 · 电学选择至 505",
+        "scope": "电学选择题 497–505，五幅原图，逐题核对静电场与电通量。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a19eff0cf6f6747029e50349cc91d6ca45b15a09/latex-editions/2026-12-06-tsinghua-bank-through-496-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a19eff0cf6f6747029e50349cc91d6ca45b15a09/latex-editions/2026-12-06-tsinghua-bank-through-496-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a19eff0cf6f6747029e50349cc91d6ca45b15a09/latex-editions/2026-12-06-tsinghua-bank-through-496-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/a19eff0cf6f6747029e50349cc91d6ca45b15a09/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E3%80%8A%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E3%80%8B%E9%A2%98%E5%BA%93-%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%281%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a19eff0cf6f6747029e50349cc91d6ca45b15a09/latex-editions/2026-12-06-tsinghua-bank-through-496-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d558c6f052176045cb9171b1b753ba1e0d535ad7/latex-editions/2026-12-06-tsinghua-bank-through-505-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d558c6f052176045cb9171b1b753ba1e0d535ad7/latex-editions/2026-12-06-tsinghua-bank-through-505-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d558c6f052176045cb9171b1b753ba1e0d535ad7/latex-editions/2026-12-06-tsinghua-bank-through-505-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/d558c6f052176045cb9171b1b753ba1e0d535ad7/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E3%80%8A%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E3%80%8B%E9%A2%98%E5%BA%93-%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%281%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d558c6f052176045cb9171b1b753ba1e0d535ad7/latex-editions/2026-12-06-tsinghua-bank-through-505-continuous/answers.pdf"
       }
     ],
     "gtm-004": [
