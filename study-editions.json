@@ -1325,11 +1325,11 @@
     "p101-005": [
       {
         "title": "《代数学（一）》· 习题补解",
-        "scope": "第一至第八章全部 389 道及原书小问，成品 102 页。题面印刷页 3、6、8、11、13–16、21–24、29–30、36、39、42–43、50、55、59、61–62、65–66、72–76、78–80、82、88–90、95–98、103–104、106–107、110–113、115–116、118、124–125、130–131、134–135、138–139、142–146、151–153、162–163、167–169、175–176、178–179、181–182、186–187、192–193、195–196、198、202–204、207–208、212、217–218。",
+        "scope": "现有底本第 1–9 章可见习题共 440 道，含原书小问，题解 116 页。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-005_%E4%BB%A3%E6%95%B0%E5%AD%A6_%E4%B8%80_compressed.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/18b43742253ac305edf47a827d156d6a9c26eda3/latex-editions/2026-12-06-p101-005-algebra-i-up-through-8-7/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/18b43742253ac305edf47a827d156d6a9c26eda3/latex-editions/2026-12-06-p101-005-algebra-i-up-through-8-7/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/74bd3fe602f691f6b0eb471be5edea45bed49749/latex-editions/2026-12-06-p101-005-algebra-i-existing-source-exercise-supplement/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/74bd3fe602f691f6b0eb471be5edea45bed49749/latex-editions/2026-12-06-p101-005-algebra-i-existing-source-exercise-supplement/answers.pdf"
       }
     ]
   }
