@@ -1001,13 +1001,13 @@
     ],
     "ai-mml": [
       {
-        "title": "《机器学习的数学》 · 卷首与第 1–10 章中文连续版",
+        "title": "《机器学习的数学》 · 卷首至 11.2 中文连续版",
         "sample": false,
-        "scope": "卷首与第 1–10 章。含主成分分析全章，独立册补入最大方差、重构误差和概率 PCA 的算例核对。 正文 214 页，题解 40 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3419fb3dfb1b489c8180893c308ea462941c3854/latex-editions/2026-12-06-mml-pca-chapter/mml/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3419fb3dfb1b489c8180893c308ea462941c3854/latex-editions/2026-12-06-mml-pca-chapter/mml/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3419fb3dfb1b489c8180893c308ea462941c3854/latex-editions/2026-12-06-mml-pca-chapter/mml/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3419fb3dfb1b489c8180893c308ea462941c3854/latex-editions/2026-12-06-mml-pca-chapter/mml/original-and-edition.pdf"
+        "scope": "卷首、第 1–10 章与第 11 章至 11.2.4，含高斯混合模型的责任度以及三类参数的更新。 正文 222 页，题解 40 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/281815f80c41f129e005f7a9a56d13e59a859673/latex-editions/2026-12-06-mml-gaussian-mixture-parameters/mml/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/281815f80c41f129e005f7a9a56d13e59a859673/latex-editions/2026-12-06-mml-gaussian-mixture-parameters/mml/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/281815f80c41f129e005f7a9a56d13e59a859673/latex-editions/2026-12-06-mml-gaussian-mixture-parameters/mml/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/281815f80c41f129e005f7a9a56d13e59a859673/latex-editions/2026-12-06-mml-gaussian-mixture-parameters/mml/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
