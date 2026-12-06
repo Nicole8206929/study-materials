@@ -3844,64 +3844,14 @@
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/457d5dd737912aa1205e933d4a4db92eecac326c/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
       },
       {
-        "title": "Stein《傅里叶分析导论》 · 第 2 章第 1–2 节",
-        "scope": "原书 PDF 46–60 页完整及 61 页第 3 节前、印刷页 29–44。傅里叶系数、两个核的公式、唯一性与光滑性，附 2 个例题计算及 1 个零频留题补解。",
+        "title": "Stein《傅里叶分析导论》 · 第 2 章连续版",
+        "scope": "原书 PDF 46–84，含章首页及印刷页 30–67。连续译排 24 页，独立详解 20 页，含 20 道习题、3 道问题及各小问和正文补证。合订 350 页。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a13cae8bc61a5a109053749354b628cd411f65f3/latex-editions/2026-12-03-stein-fourier-chapter2-uniqueness/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a13cae8bc61a5a109053749354b628cd411f65f3/latex-editions/2026-12-03-stein-fourier-chapter2-uniqueness/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a13cae8bc61a5a109053749354b628cd411f65f3/latex-editions/2026-12-03-stein-fourier-chapter2-uniqueness/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a13cae8bc61a5a109053749354b628cd411f65f3/latex-editions/2026-12-03-stein-fourier-chapter2-uniqueness/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/a13cae8bc61a5a109053749354b628cd411f65f3/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
-      },
-      {
-        "title": "Stein《傅里叶分析导论》 · 第 2 章第 3–4 节",
-        "scope": "原书 PDF 61 第 3 节起至 68 第 5 节前，印刷页 44–51。卷积代数、傅里叶系数与好核，附命题 3.1 省略的证明。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e0abbb64fe8c21d47b4d134579741e66da83d9a4/latex-editions/2026-12-03-stein-fourier-chapter2-convolution/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e0abbb64fe8c21d47b4d134579741e66da83d9a4/latex-editions/2026-12-03-stein-fourier-chapter2-convolution/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e0abbb64fe8c21d47b4d134579741e66da83d9a4/latex-editions/2026-12-03-stein-fourier-chapter2-convolution/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e0abbb64fe8c21d47b4d134579741e66da83d9a4/latex-editions/2026-12-03-stein-fourier-chapter2-convolution/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e0abbb64fe8c21d47b4d134579741e66da83d9a4/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
-      },
-      {
-        "title": "Stein《傅里叶分析导论》 · 第 2 章第 5 节",
-        "scope": "原书 PDF 68 第 5 节起至 75 第 6 节前，印刷页 51–58。切萨罗与阿贝尔求和、费耶尔核与单位圆盘狄利克雷问题。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8935e5448fb3789274167d4aa5d1d30982d248ed/latex-editions/2026-12-03-stein-fourier-chapter2-summability/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8935e5448fb3789274167d4aa5d1d30982d248ed/latex-editions/2026-12-03-stein-fourier-chapter2-summability/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8935e5448fb3789274167d4aa5d1d30982d248ed/latex-editions/2026-12-03-stein-fourier-chapter2-summability/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8935e5448fb3789274167d4aa5d1d30982d248ed/latex-editions/2026-12-03-stein-fourier-chapter2-summability/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/8935e5448fb3789274167d4aa5d1d30982d248ed/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
-      },
-      {
-        "title": "Stein《傅里叶分析导论》 · 第 2 章习题 1–10",
-        "scope": "原书 PDF 75 第 6 节起至 78 第 11 题前，印刷页 58–61。原图 6 与全部 10 题、小问。与同版配套合用。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a01a1596130a5785f5b9461a3f88c99dc4760850/latex-editions/2026-12-03-stein-fourier-chapter2-exercises-01-10/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a01a1596130a5785f5b9461a3f88c99dc4760850/latex-editions/2026-12-03-stein-fourier-chapter2-exercises-01-10/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a01a1596130a5785f5b9461a3f88c99dc4760850/latex-editions/2026-12-03-stein-fourier-chapter2-exercises-01-10/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a01a1596130a5785f5b9461a3f88c99dc4760850/latex-editions/2026-12-03-stein-fourier-chapter2-exercises-01-10/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/a01a1596130a5785f5b9461a3f88c99dc4760850/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
-      },
-      {
-        "title": "Stein《傅里叶分析导论》 · 第 2 章习题 11–20",
-        "scope": "原书 PDF 78 第 11 题起至 82 第 7 节前，印刷页 61–65。含切萨罗与阿贝尔可和性、边界极限和两类狄利克雷问题。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1663c4455fd4b36d1b198ec21d66ca375055f2a9/latex-editions/2026-12-03-stein-fourier-chapter2-exercises-11-20/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1663c4455fd4b36d1b198ec21d66ca375055f2a9/latex-editions/2026-12-03-stein-fourier-chapter2-exercises-11-20/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1663c4455fd4b36d1b198ec21d66ca375055f2a9/latex-editions/2026-12-03-stein-fourier-chapter2-exercises-11-20/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1663c4455fd4b36d1b198ec21d66ca375055f2a9/latex-editions/2026-12-03-stein-fourier-chapter2-exercises-11-20/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/1663c4455fd4b36d1b198ec21d66ca375055f2a9/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
-      },
-      {
-        "title": "Stein《傅里叶分析导论》 · 第 2 章问题 1–3",
-        "scope": "原书 PDF 82 第 7 节起至 84 章末，印刷页 65–67。稠密不连续点、狄利克雷核范数与 Littlewood 定理，附证明。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6173a8a865f53ea59c768c47db6b11b2f8422f09/latex-editions/2026-12-03-stein-fourier-chapter2-problems/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6173a8a865f53ea59c768c47db6b11b2f8422f09/latex-editions/2026-12-03-stein-fourier-chapter2-problems/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6173a8a865f53ea59c768c47db6b11b2f8422f09/latex-editions/2026-12-03-stein-fourier-chapter2-problems/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6173a8a865f53ea59c768c47db6b11b2f8422f09/latex-editions/2026-12-03-stein-fourier-chapter2-problems/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6173a8a865f53ea59c768c47db6b11b2f8422f09/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5d510b1728694bc6e55d66bf9390b55aac26e5b5/latex-editions/2026-12-06-stein-fourier-chapter2-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5d510b1728694bc6e55d66bf9390b55aac26e5b5/latex-editions/2026-12-06-stein-fourier-chapter2-continuous/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5d510b1728694bc6e55d66bf9390b55aac26e5b5/latex-editions/2026-12-06-stein-fourier-chapter2-continuous/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5d510b1728694bc6e55d66bf9390b55aac26e5b5/latex-editions/2026-12-06-stein-fourier-chapter2-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/5d510b1728694bc6e55d66bf9390b55aac26e5b5/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/Fourier%E5%88%86%E6%9E%90/Fourier_Analysis_cropped_top6_left1_bottom15.pdf"
       },
       {
         "title": "Stein《傅里叶分析导论》 · 第 3 章连续版",
