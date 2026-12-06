@@ -1283,13 +1283,13 @@
     ],
     "algo-competition-training-guide": [
       {
-        "title": "《算法竞赛入门经典——训练指南》 · LaTeX 重排至第 5.5 节",
+        "title": "《算法竞赛入门经典——训练指南》 · LaTeX 重排至第 5.6 节",
         "sample": false,
-        "scope": "重排至第 5.5 节，含 130 个例题与 242 幅原编号图。271 道独立练习中 263 道有详解，3 道有数学原理或防御说明，5 道待补完整竞赛题面。 重排 264 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/15c67428278740dcbae1b3f683432b7cb93870bc/latex-editions/2026-12-06-liu-training-ch05-matching/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/15c67428278740dcbae1b3f683432b7cb93870bc/latex-editions/2026-12-06-liu-training-ch05-matching/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/15c67428278740dcbae1b3f683432b7cb93870bc/latex-editions/2026-12-06-liu-training-ch05-matching/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/15c67428278740dcbae1b3f683432b7cb93870bc/latex-editions/2026-12-06-liu-training-ch05-matching/original-and-edition.pdf"
+        "scope": "重排至第 5.6 节，含 135 个例题与 251 幅原编号图。271 道独立练习中 263 道有详解，3 道有数学原理或防御说明，5 道待补完整竞赛题面。 重排 270 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1be29d82d36fd57a3435da34e1abb48ad2131554/latex-editions/2026-12-06-liu-training-ch05-network-flow/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1be29d82d36fd57a3435da34e1abb48ad2131554/latex-editions/2026-12-06-liu-training-ch05-network-flow/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1be29d82d36fd57a3435da34e1abb48ad2131554/latex-editions/2026-12-06-liu-training-ch05-network-flow/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1be29d82d36fd57a3435da34e1abb48ad2131554/latex-editions/2026-12-06-liu-training-ch05-network-flow/original-and-edition.pdf"
       }
     ],
     "p101-002": [
