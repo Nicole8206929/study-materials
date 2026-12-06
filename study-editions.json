@@ -1263,12 +1263,12 @@
     ],
     "ai-dls": [
       {
-        "title": "《深度学习入门：基于 Python 的理论与实现》 · 第 1–4 章 LaTeX 重排",
+        "title": "《深度学习入门：基于 Python 的理论与实现》 · 第 1–5 章 LaTeX 重排",
         "sample": false,
-        "scope": "重排第 1–4 章。新增从数据中学习、损失函数、数值微分、梯度下降与两层网络训练。第 4 章 12 幅图、8 条编号公式与 21 个小节已核对。四章均无编号课后题。 正文 49 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/866139f9deb3d06fd1498a4909593425e1ccfb14/latex-editions/2026-12-06-saito-learning/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/866139f9deb3d06fd1498a4909593425e1ccfb14/latex-editions/2026-12-06-saito-learning/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/866139f9deb3d06fd1498a4909593425e1ccfb14/latex-editions/2026-12-06-saito-learning/original-and-edition.pdf"
+        "scope": "重排第 1–5 章。新增计算图、链式法则、逐层反向传播与梯度检查。第 5 章的 30 幅图、15 条编号公式、28 个小节和图 5-15 的随文练习均已核对。练习详解见正文第 5.4.2 节。 正文 65 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f2f022336a54a3cc4ad7db9c0a40ef5664df6153/latex-editions/2026-12-06-saito-backprop/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f2f022336a54a3cc4ad7db9c0a40ef5664df6153/latex-editions/2026-12-06-saito-backprop/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f2f022336a54a3cc4ad7db9c0a40ef5664df6153/latex-editions/2026-12-06-saito-backprop/original-and-edition.pdf"
       }
     ]
   }
