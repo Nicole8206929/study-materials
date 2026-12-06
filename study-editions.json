@@ -954,13 +954,13 @@
     ],
     "cph-laaksonen": [
       {
-        "title": "《算法竞赛手册》· 中文连续重排与题解",
-        "scope": "印刷页 3–106，第 1–10 章已译稿。题解含原例复核和第 7、8 章两道无编号思考题。 正文 68 页，题解 19 页。",
+        "title": "《算法竞赛手册》 · 第 1–12 章中文连续版",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cf2a9a5503f3f13b3694f5ce0ffcaaf3091d6e87/latex-editions/2026-12-06-computing-reflow/cph/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cf2a9a5503f3f13b3694f5ce0ffcaaf3091d6e87/latex-editions/2026-12-06-computing-reflow/cph/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cf2a9a5503f3f13b3694f5ce0ffcaaf3091d6e87/latex-editions/2026-12-06-computing-reflow/cph/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cf2a9a5503f3f13b3694f5ce0ffcaaf3091d6e87/latex-editions/2026-12-06-computing-reflow/cph/original-and-edition.pdf"
+        "scope": "第二部分题页及印刷页 3–122 的第 1–12 章已译范围。题解含原例复核及此前两道无编号思考题。 正文 77 页，题解 20 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a5bca2e27e2c520e1af4234e4f7f22e6a40a0069/latex-editions/2026-12-06-computing-continuation/cph/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a5bca2e27e2c520e1af4234e4f7f22e6a40a0069/latex-editions/2026-12-06-computing-continuation/cph/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a5bca2e27e2c520e1af4234e4f7f22e6a40a0069/latex-editions/2026-12-06-computing-continuation/cph/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a5bca2e27e2c520e1af4234e4f7f22e6a40a0069/latex-editions/2026-12-06-computing-continuation/cph/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
@@ -1001,13 +1001,13 @@
     ],
     "ai-mml": [
       {
-        "title": "《机器学习的数学》· 中文连续重排与题解",
-        "scope": "印刷页 11–146 的已译稿，止于 5.1.2 末，另附第 2–4 章 42 道原题的详解。 正文 90 页，题解 27 页。",
+        "title": "《机器学习的数学》 · 中文连续版至 5.3",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cf2a9a5503f3f13b3694f5ce0ffcaaf3091d6e87/latex-editions/2026-12-06-computing-reflow/mml/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cf2a9a5503f3f13b3694f5ce0ffcaaf3091d6e87/latex-editions/2026-12-06-computing-reflow/mml/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cf2a9a5503f3f13b3694f5ce0ffcaaf3091d6e87/latex-editions/2026-12-06-computing-reflow/mml/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cf2a9a5503f3f13b3694f5ce0ffcaaf3091d6e87/latex-editions/2026-12-06-computing-reflow/mml/original-and-edition.pdf"
+        "scope": "已译正文至第 5.3 节末，印刷页 11–154。独立题解含第 2–4 章 42 道题和第 5 章 5.1–5.9 及各小问。 正文 97 页，题解 30 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a5bca2e27e2c520e1af4234e4f7f22e6a40a0069/latex-editions/2026-12-06-computing-continuation/mml/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a5bca2e27e2c520e1af4234e4f7f22e6a40a0069/latex-editions/2026-12-06-computing-continuation/mml/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a5bca2e27e2c520e1af4234e4f7f22e6a40a0069/latex-editions/2026-12-06-computing-continuation/mml/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a5bca2e27e2c520e1af4234e4f7f22e6a40a0069/latex-editions/2026-12-06-computing-continuation/mml/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
