@@ -954,13 +954,13 @@
     ],
     "cph-laaksonen": [
       {
-        "title": "《算法竞赛手册》 · 书前与第 1–13 章中文连续版",
+        "title": "《算法竞赛手册》 · 书前与第 1–14 章中文连续版",
         "sample": false,
-        "scope": "含前言、原书目录、第一及第二部分题页和第 1–13 章。第 13 章为 Bellman–Ford、Dijkstra 和 Floyd–Warshall。 正文 86 页，题解 21 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/cph/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/cph/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/cph/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/cph/original-and-edition.pdf"
+        "scope": "卷首、原书目录和第 1–14 章，附原例与已有思考题详解。第 14 章含树的遍历、直径、各点最长路径与二叉树。 正文 91 页，题解 22 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b4c510f9569d005431394d9aabb8cb5e5f06683b/latex-editions/2026-12-06-computing-trees-and-probability/cph/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b4c510f9569d005431394d9aabb8cb5e5f06683b/latex-editions/2026-12-06-computing-trees-and-probability/cph/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b4c510f9569d005431394d9aabb8cb5e5f06683b/latex-editions/2026-12-06-computing-trees-and-probability/cph/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b4c510f9569d005431394d9aabb8cb5e5f06683b/latex-editions/2026-12-06-computing-trees-and-probability/cph/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
@@ -1001,13 +1001,13 @@
     ],
     "ai-mml": [
       {
-        "title": "《机器学习的数学》 · 卷首至第 5 章中文连续版",
+        "title": "《机器学习的数学》 · 卷首至 6.1 中文连续版",
         "sample": false,
-        "scope": "卷首至第 5 章，含序言、符号表、缩写表和第 5 章向量微积分全章。题解已含第 2–5 章 51 道原题及各小问。 正文 114 页，题解 30 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/mml/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/mml/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/mml/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/mml/original-and-edition.pdf"
+        "scope": "卷首、第 1–5 章与第 6 章章首至 6.1。独立题解新增第 6 章 6.1–6.13 的全部原题及小问。 正文 116 页，题解 35 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b4c510f9569d005431394d9aabb8cb5e5f06683b/latex-editions/2026-12-06-computing-trees-and-probability/mml/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b4c510f9569d005431394d9aabb8cb5e5f06683b/latex-editions/2026-12-06-computing-trees-and-probability/mml/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b4c510f9569d005431394d9aabb8cb5e5f06683b/latex-editions/2026-12-06-computing-trees-and-probability/mml/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b4c510f9569d005431394d9aabb8cb5e5f06683b/latex-editions/2026-12-06-computing-trees-and-probability/mml/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
