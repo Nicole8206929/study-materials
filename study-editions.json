@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 7 章中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 8 章广度优先搜索中文连续版",
         "sample": false,
-        "scope": "第 7 章正文、图 7.1–7.7、瓶颈距离示意图及习题 1–10 和全部小问译排、详解齐全。题解包含生成树唯一性、第二小与前 k 小生成树、线性时间瓶颈路径以及并查集变体的反例。 正文 125 页，题解 98 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6a529af7017fc6795fd09dba4aefd648239eaf17/latex-editions/2026-12-06-erickson-mst-complete/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6a529af7017fc6795fd09dba4aefd648239eaf17/latex-editions/2026-12-06-erickson-mst-complete/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6a529af7017fc6795fd09dba4aefd648239eaf17/latex-editions/2026-12-06-erickson-mst-complete/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6a529af7017fc6795fd09dba4aefd648239eaf17/latex-editions/2026-12-06-erickson-mst-complete/erickson/original-and-edition.pdf"
+        "scope": "新增第 8 章导言与 8.1–8.4 节，涵盖最短路径树、负权边、单源最短路径的松弛框架和无权图的广度优先搜索。含图 8.1–8.6。 正文 129 页，题解 98 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b3b8baae37ebc219ee76cb1ad7775ab01c79c923/latex-editions/2026-12-06-erickson-shortest-foundations/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b3b8baae37ebc219ee76cb1ad7775ab01c79c923/latex-editions/2026-12-06-erickson-shortest-foundations/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b3b8baae37ebc219ee76cb1ad7775ab01c79c923/latex-editions/2026-12-06-erickson-shortest-foundations/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b3b8baae37ebc219ee76cb1ad7775ab01c79c923/latex-editions/2026-12-06-erickson-shortest-foundations/erickson/original-and-edition.pdf"
       }
     ]
   }
