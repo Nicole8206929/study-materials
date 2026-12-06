@@ -1220,14 +1220,14 @@
     ],
     "bd-27c9e8e282ec": [
       {
-        "title": "Axler《Linear Algebra Done Right》第四版 · 第 1 章至 8A 连续版",
-        "scope": "原书 PDF 第 15–321 页、印刷页 1–307。正文 199 页，631 道原题详解 197 页，合订 603 页。",
+        "title": "Axler《Linear Algebra Done Right》第四版 · 第 1 章至 8B 连续版",
+        "scope": "原书 PDF 第 15–332 页、印刷页 1–318。正文 206 页，654 道原题详解 204 页，合订 610 页。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/60686b75f2eb43902312b939ecb3b9b78fcd4147/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/%E5%9F%BA%E7%A1%80%E7%AF%87/LADR4e.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4eabe8334342dfe6db746481eb6f9312107aec74/latex-editions/2026-12-06-axler-8a-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4eabe8334342dfe6db746481eb6f9312107aec74/latex-editions/2026-12-06-axler-8a-continuous/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4eabe8334342dfe6db746481eb6f9312107aec74/latex-editions/2026-12-06-axler-8a-continuous/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4eabe8334342dfe6db746481eb6f9312107aec74/latex-editions/2026-12-06-axler-8a-continuous/original-and-edition.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/534d84130dddedd6d02de0ab2a6108f4869aaf38/latex-editions/2026-12-06-axler-8b-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/534d84130dddedd6d02de0ab2a6108f4869aaf38/latex-editions/2026-12-06-axler-8b-continuous/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/534d84130dddedd6d02de0ab2a6108f4869aaf38/latex-editions/2026-12-06-axler-8b-continuous/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/534d84130dddedd6d02de0ab2a6108f4869aaf38/latex-editions/2026-12-06-axler-8b-continuous/original-and-edition.pdf"
       }
     ],
     "algo-erickson": [
