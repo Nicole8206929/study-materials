@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至 1.6 中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 1 章正文中文连续版",
         "sample": false,
-        "scope": "版权、题献、前言、第 0 章全章与第 1 章 1.1–1.6。新增河内塔、归并排序、快速排序与分治的一般模式，题解含逐步循环不变量证明。 正文 19 页，题解 4 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/772d31892f3496cc38af0c5d8973075ce7695613/latex-editions/2026-12-06-erickson-recursion-part-one/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/772d31892f3496cc38af0c5d8973075ce7695613/latex-editions/2026-12-06-erickson-recursion-part-one/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/772d31892f3496cc38af0c5d8973075ce7695613/latex-editions/2026-12-06-erickson-recursion-part-one/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/772d31892f3496cc38af0c5d8973075ce7695613/latex-editions/2026-12-06-erickson-recursion-part-one/erickson/original-and-edition.pdf"
+        "scope": "版权、题献、前言、第 0 章全章与第 1 章正文。新增递归树、线性时间选择、Karatsuba 乘法和快速幂，独立题解含三项逐步验算。 正文 25 页，题解 4 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f50ad484ee9389dea2408405a928e3cec55fbf5c/latex-editions/2026-12-06-erickson-recursion-body/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f50ad484ee9389dea2408405a928e3cec55fbf5c/latex-editions/2026-12-06-erickson-recursion-body/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f50ad484ee9389dea2408405a928e3cec55fbf5c/latex-editions/2026-12-06-erickson-recursion-body/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f50ad484ee9389dea2408405a928e3cec55fbf5c/latex-editions/2026-12-06-erickson-recursion-body/erickson/original-and-edition.pdf"
       }
     ]
   }
