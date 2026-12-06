@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 3 章习题 26 中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 3 章习题 41 中文连续版",
         "sample": false,
-        "scope": "卷首、第 0–2 章及第 3 章全部正文，加上第 3 章习题 1–26 与独立题解。新增圆周弦、校车调度、双串合编、棋盘路线与重复位图。第 1 章 19(c–e) 保留待补。 正文 65 页，题解 45 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5bdd93b7adced2d557f5009a806b5bac2dc14c84/latex-editions/2026-12-06-erickson-dp-geometry/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5bdd93b7adced2d557f5009a806b5bac2dc14c84/latex-editions/2026-12-06-erickson-dp-geometry/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5bdd93b7adced2d557f5009a806b5bac2dc14c84/latex-editions/2026-12-06-erickson-dp-geometry/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5bdd93b7adced2d557f5009a806b5bac2dc14c84/latex-editions/2026-12-06-erickson-dp-geometry/erickson/original-and-edition.pdf"
+        "scope": "卷首、第 0–2 章及第 3 章全部正文，加上第 3 章习题 1–41 与独立题解。新增旅行商路线、编辑半径、汉诺塔、表达式、闸刀分割和平衡搜索树。第 1 章 19(c–e) 保留待补。 正文 69 页，题解 52 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bb89f9bb1d1e20b23510a84e3bc0b8dc42c32361/latex-editions/2026-12-06-erickson-dp-tours/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/bb89f9bb1d1e20b23510a84e3bc0b8dc42c32361/latex-editions/2026-12-06-erickson-dp-tours/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bb89f9bb1d1e20b23510a84e3bc0b8dc42c32361/latex-editions/2026-12-06-erickson-dp-tours/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/bb89f9bb1d1e20b23510a84e3bc0b8dc42c32361/latex-editions/2026-12-06-erickson-dp-tours/erickson/original-and-edition.pdf"
       }
     ]
   }
