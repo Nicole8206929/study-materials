@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 6 章中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 7 章正文中文连续版",
         "sample": false,
-        "scope": "第 6 章正文、图 6.1–6.23、习题 0–25 与全部小问译排、详解齐全。新增第 6 章动态规划习题 12–25，涵盖关键路径、路径标签和回文、互不相交的路径覆盖、双人对弈及有限状态机。 正文 117 页，题解 93 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f1f68605f9b45088226fff422a74c4f03e8b24fe/latex-editions/2026-12-06-erickson-dfs-complete/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f1f68605f9b45088226fff422a74c4f03e8b24fe/latex-editions/2026-12-06-erickson-dfs-complete/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f1f68605f9b45088226fff422a74c4f03e8b24fe/latex-editions/2026-12-06-erickson-dfs-complete/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f1f68605f9b45088226fff422a74c4f03e8b24fe/latex-editions/2026-12-06-erickson-dfs-complete/erickson/original-and-edition.pdf"
+        "scope": "新增第 7 章正文及图 7.1–7.6，覆盖最小生成树的唯一性、割性质、Borůvka、Jarník（Prim）和 Kruskal 算法。第 7 章习题待补。 正文 122 页，题解 93 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/19efeb65adf4b725e3c03750d13e74c3d57dc884/latex-editions/2026-12-06-erickson-mst-body/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/19efeb65adf4b725e3c03750d13e74c3d57dc884/latex-editions/2026-12-06-erickson-mst-body/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/19efeb65adf4b725e3c03750d13e74c3d57dc884/latex-editions/2026-12-06-erickson-mst-body/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/19efeb65adf4b725e3c03750d13e74c3d57dc884/latex-editions/2026-12-06-erickson-mst-body/erickson/original-and-edition.pdf"
       }
     ]
   }
