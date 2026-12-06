@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 12 章含习题中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 全书中文译排及独立题解",
         "sample": false,
-        "scope": "第 12 章 42 道习题及全部实际小问齐全，覆盖印刷页 415–428。新增可核验的多项式算法、归约证明、反例和必要的图示校订。 正文 201 页，题解 152 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8adfe83b679ec8330e90405dcd1abbe5ff543e94/latex-editions/2026-12-06-erickson-np-hardness-exercises/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8adfe83b679ec8330e90405dcd1abbe5ff543e94/latex-editions/2026-12-06-erickson-np-hardness-exercises/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8adfe83b679ec8330e90405dcd1abbe5ff543e94/latex-editions/2026-12-06-erickson-np-hardness-exercises/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8adfe83b679ec8330e90405dcd1abbe5ff543e94/latex-editions/2026-12-06-erickson-np-hardness-exercises/erickson/original-and-edition.pdf"
+        "scope": "第 0–12 章中文译排、各节可点击目录、主题／人物／伪代码索引、插图来源和版本说明齐全。321 道原题均设有题解。第 1 章习题 19(c–e) 列出了可证明的上下界，并注明原版的紧界尚未核定。 正文 221 页，题解 152 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1db5a361c4e67d00a82f5d11c60537b41235ba27/latex-editions/2026-12-06-erickson-full-reflow/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1db5a361c4e67d00a82f5d11c60537b41235ba27/latex-editions/2026-12-06-erickson-full-reflow/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1db5a361c4e67d00a82f5d11c60537b41235ba27/latex-editions/2026-12-06-erickson-full-reflow/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1db5a361c4e67d00a82f5d11c60537b41235ba27/latex-editions/2026-12-06-erickson-full-reflow/erickson/original-and-edition.pdf"
       }
     ],
     "p101-011": [
