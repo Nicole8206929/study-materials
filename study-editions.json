@@ -1283,13 +1283,13 @@
     ],
     "algo-competition-training-guide": [
       {
-        "title": "《算法竞赛入门经典——训练指南》 · 第 1 章至第 1.5 节开头 LaTeX 重排",
+        "title": "《算法竞赛入门经典——训练指南》 · 第 1 章至巴士司机问题 LaTeX 重排",
         "sample": false,
-        "scope": "第 1 章第 1.1–1.4 节及第 1.5 节开头。已核对 32 个例题、44 幅图、表 1-1 至 1-3，附表 1-2 六道入门题独立详解。 重排 55 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f2463d2d524503f81347d1266f1e527ef53f4bff/latex-editions/2026-12-06-liu-training-05a/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f2463d2d524503f81347d1266f1e527ef53f4bff/latex-editions/2026-12-06-liu-training-05a/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f2463d2d524503f81347d1266f1e527ef53f4bff/latex-editions/2026-12-06-liu-training-05a/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f2463d2d524503f81347d1266f1e527ef53f4bff/latex-editions/2026-12-06-liu-training-05a/original-and-edition.pdf"
+        "scope": "第 1 章第 1.1–1.4 节及第 1.5 节至巴士司机问题。已核对 32 个例题、48 幅图、表 1-1 至 1-3，附 16 道练习独立详解。 重排 57 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2019bc6f85803979ce94b354cd3f00dce93646eb/latex-editions/2026-12-06-liu-training-05b/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2019bc6f85803979ce94b354cd3f00dce93646eb/latex-editions/2026-12-06-liu-training-05b/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2019bc6f85803979ce94b354cd3f00dce93646eb/latex-editions/2026-12-06-liu-training-05b/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2019bc6f85803979ce94b354cd3f00dce93646eb/latex-editions/2026-12-06-liu-training-05b/original-and-edition.pdf"
       }
     ]
   }
