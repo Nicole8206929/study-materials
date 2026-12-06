@@ -954,13 +954,13 @@
     ],
     "cph-laaksonen": [
       {
-        "title": "《算法竞赛手册》 · 卷首与第 1–24 章中文连续版",
+        "title": "《算法竞赛手册》 · 卷首与第 1–26 章中文连续版",
         "sample": false,
-        "scope": "卷首、原书目录和第 1–24 章，附原例与思考题详解。第 24 章含概率、随机变量、马尔可夫链和随机算法。 正文 140 页，题解 33 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b60778db4cdfad94ced359d259a057155c2456c8/latex-editions/2026-12-06-computing-probability-and-risk/cph/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b60778db4cdfad94ced359d259a057155c2456c8/latex-editions/2026-12-06-computing-probability-and-risk/cph/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b60778db4cdfad94ced359d259a057155c2456c8/latex-editions/2026-12-06-computing-probability-and-risk/cph/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b60778db4cdfad94ced359d259a057155c2456c8/latex-editions/2026-12-06-computing-probability-and-risk/cph/original-and-edition.pdf"
+        "scope": "卷首、原书目录和第 1–26 章，附原例与思考题详解。新增博弈论与字符串算法，包括 Nim、字典树、散列和 Z 算法。 正文 148 页，题解 35 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f81d7912b5e1c73de423395ff95bbd5037fc6a11/latex-editions/2026-12-06-computing-games-and-estimation/cph/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f81d7912b5e1c73de423395ff95bbd5037fc6a11/latex-editions/2026-12-06-computing-games-and-estimation/cph/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f81d7912b5e1c73de423395ff95bbd5037fc6a11/latex-editions/2026-12-06-computing-games-and-estimation/cph/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f81d7912b5e1c73de423395ff95bbd5037fc6a11/latex-editions/2026-12-06-computing-games-and-estimation/cph/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
@@ -1001,13 +1001,13 @@
     ],
     "ai-mml": [
       {
-        "title": "《机器学习的数学》 · 卷首至 8.2 中文连续版",
+        "title": "《机器学习的数学》 · 卷首至 8.4 中文连续版",
         "sample": false,
-        "scope": "卷首、第 1–7 章、第二部分题页与第 8 章至 8.2.5。独立题解覆盖此前原题，第 7 章 7.1–7.11 已齐。 正文 169 页，题解 39 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b60778db4cdfad94ced359d259a057155c2456c8/latex-editions/2026-12-06-computing-probability-and-risk/mml/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b60778db4cdfad94ced359d259a057155c2456c8/latex-editions/2026-12-06-computing-probability-and-risk/mml/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b60778db4cdfad94ced359d259a057155c2456c8/latex-editions/2026-12-06-computing-probability-and-risk/mml/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b60778db4cdfad94ced359d259a057155c2456c8/latex-editions/2026-12-06-computing-probability-and-risk/mml/original-and-edition.pdf"
+        "scope": "卷首、第 1–7 章、第二部分题页与第 8 章至 8.4.4。独立题解覆盖此前原题，第 7 章 7.1–7.11 已齐。 正文 176 页，题解 39 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f81d7912b5e1c73de423395ff95bbd5037fc6a11/latex-editions/2026-12-06-computing-games-and-estimation/mml/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f81d7912b5e1c73de423395ff95bbd5037fc6a11/latex-editions/2026-12-06-computing-games-and-estimation/mml/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f81d7912b5e1c73de423395ff95bbd5037fc6a11/latex-editions/2026-12-06-computing-games-and-estimation/mml/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f81d7912b5e1c73de423395ff95bbd5037fc6a11/latex-editions/2026-12-06-computing-games-and-estimation/mml/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
