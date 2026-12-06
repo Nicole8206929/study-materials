@@ -1283,12 +1283,12 @@
     ],
     "algo-competition-training-guide": [
       {
-        "title": "《算法竞赛入门经典——训练指南》 · 第 1.1–1.2 节 LaTeX 重排",
+        "title": "《算法竞赛入门经典——训练指南》 · 第 1.1–1.3 节 LaTeX 重排",
         "sample": false,
-        "scope": "第 1 章章首至 1.2 节。全段 16 个例题、24 幅图和原题编号已核对，补足汉诺塔两种路线与环形礼物判定。 重排 28 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6edecbce5d05cf47632fd7b3811889ab3a61356f/latex-editions/2026-12-06-liu-training-02/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6edecbce5d05cf47632fd7b3811889ab3a61356f/latex-editions/2026-12-06-liu-training-02/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6edecbce5d05cf47632fd7b3811889ab3a61356f/latex-editions/2026-12-06-liu-training-02/original-and-edition.pdf"
+        "scope": "第 1 章章首至 1.3 节。新增高效算法设计的九道例题、图 1-25 至图 1-34，以及扫描线、窗口、悬线与前缀和等推导。 重排 41 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/954e35a607818f614107f3ae1d8d316e89e3424a/latex-editions/2026-12-06-liu-training-03/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/954e35a607818f614107f3ae1d8d316e89e3424a/latex-editions/2026-12-06-liu-training-03/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/954e35a607818f614107f3ae1d8d316e89e3424a/latex-editions/2026-12-06-liu-training-03/original-and-edition.pdf"
       }
     ]
   }
