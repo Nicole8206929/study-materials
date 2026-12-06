@@ -965,14 +965,14 @@
     ],
     "upload-750427450": [
       {
-        "title": "《数学与物理积木》 · 既有排版与校注连续版",
-        "scope": "旧稿覆盖卷首及 PDF 7–15 的 1.1–1.3，另汇集 PDF 112–145 的已有校注。",
+        "title": "《数学与物理积木》 · 既有重排及 2.5 曲线校注",
+        "scope": "原中文 LaTeX 版沿用。本批新增原件 PDF 146「渐屈线与渐伸线」至「常用曲线的曲率与挠率」的校注及推导。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-math-physics-blocks-notes-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-math-physics-blocks-notes-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-math-physics-blocks-notes-continuous/original-and-edition.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-math-physics-blocks-2.5-notes-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-math-physics-blocks-2.5-notes-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-math-physics-blocks-2.5-notes-continuous/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-math-physics-blocks-notes-continuous/answers.pdf"
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-math-physics-blocks-2.5-notes-continuous/answers.pdf"
       }
     ],
     "qf-mathfinance": [
@@ -1012,14 +1012,14 @@
     ],
     "upload-735648625": [
       {
-        "title": "清华《大学物理》习题库 · 已排题面与校订题解连续版",
-        "scope": "保留原题库既有重排与校订。力学选择 1–20，振动、波动及光学既有校订，光学重排至第 397 题。",
+        "title": "清华《大学物理》习题库 · 既有题面与校订详解至光学 404",
+        "scope": "沿用既有力学、振动、波动、光学题解。新增光学计算题 398–404 全部小问，原题 PDF 85–86，原解 PDF 420–425 分项。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7493fe5faf60f359d11264a799a0fd9e896279ca/latex-editions/2026-12-06-tsinghua-bank-existing-corrections-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7493fe5faf60f359d11264a799a0fd9e896279ca/latex-editions/2026-12-06-tsinghua-bank-existing-corrections-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7493fe5faf60f359d11264a799a0fd9e896279ca/latex-editions/2026-12-06-tsinghua-bank-existing-corrections-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/7493fe5faf60f359d11264a799a0fd9e896279ca/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E3%80%8A%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E3%80%8B%E9%A2%98%E5%BA%93-%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%281%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7493fe5faf60f359d11264a799a0fd9e896279ca/latex-editions/2026-12-06-tsinghua-bank-existing-corrections-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-tsinghua-bank-through-404-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-tsinghua-bank-through-404-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-tsinghua-bank-through-404-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E3%80%8A%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E3%80%8B%E9%A2%98%E5%BA%93-%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%281%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-tsinghua-bank-through-404-continuous/answers.pdf"
       }
     ],
     "gtm-004": [
@@ -1035,14 +1035,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《中学奥林匹克竞赛物理教程·力学篇》第 2 版 · 已排部分连续版",
-        "scope": "原件 PDF 14–92 的已排范围，至印刷页 79 例题 2-13。保留第 1 章习题 1-1 至 1-5 和第 2 章已核练习、例题及小问。",
+        "title": "程稼夫《中学奥林匹克竞赛物理教程·力学篇》第 2 版 · 连续版至例 2-14",
+        "scope": "原件 PDF 14–95 的已排部分，新增例题 2-14(1)–(2) 题面、图和独立详解，到例题 2-15 前。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e356ffc2877fbf1eb844370e18f50e3a3fe58b94/latex-editions/2026-12-06-cheng-mechanics-through-example-2-13-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e356ffc2877fbf1eb844370e18f50e3a3fe58b94/latex-editions/2026-12-06-cheng-mechanics-through-example-2-13-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e356ffc2877fbf1eb844370e18f50e3a3fe58b94/latex-editions/2026-12-06-cheng-mechanics-through-example-2-13-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e356ffc2877fbf1eb844370e18f50e3a3fe58b94/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e356ffc2877fbf1eb844370e18f50e3a3fe58b94/latex-editions/2026-12-06-cheng-mechanics-through-example-2-13-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-cheng-mechanics-through-example-2-14-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-cheng-mechanics-through-example-2-14-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-cheng-mechanics-through-example-2-14-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-cheng-mechanics-through-example-2-14-continuous/answers.pdf"
       }
     ],
     "upload-737626449": [
