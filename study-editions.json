@@ -1070,14 +1070,14 @@
     ],
     "bd-eb3158191de1": [
       {
-        "title": "Kardar《粒子统计物理》 · 中文连续版至第 4 章末",
-        "scope": "卷首至第 4 章末，含第 4 章习题 1–12 全部问项。",
+        "title": "Kardar《粒子统计物理》 · 中文连续版至 5.1 节",
+        "scope": "卷首至 5.1「累积量展开」，含第 5 章习题 1 全七问。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e4da5b361c7a37352e18433af14529688e77383c/latex-editions/2026-12-06-kardar-chapter-4-complete-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e4da5b361c7a37352e18433af14529688e77383c/latex-editions/2026-12-06-kardar-chapter-4-complete-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e4da5b361c7a37352e18433af14529688e77383c/latex-editions/2026-12-06-kardar-chapter-4-complete-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e4da5b361c7a37352e18433af14529688e77383c/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E5%9B%9B%E5%A4%A7%E5%8A%9B%E5%AD%A6/%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E5%8F%82%E8%80%83%E4%B9%A62.Statistical%20Physics%20of%20Particles%20-%20Mehran%20Kardar.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e4da5b361c7a37352e18433af14529688e77383c/latex-editions/2026-12-06-kardar-chapter-4-complete-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/150cb9efbdab91f5f6e852acba700088abf38960/latex-editions/2026-12-06-kardar-through-5.1-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/150cb9efbdab91f5f6e852acba700088abf38960/latex-editions/2026-12-06-kardar-through-5.1-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/150cb9efbdab91f5f6e852acba700088abf38960/latex-editions/2026-12-06-kardar-through-5.1-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/150cb9efbdab91f5f6e852acba700088abf38960/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E5%9B%9B%E5%A4%A7%E5%8A%9B%E5%AD%A6/%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E5%8F%82%E8%80%83%E4%B9%A62.Statistical%20Physics%20of%20Particles%20-%20Mehran%20Kardar.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/150cb9efbdab91f5f6e852acba700088abf38960/latex-editions/2026-12-06-kardar-through-5.1-continuous/answers.pdf"
       }
     ],
     "qf-investmentscience": [
