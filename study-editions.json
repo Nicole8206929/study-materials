@@ -1283,12 +1283,12 @@
     ],
     "algo-competition-training-guide": [
       {
-        "title": "《算法竞赛入门经典——训练指南》 · 第 1.1 节 LaTeX 重排",
+        "title": "《算法竞赛入门经典——训练指南》 · 第 1.1–1.2 节 LaTeX 重排",
         "sample": false,
-        "scope": "第 1 章章首至 1.1 节全段，例题 1–6、五幅图、输入输出和样例均已核对。 重排 11 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8e858e9062f48d3eaf012b763b26a05040b13161/latex-editions/2026-12-06-liu-training-01/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8e858e9062f48d3eaf012b763b26a05040b13161/latex-editions/2026-12-06-liu-training-01/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8e858e9062f48d3eaf012b763b26a05040b13161/latex-editions/2026-12-06-liu-training-01/original-and-edition.pdf"
+        "scope": "第 1 章章首至 1.2 节。全段 16 个例题、24 幅图和原题编号已核对，补足汉诺塔两种路线与环形礼物判定。 重排 28 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6edecbce5d05cf47632fd7b3811889ab3a61356f/latex-editions/2026-12-06-liu-training-02/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6edecbce5d05cf47632fd7b3811889ab3a61356f/latex-editions/2026-12-06-liu-training-02/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6edecbce5d05cf47632fd7b3811889ab3a61356f/latex-editions/2026-12-06-liu-training-02/original-and-edition.pdf"
       }
     ]
   }
