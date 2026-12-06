@@ -478,14 +478,14 @@
     ],
     "upload-735637065": [
       {
-        "title": "OpenStax《金融学原理》第二版 · 中文连续版至 13.5",
-        "scope": "13.5 概率分布、组合权重、再平衡、期望值、正态经验法则和两题。",
+        "title": "OpenStax《金融学原理》第二版 · 中文连续版至第 13 章末",
+        "scope": "第 13 章至章末，13.6–13.7、六图、章末术语及剩余七题。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b16989cda953ddfebc9114bb57a1b544454bbba1/latex-editions/2026-12-06-finance-through-section-13.5-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b16989cda953ddfebc9114bb57a1b544454bbba1/latex-editions/2026-12-06-finance-through-section-13.5-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b16989cda953ddfebc9114bb57a1b544454bbba1/latex-editions/2026-12-06-finance-through-section-13.5-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/b16989cda953ddfebc9114bb57a1b544454bbba1/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/PrinciplesFinance2e_OpenStax.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b16989cda953ddfebc9114bb57a1b544454bbba1/latex-editions/2026-12-06-finance-through-section-13.5-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/952e93f912ccab7be666c73c2446479e90a9e2b5/latex-editions/2026-12-06-finance-through-chapter-13-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/952e93f912ccab7be666c73c2446479e90a9e2b5/latex-editions/2026-12-06-finance-through-chapter-13-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/952e93f912ccab7be666c73c2446479e90a9e2b5/latex-editions/2026-12-06-finance-through-chapter-13-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/952e93f912ccab7be666c73c2446479e90a9e2b5/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/PrinciplesFinance2e_OpenStax.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/952e93f912ccab7be666c73c2446479e90a9e2b5/latex-editions/2026-12-06-finance-through-chapter-13-continuous/answers.pdf"
       },
       {
         "title": "OpenStax《心理学》第二版 · 中文连续版至 11.2",
@@ -1094,14 +1094,14 @@
     ],
     "bd-8395f525eab9": [
       {
-        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版至 3.5",
-        "scope": "3.5 相对速度、例 3.13–3.15、自测与习题 3.21–3.23，3.20 保留原题位置。",
+        "title": "Young–Freedman《大学物理学》第 13 版 · 第 3 章小结与习题至 3.30",
+        "scope": "第 3 章小结、桥梁题、讨论 Q3.1–Q3.16 与 3.24–3.30。Q3.4 留原题位置。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/61fc470a51b7a9e39f00dabfde2ef3741f3ca0f1/latex-editions/2026-12-06-young-freedman-13e-through-section-3.5-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/61fc470a51b7a9e39f00dabfde2ef3741f3ca0f1/latex-editions/2026-12-06-young-freedman-13e-through-section-3.5-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/61fc470a51b7a9e39f00dabfde2ef3741f3ca0f1/latex-editions/2026-12-06-young-freedman-13e-through-section-3.5-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/61fc470a51b7a9e39f00dabfde2ef3741f3ca0f1/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/61fc470a51b7a9e39f00dabfde2ef3741f3ca0f1/latex-editions/2026-12-06-young-freedman-13e-through-section-3.5-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/952e93f912ccab7be666c73c2446479e90a9e2b5/latex-editions/2026-12-06-young-freedman-13e-through-chapter-3-review-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/952e93f912ccab7be666c73c2446479e90a9e2b5/latex-editions/2026-12-06-young-freedman-13e-through-chapter-3-review-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/952e93f912ccab7be666c73c2446479e90a9e2b5/latex-editions/2026-12-06-young-freedman-13e-through-chapter-3-review-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/952e93f912ccab7be666c73c2446479e90a9e2b5/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/952e93f912ccab7be666c73c2446479e90a9e2b5/latex-editions/2026-12-06-young-freedman-13e-through-chapter-3-review-continuous/answers.pdf"
       }
     ],
     "upload-735649051": [
