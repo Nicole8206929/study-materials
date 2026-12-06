@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 3 章及习题 1–5 中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 3 章习题 18 中文连续版",
         "sample": false,
-        "scope": "卷首、第 0–2 章及第 3 章全部正文。新增最长递增子序列、编辑距离、子集和、最优搜索树及树上动态规划。独立题解已接续第 3 章习题 1–5 的全部小问。第 1 章 19(c–e) 保留待补。 正文 59 页，题解 34 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2998ec8a52fe7091e70860941d48f62f2a815702/latex-editions/2026-12-06-erickson-dp-body/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2998ec8a52fe7091e70860941d48f62f2a815702/latex-editions/2026-12-06-erickson-dp-body/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2998ec8a52fe7091e70860941d48f62f2a815702/latex-editions/2026-12-06-erickson-dp-body/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2998ec8a52fe7091e70860941d48f62f2a815702/latex-editions/2026-12-06-erickson-dp-body/erickson/original-and-edition.pdf"
+        "scope": "卷首、第 0–2 章及第 3 章全部正文，加上第 3 章习题 1–18 与独立题解。新增交错合并、子序列计数、回文、段落折行、取牌及多阶段规划。第 1 章 19(c–e) 保留待补。 正文 63 页，题解 40 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d7bef21772a19b5414bed7de70ef18b35c461e03/latex-editions/2026-12-06-erickson-dp-sequences/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d7bef21772a19b5414bed7de70ef18b35c461e03/latex-editions/2026-12-06-erickson-dp-sequences/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d7bef21772a19b5414bed7de70ef18b35c461e03/latex-editions/2026-12-06-erickson-dp-sequences/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d7bef21772a19b5414bed7de70ef18b35c461e03/latex-editions/2026-12-06-erickson-dp-sequences/erickson/original-and-edition.pdf"
       }
     ]
   }
