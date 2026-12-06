@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 10 章习题 10 中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 11 章正文中文连续版",
         "sample": false,
-        "scope": "新增第 10 章习题 0–10 及全部小问，涵盖最大流检验、流与割的唯一性、流分解除环、单位容量界和流空间。 正文 162 页，题解 122 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b4d7f1f7fbe1e4211ca26c09b793d8f44b803bca/latex-editions/2026-12-06-erickson-flow-exercises-a/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b4d7f1f7fbe1e4211ca26c09b793d8f44b803bca/latex-editions/2026-12-06-erickson-flow-exercises-a/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b4d7f1f7fbe1e4211ca26c09b793d8f44b803bca/latex-editions/2026-12-06-erickson-flow-exercises-a/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b4d7f1f7fbe1e4211ca26c09b793d8f44b803bca/latex-editions/2026-12-06-erickson-flow-exercises-a/erickson/original-and-edition.pdf"
+        "scope": "第 10 章全部 21 道习题及小问齐全，新增第 11 章全部正文和图 11.1–11.9，涵盖边与点不相交路径、二分匹配、考试排程、棒球淘汰和项目选择。第 11 章习题待补。 正文 171 页，题解 128 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/277b035f89b7939e31f457a3a9d2e84c8100bd9b/latex-editions/2026-12-06-erickson-flow-applications-body/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/277b035f89b7939e31f457a3a9d2e84c8100bd9b/latex-editions/2026-12-06-erickson-flow-applications-body/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/277b035f89b7939e31f457a3a9d2e84c8100bd9b/latex-editions/2026-12-06-erickson-flow-applications-body/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/277b035f89b7939e31f457a3a9d2e84c8100bd9b/latex-editions/2026-12-06-erickson-flow-applications-body/erickson/original-and-edition.pdf"
       }
     ],
     "p101-011": [
