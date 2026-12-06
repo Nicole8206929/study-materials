@@ -488,14 +488,14 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bf834812f5e2d1bf1a1f43c9224ee23291fedc5c/latex-editions/2026-12-06-finance-through-section-14.6-continuous/answers.pdf"
       },
       {
-        "title": "OpenStax《心理学》第二版 · 中文连续版至第 11 章末",
-        "scope": "第 11 章至章末，11.8–11.9、五图、四十八个术语、小结与剩余十题。",
+        "title": "OpenStax《心理学》第二版 · 中文连续版至 12.1",
+        "scope": "社会心理学章首与 12.1，七幅原图、表 12.1 和八道题。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6d4d7676927bc4cfab9577eaa37d52dba91bb39e/latex-editions/2026-12-06-psychology-through-chapter-11-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6d4d7676927bc4cfab9577eaa37d52dba91bb39e/latex-editions/2026-12-06-psychology-through-chapter-11-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6d4d7676927bc4cfab9577eaa37d52dba91bb39e/latex-editions/2026-12-06-psychology-through-chapter-11-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6d4d7676927bc4cfab9577eaa37d52dba91bb39e/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/Psychology2e_OpenStax.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6d4d7676927bc4cfab9577eaa37d52dba91bb39e/latex-editions/2026-12-06-psychology-through-chapter-11-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/de763e09cd69de1c2f13bdd21c4c8ac6edc497ef/latex-editions/2026-12-06-psychology-through-section-12.1-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/de763e09cd69de1c2f13bdd21c4c8ac6edc497ef/latex-editions/2026-12-06-psychology-through-section-12.1-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/de763e09cd69de1c2f13bdd21c4c8ac6edc497ef/latex-editions/2026-12-06-psychology-through-section-12.1-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/de763e09cd69de1c2f13bdd21c4c8ac6edc497ef/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/Psychology2e_OpenStax.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/de763e09cd69de1c2f13bdd21c4c8ac6edc497ef/latex-editions/2026-12-06-psychology-through-section-12.1-continuous/answers.pdf"
       }
     ],
     "gtm-002": [
@@ -1082,14 +1082,14 @@
     ],
     "qf-investmentscience": [
       {
-        "title": "Luenberger《投资科学》第 2 版 · 中文连续版至 5.3",
-        "scope": "5.3 动态现金流过程、三幅原图、三叉格题和国债现金匹配与免疫项目。",
+        "title": "Luenberger《投资科学》第二版 · 中文连续版至例 5.4",
+        "scope": "5.4 的滚动动态规划、例 5.4、图 5.6–5.10 与第 5 章习题 7。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c02f3fd68b8748b07b7a78097ce5f6f80cb2683b/latex-editions/2026-12-06-luenberger-through-section-5.3-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c02f3fd68b8748b07b7a78097ce5f6f80cb2683b/latex-editions/2026-12-06-luenberger-through-section-5.3-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c02f3fd68b8748b07b7a78097ce5f6f80cb2683b/latex-editions/2026-12-06-luenberger-through-section-5.3-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c02f3fd68b8748b07b7a78097ce5f6f80cb2683b/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c02f3fd68b8748b07b7a78097ce5f6f80cb2683b/latex-editions/2026-12-06-luenberger-through-section-5.3-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/de763e09cd69de1c2f13bdd21c4c8ac6edc497ef/latex-editions/2026-12-06-luenberger-through-example-5.4-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/de763e09cd69de1c2f13bdd21c4c8ac6edc497ef/latex-editions/2026-12-06-luenberger-through-example-5.4-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/de763e09cd69de1c2f13bdd21c4c8ac6edc497ef/latex-editions/2026-12-06-luenberger-through-example-5.4-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/de763e09cd69de1c2f13bdd21c4c8ac6edc497ef/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/de763e09cd69de1c2f13bdd21c4c8ac6edc497ef/latex-editions/2026-12-06-luenberger-through-example-5.4-continuous/answers.pdf"
       }
     ],
     "bd-8395f525eab9": [
