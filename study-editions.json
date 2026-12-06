@@ -1082,14 +1082,14 @@
     ],
     "qf-investmentscience": [
       {
-        "title": "Luenberger《投资科学》第 2 版 · 中文连续版至 4.5",
-        "scope": "4.5 预期动态、表 4.2、不变性定理和第 4 章习题 6–9。",
+        "title": "Luenberger《投资科学》第 2 版 · 中文连续版至 4.7",
+        "scope": "4.6–4.7、例 4.6–4.7、表 4.3、定理 4.1 和习题 10–11 四问。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8f359c50e7d2124758b1fb7c7074398b4bea3f78/latex-editions/2026-12-06-luenberger-through-section-4.5-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8f359c50e7d2124758b1fb7c7074398b4bea3f78/latex-editions/2026-12-06-luenberger-through-section-4.5-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8f359c50e7d2124758b1fb7c7074398b4bea3f78/latex-editions/2026-12-06-luenberger-through-section-4.5-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/8f359c50e7d2124758b1fb7c7074398b4bea3f78/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8f359c50e7d2124758b1fb7c7074398b4bea3f78/latex-editions/2026-12-06-luenberger-through-section-4.5-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/062eb02d687510ed790b01c430e628be2f116806/latex-editions/2026-12-06-luenberger-through-section-4.7-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/062eb02d687510ed790b01c430e628be2f116806/latex-editions/2026-12-06-luenberger-through-section-4.7-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/062eb02d687510ed790b01c430e628be2f116806/latex-editions/2026-12-06-luenberger-through-section-4.7-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/062eb02d687510ed790b01c430e628be2f116806/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/062eb02d687510ed790b01c430e628be2f116806/latex-editions/2026-12-06-luenberger-through-section-4.7-continuous/answers.pdf"
       }
     ],
     "bd-8395f525eab9": [
