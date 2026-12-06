@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 2 章中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 3.5 节中文连续版",
         "sample": false,
-        "scope": "卷首、第 0–2 章。新增文本切分、最长递增子序列、最优搜索树以及第 2 章六道课后题的全部小问。第 1 章 19(c–e) 保留待补。 正文 46 页，题解 31 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/fa2d83e139f3ff9a2a294e2d22d84cb8a905915d/latex-editions/2026-12-06-erickson-backtracking-chapter/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/fa2d83e139f3ff9a2a294e2d22d84cb8a905915d/latex-editions/2026-12-06-erickson-backtracking-chapter/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/fa2d83e139f3ff9a2a294e2d22d84cb8a905915d/latex-editions/2026-12-06-erickson-backtracking-chapter/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/fa2d83e139f3ff9a2a294e2d22d84cb8a905915d/latex-editions/2026-12-06-erickson-backtracking-chapter/erickson/original-and-edition.pdf"
+        "scope": "卷首、第 0–2 章及第 3.1–3.5 节。新增按时值计数、Fibonacci、记忆化、文本切分与递推求解。第 1 章 19(c–e) 保留待补。 正文 51 页，题解 31 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/96736a078096434dc2037ea54f005f5c2f29e0de/latex-editions/2026-12-06-erickson-dp-opening/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/96736a078096434dc2037ea54f005f5c2f29e0de/latex-editions/2026-12-06-erickson-dp-opening/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/96736a078096434dc2037ea54f005f5c2f29e0de/latex-editions/2026-12-06-erickson-dp-opening/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/96736a078096434dc2037ea54f005f5c2f29e0de/latex-editions/2026-12-06-erickson-dp-opening/erickson/original-and-edition.pdf"
       }
     ]
   }
