@@ -1283,13 +1283,13 @@
     ],
     "algo-competition-training-guide": [
       {
-        "title": "《算法竞赛入门经典——训练指南》 · 第 1 章至动态规划入门练习 LaTeX 重排",
+        "title": "《算法竞赛入门经典——训练指南》 · 第 1 章 LaTeX 重排",
         "sample": false,
-        "scope": "第 1 章第 1.1–1.4 节及第 1.5 节至动态规划入门练习。核对了 32 个例题、61 幅图，附 70 道练习的详解，完整覆盖表 1-2、1-3、1-5、1-7、1-9。 重排 70 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/30724d186a208e89ab80b4aee3d22180c9376b46/latex-editions/2026-12-06-liu-training-05g/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/30724d186a208e89ab80b4aee3d22180c9376b46/latex-editions/2026-12-06-liu-training-05g/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/30724d186a208e89ab80b4aee3d22180c9376b46/latex-editions/2026-12-06-liu-training-05g/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/30724d186a208e89ab80b4aee3d22180c9376b46/latex-editions/2026-12-06-liu-training-05g/original-and-edition.pdf"
+        "scope": "第 1 章正文完整重排，核对了 32 个例题、64 幅图，附 86 道练习的详解。另有 21 道题在原书表 1-10 只列题号。 重排 74 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/769b5246698ea5bb5b960615c703adfaac52c844/latex-editions/2026-12-06-liu-training-ch01a/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/769b5246698ea5bb5b960615c703adfaac52c844/latex-editions/2026-12-06-liu-training-ch01a/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/769b5246698ea5bb5b960615c703adfaac52c844/latex-editions/2026-12-06-liu-training-ch01a/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/769b5246698ea5bb5b960615c703adfaac52c844/latex-editions/2026-12-06-liu-training-ch01a/original-and-edition.pdf"
       }
     ]
   }
