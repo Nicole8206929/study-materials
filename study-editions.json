@@ -1283,13 +1283,13 @@
     ],
     "algo-competition-training-guide": [
       {
-        "title": "《算法竞赛入门经典——训练指南》 · 至第 2.3 节 LaTeX 重排",
+        "title": "《算法竞赛入门经典——训练指南》 · 至第 2.6 节 LaTeX 重排",
         "sample": false,
-        "scope": "已重排第 1 章至第 2.3 节，核对了 43 个例题、82 幅图，附第 1 章 105 道练习详解。第 1 章还有两道表列练习待核原题。 重排 98 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/00b5821340d1581cb82e41d41d805438f4b2ce6e/latex-editions/2026-12-06-liu-training-ch02c/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/00b5821340d1581cb82e41d41d805438f4b2ce6e/latex-editions/2026-12-06-liu-training-ch02c/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/00b5821340d1581cb82e41d41d805438f4b2ce6e/latex-editions/2026-12-06-liu-training-ch02c/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/00b5821340d1581cb82e41d41d805438f4b2ce6e/latex-editions/2026-12-06-liu-training-ch02c/original-and-edition.pdf"
+        "scope": "已重排第 1 章至第 2.6 节，核对了 53 个例题、93 幅图，附第 1 章 105 道练习详解。第 1 章还有两道表列练习待核原题。 重排 113 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f88894c4335b702de2db958186777433059e37fe/latex-editions/2026-12-06-liu-training-ch02e/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f88894c4335b702de2db958186777433059e37fe/latex-editions/2026-12-06-liu-training-ch02e/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f88894c4335b702de2db958186777433059e37fe/latex-editions/2026-12-06-liu-training-ch02e/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f88894c4335b702de2db958186777433059e37fe/latex-editions/2026-12-06-liu-training-ch02e/original-and-edition.pdf"
       }
     ],
     "p101-002": [
