@@ -977,14 +977,14 @@
     ],
     "qf-mathfinance": [
       {
-        "title": "Capiński《金融数学》 · 中文连续版至练习 5.14",
-        "scope": "5.3.1 全节，新增例 5.11–5.12、图 5.6–5.8 与练习 5.14。",
+        "title": "Capiński《金融数学》 · 中文连续版至练习 5.15",
+        "scope": "5.3.2 有效前沿全节，两幅原图和练习 5.15。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ef72a31fcba43fb668e95fa79a840d92adba9361/latex-editions/2026-12-06-capinski-through-exercise-5.14-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ef72a31fcba43fb668e95fa79a840d92adba9361/latex-editions/2026-12-06-capinski-through-exercise-5.14-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ef72a31fcba43fb668e95fa79a840d92adba9361/latex-editions/2026-12-06-capinski-through-exercise-5.14-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ef72a31fcba43fb668e95fa79a840d92adba9361/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ef72a31fcba43fb668e95fa79a840d92adba9361/latex-editions/2026-12-06-capinski-through-exercise-5.14-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f8dce66eedde85d0cda0225ba3f2873ec441e26e/latex-editions/2026-12-06-capinski-through-exercise-5.15-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f8dce66eedde85d0cda0225ba3f2873ec441e26e/latex-editions/2026-12-06-capinski-through-exercise-5.15-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f8dce66eedde85d0cda0225ba3f2873ec441e26e/latex-editions/2026-12-06-capinski-through-exercise-5.15-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/f8dce66eedde85d0cda0225ba3f2873ec441e26e/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f8dce66eedde85d0cda0225ba3f2873ec441e26e/latex-editions/2026-12-06-capinski-through-exercise-5.15-continuous/answers.pdf"
       }
     ],
     "upload-735648158": [
