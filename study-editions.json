@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 5 章中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 6 章正文中文连续版",
         "sample": false,
-        "scope": "卷首、第 0–4 章及第 5 章正文，含图 5.1–5.13、数据结构对照表、搜索和图归约。第 5 章 28 道习题及全部小问完成。第 1 章 19(c–e) 保留待补。 正文 102 页，题解 81 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8cf6ae1f8cf9dc6f2274aec29f782a794c7a1217/latex-editions/2026-12-06-erickson-graph-chapter/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8cf6ae1f8cf9dc6f2274aec29f782a794c7a1217/latex-editions/2026-12-06-erickson-graph-chapter/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8cf6ae1f8cf9dc6f2274aec29f782a794c7a1217/latex-editions/2026-12-06-erickson-graph-chapter/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8cf6ae1f8cf9dc6f2274aec29f782a794c7a1217/latex-editions/2026-12-06-erickson-graph-chapter/erickson/original-and-edition.pdf"
+        "scope": "新增第 6 章正文与图 6.1–6.19，包括 DFS 的先序与后序、判环、拓扑排序，以及两种线性时间强连通分量算法。第 6 章题解待补。 正文 111 页，题解 81 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/17f5fc57f4b1c52f8ea9d0f70fabd330650cd859/latex-editions/2026-12-06-erickson-dfs-body/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/17f5fc57f4b1c52f8ea9d0f70fabd330650cd859/latex-editions/2026-12-06-erickson-dfs-body/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/17f5fc57f4b1c52f8ea9d0f70fabd330650cd859/latex-editions/2026-12-06-erickson-dfs-body/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/17f5fc57f4b1c52f8ea9d0f70fabd330650cd859/latex-editions/2026-12-06-erickson-dfs-body/erickson/original-and-edition.pdf"
       }
     ]
   }
