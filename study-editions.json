@@ -478,14 +478,14 @@
     ],
     "upload-735637065": [
       {
-        "title": "OpenStax《金融学原理》第二版 · 中文连续版至 13.1 末",
-        "scope": "第 13 章章首及 13.1 全节，五道题及两张重排原表。",
+        "title": "OpenStax《金融学原理》第二版 · 中文连续版至 13.2 末",
+        "scope": "13.2 全节，图 13.2、表 13.3–13.4 及三道题。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/50eb0baef7105fd327401e1680e07dfe5504fdb7/latex-editions/2026-12-06-finance-through-section-13.1-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/50eb0baef7105fd327401e1680e07dfe5504fdb7/latex-editions/2026-12-06-finance-through-section-13.1-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/50eb0baef7105fd327401e1680e07dfe5504fdb7/latex-editions/2026-12-06-finance-through-section-13.1-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/50eb0baef7105fd327401e1680e07dfe5504fdb7/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/PrinciplesFinance2e_OpenStax.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/50eb0baef7105fd327401e1680e07dfe5504fdb7/latex-editions/2026-12-06-finance-through-section-13.1-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/868b75ab08f2f019578242b8ff1ae73d6c2c41e6/latex-editions/2026-12-06-finance-through-section-13.2-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/868b75ab08f2f019578242b8ff1ae73d6c2c41e6/latex-editions/2026-12-06-finance-through-section-13.2-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/868b75ab08f2f019578242b8ff1ae73d6c2c41e6/latex-editions/2026-12-06-finance-through-section-13.2-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/868b75ab08f2f019578242b8ff1ae73d6c2c41e6/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/PrinciplesFinance2e_OpenStax.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/868b75ab08f2f019578242b8ff1ae73d6c2c41e6/latex-editions/2026-12-06-finance-through-section-13.2-continuous/answers.pdf"
       },
       {
         "title": "OpenStax《心理学》第二版 · 中文连续版至 10.3 末",
@@ -1082,14 +1082,14 @@
     ],
     "qf-investmentscience": [
       {
-        "title": "Luenberger《投资科学》第 2 版 · 中文连续版至 4.7",
-        "scope": "4.6–4.7、例 4.6–4.7、表 4.3、定理 4.1 和习题 10–11 四问。",
+        "title": "Luenberger《投资科学》第 2 版 · 中文连续版至 4.8",
+        "scope": "4.8 久期、图 4.3 与习题 12–14。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/062eb02d687510ed790b01c430e628be2f116806/latex-editions/2026-12-06-luenberger-through-section-4.7-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/062eb02d687510ed790b01c430e628be2f116806/latex-editions/2026-12-06-luenberger-through-section-4.7-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/062eb02d687510ed790b01c430e628be2f116806/latex-editions/2026-12-06-luenberger-through-section-4.7-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/062eb02d687510ed790b01c430e628be2f116806/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/062eb02d687510ed790b01c430e628be2f116806/latex-editions/2026-12-06-luenberger-through-section-4.7-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/868b75ab08f2f019578242b8ff1ae73d6c2c41e6/latex-editions/2026-12-06-luenberger-through-section-4.8-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/868b75ab08f2f019578242b8ff1ae73d6c2c41e6/latex-editions/2026-12-06-luenberger-through-section-4.8-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/868b75ab08f2f019578242b8ff1ae73d6c2c41e6/latex-editions/2026-12-06-luenberger-through-section-4.8-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/868b75ab08f2f019578242b8ff1ae73d6c2c41e6/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/868b75ab08f2f019578242b8ff1ae73d6c2c41e6/latex-editions/2026-12-06-luenberger-through-section-4.8-continuous/answers.pdf"
       }
     ],
     "bd-8395f525eab9": [
