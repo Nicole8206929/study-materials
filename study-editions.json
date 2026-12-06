@@ -977,14 +977,14 @@
     ],
     "qf-mathfinance": [
       {
-        "title": "Capiński《金融数学》 · 中文连续版至 6.2.1",
-        "scope": "6.2 期货、6.2.1 定价、保证金例表、定理 6.5 与练习 6.8。",
+        "title": "Capiński《金融数学》 · 中文连续版至第 6 章末",
+        "scope": "第 6 章至节末，6.2.2 期货套保、四张原表、例 6.2–6.5 及练习 6.9–6.11。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d18949d02412b9f79a6ff2fcda123b96a5722708/latex-editions/2026-12-06-capinski-through-section-6.2.1-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d18949d02412b9f79a6ff2fcda123b96a5722708/latex-editions/2026-12-06-capinski-through-section-6.2.1-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d18949d02412b9f79a6ff2fcda123b96a5722708/latex-editions/2026-12-06-capinski-through-section-6.2.1-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/d18949d02412b9f79a6ff2fcda123b96a5722708/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d18949d02412b9f79a6ff2fcda123b96a5722708/latex-editions/2026-12-06-capinski-through-section-6.2.1-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f2afc8103f07f2a532afda275c32e0e9f3496ca5/latex-editions/2026-12-06-capinski-through-chapter-6-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f2afc8103f07f2a532afda275c32e0e9f3496ca5/latex-editions/2026-12-06-capinski-through-chapter-6-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f2afc8103f07f2a532afda275c32e0e9f3496ca5/latex-editions/2026-12-06-capinski-through-chapter-6-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/f2afc8103f07f2a532afda275c32e0e9f3496ca5/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f2afc8103f07f2a532afda275c32e0e9f3496ca5/latex-editions/2026-12-06-capinski-through-chapter-6-continuous/answers.pdf"
       }
     ],
     "upload-735648158": [
@@ -1035,14 +1035,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至 3.4.2 式 (3.22)",
-        "scope": "3.4.2 转动参照系至式 (3.22)，章末习题 3-3、3-4，修订 3-2 的题面用语。",
+        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至 3.4.2 练习 3-13",
+        "scope": "3.4.2 练习 3-10–3-13、思考题、章末习题 3-5、3-6 与六图。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/61fc470a51b7a9e39f00dabfde2ef3741f3ca0f1/latex-editions/2026-12-06-cheng-mechanics-through-3.4.2-foundations-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/61fc470a51b7a9e39f00dabfde2ef3741f3ca0f1/latex-editions/2026-12-06-cheng-mechanics-through-3.4.2-foundations-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/61fc470a51b7a9e39f00dabfde2ef3741f3ca0f1/latex-editions/2026-12-06-cheng-mechanics-through-3.4.2-foundations-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/61fc470a51b7a9e39f00dabfde2ef3741f3ca0f1/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/61fc470a51b7a9e39f00dabfde2ef3741f3ca0f1/latex-editions/2026-12-06-cheng-mechanics-through-3.4.2-foundations-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f2afc8103f07f2a532afda275c32e0e9f3496ca5/latex-editions/2026-12-06-cheng-mechanics-through-3.4.2-exercise-13-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f2afc8103f07f2a532afda275c32e0e9f3496ca5/latex-editions/2026-12-06-cheng-mechanics-through-3.4.2-exercise-13-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f2afc8103f07f2a532afda275c32e0e9f3496ca5/latex-editions/2026-12-06-cheng-mechanics-through-3.4.2-exercise-13-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/f2afc8103f07f2a532afda275c32e0e9f3496ca5/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f2afc8103f07f2a532afda275c32e0e9f3496ca5/latex-editions/2026-12-06-cheng-mechanics-through-3.4.2-exercise-13-continuous/answers.pdf"
       }
     ],
     "upload-737626449": [
