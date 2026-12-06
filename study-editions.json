@@ -1263,12 +1263,12 @@
     ],
     "ai-dls": [
       {
-        "title": "《深度学习入门：基于 Python 的理论与实现》 · 第 1–2 章 LaTeX 重排",
+        "title": "《深度学习入门：基于 Python 的理论与实现》 · 第 1–3 章 LaTeX 重排",
         "sample": false,
-        "scope": "重排第 1 章 Python 入门和第 2 章感知机，保留 46 个小节、图 1-1–1-5、图 2-1–2-13、式（2.1）–（2.3）和可复制的程序。核对两章没有编号课后习题。 正文 22 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/40487e7306d7ab0292ec69424526d371161ef828/latex-editions/2026-12-06-saito-python-perceptron/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/40487e7306d7ab0292ec69424526d371161ef828/latex-editions/2026-12-06-saito-python-perceptron/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/40487e7306d7ab0292ec69424526d371161ef828/latex-editions/2026-12-06-saito-python-perceptron/original-and-edition.pdf"
+        "scope": "重排第 1–3 章。新增神经网络、激活函数、矩阵乘法、前向传播、稳定 softmax 与 MNIST 批推理。第 3 章的 27 幅图、11 条原公式、小节和代码均已核对。三章均无编号课后题。 正文 39 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5a7cffe3b08633b181e29e3cb279255e4b97d3d4/latex-editions/2026-12-06-saito-neural-network/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5a7cffe3b08633b181e29e3cb279255e4b97d3d4/latex-editions/2026-12-06-saito-neural-network/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5a7cffe3b08633b181e29e3cb279255e4b97d3d4/latex-editions/2026-12-06-saito-neural-network/original-and-edition.pdf"
       }
     ]
   }
