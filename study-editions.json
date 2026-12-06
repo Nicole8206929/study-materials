@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 4 章习题 12 中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 4 章中文连续版",
         "sample": false,
-        "scope": "卷首、第 0–3 章及第 4 章全部正文。新增交换论证、课表、Huffman 编码与稳定匹配。独立题解已接至第 4 章习题 12。第 1 章 19(c–e) 保留待补。 正文 83 页，题解 65 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/83c4b9cb1584906a07dc999fef5527f2aae7c394/latex-editions/2026-12-06-erickson-greedy-body/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/83c4b9cb1584906a07dc999fef5527f2aae7c394/latex-editions/2026-12-06-erickson-greedy-body/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/83c4b9cb1584906a07dc999fef5527f2aae7c394/latex-editions/2026-12-06-erickson-greedy-body/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/83c4b9cb1584906a07dc999fef5527f2aae7c394/latex-editions/2026-12-06-erickson-greedy-body/erickson/original-and-edition.pdf"
+        "scope": "卷首、第 0–4 章和独立题解。第 4 章的 25 道题均覆盖各小问，原题中的比例阈值及滑雪板代价含义已校注。第 1 章 19(c–e) 紧界保留待补。第 1 章 19(c–e) 保留待补。 正文 86 页，题解 70 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/067d2230c2400d23434d681674cd9a46181fb02e/latex-editions/2026-12-06-erickson-greedy-chapter/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/067d2230c2400d23434d681674cd9a46181fb02e/latex-editions/2026-12-06-erickson-greedy-chapter/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/067d2230c2400d23434d681674cd9a46181fb02e/latex-editions/2026-12-06-erickson-greedy-chapter/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/067d2230c2400d23434d681674cd9a46181fb02e/latex-editions/2026-12-06-erickson-greedy-chapter/erickson/original-and-edition.pdf"
       }
     ]
   }
