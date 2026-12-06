@@ -1341,6 +1341,16 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d236b6be7aa92e586bf92a2119bf36a0fd82c11d/latex-editions/2026-12-06-p101-006-algebra-ii-up-through-2-3/answers.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d236b6be7aa92e586bf92a2119bf36a0fd82c11d/latex-editions/2026-12-06-p101-006-algebra-ii-up-through-2-3/answers.pdf"
       }
+    ],
+    "ai-deeplearning": [
+      {
+        "title": "《深度学习》 · 第 1 章导论中文转译",
+        "sample": false,
+        "scope": "第 1 章导论中文转译，含 1.1、1.2.1–1.2.4 与原编号图 1.1–1.11。第 1 章无课后习题。 重排 12 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ee7db9aee38cce43fd78480e2e21fd7b00caf6cd/latex-editions/2026-12-06-goodfellow-introduction/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ee7db9aee38cce43fd78480e2e21fd7b00caf6cd/latex-editions/2026-12-06-goodfellow-introduction/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ee7db9aee38cce43fd78480e2e21fd7b00caf6cd/latex-editions/2026-12-06-goodfellow-introduction/original-and-edition.pdf"
+      }
     ]
   }
 }
