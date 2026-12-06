@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 6 章正文中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 6 章习题 11 中文连续版",
         "sample": false,
-        "scope": "新增第 6 章正文与图 6.1–6.19，包括 DFS 的先序与后序、判环、拓扑排序，以及两种线性时间强连通分量算法。第 6 章题解待补。 正文 111 页，题解 81 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/17f5fc57f4b1c52f8ea9d0f70fabd330650cd859/latex-editions/2026-12-06-erickson-dfs-body/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/17f5fc57f4b1c52f8ea9d0f70fabd330650cd859/latex-editions/2026-12-06-erickson-dfs-body/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/17f5fc57f4b1c52f8ea9d0f70fabd330650cd859/latex-editions/2026-12-06-erickson-dfs-body/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/17f5fc57f4b1c52f8ea9d0f70fabd330650cd859/latex-editions/2026-12-06-erickson-dfs-body/erickson/original-and-edition.pdf"
+        "scope": "新增第 6 章习题 0–11 及各小问，涵盖缩点、割点、桥、传递约简和搜索树的验证。题解附原题若干误述的反例及正确命题。 正文 114 页，题解 87 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/47f1b8d0acba53881a0f9c3bfbc1d0bcd01f7304/latex-editions/2026-12-06-erickson-dfs-exercises-a/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/47f1b8d0acba53881a0f9c3bfbc1d0bcd01f7304/latex-editions/2026-12-06-erickson-dfs-exercises-a/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/47f1b8d0acba53881a0f9c3bfbc1d0bcd01f7304/latex-editions/2026-12-06-erickson-dfs-exercises-a/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/47f1b8d0acba53881a0f9c3bfbc1d0bcd01f7304/latex-editions/2026-12-06-erickson-dfs-exercises-a/erickson/original-and-edition.pdf"
       }
     ]
   }
