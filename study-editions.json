@@ -954,13 +954,13 @@
     ],
     "cph-laaksonen": [
       {
-        "title": "《算法竞赛手册》 · 卷首与第 1–28 章中文连续版",
+        "title": "《算法竞赛手册》 · 全册中文重排",
         "sample": false,
-        "scope": "卷首、原书目录和第 1–28 章，附原例与思考题详解。新增平方根算法、分块与莫队，以及懒标记、稀疏、持久化与二维线段树。 正文 156 页，题解 37 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7786215e2c0b4e2492142169c2bdaf59ba21644b/latex-editions/2026-12-06-computing-range-and-selection/cph/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7786215e2c0b4e2492142169c2bdaf59ba21644b/latex-editions/2026-12-06-computing-range-and-selection/cph/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7786215e2c0b4e2492142169c2bdaf59ba21644b/latex-editions/2026-12-06-computing-range-and-selection/cph/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7786215e2c0b4e2492142169c2bdaf59ba21644b/latex-editions/2026-12-06-computing-range-and-selection/cph/original-and-edition.pdf"
+        "scope": "卷首、原书目录、第 1–30 章与 70 条参考文献。独立题解复核全册原例、算法和思考题。全册没有单列的编号课后题。第 29、30 章补明多边形面积的绝对值、线段相交边界、最近点对和凸包。 正文 169 页，题解 41 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cfc802870972e9d5a255953a6572e35e7a31c645/latex-editions/2026-12-06-cph-complete/cph/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cfc802870972e9d5a255953a6572e35e7a31c645/latex-editions/2026-12-06-cph-complete/cph/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cfc802870972e9d5a255953a6572e35e7a31c645/latex-editions/2026-12-06-cph-complete/cph/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cfc802870972e9d5a255953a6572e35e7a31c645/latex-editions/2026-12-06-cph-complete/cph/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
