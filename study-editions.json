@@ -1035,14 +1035,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《中学奥林匹克竞赛物理教程·力学篇》第 2 版 · 连续版至例 2-14",
-        "scope": "原件 PDF 14–95 的已排部分，新增例题 2-14(1)–(2) 题面、图和独立详解，到例题 2-15 前。",
+        "title": "程稼夫《中学奥林匹克竞赛物理教程·力学篇》第 2 版 · 连续版至第 2 章习题 2-7",
+        "scope": "核例题 2-15、图 2-例 15 和两种解法。新增同版习题 2-1–2-7 逐题题解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-cheng-mechanics-through-example-2-14-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-cheng-mechanics-through-example-2-14-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-cheng-mechanics-through-example-2-14-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-cheng-mechanics-through-example-2-14-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/faab4fee988279b49c26c854de7287a357e6bfb9/latex-editions/2026-12-06-cheng-mechanics-through-example-2-15-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/faab4fee988279b49c26c854de7287a357e6bfb9/latex-editions/2026-12-06-cheng-mechanics-through-example-2-15-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/faab4fee988279b49c26c854de7287a357e6bfb9/latex-editions/2026-12-06-cheng-mechanics-through-example-2-15-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/faab4fee988279b49c26c854de7287a357e6bfb9/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/faab4fee988279b49c26c854de7287a357e6bfb9/latex-editions/2026-12-06-cheng-mechanics-through-example-2-15-continuous/answers.pdf"
       }
     ],
     "upload-737626449": [
