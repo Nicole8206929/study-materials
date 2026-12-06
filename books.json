@@ -12782,6 +12782,508 @@
         "computer-science",
         "artificial-intelligence"
       ]
+    },
+    {
+      "id": "p101-011",
+      "title": "泛函分析",
+      "author": "王凯、姚一隽、黄昭波",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：泛函分析。作者：王凯、姚一隽、黄昭波。",
+      "pages": 254,
+      "size": "34.2 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 34159434,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 泛函分析",
+        "泛函分析",
+        "P101-011_泛函分析.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-011/page-001.webp",
+          "previews/p101-011/page-002.webp",
+          "previews/p101-011/page-003.webp",
+          "previews/p101-011/page-004.webp",
+          "previews/p101-011/page-005.webp",
+          "previews/p101-011/page-006.webp",
+          "previews/p101-011/page-007.webp",
+          "previews/p101-011/page-008.webp",
+          "previews/p101-011/page-009.webp",
+          "previews/p101-011/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 254
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-011_%E6%B3%9B%E5%87%BD%E5%88%86%E6%9E%90.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-011_%E6%B3%9B%E5%87%BD%E5%88%86%E6%9E%90.pdf"
+      },
+      "subcats": [
+        "analysis"
+      ]
+    },
+    {
+      "id": "p101-015",
+      "title": "最优化方法与理论",
+      "author": "文再文、袁亚湘",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：最优化方法与理论。作者：文再文、袁亚湘。",
+      "pages": 423,
+      "size": "44.4 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 44419038,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 最优化方法与理论",
+        "最优化方法与理论",
+        "P101-015_最优化方法与理论.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-015/page-001.webp",
+          "previews/p101-015/page-002.webp",
+          "previews/p101-015/page-003.webp",
+          "previews/p101-015/page-004.webp",
+          "previews/p101-015/page-005.webp",
+          "previews/p101-015/page-006.webp",
+          "previews/p101-015/page-007.webp",
+          "previews/p101-015/page-008.webp",
+          "previews/p101-015/page-009.webp",
+          "previews/p101-015/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 423
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-015_%E6%9C%80%E4%BC%98%E5%8C%96%E6%96%B9%E6%B3%95%E4%B8%8E%E7%90%86%E8%AE%BA.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-015_%E6%9C%80%E4%BC%98%E5%8C%96%E6%96%B9%E6%B3%95%E4%B8%8E%E7%90%86%E8%AE%BA.pdf"
+      },
+      "subcats": [
+        "applied-math"
+      ]
+    },
+    {
+      "id": "p101-016",
+      "title": "基础拓扑学及应用",
+      "author": "雷逢春、杨志青、李风玲",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：基础拓扑学及应用。作者：雷逢春、杨志青、李风玲。",
+      "pages": 322,
+      "size": "49.6 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 49564771,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 基础拓扑学及应用",
+        "基础拓扑学及应用",
+        "P101-016_基础拓扑学及应用.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-016/page-001.webp",
+          "previews/p101-016/page-002.webp",
+          "previews/p101-016/page-003.webp",
+          "previews/p101-016/page-004.webp",
+          "previews/p101-016/page-005.webp",
+          "previews/p101-016/page-006.webp",
+          "previews/p101-016/page-007.webp",
+          "previews/p101-016/page-008.webp",
+          "previews/p101-016/page-009.webp",
+          "previews/p101-016/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 322
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-016_%E5%9F%BA%E7%A1%80%E6%8B%93%E6%89%91%E5%AD%A6%E5%8F%8A%E5%BA%94%E7%94%A8.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-016_%E5%9F%BA%E7%A1%80%E6%8B%93%E6%89%91%E5%AD%A6%E5%8F%8A%E5%BA%94%E7%94%A8.pdf"
+      },
+      "subcats": [
+        "geometry-topology"
+      ]
+    },
+    {
+      "id": "p101-018",
+      "title": "概率论（下册）",
+      "author": "李增沪、张梅、何辉",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：概率论（下册）。作者：李增沪、张梅、何辉。",
+      "pages": 246,
+      "size": "73.4 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 73375516,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 概率论（下册）",
+        "概率论（下册）",
+        "P101-018_概率论_下册_compressed.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-018/page-001.webp",
+          "previews/p101-018/page-002.webp",
+          "previews/p101-018/page-003.webp",
+          "previews/p101-018/page-004.webp",
+          "previews/p101-018/page-005.webp",
+          "previews/p101-018/page-006.webp",
+          "previews/p101-018/page-007.webp",
+          "previews/p101-018/page-008.webp",
+          "previews/p101-018/page-009.webp",
+          "previews/p101-018/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 246
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-018_%E6%A6%82%E7%8E%87%E8%AE%BA_%E4%B8%8B%E5%86%8C_compressed.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-018_%E6%A6%82%E7%8E%87%E8%AE%BA_%E4%B8%8B%E5%86%8C_compressed.pdf"
+      },
+      "subcats": [
+        "probability-statistics"
+      ]
+    },
+    {
+      "id": "p101-019",
+      "title": "数论基础",
+      "author": "方江学",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：数论基础。作者：方江学。",
+      "pages": 260,
+      "size": "29.5 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 29453008,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 数论基础",
+        "数论基础",
+        "P101-019_数论基础.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-019/page-001.webp",
+          "previews/p101-019/page-002.webp",
+          "previews/p101-019/page-003.webp",
+          "previews/p101-019/page-004.webp",
+          "previews/p101-019/page-005.webp",
+          "previews/p101-019/page-006.webp",
+          "previews/p101-019/page-007.webp",
+          "previews/p101-019/page-008.webp",
+          "previews/p101-019/page-009.webp",
+          "previews/p101-019/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 260
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-019_%E6%95%B0%E8%AE%BA%E5%9F%BA%E7%A1%80.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-019_%E6%95%B0%E8%AE%BA%E5%9F%BA%E7%A1%80.pdf"
+      },
+      "subcats": [
+        "algebra"
+      ]
+    },
+    {
+      "id": "p101-020",
+      "title": "微分方程Ⅱ",
+      "author": "周蜀林",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：微分方程Ⅱ。作者：周蜀林。",
+      "pages": 130,
+      "size": "23.6 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 23632361,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "数学"
+      ],
+      "searchTitles": [
+        "101计划 微分方程Ⅱ",
+        "微分方程Ⅱ",
+        "P101-020_微分方程II.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-020/page-001.webp",
+          "previews/p101-020/page-002.webp",
+          "previews/p101-020/page-003.webp",
+          "previews/p101-020/page-004.webp",
+          "previews/p101-020/page-005.webp",
+          "previews/p101-020/page-006.webp",
+          "previews/p101-020/page-007.webp",
+          "previews/p101-020/page-008.webp",
+          "previews/p101-020/page-009.webp",
+          "previews/p101-020/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 130
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-020_%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8BII.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-020_%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8BII.pdf"
+      },
+      "subcats": [
+        "analysis"
+      ]
+    },
+    {
+      "id": "p101-101",
+      "title": "力学",
+      "author": "张汉壮、纪文宇、王鑫、王磊、张涵",
+      "cat": "university-physics",
+      "catName": "大学物理",
+      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：力学。作者：张汉壮、纪文宇、王鑫、王磊、张涵。",
+      "pages": 426,
+      "size": "58.3 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 58286093,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "物理"
+      ],
+      "searchTitles": [
+        "101计划 力学",
+        "力学",
+        "P101-101_力学_compressed.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-101/page-001.webp",
+          "previews/p101-101/page-002.webp",
+          "previews/p101-101/page-003.webp",
+          "previews/p101-101/page-004.webp",
+          "previews/p101-101/page-005.webp",
+          "previews/p101-101/page-006.webp",
+          "previews/p101-101/page-007.webp",
+          "previews/p101-101/page-008.webp",
+          "previews/p101-101/page-009.webp",
+          "previews/p101-101/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 426
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-101_%E5%8A%9B%E5%AD%A6_compressed.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-101_%E5%8A%9B%E5%AD%A6_compressed.pdf"
+      }
+    },
+    {
+      "id": "p101-102",
+      "title": "力学",
+      "author": "郑永令、贾起民、方小敏、蒋最敏",
+      "cat": "university-physics",
+      "catName": "大学物理",
+      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：力学。作者：郑永令、贾起民、方小敏、蒋最敏。",
+      "pages": 438,
+      "size": "59.5 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 59461747,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "物理"
+      ],
+      "searchTitles": [
+        "101计划 力学",
+        "力学",
+        "P101-102_力学.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-102/page-001.webp",
+          "previews/p101-102/page-002.webp",
+          "previews/p101-102/page-003.webp",
+          "previews/p101-102/page-004.webp",
+          "previews/p101-102/page-005.webp",
+          "previews/p101-102/page-006.webp",
+          "previews/p101-102/page-007.webp",
+          "previews/p101-102/page-008.webp",
+          "previews/p101-102/page-009.webp",
+          "previews/p101-102/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 438
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-102_%E5%8A%9B%E5%AD%A6.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-102_%E5%8A%9B%E5%AD%A6.pdf"
+      }
+    },
+    {
+      "id": "p101-103",
+      "title": "热学",
+      "author": "宋峰",
+      "cat": "university-physics",
+      "catName": "大学物理",
+      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：热学。作者：宋峰。",
+      "pages": 287,
+      "size": "46.4 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 46389667,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "物理"
+      ],
+      "searchTitles": [
+        "101计划 热学",
+        "热学",
+        "P101-103_热学.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-103/page-001.webp",
+          "previews/p101-103/page-002.webp",
+          "previews/p101-103/page-003.webp",
+          "previews/p101-103/page-004.webp",
+          "previews/p101-103/page-005.webp",
+          "previews/p101-103/page-006.webp",
+          "previews/p101-103/page-007.webp",
+          "previews/p101-103/page-008.webp",
+          "previews/p101-103/page-009.webp",
+          "previews/p101-103/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 287
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-103_%E7%83%AD%E5%AD%A6.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-103_%E7%83%AD%E5%AD%A6.pdf"
+      }
+    },
+    {
+      "id": "p101-104",
+      "title": "热学",
+      "author": "刘玉鑫",
+      "cat": "university-physics",
+      "catName": "大学物理",
+      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：热学。作者：刘玉鑫。",
+      "pages": 246,
+      "size": "7.8 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 7834403,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "物理"
+      ],
+      "searchTitles": [
+        "101计划 热学",
+        "热学",
+        "P101-104_热学.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-104/page-001.webp",
+          "previews/p101-104/page-002.webp",
+          "previews/p101-104/page-003.webp",
+          "previews/p101-104/page-004.webp",
+          "previews/p101-104/page-005.webp",
+          "previews/p101-104/page-006.webp",
+          "previews/p101-104/page-007.webp",
+          "previews/p101-104/page-008.webp",
+          "previews/p101-104/page-009.webp",
+          "previews/p101-104/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 246
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-104_%E7%83%AD%E5%AD%A6.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-104_%E7%83%AD%E5%AD%A6.pdf"
+      }
+    },
+    {
+      "id": "p101-106",
+      "title": "光学",
+      "author": "钱列加、赵福利",
+      "cat": "university-physics",
+      "catName": "大学物理",
+      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：光学。作者：钱列加、赵福利。",
+      "pages": 320,
+      "size": "99.4 MB",
+      "year": 2025,
+      "format": "PDF",
+      "bytes": 99402086,
+      "tags": [
+        "101计划",
+        "核心教材",
+        "物理"
+      ],
+      "searchTitles": [
+        "101计划 光学",
+        "光学",
+        "P101-106_光学.pdf"
+      ],
+      "preview": {
+        "images": [
+          "previews/p101-106/page-001.webp",
+          "previews/p101-106/page-002.webp",
+          "previews/p101-106/page-003.webp",
+          "previews/p101-106/page-004.webp",
+          "previews/p101-106/page-005.webp",
+          "previews/p101-106/page-006.webp",
+          "previews/p101-106/page-007.webp",
+          "previews/p101-106/page-008.webp",
+          "previews/p101-106/page-009.webp",
+          "previews/p101-106/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 320
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-106_%E5%85%89%E5%AD%A6.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-106_%E5%85%89%E5%AD%A6.pdf"
+      }
     }
   ],
   "subcategories": [
