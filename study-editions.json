@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 10 章增广路径中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 10 章正文中文连续版",
         "sample": false,
-        "scope": "新增第 10 章引言及 10.1–10.4 节，涵盖流、割、最大流最小割定理、整数性和 Ford–Fulkerson 的无理容量反例。 正文 156 页，题解 117 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/99573e959983da8ba90d97c1367b64d0cb0019a0/latex-editions/2026-12-06-erickson-flow-foundations/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/99573e959983da8ba90d97c1367b64d0cb0019a0/latex-editions/2026-12-06-erickson-flow-foundations/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/99573e959983da8ba90d97c1367b64d0cb0019a0/latex-editions/2026-12-06-erickson-flow-foundations/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/99573e959983da8ba90d97c1367b64d0cb0019a0/latex-editions/2026-12-06-erickson-flow-foundations/erickson/original-and-edition.pdf"
+        "scope": "新增第 10.5–10.7 节、流分解图和算法复杂度表，涵盖路径与环分解、Edmonds–Karp 的两种增广规则及最大流算法进展。第 10 章正文已排，习题待补。 正文 160 页，题解 117 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/98d52a869de5a45fe0f45a8c8c3821608770ed47/latex-editions/2026-12-06-erickson-flow-body/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/98d52a869de5a45fe0f45a8c8c3821608770ed47/latex-editions/2026-12-06-erickson-flow-body/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/98d52a869de5a45fe0f45a8c8c3821608770ed47/latex-editions/2026-12-06-erickson-flow-body/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/98d52a869de5a45fe0f45a8c8c3821608770ed47/latex-editions/2026-12-06-erickson-flow-body/erickson/original-and-edition.pdf"
       }
     ],
     "p101-011": [
