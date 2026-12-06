@@ -1001,13 +1001,13 @@
     ],
     "ai-mml": [
       {
-        "title": "《机器学习的数学》 · 卷首与第 1–8 章中文连续版",
+        "title": "《机器学习的数学》 · 卷首至 9.2 中文连续版",
         "sample": false,
-        "scope": "卷首、第 1–7 章、第二部分题页与第 8 章全部。第 8 章无编号习题。独立题解覆盖此前原题，第 7 章 7.1–7.11 已齐。 正文 182 页，题解 39 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7786215e2c0b4e2492142169c2bdaf59ba21644b/latex-editions/2026-12-06-computing-range-and-selection/mml/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7786215e2c0b4e2492142169c2bdaf59ba21644b/latex-editions/2026-12-06-computing-range-and-selection/mml/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7786215e2c0b4e2492142169c2bdaf59ba21644b/latex-editions/2026-12-06-computing-range-and-selection/mml/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7786215e2c0b4e2492142169c2bdaf59ba21644b/latex-editions/2026-12-06-computing-range-and-selection/mml/original-and-edition.pdf"
+        "scope": "卷首、第 1–8 章及第 9 章至 9.2.4。新增线性回归的问题表述、最大似然、最大后验与正则化。独立题解已经覆盖此前所有原题。 正文 190 页，题解 39 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bd0f1d345e085f2de7a69aa1f443af922365fb6f/latex-editions/2026-12-06-mml-linear-estimation/mml/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/bd0f1d345e085f2de7a69aa1f443af922365fb6f/latex-editions/2026-12-06-mml-linear-estimation/mml/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bd0f1d345e085f2de7a69aa1f443af922365fb6f/latex-editions/2026-12-06-mml-linear-estimation/mml/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/bd0f1d345e085f2de7a69aa1f443af922365fb6f/latex-editions/2026-12-06-mml-linear-estimation/mml/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
