@@ -1035,14 +1035,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至 3.2 节末",
-        "scope": "第 3 章章首、3.1–3.2、式 (3.1)–(3.12)、原图及两道练习。",
+        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至 3.3 节末",
+        "scope": "3.3 牛顿运动定律的应用，练习 3-3 至 3-9、受力图和分段曲线。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/56a00656b82c73825442b58349b94ebbb9645d26/latex-editions/2026-12-06-cheng-mechanics-through-section-3.2-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/56a00656b82c73825442b58349b94ebbb9645d26/latex-editions/2026-12-06-cheng-mechanics-through-section-3.2-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/56a00656b82c73825442b58349b94ebbb9645d26/latex-editions/2026-12-06-cheng-mechanics-through-section-3.2-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/56a00656b82c73825442b58349b94ebbb9645d26/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/56a00656b82c73825442b58349b94ebbb9645d26/latex-editions/2026-12-06-cheng-mechanics-through-section-3.2-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d4cc82aa1335b5a88ef1e22a6420cfac1a1b8276/latex-editions/2026-12-06-cheng-mechanics-through-section-3.3-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d4cc82aa1335b5a88ef1e22a6420cfac1a1b8276/latex-editions/2026-12-06-cheng-mechanics-through-section-3.3-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d4cc82aa1335b5a88ef1e22a6420cfac1a1b8276/latex-editions/2026-12-06-cheng-mechanics-through-section-3.3-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/d4cc82aa1335b5a88ef1e22a6420cfac1a1b8276/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d4cc82aa1335b5a88ef1e22a6420cfac1a1b8276/latex-editions/2026-12-06-cheng-mechanics-through-section-3.3-continuous/answers.pdf"
       }
     ],
     "upload-737626449": [
