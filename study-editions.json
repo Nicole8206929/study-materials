@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 11 章正文中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 11 章中文连续版",
         "sample": false,
-        "scope": "第 10 章全部 21 道习题及小问齐全，新增第 11 章全部正文和图 11.1–11.9，涵盖边与点不相交路径、二分匹配、考试排程、棒球淘汰和项目选择。第 11 章习题待补。 正文 171 页，题解 128 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/277b035f89b7939e31f457a3a9d2e84c8100bd9b/latex-editions/2026-12-06-erickson-flow-applications-body/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/277b035f89b7939e31f457a3a9d2e84c8100bd9b/latex-editions/2026-12-06-erickson-flow-applications-body/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/277b035f89b7939e31f457a3a9d2e84c8100bd9b/latex-editions/2026-12-06-erickson-flow-applications-body/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/277b035f89b7939e31f457a3a9d2e84c8100bd9b/latex-editions/2026-12-06-erickson-flow-applications-body/erickson/original-and-edition.pdf"
+        "scope": "第 11 章正文、图 11.1–11.14、习题 1–22 及所有小问齐全。新增网格逃逸压缩、矩阵舍入、动态流和无序树最大公共子树的可复核解答。 正文 176 页，题解 136 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8b3c8a99d62b6abe59fb8bced53a6b0da8af5742/latex-editions/2026-12-06-erickson-flow-applications-complete/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8b3c8a99d62b6abe59fb8bced53a6b0da8af5742/latex-editions/2026-12-06-erickson-flow-applications-complete/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8b3c8a99d62b6abe59fb8bced53a6b0da8af5742/latex-editions/2026-12-06-erickson-flow-applications-complete/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8b3c8a99d62b6abe59fb8bced53a6b0da8af5742/latex-editions/2026-12-06-erickson-flow-applications-complete/erickson/original-and-edition.pdf"
       }
     ],
     "p101-011": [
