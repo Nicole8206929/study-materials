@@ -1283,13 +1283,13 @@
     ],
     "algo-competition-training-guide": [
       {
-        "title": "《算法竞赛入门经典——训练指南》 · LaTeX 重排至第 6.7 节数据结构习题",
+        "title": "《算法竞赛入门经典——训练指南》 · LaTeX 重排至第 6.7 节搜索习题",
         "sample": false,
-        "scope": "重排至第 6.7 节数据结构习题，含 159 个例题与 295 幅原编号图。已辨认全书 392 个独立题号，335 道有详解，3 道有原理说明；第 6 章前 19 道有 18 道详解。 重排 298 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/78f56b9e079739a5f0cb196549c5f458b98312bc/latex-editions/2026-12-06-liu-training-ch06-structure-exercises/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/78f56b9e079739a5f0cb196549c5f458b98312bc/latex-editions/2026-12-06-liu-training-ch06-structure-exercises/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/78f56b9e079739a5f0cb196549c5f458b98312bc/latex-editions/2026-12-06-liu-training-ch06-structure-exercises/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/78f56b9e079739a5f0cb196549c5f458b98312bc/latex-editions/2026-12-06-liu-training-ch06-structure-exercises/original-and-edition.pdf"
+        "scope": "重排至第 6.7 节搜索习题，含 159 个例题与 303 幅原编号图。已辨认全书 392 个独立题号，350 道有详解，3 道有原理说明；第 6 章前 34 道有 33 道详解。 重排 301 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3e442d9fa57f2a6dbae09beae5440d20e043116e/latex-editions/2026-12-06-liu-training-ch06-search-exercises/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3e442d9fa57f2a6dbae09beae5440d20e043116e/latex-editions/2026-12-06-liu-training-ch06-search-exercises/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3e442d9fa57f2a6dbae09beae5440d20e043116e/latex-editions/2026-12-06-liu-training-ch06-search-exercises/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3e442d9fa57f2a6dbae09beae5440d20e043116e/latex-editions/2026-12-06-liu-training-ch06-search-exercises/original-and-edition.pdf"
       }
     ],
     "p101-002": [
