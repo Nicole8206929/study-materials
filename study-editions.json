@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 11 章中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 12.10 节中文连续版",
         "sample": false,
-        "scope": "第 11 章正文、图 11.1–11.14、习题 1–22 及所有小问齐全。新增网格逃逸压缩、矩阵舍入、动态流和无序树最大公共子树的可复核解答。 正文 176 页，题解 136 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8b3c8a99d62b6abe59fb8bced53a6b0da8af5742/latex-editions/2026-12-06-erickson-flow-applications-complete/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8b3c8a99d62b6abe59fb8bced53a6b0da8af5742/latex-editions/2026-12-06-erickson-flow-applications-complete/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8b3c8a99d62b6abe59fb8bced53a6b0da8af5742/latex-editions/2026-12-06-erickson-flow-applications-complete/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8b3c8a99d62b6abe59fb8bced53a6b0da8af5742/latex-editions/2026-12-06-erickson-flow-applications-complete/erickson/original-and-edition.pdf"
+        "scope": "新增第 12 章第 12.1–12.10 节及图 12.1–12.15。涵盖 P、NP、coNP 和 Cook–Levin 定理，给出 SAT、3SAT、独立集、团、最小顶点覆盖及三着色的归约。 正文 185 页，题解 136 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e31fb3769d0916605743210d1c21305203865f4a/latex-editions/2026-12-06-erickson-np-hardness-a/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e31fb3769d0916605743210d1c21305203865f4a/latex-editions/2026-12-06-erickson-np-hardness-a/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e31fb3769d0916605743210d1c21305203865f4a/latex-editions/2026-12-06-erickson-np-hardness-a/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e31fb3769d0916605743210d1c21305203865f4a/latex-editions/2026-12-06-erickson-np-hardness-a/erickson/original-and-edition.pdf"
       }
     ],
     "p101-011": [
