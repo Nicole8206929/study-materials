@@ -1283,13 +1283,13 @@
     ],
     "algo-competition-training-guide": [
       {
-        "title": "《算法竞赛入门经典——训练指南》 · LaTeX 重排至第 6.7 节搜索习题",
+        "title": "《算法竞赛入门经典——训练指南》 · LaTeX 重排至第 6.7 节几何与数学习题",
         "sample": false,
-        "scope": "重排至第 6.7 节搜索习题，含 159 个例题与 303 幅原编号图。已辨认全书 392 个独立题号，350 道有详解，3 道有原理说明；第 6 章前 34 道有 33 道详解。 重排 301 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3e442d9fa57f2a6dbae09beae5440d20e043116e/latex-editions/2026-12-06-liu-training-ch06-search-exercises/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3e442d9fa57f2a6dbae09beae5440d20e043116e/latex-editions/2026-12-06-liu-training-ch06-search-exercises/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3e442d9fa57f2a6dbae09beae5440d20e043116e/latex-editions/2026-12-06-liu-training-ch06-search-exercises/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3e442d9fa57f2a6dbae09beae5440d20e043116e/latex-editions/2026-12-06-liu-training-ch06-search-exercises/original-and-edition.pdf"
+        "scope": "重排至第 6.7 节几何与数学习题，含 159 个例题与 308 幅原编号图。已辨认全书 392 个独立题号，364 道有详解，3 道有原理说明；第 6 章前 48 道有 47 道详解。 重排 304 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/fb52d8f4d10b826d2c29fa80d8e5e88e8d0c60f9/latex-editions/2026-12-06-liu-training-ch06-maths-exercises/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/fb52d8f4d10b826d2c29fa80d8e5e88e8d0c60f9/latex-editions/2026-12-06-liu-training-ch06-maths-exercises/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/fb52d8f4d10b826d2c29fa80d8e5e88e8d0c60f9/latex-editions/2026-12-06-liu-training-ch06-maths-exercises/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/fb52d8f4d10b826d2c29fa80d8e5e88e8d0c60f9/latex-editions/2026-12-06-liu-training-ch06-maths-exercises/original-and-edition.pdf"
       }
     ],
     "p101-002": [
