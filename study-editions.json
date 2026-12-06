@@ -954,13 +954,13 @@
     ],
     "cph-laaksonen": [
       {
-        "title": "《算法竞赛手册》 · 书前与第 1–14 章中文连续版",
+        "title": "《算法竞赛手册》 · 卷首与第 1–15 章中文连续版",
         "sample": false,
-        "scope": "卷首、原书目录和第 1–14 章，附原例与已有思考题详解。第 14 章含树的遍历、直径、各点最长路径与二叉树。 正文 91 页，题解 22 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b4c510f9569d005431394d9aabb8cb5e5f06683b/latex-editions/2026-12-06-computing-trees-and-probability/cph/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b4c510f9569d005431394d9aabb8cb5e5f06683b/latex-editions/2026-12-06-computing-trees-and-probability/cph/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b4c510f9569d005431394d9aabb8cb5e5f06683b/latex-editions/2026-12-06-computing-trees-and-probability/cph/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b4c510f9569d005431394d9aabb8cb5e5f06683b/latex-editions/2026-12-06-computing-trees-and-probability/cph/original-and-edition.pdf"
+        "scope": "卷首、原书目录和第 1–15 章，附原例与思考题详解。第 15 章含 Kruskal 算法、按大小合并的并查集和 Prim 算法。 正文 95 页，题解 23 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b2bab1471d8d7666bc2d1d67ea39eb316acb4cd3/latex-editions/2026-12-06-computing-spanning-trees-bayes/cph/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b2bab1471d8d7666bc2d1d67ea39eb316acb4cd3/latex-editions/2026-12-06-computing-spanning-trees-bayes/cph/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b2bab1471d8d7666bc2d1d67ea39eb316acb4cd3/latex-editions/2026-12-06-computing-spanning-trees-bayes/cph/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b2bab1471d8d7666bc2d1d67ea39eb316acb4cd3/latex-editions/2026-12-06-computing-spanning-trees-bayes/cph/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
@@ -1001,13 +1001,13 @@
     ],
     "ai-mml": [
       {
-        "title": "《机器学习的数学》 · 卷首至 6.1 中文连续版",
+        "title": "《机器学习的数学》 · 卷首至 6.3 中文连续版",
         "sample": false,
-        "scope": "卷首、第 1–5 章与第 6 章章首至 6.1。独立题解新增第 6 章 6.1–6.13 的全部原题及小问。 正文 116 页，题解 35 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b4c510f9569d005431394d9aabb8cb5e5f06683b/latex-editions/2026-12-06-computing-trees-and-probability/mml/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b4c510f9569d005431394d9aabb8cb5e5f06683b/latex-editions/2026-12-06-computing-trees-and-probability/mml/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b4c510f9569d005431394d9aabb8cb5e5f06683b/latex-editions/2026-12-06-computing-trees-and-probability/mml/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b4c510f9569d005431394d9aabb8cb5e5f06683b/latex-editions/2026-12-06-computing-trees-and-probability/mml/original-and-edition.pdf"
+        "scope": "卷首、第 1–5 章与第 6 章章首至 6.3。独立题解收录第 6 章 6.1–6.13 的全部原题及小问。 正文 120 页，题解 35 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b2bab1471d8d7666bc2d1d67ea39eb316acb4cd3/latex-editions/2026-12-06-computing-spanning-trees-bayes/mml/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b2bab1471d8d7666bc2d1d67ea39eb316acb4cd3/latex-editions/2026-12-06-computing-spanning-trees-bayes/mml/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b2bab1471d8d7666bc2d1d67ea39eb316acb4cd3/latex-editions/2026-12-06-computing-spanning-trees-bayes/mml/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b2bab1471d8d7666bc2d1d67ea39eb316acb4cd3/latex-editions/2026-12-06-computing-spanning-trees-bayes/mml/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
