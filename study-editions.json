@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 1 章中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至 2.4 中文连续版",
         "sample": false,
-        "scope": "卷首、第 0 章及第 1 章全章。新增习题 22–42，含数值算法、数组与树。第 1 章已比对所有题号，19(c–e) 的原版紧界待补。 正文 36 页，题解 27 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1202b50498dcb88fd53b7f6629bfef378828b2e1/latex-editions/2026-12-06-erickson-recursion-chapter/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1202b50498dcb88fd53b7f6629bfef378828b2e1/latex-editions/2026-12-06-erickson-recursion-chapter/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1202b50498dcb88fd53b7f6629bfef378828b2e1/latex-editions/2026-12-06-erickson-recursion-chapter/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1202b50498dcb88fd53b7f6629bfef378828b2e1/latex-editions/2026-12-06-erickson-recursion-chapter/erickson/original-and-edition.pdf"
+        "scope": "卷首、第 0–1 章及第 2 章至 2.4。新增 n 皇后、博弈树、子集和、回溯的一般模式。第 1 章 19(c–e) 维持待补记录。 正文 41 页，题解 28 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/709902b61ca7bfb5633464ea3c8fa4300d6a0a7a/latex-editions/2026-12-06-erickson-backtracking-opening/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/709902b61ca7bfb5633464ea3c8fa4300d6a0a7a/latex-editions/2026-12-06-erickson-backtracking-opening/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/709902b61ca7bfb5633464ea3c8fa4300d6a0a7a/latex-editions/2026-12-06-erickson-backtracking-opening/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/709902b61ca7bfb5633464ea3c8fa4300d6a0a7a/latex-editions/2026-12-06-erickson-backtracking-opening/erickson/original-and-edition.pdf"
       }
     ]
   }
