@@ -1344,13 +1344,13 @@
     ],
     "ai-deeplearning": [
       {
-        "title": "《深度学习》 · 第 1–2 章中文转译",
+        "title": "《深度学习》 · 第 1–3 章中文转译",
         "sample": false,
-        "scope": "第 1–2 章及第一部分导读中文转译。保留 14 幅原编号图、式 (2.1)–(2.3)，附第 2.12 节 PCA 归纳证明。 重排 20 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/51eae6981faa2e582d8c7912116e71e26b459588/latex-editions/2026-12-06-goodfellow-linear-algebra/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/51eae6981faa2e582d8c7912116e71e26b459588/latex-editions/2026-12-06-goodfellow-linear-algebra/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/51eae6981faa2e582d8c7912116e71e26b459588/latex-editions/2026-12-06-goodfellow-linear-algebra/original-and-edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/51eae6981faa2e582d8c7912116e71e26b459588/latex-editions/2026-12-06-goodfellow-linear-algebra/answers.pdf"
+        "scope": "卷首致谢、符号表、第一部分导读及第 1–3 章中文转译。保留 21 幅原编号图，附第 2.12 节 PCA 归纳证明。 重排 36 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7267efc637d1022a8cf8c5a788a2b7e484ba81c8/latex-editions/2026-12-06-goodfellow-probability/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7267efc637d1022a8cf8c5a788a2b7e484ba81c8/latex-editions/2026-12-06-goodfellow-probability/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7267efc637d1022a8cf8c5a788a2b7e484ba81c8/latex-editions/2026-12-06-goodfellow-probability/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7267efc637d1022a8cf8c5a788a2b7e484ba81c8/latex-editions/2026-12-06-goodfellow-probability/answers.pdf"
       }
     ]
   }
