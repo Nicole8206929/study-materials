@@ -1253,12 +1253,12 @@
     ],
     "p101-020": [
       {
-        "title": "周蜀林《偏微分方程》· 前三章习题补解",
-        "scope": "底本为北京大学出版社 2005 年第 1 版。前三章共核 86 道，沿用原书 13 道并补解 73 道，共 28 页。",
+        "title": "周蜀林《偏微分方程》· 全册习题校核与补解",
+        "scope": "底本为北京大学出版社 2005 年第 1 版。四章全部 136 道及小问已核，沿用原书 17 道，补解与校注 119 道，共 46 页。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-020_%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8BII.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5457fd11dd1e4f6f61f6c16228a2e38efa8b0312/latex-editions/2026-12-06-zhou-partial-differential-equations-through-chapter-3-supplement/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5457fd11dd1e4f6f61f6c16228a2e38efa8b0312/latex-editions/2026-12-06-zhou-partial-differential-equations-through-chapter-3-supplement/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/44c50e178a89fb601975aab6c006ffec9da20735/latex-editions/2026-12-06-zhou-partial-differential-equations-complete-exercise-supplement/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/44c50e178a89fb601975aab6c006ffec9da20735/latex-editions/2026-12-06-zhou-partial-differential-equations-complete-exercise-supplement/answers.pdf"
       }
     ],
     "ai-dls": [
