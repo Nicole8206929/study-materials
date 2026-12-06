@@ -290,18 +290,18 @@
     },
     {
       "id": "upload-743483749",
-      "title": "高中数学一试讲义（系统讲义·第三版修订本）",
+      "title": "高中数学一试讲义（全书修订稿）",
       "author": "讲义编写组",
       "catName": "高中数学",
-      "desc": "《高中数学系统讲义》第三版修订本，覆盖高中数学主线、全国高中数学联赛一试专题和综合训练，含练习及题解。保留原 PDF 的可跳转目录、章节书签和题解链接。",
+      "desc": "全书修订稿，23 章，覆盖高中数学主线、全国高中数学联赛一试专题和综合训练。含更新后的讲解、图示、详解及题答跳转。",
       "year": 2026,
       "tags": [
         "高中数学讲义",
         "高考数学",
         "竞赛一试",
         "零基础自学",
-        "第三版修订本",
-        "高中竞赛"
+        "高中竞赛",
+        "全书修订稿"
       ],
       "searchTitles": [
         "高中数学一试讲义.pdf",
@@ -312,10 +312,12 @@
         "联赛一试讲义",
         "高考数学讲义",
         "高中数学第三版讲义",
-        "讲义编写组"
+        "讲义编写组",
+        "高中一试数学讲义",
+        "高中数学一试讲义（系统讲义·第三版修订本）"
       ],
-      "bytes": 3293825,
-      "size": "3.1 MB",
+      "bytes": 5302422,
+      "size": "5.1 MB",
       "format": "PDF",
       "cat": "high-school-math",
       "cats": [
@@ -324,10 +326,10 @@
       ],
       "ownerAccess": {
         "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/releases/tag/upload-20261113115516-3f7a34c1f4e4a8c9",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261113115516-3f7a34c1f4e4a8c9/file-a9947431-d764-4fbb-8d40-af52a7b276bd.pdf"
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/8deb7f1e5b1c505230c671586b7177fbff5fa8ef/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E9%AB%98%E4%B8%AD%E4%B8%80%E8%AF%95%E6%95%B0%E5%AD%A6%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/8deb7f1e5b1c505230c671586b7177fbff5fa8ef/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E9%AB%98%E4%B8%AD%E4%B8%80%E8%AF%95%E6%95%B0%E5%AD%A6%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf"
       },
-      "pages": 610,
+      "pages": 602,
       "preview": {
         "images": [
           "previews/upload-743483749/page-001.webp",
@@ -342,7 +344,7 @@
           "previews/upload-743483749/page-010.webp"
         ],
         "pageCount": 10,
-        "sourcePageCount": 610
+        "sourcePageCount": 602
       }
     },
     {
@@ -4360,21 +4362,22 @@
     },
     {
       "id": "high-school-strong-physics-r5",
-      "title": "高中强基物理讲义",
+      "title": "高中强基物理讲义（全书修订稿）",
       "author": "讲义编写组",
       "cat": "high-school-physics",
       "cats": [
         "high-school-physics"
       ],
       "catName": "高中物理",
-      "desc": "完整R5修订稿：25章，独立数学准备章49页；300道例题、650道练习，均附思路与完整解答，另有160道概念短检。强基相关物理训练270道，已计入总题量。",
+      "desc": "全书修订稿，25 章，含独立数学准备章、300 道例题、650 道练习及 160 道概念短检。正文、实验图示和题解合订。",
       "year": 2026,
       "tags": [
         "系统讲义",
         "强基物理",
         "高中物理",
         "数学准备",
-        "完整题解"
+        "完整题解",
+        "全书修订稿"
       ],
       "searchTitles": [
         "高中物理系统讲义",
@@ -4383,10 +4386,10 @@
         "高考满分冲刺与强基提升",
         "R5"
       ],
-      "bytes": 3685489,
-      "size": "3.5 MB",
+      "bytes": 5716938,
+      "size": "5.5 MB",
       "format": "PDF",
-      "pages": 642,
+      "pages": 646,
       "preview": {
         "images": [
           "previews/high-school-strong-physics-r5/page-001.webp",
@@ -4401,12 +4404,12 @@
           "previews/high-school-strong-physics-r5/page-010.webp"
         ],
         "pageCount": 10,
-        "sourcePageCount": 642
+        "sourcePageCount": 646
       },
       "ownerAccess": {
         "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/main/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E9%AB%98%E4%B8%AD%E5%BC%BA%E5%9F%BA%E7%89%A9%E7%90%86%E8%AE%B2%E4%B9%89.pdf",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/refs/heads/main/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E9%AB%98%E4%B8%AD%E5%BC%BA%E5%9F%BA%E7%89%A9%E7%90%86%E8%AE%B2%E4%B9%89.pdf"
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/8deb7f1e5b1c505230c671586b7177fbff5fa8ef/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E9%AB%98%E4%B8%AD%E5%BC%BA%E5%9F%BA%E7%89%A9%E7%90%86%E8%AE%B2%E4%B9%89.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/8deb7f1e5b1c505230c671586b7177fbff5fa8ef/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E9%AB%98%E4%B8%AD%E5%BC%BA%E5%9F%BA%E7%89%A9%E7%90%86%E8%AE%B2%E4%B9%89.pdf"
       }
     },
     {
@@ -13283,6 +13286,110 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-106_%E5%85%89%E5%AD%A6.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-106_%E5%85%89%E5%AD%A6.pdf"
+      }
+    },
+    {
+      "id": "informatics-competition-handbook",
+      "author": "讲义编写组",
+      "tags": [
+        "信息学竞赛",
+        "C++",
+        "算法与数据结构",
+        "完整题解",
+        "全书修订稿"
+      ],
+      "searchTitles": [
+        "信息学竞赛讲义",
+        "信息学竞赛学习讲义_全文终审版",
+        "NOI"
+      ],
+      "title": "信息学竞赛学习讲义（全书修订稿）",
+      "cat": "informatics-competition",
+      "catName": "信息学竞赛",
+      "cats": [
+        "informatics-competition"
+      ],
+      "desc": "全书修订稿，43 章，从 C++ 入门到 NOI 综合解题。含逐步讲解、算法图示、独立练习、提示与详解。",
+      "pages": 853,
+      "bytes": 3601484,
+      "size": "3.4 MB",
+      "format": "PDF",
+      "year": 2026,
+      "preview": {
+        "images": [
+          "previews/informatics-competition-handbook/page-001.webp",
+          "previews/informatics-competition-handbook/page-002.webp",
+          "previews/informatics-competition-handbook/page-003.webp",
+          "previews/informatics-competition-handbook/page-004.webp",
+          "previews/informatics-competition-handbook/page-005.webp",
+          "previews/informatics-competition-handbook/page-006.webp",
+          "previews/informatics-competition-handbook/page-007.webp",
+          "previews/informatics-competition-handbook/page-008.webp",
+          "previews/informatics-competition-handbook/page-009.webp",
+          "previews/informatics-competition-handbook/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 853
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/8deb7f1e5b1c505230c671586b7177fbff5fa8ef/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/8deb7f1e5b1c505230c671586b7177fbff5fa8ef/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf"
+      }
+    },
+    {
+      "id": "psychology-economics-finance-management",
+      "author": "讲义编写组",
+      "tags": [
+        "心理学",
+        "经济学",
+        "金融",
+        "会计",
+        "管理学",
+        "完整题解",
+        "全书修订稿"
+      ],
+      "searchTitles": [
+        "心理金融管理经济",
+        "心理金融讲义",
+        "心理学与经济金融管理_合订阅读版"
+      ],
+      "title": "心理学与经济金融管理讲义（全书修订稿）",
+      "cat": "psych",
+      "catName": "心理",
+      "cats": [
+        "psych",
+        "econ",
+        "finance",
+        "accounting",
+        "management"
+      ],
+      "desc": "全书修订稿，38 章，涵盖心理学、经济、金融、会计和管理。正文例题、案例图表与独立练习详解合订。",
+      "pages": 859,
+      "bytes": 4584224,
+      "size": "4.4 MB",
+      "format": "PDF",
+      "year": 2026,
+      "preview": {
+        "images": [
+          "previews/psychology-economics-finance-management/page-001.webp",
+          "previews/psychology-economics-finance-management/page-002.webp",
+          "previews/psychology-economics-finance-management/page-003.webp",
+          "previews/psychology-economics-finance-management/page-004.webp",
+          "previews/psychology-economics-finance-management/page-005.webp",
+          "previews/psychology-economics-finance-management/page-006.webp",
+          "previews/psychology-economics-finance-management/page-007.webp",
+          "previews/psychology-economics-finance-management/page-008.webp",
+          "previews/psychology-economics-finance-management/page-009.webp",
+          "previews/psychology-economics-finance-management/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 859
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/8deb7f1e5b1c505230c671586b7177fbff5fa8ef/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E5%BF%83%E7%90%86%E5%AD%A6%E4%B8%8E%E7%BB%8F%E6%B5%8E%E9%87%91%E8%9E%8D%E7%AE%A1%E7%90%86%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/8deb7f1e5b1c505230c671586b7177fbff5fa8ef/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E5%BF%83%E7%90%86%E5%AD%A6%E4%B8%8E%E7%BB%8F%E6%B5%8E%E9%87%91%E8%9E%8D%E7%AE%A1%E7%90%86%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf"
       }
     }
   ],
