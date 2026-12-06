@@ -977,14 +977,14 @@
     ],
     "qf-mathfinance": [
       {
-        "title": "Capiński《金融数学》 · 中文连续版至第 6 章末",
-        "scope": "第 6 章至节末，6.2.2 期货套保、四张原表、例 6.2–6.5 及练习 6.9–6.11。",
+        "title": "Capiński《金融数学》 · 中文连续版至 7.2",
+        "scope": "7.1–7.2 期权定义、欧式平价、美式价格界、两幅图及九道练习。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f2afc8103f07f2a532afda275c32e0e9f3496ca5/latex-editions/2026-12-06-capinski-through-chapter-6-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f2afc8103f07f2a532afda275c32e0e9f3496ca5/latex-editions/2026-12-06-capinski-through-chapter-6-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f2afc8103f07f2a532afda275c32e0e9f3496ca5/latex-editions/2026-12-06-capinski-through-chapter-6-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/f2afc8103f07f2a532afda275c32e0e9f3496ca5/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f2afc8103f07f2a532afda275c32e0e9f3496ca5/latex-editions/2026-12-06-capinski-through-chapter-6-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/404839da151f900fdb4b4c26aa0357981b3896b7/latex-editions/2026-12-06-capinski-through-section-7.2-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/404839da151f900fdb4b4c26aa0357981b3896b7/latex-editions/2026-12-06-capinski-through-section-7.2-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/404839da151f900fdb4b4c26aa0357981b3896b7/latex-editions/2026-12-06-capinski-through-section-7.2-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/404839da151f900fdb4b4c26aa0357981b3896b7/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/404839da151f900fdb4b4c26aa0357981b3896b7/latex-editions/2026-12-06-capinski-through-section-7.2-continuous/answers.pdf"
       }
     ],
     "upload-735648158": [
