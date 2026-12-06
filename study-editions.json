@@ -1344,12 +1344,13 @@
     ],
     "ai-deeplearning": [
       {
-        "title": "《深度学习》 · 第 1 章导论中文转译",
+        "title": "《深度学习》 · 第 1–2 章中文转译",
         "sample": false,
-        "scope": "第 1 章导论中文转译，含 1.1、1.2.1–1.2.4 与原编号图 1.1–1.11。第 1 章无课后习题。 重排 12 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ee7db9aee38cce43fd78480e2e21fd7b00caf6cd/latex-editions/2026-12-06-goodfellow-introduction/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ee7db9aee38cce43fd78480e2e21fd7b00caf6cd/latex-editions/2026-12-06-goodfellow-introduction/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ee7db9aee38cce43fd78480e2e21fd7b00caf6cd/latex-editions/2026-12-06-goodfellow-introduction/original-and-edition.pdf"
+        "scope": "第 1–2 章及第一部分导读中文转译。保留 14 幅原编号图、式 (2.1)–(2.3)，附第 2.12 节 PCA 归纳证明。 重排 20 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/51eae6981faa2e582d8c7912116e71e26b459588/latex-editions/2026-12-06-goodfellow-linear-algebra/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/51eae6981faa2e582d8c7912116e71e26b459588/latex-editions/2026-12-06-goodfellow-linear-algebra/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/51eae6981faa2e582d8c7912116e71e26b459588/latex-editions/2026-12-06-goodfellow-linear-algebra/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/51eae6981faa2e582d8c7912116e71e26b459588/latex-editions/2026-12-06-goodfellow-linear-algebra/answers.pdf"
       }
     ]
   }
