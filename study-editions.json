@@ -1035,14 +1035,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至 3.3 节末",
-        "scope": "3.3 牛顿运动定律的应用，练习 3-3 至 3-9、受力图和分段曲线。",
+        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至 3.4.1",
+        "scope": "3.4.1 平动加速参照系、等效原理、潮汐和章末 3-1、3-2。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d4cc82aa1335b5a88ef1e22a6420cfac1a1b8276/latex-editions/2026-12-06-cheng-mechanics-through-section-3.3-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d4cc82aa1335b5a88ef1e22a6420cfac1a1b8276/latex-editions/2026-12-06-cheng-mechanics-through-section-3.3-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d4cc82aa1335b5a88ef1e22a6420cfac1a1b8276/latex-editions/2026-12-06-cheng-mechanics-through-section-3.3-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/d4cc82aa1335b5a88ef1e22a6420cfac1a1b8276/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d4cc82aa1335b5a88ef1e22a6420cfac1a1b8276/latex-editions/2026-12-06-cheng-mechanics-through-section-3.3-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a4aaa7d65ffe2294ceb5d3f3ba22d9754bf119c8/latex-editions/2026-12-06-cheng-mechanics-through-section-3.4.1-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a4aaa7d65ffe2294ceb5d3f3ba22d9754bf119c8/latex-editions/2026-12-06-cheng-mechanics-through-section-3.4.1-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a4aaa7d65ffe2294ceb5d3f3ba22d9754bf119c8/latex-editions/2026-12-06-cheng-mechanics-through-section-3.4.1-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/a4aaa7d65ffe2294ceb5d3f3ba22d9754bf119c8/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a4aaa7d65ffe2294ceb5d3f3ba22d9754bf119c8/latex-editions/2026-12-06-cheng-mechanics-through-section-3.4.1-continuous/answers.pdf"
       }
     ],
     "upload-737626449": [
@@ -1094,14 +1094,14 @@
     ],
     "bd-8395f525eab9": [
       {
-        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版至 3.3",
-        "scope": "3.3 抛体运动，图 3.15–3.25、自测等重力模型与习题 3.8–3.12。",
+        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版至 3.4",
+        "scope": "3.4 圆周运动、例 3.11–3.12、自测和习题 3.13–3.19 的逐题校对。3.16 记录原题位置。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a19eff0cf6f6747029e50349cc91d6ca45b15a09/latex-editions/2026-12-06-young-freedman-13e-through-section-3.3-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a19eff0cf6f6747029e50349cc91d6ca45b15a09/latex-editions/2026-12-06-young-freedman-13e-through-section-3.3-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a19eff0cf6f6747029e50349cc91d6ca45b15a09/latex-editions/2026-12-06-young-freedman-13e-through-section-3.3-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/a19eff0cf6f6747029e50349cc91d6ca45b15a09/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a19eff0cf6f6747029e50349cc91d6ca45b15a09/latex-editions/2026-12-06-young-freedman-13e-through-section-3.3-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a4aaa7d65ffe2294ceb5d3f3ba22d9754bf119c8/latex-editions/2026-12-06-young-freedman-13e-through-section-3.4-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a4aaa7d65ffe2294ceb5d3f3ba22d9754bf119c8/latex-editions/2026-12-06-young-freedman-13e-through-section-3.4-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a4aaa7d65ffe2294ceb5d3f3ba22d9754bf119c8/latex-editions/2026-12-06-young-freedman-13e-through-section-3.4-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/a4aaa7d65ffe2294ceb5d3f3ba22d9754bf119c8/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a4aaa7d65ffe2294ceb5d3f3ba22d9754bf119c8/latex-editions/2026-12-06-young-freedman-13e-through-section-3.4-continuous/answers.pdf"
       }
     ],
     "upload-735649051": [
