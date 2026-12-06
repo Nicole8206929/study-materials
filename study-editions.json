@@ -1012,14 +1012,14 @@
     ],
     "upload-735648625": [
       {
-        "title": "清华《大学物理》习题库 · 既有题面与校订详解至光学 404",
-        "scope": "沿用既有力学、振动、波动、光学题解。新增光学计算题 398–404 全部小问，原题 PDF 85–86，原解 PDF 420–425 分项。",
+        "title": "清华《大学物理》习题库 · 光学至章末与热学至 417",
+        "scope": "第六章光学计算题 405–407 每问已核至章末，第七章热学选择题 408–417 已编。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-tsinghua-bank-through-404-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-tsinghua-bank-through-404-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-tsinghua-bank-through-404-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E3%80%8A%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E3%80%8B%E9%A2%98%E5%BA%93-%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%281%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ae8307e50781fd31c86be088d7ec5cb4b3b7e3c3/latex-editions/2026-12-06-tsinghua-bank-through-404-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b3490cdf42185100d6e4df451aad624caab95686/latex-editions/2026-12-06-tsinghua-bank-through-417-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b3490cdf42185100d6e4df451aad624caab95686/latex-editions/2026-12-06-tsinghua-bank-through-417-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b3490cdf42185100d6e4df451aad624caab95686/latex-editions/2026-12-06-tsinghua-bank-through-417-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/b3490cdf42185100d6e4df451aad624caab95686/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E3%80%8A%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E3%80%8B%E9%A2%98%E5%BA%93-%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%281%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b3490cdf42185100d6e4df451aad624caab95686/latex-editions/2026-12-06-tsinghua-bank-through-417-continuous/answers.pdf"
       }
     ],
     "gtm-004": [
