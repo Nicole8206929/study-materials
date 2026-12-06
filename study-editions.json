@@ -1232,13 +1232,13 @@
     ],
     "algo-erickson": [
       {
-        "title": "《算法（Jeff Erickson）》 · 卷首至第 9 章中文连续版",
+        "title": "《算法（Jeff Erickson）》 · 卷首至第 10 章增广路径中文连续版",
         "sample": false,
-        "scope": "第 9 章正文、图 9.1–9.3、习题 1–13 及全部小问译排、详解齐全。新增前驱恢复、负环、块 Floyd–Warshall、Seidel 与 Yuval 编码的题解。 正文 150 页，题解 117 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7efc27cc31f94fc297d8ef2d935bcbe8765d8b16/latex-editions/2026-12-06-erickson-apsp-complete/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7efc27cc31f94fc297d8ef2d935bcbe8765d8b16/latex-editions/2026-12-06-erickson-apsp-complete/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7efc27cc31f94fc297d8ef2d935bcbe8765d8b16/latex-editions/2026-12-06-erickson-apsp-complete/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7efc27cc31f94fc297d8ef2d935bcbe8765d8b16/latex-editions/2026-12-06-erickson-apsp-complete/erickson/original-and-edition.pdf"
+        "scope": "新增第 10 章引言及 10.1–10.4 节，涵盖流、割、最大流最小割定理、整数性和 Ford–Fulkerson 的无理容量反例。 正文 156 页，题解 117 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/99573e959983da8ba90d97c1367b64d0cb0019a0/latex-editions/2026-12-06-erickson-flow-foundations/erickson/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/99573e959983da8ba90d97c1367b64d0cb0019a0/latex-editions/2026-12-06-erickson-flow-foundations/erickson/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/99573e959983da8ba90d97c1367b64d0cb0019a0/latex-editions/2026-12-06-erickson-flow-foundations/erickson/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/99573e959983da8ba90d97c1367b64d0cb0019a0/latex-editions/2026-12-06-erickson-flow-foundations/erickson/original-and-edition.pdf"
       }
     ],
     "p101-011": [
