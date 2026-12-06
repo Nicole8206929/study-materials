@@ -1001,13 +1001,13 @@
     ],
     "ai-mml": [
       {
-        "title": "《机器学习的数学》 · 卷首与第 1–11 章中文连续版",
+        "title": "《机器学习的数学》 · 卷首至 12.2 中文连续版",
         "sample": false,
-        "scope": "卷首与第 1–11 章。包括高斯混合模型及 EM 全章，独立册附七点原例的数值验算与似然单调性证明。 正文 227 页，题解 41 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f0ebaeb08c4fa8cab71de13fe631d1b59aa60f9d/latex-editions/2026-12-06-mml-gaussian-mixture-chapter/mml/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f0ebaeb08c4fa8cab71de13fe631d1b59aa60f9d/latex-editions/2026-12-06-mml-gaussian-mixture-chapter/mml/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f0ebaeb08c4fa8cab71de13fe631d1b59aa60f9d/latex-editions/2026-12-06-mml-gaussian-mixture-chapter/mml/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f0ebaeb08c4fa8cab71de13fe631d1b59aa60f9d/latex-editions/2026-12-06-mml-gaussian-mixture-chapter/mml/original-and-edition.pdf"
+        "scope": "卷首、第 1–11 章与第 12 章至 12.2.5。新增分离超平面、两种间隔归一方式、硬间隔与软间隔。 正文 233 页，题解 41 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c7725750123dff8ecf8df7dacede4f0bb026e763/latex-editions/2026-12-06-mml-primal-svm/mml/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c7725750123dff8ecf8df7dacede4f0bb026e763/latex-editions/2026-12-06-mml-primal-svm/mml/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c7725750123dff8ecf8df7dacede4f0bb026e763/latex-editions/2026-12-06-mml-primal-svm/mml/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c7725750123dff8ecf8df7dacede4f0bb026e763/latex-editions/2026-12-06-mml-primal-svm/mml/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
