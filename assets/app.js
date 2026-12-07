@@ -1,6 +1,6 @@
 "use strict";
 import {initializeShelfManagement} from '../tools/shelf-management.mjs';
-import {createCatalogueModel} from '../tools/catalogue-model.mjs?v=20261207';
+import {createCatalogueModel} from '../tools/catalogue-model.mjs?v=20261207b';
 
 const $ = id => document.getElementById(id);
 let books = [];

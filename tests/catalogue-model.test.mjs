@@ -55,6 +55,9 @@ test('a subject search prioritizes its main books over cross-listed works and in
   for (const book of [primary, secondary, mention]) assert(model.matches(book, {q:'计算机'}));
   assert(scores(primary) > scores(secondary));
   assert(scores(secondary) > scores(mention));
+  const branch = {id:'d', title:'专题选讲', author:'丁', cat:'university-math', subcats:['analysis','geometry-topology'], tags:[]};
+  const crossListed = {...branch, subcats:['geometry-topology','analysis']};
+  assert(model.relevanceFor('分析')(branch) > model.relevanceFor('分析')(crossListed));
 });
 test('a learning edition title can locate its parent and still respects the selected subject', () => {
   const book = {id:'a', title:'讲义汇编', author:'甲', cat:'university-math', tags:[]};

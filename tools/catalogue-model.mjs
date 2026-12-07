@@ -37,7 +37,8 @@ export function createCatalogueModel(data, studyEditions = new Map()) {
     if (!records.has(book)) {
       const subjects = [...catsOf(book).flatMap(cat => categoryTerms.get(cat) || []),
         ...subsOf(book).map(id => branchNames.get(id)), ...[...groups.values()].filter(g => inGroup(book,g)).map(g => g.name)];
-      const primary = [...(categoryTerms.get(book.cat) || []), branchNames.get(book.subcat),
+      const primaryBranch = subsOf(book).find(id => subcategories.some(branch => branch.id === id && branch.parent === book.cat));
+      const primary = [...(categoryTerms.get(book.cat) || []), branchNames.get(primaryBranch),
         ...[...groups.values()].filter(group => group.ids.includes(book.cat)).map(group => group.name)];
       const filenames = (book.searchTitles || []).map(fold);
       const editionNames = (studyEditions.get(book.id) || []).map(edition => edition.title);
