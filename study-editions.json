@@ -3807,14 +3807,14 @@
     ],
     "upload-750427450": [
       {
-        "title": "《数学与物理积木》 · 原书与至概率论 3.14 的连续校注",
-        "scope": "概率论 3.14 测度论概率与收敛，十三块与六组校算。",
+        "title": "《数学与物理积木》 · 原书与至概率论 3.15 的连续校注",
+        "scope": "概率论 3.15 随机过程与随机分析补充，十四块与七组校算。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/22927eb540241257d929dbf0007350e97e4a221c/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.14-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/22927eb540241257d929dbf0007350e97e4a221c/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.14-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/22927eb540241257d929dbf0007350e97e4a221c/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.14-continuous/original-and-edition.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4e6596f792761d62ecc88a75a3d362f02a8144c4/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.15-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4e6596f792761d62ecc88a75a3d362f02a8144c4/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.15-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4e6596f792761d62ecc88a75a3d362f02a8144c4/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.15-continuous/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/22927eb540241257d929dbf0007350e97e4a221c/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.14-continuous/answers.pdf"
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4e6596f792761d62ecc88a75a3d362f02a8144c4/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.15-continuous/answers.pdf"
       },
       {
         "title": "数学与物理积木 · 卷首、目录及 1.1 核心积木",
@@ -5090,14 +5090,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《力学篇》第 2 版 · 中文连续版及第 4 章题解至 4-18",
-        "scope": "习题 4-10–4-18，质心、相对运动、冲量与流体反力及四幅原图。",
+        "title": "程稼夫《力学篇》第 2 版 · 中文连续版及第 4 章章末题解",
+        "scope": "第 4 章章末题校至末题 4-25。补 4-20，订正 4-23，保留已登记的原题位置。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c59dc4566f15c7cfc52919e82ed8039b900e400b/latex-editions/2026-12-07-cheng-mechanics-through-question-4-18-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c59dc4566f15c7cfc52919e82ed8039b900e400b/latex-editions/2026-12-07-cheng-mechanics-through-question-4-18-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c59dc4566f15c7cfc52919e82ed8039b900e400b/latex-editions/2026-12-07-cheng-mechanics-through-question-4-18-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c59dc4566f15c7cfc52919e82ed8039b900e400b/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c59dc4566f15c7cfc52919e82ed8039b900e400b/latex-editions/2026-12-07-cheng-mechanics-through-question-4-18-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4e6596f792761d62ecc88a75a3d362f02a8144c4/latex-editions/2026-12-07-cheng-mechanics-chapter-4-questions-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4e6596f792761d62ecc88a75a3d362f02a8144c4/latex-editions/2026-12-07-cheng-mechanics-chapter-4-questions-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4e6596f792761d62ecc88a75a3d362f02a8144c4/latex-editions/2026-12-07-cheng-mechanics-chapter-4-questions-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/4e6596f792761d62ecc88a75a3d362f02a8144c4/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4e6596f792761d62ecc88a75a3d362f02a8144c4/latex-editions/2026-12-07-cheng-mechanics-chapter-4-questions-continuous/answers.pdf"
       },
       {
         "title": "程稼夫《中学奥林匹克竞赛物理教程·力学篇》第 2 版 · 1.1–1.2",
