@@ -77,3 +77,35 @@ test('search supports author and subject aliases both in filenames and on tags',
   assert(model.tagGroups(data.books, {}, '高新雨').flatMap(g => g.tags).some(t => t.tag === '松松饼'));
   assert(find('Dummit-Foote-Abstract-Algebra-3E.pdf').includes('bd-ac70ba6c42a2'));
 });
+
+test('a filename resolves to the matching original before unrelated fuzzy mentions', () => {
+  const catalogue = data.books.filter(model.filterFor({q:'Topology 2E.pdf'}));
+  assert.deepEqual(catalogue.map(book => book.id), ['upload-735649236']);
+
+  const entry = (id, title, cat, tags, names) => ({id, title, author:'作者', cat, tags, searchTitles:names, format:'PDF'});
+  const fixtures = [
+    entry('collection', '拓扑原书', 'university-math', ['拓扑'], ['典藏/UPPER/Topology 2E.pdf']),
+    entry('week', '同期讲义', 'university-math', ['讲义'], ['讲义/Topology-2E.PDF']),
+    entry('incidental', 'Topology', 'university-physics', ['计算'], ['2e0fa2c']),
+    entry('slides', '第一章课件', 'university-physics', [], ['旧文件夹/力学_第一课.pptx']),
+    entry('other-slides', '力学 第一课 补充', 'university-physics', [], ['力学第一课导学']),
+    {...entry('epub', '另译本', 'university-math', ['讲义'], ['电子版/Topology.2E.EPUB']), format:'EPUB'},
+  ];
+  const catalog = createCatalogueModel({...data, books:fixtures});
+  const find = (s, candidates = fixtures) => candidates.filter(catalog.filterFor(s, {candidates})).map(b => b.id);
+  assert.deepEqual(find({q:' TOPOLOGY_2E.PDF '}), ['collection','week']);
+  assert.deepEqual(find({q:'典藏\\upper\\topology-2e.pdf'}), ['collection']);
+  assert.deepEqual(find({q:'另一个文件夹/topology 2e.pdf'}), ['collection','week']);
+  assert.deepEqual(find({q:'Topology 2E.pdf', cat:'university-physics'}), ['incidental']);
+  assert.deepEqual(find({q:'Topology 2E.pdf', tag:'计算'}), ['incidental']);
+  assert.deepEqual(find({q:'Topology 2E.pdf'}, fixtures.slice(2)), ['incidental','epub']);
+  assert.deepEqual(find({q:'Topology 2E'}), ['collection','week','incidental','epub']);
+  assert.deepEqual(find({q:'Topology 2E.epub'}), ['epub']);
+  assert.deepEqual(find({q:'Topology 2E.ppt'}), ['collection','week','incidental','epub']);
+  assert.deepEqual(find({q:'力学-第一课.PPTX'}), ['slides']);
+  for (const q of ['Topology 2E.pdf','典藏/upper/topology-2e.pdf']) {
+    const tags = catalog.tagGroups(fixtures, {q}).flatMap(g => g.tags);
+    assert(tags.some(t => t.tag === '讲义'));
+    for (const {tag, count} of tags) assert.equal(count, find({q,tag}).length);
+  }
+});

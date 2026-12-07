@@ -63,10 +63,18 @@ const bookBySearchTitle = text => {
     assert.equal(await page.locator('a[download],.download,iframe').count(),0);
     assert.equal(await page.locator('.book-access').count(),total);
     assert.equal(await page.locator('.owner-download').count(),catalog.books.filter(b=>b.ownerAccess).length);
-    for(const link of await page.locator('.owner-download').all()) {
-      const u=new URL(await link.getAttribute('href'));assert.equal(u.origin,'https://github.com');
-      assert(u.pathname.startsWith('/Nicole8206929/study-materials-originals/'));assert.equal(u.search,'');assert.equal(u.hash,'');
+    const originals = await page.locator('.owner-view,.owner-download').evaluateAll(links => links.map(link => ({
+      id:link.closest('.book').dataset.id, intent:link.classList.contains('owner-view') ? 'view' : 'download', href:link.getAttribute('href')
+    })));
+    for (const {id, intent, href} of originals) {
+      if (id === 'upload-737626449') {
+        assert.equal(href, 'owner-original.html?book=gtm-20261207&intent=' + intent);
+      } else {
+        const u=new URL(href);assert.equal(u.origin,'https://github.com');
+        assert(u.pathname.startsWith('/Nicole8206929/study-materials-originals/'));assert.equal(u.search,'');assert.equal(u.hash,'');
+      }
     }
+    assert.deepEqual(originals.filter(link => link.id === 'upload-737626449').map(link => link.intent).sort(), ['download', 'view']);
     const matchingBooks = catalog.books.filter(book => Object.hasOwn(studyEditions, book.id));
     assert.equal(await page.locator('.has-study-editions').count(), matchingBooks.length);
     let searchedEditions = false;

@@ -11,8 +11,14 @@ ALLOWED_KEYS = {'id','title','author','cat','catName','desc','pages','size','yea
 FORBIDDEN = {'.pdf','.epub','.mobi','.zip','.rar','.7z','.tar','.gz'}
 
 
-def check_owner_access(access):
-    assert set(access)=={'provider','view','download'} and access['provider']=='github-private', 'Invalid owner access'
+def check_owner_access(book_id, access):
+    assert set(access)=={'provider','view','download'}, 'Invalid owner access'
+    if access['provider'] == 'owner-service':
+        assert book_id == 'upload-737626449', 'Unknown private service book'
+        for intent in ['view', 'download']:
+            assert access[intent] == f'owner-original.html?book=gtm-20261207&intent={intent}', 'Invalid private service entry'
+        return
+    assert access['provider']=='github-private', 'Invalid owner access provider'
     for key in ['view','download']:
         check_owner_url(access[key])
 
@@ -107,7 +113,7 @@ def validate():
         assert isinstance(children,list) and all(isinstance(child,str) and any(s['id']==child and s['parent'] in selected for s in subcategories) for child in children),'Subcategory mismatch'
         assert len(set(children))==len(children),'Duplicate subcategory membership'
         if book.get('subcat'):assert children and children[0]==book['subcat'],'Primary subcategory mismatch'
-        if book.get('ownerAccess'):check_owner_access(book['ownerAccess'])
+        if book.get('ownerAccess'):check_owner_access(book['id'], book['ownerAccess'])
         preview = book['preview']
         assert 1 <= len(preview['images']) == preview['pageCount'] <= data['previewLimit']
         source_pages = preview.get('sourcePageCount') or book.get('pages')
@@ -133,7 +139,7 @@ def validate():
             assert path.name != '.env' and not path.name.startswith('.env.'), f'Environment file found: {relative}'
             if path.suffix.lower() == '.webp':
                 assert relative.as_posix() in images, f'Unlisted preview: {relative}'
-    print(f'PASS: {len(ids)} books; {len(images)} limited previews; no public originals; owner links restricted to private GitHub')
+    print(f'PASS: {len(ids)} books; {len(images)} limited previews; no public originals; all owner links allowlisted')
 
 
 if __name__ == '__main__':

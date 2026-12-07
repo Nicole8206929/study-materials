@@ -1,6 +1,7 @@
 import {DirectUploadClient} from './direct-upload-client.mjs';
 import {screenActivity} from './screen-activity.mjs';
 import {initializeGithubLogin} from './github-login.mjs';
+import {originalEntry} from './owner-original.mjs';
 const tokenKey='nicole-direct-session-v1',pairKey='nicole-direct-pair-v1',activeKey='nicole-direct-active-v1',failedKey='nicole-direct-failed-v1';
 const read=(key,fallback=null)=>{try{return JSON.parse(localStorage.getItem(key)||'null')??fallback;}catch{return fallback;}};
 const write=(key,value)=>{try{value===null?localStorage.removeItem(key):localStorage.setItem(key,JSON.stringify(value));}catch{}};
@@ -195,7 +196,12 @@ export function initializeDirectUpload({config,authorizationUrl=location.href,pr
  if(window.nicoleDirectEarlyFiles?.length){add(window.nicoleDirectEarlyFiles);window.nicoleDirectEarlyFiles=[];}
  if(el('directFiles').files.length)add(el('directFiles').files);
  el('directUploadControls').hidden=false;el('startNewUpload').textContent='开始上传';el('legacyUploadInstructions').hidden=true;renderRows();
- login=initializeGithubLogin({client,entryUrl:authorizationUrl,notify:message=>{el('githubLoginNotice').textContent=message;notify(message);},onContinue:target=>{el('githubContinue').hidden=!target;if(target)el('githubContinue').href=target;},onSession:session=>{auth=session;write(tokenKey,session);notify('GitHub 登录成功，本人上传已启用。');}});
+ login=initializeGithubLogin({client,entryUrl:authorizationUrl,notify:message=>{el('githubLoginNotice').textContent=message;notify(message);},onContinue:target=>{el('githubContinue').hidden=!target;if(target)el('githubContinue').href=target;},onSession:(session,originalIntent)=>{
+  auth=session;write(tokenKey,session);
+  const destination=originalEntry(originalIntent);
+  if(destination)location.replace(destination);
+  else notify('GitHub 登录成功，本人上传已启用。');
+ }});
  login.completion.then(()=>refreshAuth());
  return {start,updateButton,status:batch=>client.status(batch),configure:next=>{if(enabled!==next.ready){enabled=next.ready===true;refreshAuth();}updateButton();},get connected(){return connected;}};
 }

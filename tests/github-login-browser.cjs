@@ -14,14 +14,31 @@ const origin='http://127.0.0.1:8797',service='https://nicole-private-book-upload
     const context=await browser.newContext({viewport:{width:390,height:844}}),page=await context.newPage();
     const errors=[];context.on('page',p=>p.on('pageerror',e=>errors.push(e.message)));
     let challenge,sessionToken,holdHealth=false,releaseHealth,githubReady=true,failLoginStart=false;
+    let unsafeTicket=false, ticketDenied=false, tickets=[], originals=[];
     const healthGate=new Promise(resolve=>{releaseHealth=resolve;});
     const cors={'Access-Control-Allow-Origin':origin,'Access-Control-Allow-Headers':'authorization,content-type','Access-Control-Allow-Methods':'GET,POST,OPTIONS','Content-Type':'application/json'};
     await context.route(service+'/**',async route=>{
      const req=route.request(),url=new URL(req.url()),send=(data,status=200)=>route.fulfill({status,headers:cors,body:JSON.stringify(data)});
      if(req.method()==='OPTIONS')return route.fulfill({status:204,headers:cors});
+     if(url.pathname==='/library-state')return send({version:1,removedIds:[]});
      if(url.pathname==='/health'){if(holdHealth&&req.frame().page()===page)await healthGate;return send({archiveReady:true,githubLoginReady:githubReady});}
      if(url.pathname==='/api/session')return sessionToken&&req.headers().authorization==='Bearer '+sessionToken?send({connected:true}):send({error:{code:'session_required',message:'请先登录'}},401);
      if(url.pathname==='/api/batches')return send({batches:[]});
+     if(url.pathname==='/api/originals/gtm-20261207/ticket'){
+      assert.equal(req.method(),'POST');assert.equal(req.headers().authorization,'Bearer '+sessionToken);
+      if(ticketDenied)return send({error:{code:'session_expired',message:'请重新登录'}},401);
+      const {intent}=req.postDataJSON();assert(['view','download'].includes(intent));tickets.push(intent);
+      const expires=Math.floor(Date.now()/1000)+3600;
+      const original=new URL('/originals/gtm-20261207',unsafeTicket?'https://example.invalid':service);
+      original.search=new URLSearchParams({intent,expires,signature:'b'.repeat(64)});
+      return send({url:original.href,expires});
+     }
+     if(url.pathname==='/originals/gtm-20261207'){
+      assert.equal(req.headers().authorization,undefined);assert.equal(req.headers().referer,undefined);
+      const intent=url.searchParams.get('intent');originals.push(intent);
+      if(intent==='download')return route.fulfill({headers:{'Content-Type':'application/pdf','Content-Disposition':'attachment; filename="GTM.pdf"'},body:'%PDF-1.7\nfixture'});
+      return route.fulfill({contentType:'text/plain',body:'Full reading copy fixture'});
+     }
      if(url.pathname==='/auth/github/start'||url.pathname==='/auth/github/bootstrap'){
       if(failLoginStart){failLoginStart=false;return send({error:{code:'github_unavailable',message:'暂时无法连接 GitHub，请重试。'}},503);}
       const body=req.postDataJSON();challenge=body.challenge;assert.match(challenge,/^[A-Za-z0-9_-]{43}$/);if(url.pathname.endsWith('bootstrap'))assert.equal(body.key,'s'.repeat(43));return send({url:service+'/auth/github/'+(!githubReady||url.pathname.endsWith('bootstrap')?'setup':'authorize')+'?state=browser-fixture'});
@@ -67,7 +84,40 @@ const origin='http://127.0.0.1:8797',service='https://nicole-private-book-upload
     await page.locator('#githubLogin').click();
     await page.waitForFunction(()=>document.querySelector('#directOwnerState').textContent.includes('私有资料库已连接'),{},{timeout:10000});
     assert.equal(new URL(page.url()).hash,'');assert.deepEqual(errors,[]);
-    console.log('PASS '+name+': GitHub login preserves selected files and browser proofs; remembered inventory cannot overwrite first connection or callback; the ordinary URL exposes first setup and visible, retryable failures. GitHub and receiver responses are fixtures.');
+    const originalPage=origin+'/owner-original.html?book=gtm-20261207&intent=';
+    ticketDenied=true;await page.goto(originalPage+'download');
+    await page.getByRole('button',{name:'使用 GitHub 登录'}).waitFor();
+    assert.equal(originals.length,0);ticketDenied=false;
+    await page.goto(origin+'/?q=GTM');
+    const gtm=page.locator('.book[data-id="upload-737626449"]');
+    await gtm.locator('.owner-originals > summary').click();
+    const readerOpened=page.waitForEvent('popup');
+    await gtm.locator('.owner-view').click();
+    const reader=await readerOpened;
+    await reader.waitForURL(service+'/originals/gtm-20261207?**');
+    assert.deepEqual(originals,['view']);
+    await reader.close();
+    // GitHub returns to its existing upload callback; the verified challenge remembers the original in this tab.
+    await page.goto(origin+'/owner-original.html?book=unknown&intent=view');
+    await page.getByText('原件链接无效，请返回书目重新打开。').waitFor();
+    assert.deepEqual(tickets,['view']);
+    await page.evaluate(()=>localStorage.clear());sessionToken=undefined;
+    await page.goto(originalPage+'download');
+    await page.getByRole('button',{name:'使用 GitHub 登录'}).waitFor();
+    assert.deepEqual(tickets,['view']);
+    const downloadEvent=page.waitForEvent('download');
+    await page.getByRole('button',{name:'使用 GitHub 登录'}).click();
+    const download=await downloadEvent;
+    assert.equal(download.suggestedFilename(),'GTM.pdf');assert.equal(await download.failure(),null);
+    assert.deepEqual(originals,['view','download']);assert.deepEqual(tickets,['view','download']);
+    // An untrusted ticket URL leaves the reader on the local page and can be retried.
+    unsafeTicket=true;await page.goto(originalPage+'view');
+    await page.getByRole('button',{name:'重试'}).waitFor();
+    assert.equal(page.url(),originalPage+'view');assert.equal(originals.length,2);
+    unsafeTicket=false;await page.getByRole('button',{name:'重试'}).click();
+    await page.waitForURL(service+'/originals/gtm-20261207?**');
+    assert.deepEqual(originals,['view','download','view']);assert.deepEqual(errors,[]);
+    console.log('PASS '+name+': GitHub login, upload selection, authenticated GTM view/download and same-book login return. Denied sessions and untrusted original destinations are blocked. GitHub and receiver responses are fixtures.');
    }finally{await browser.close();}
   }
  }finally{server.kill('SIGTERM');}

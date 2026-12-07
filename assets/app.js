@@ -1,6 +1,7 @@
 "use strict";
 import {initializeShelfManagement} from '../tools/shelf-management.mjs';
-import {createCatalogueModel} from '../tools/catalogue-model.mjs?v=20261207b';
+import {createCatalogueModel} from '../tools/catalogue-model.mjs?v=20261207-dedup';
+import {originalBookId, originalEntry} from '../tools/owner-original.mjs';
 
 const $ = id => document.getElementById(id);
 let books = [];
@@ -95,9 +96,14 @@ function validateBook(book) {
   if (!["PDF", "EPUB"].includes(book.format)) throw new Error("Invalid format");
   if (book.file || book.url || book.downloadUrl) throw new Error("Public catalogue must not expose originals");
   if (book.ownerAccess) {
-    if (book.ownerAccess.provider !== 'github-private') throw new Error('Invalid owner access');
-    protectedOwnerURL(book.ownerAccess.view);
-    protectedOwnerURL(book.ownerAccess.download);
+    const {provider, view, download} = book.ownerAccess;
+    if (provider === 'github-private') {
+      protectedOwnerURL(view);
+      protectedOwnerURL(download);
+    } else if (provider !== 'owner-service' || book.id !== originalBookId ||
+               view !== originalEntry('view') || download !== originalEntry('download')) {
+      throw new Error('Invalid owner access');
+    }
   }
   if (!book.preview || !Array.isArray(book.preview.images) || !book.preview.images.length || book.preview.images.length > 20) throw new Error("Invalid preview");
   return { ...book, format: book.format.toLowerCase(), previewImages: book.preview.images.map(previewURL) };
@@ -619,7 +625,8 @@ function bookGroups(filtered, limit) {
 
 function render() {
   if (!loaded) return;
-  const filtered = books.filter(model.filterFor(state)).filter(matchesEdition);
+  const candidates = books.filter(matchesEdition);
+  const filtered = candidates.filter(model.filterFor(state, {candidates}));
   const filterKey = JSON.stringify(state);
   if (lastFilters !== filterKey) resultLimit = pageSize;
   lastFilters = filterKey;

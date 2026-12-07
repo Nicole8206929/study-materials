@@ -5,12 +5,13 @@ const challenge=async verifier=>encode(await crypto.subtle.digest('SHA-256',new 
 export function initializeGithubLogin({client,entryUrl=location.href,onSession,notify,onContinue=()=>{}}){
  let starting=false;
  function read(proof){try{return JSON.parse(localStorage.getItem(prefix+proof)||'null');}catch{return null;}}
- async function start({setupKey,usePopup=false}={}){
+ async function start({setupKey,usePopup=false,originalIntent}={}){
   if(starting)return;starting=true;
   const popup=usePopup?window.open('about:blank','nicole-github-login'):null;
   try{
    onContinue(null);notify('正在连接 GitHub，请稍候…');
    const verifier=random(),proof=await challenge(verifier),attempt={verifier,clientToken:random(),expires:Date.now()+600000};
+   if(originalIntent==='view'||originalIntent==='download')attempt.originalIntent=originalIntent;
    try{
     for(const key of Object.keys(localStorage))if(key.startsWith(prefix)&&(!read(key.slice(prefix.length))||read(key.slice(prefix.length)).expires<Date.now()))localStorage.removeItem(key);
     localStorage.setItem(prefix+proof,JSON.stringify(attempt));
@@ -28,7 +29,7 @@ export function initializeGithubLogin({client,entryUrl=location.href,onSession,n
   if(!valid.test(grant||'')||!attempt||attempt.expires<Date.now()||!valid.test(attempt.verifier)||!valid.test(attempt.clientToken))throw new Error('登录回执已失效。请在这个浏览器中重新点击 GitHub 登录。');
   const session=await client.request('/auth/github/complete',{method:'POST',anonymous:true,body:{grant,verifier:attempt.verifier,clientToken:attempt.clientToken}});
   if(session.token!==attempt.clientToken||session.scope!=='owner'||!Number.isFinite(session.expires))throw new Error('GitHub 登录回执不完整，请重试。');
-  onSession(session);localStorage.removeItem(prefix+proof);
+  localStorage.removeItem(prefix+proof);onSession(session,attempt.originalIntent);
   if(window.name==='nicole-github-login'&&window.opener){try{window.opener.postMessage({type:'nicole-github-login'},location.origin);window.close();}catch{}}
  }
  const fragment=new URLSearchParams(new URL(entryUrl).hash.slice(1));

@@ -1475,16 +1475,16 @@
     },
     {
       "id": "bd-88736c56bf56",
-      "title": "常微分方程（Arnold）",
-      "author": "V. I. Arnold",
+      "title": "常微分方程（Arnold，英文版）",
+      "author": "V. I. Arnold（阿诺尔德）；Richard A. Silverman 英译",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "常微分方程（Arnold）。主题：常微分方程。保留原文及原始页序。",
-      "pages": 293,
-      "size": "3.9 MB",
-      "year": null,
+      "desc": "Ordinary Differential Equations，MIT Press 1973 年英译本。含作者序、常用记号与索引，从相空间和相流讲到线性系统。",
+      "pages": 290,
+      "size": "50.6 MB",
+      "year": 1973,
       "format": "PDF",
-      "bytes": 3866193,
+      "bytes": 50564536,
       "tags": [
         "领军资料",
         "分析",
@@ -1492,7 +1492,14 @@
       ],
       "searchTitles": [
         "[Arnold]_常微分方程_阿诺尔德_OrdinaryDifferentialEquations",
-        "常微分方程（Arnold）"
+        "常微分方程（Arnold）",
+        "bd-b160648a0199",
+        "Ordinary Differential Equations（Arnold，290页版本）",
+        "OrdinaryDifferentialEquations(V.I.ARNOLDetc.)(z-library.sk,1lib.sk,z-lib.sk)",
+        "OrdinaryDifferentialEquations(V.I.ARNOLDetc.)(z-library.sk,1lib.sk,z-lib.sk).pdf",
+        "常微分方程 阿诺尔德",
+        "Ordinary Differential Equations",
+        "Richard A. Silverman"
       ],
       "preview": {
         "images": [
@@ -1508,15 +1515,15 @@
           "previews/bd-88736c56bf56/page-010.webp"
         ],
         "pageCount": 10,
-        "sourcePageCount": 293
+        "sourcePageCount": 290
       },
       "subcats": [
         "analysis"
       ],
       "ownerAccess": {
         "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/60686b75f2eb43902312b939ecb3b9b78fcd4147/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/%5BArnold%5D_%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B_%E9%98%BF%E8%AF%BA%E5%B0%94%E5%BE%B7_OrdinaryDifferentialEquations.pdf",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/60686b75f2eb43902312b939ecb3b9b78fcd4147/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/%5BArnold%5D_%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B_%E9%98%BF%E8%AF%BA%E5%B0%94%E5%BE%B7_OrdinaryDifferentialEquations.pdf"
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/e64d3b1e24059558660cc152d997014376454490/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/OrdinaryDifferentialEquations%28V.I.ARNOLDetc.%29%28z-library.sk%2C1lib.sk%2Cz-lib.sk%29.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/e64d3b1e24059558660cc152d997014376454490/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/OrdinaryDifferentialEquations%28V.I.ARNOLDetc.%29%28z-library.sk%2C1lib.sk%2Cz-lib.sk%29.pdf"
       },
       "cats": [
         "university-math"
@@ -1898,56 +1905,6 @@
         "university-math"
       ],
       "subcat": "algebra"
-    },
-    {
-      "id": "bd-655960dde9e5",
-      "title": "基础拓扑学及应用",
-      "author": "雷逢春、杨志青、李风玲",
-      "cat": "university-math",
-      "catName": "大学数学",
-      "desc": "基础拓扑学与相关应用教材。",
-      "pages": 322,
-      "size": "50.7 MB",
-      "year": null,
-      "format": "PDF",
-      "bytes": 50699338,
-      "tags": [
-        "领军资料",
-        "几何与拓扑",
-        "拓扑学"
-      ],
-      "searchTitles": [
-        "基础拓扑学及应用(1)(1)",
-        "基础拓扑学及应用"
-      ],
-      "preview": {
-        "images": [
-          "previews/bd-655960dde9e5/page-001.webp",
-          "previews/bd-655960dde9e5/page-002.webp",
-          "previews/bd-655960dde9e5/page-003.webp",
-          "previews/bd-655960dde9e5/page-004.webp",
-          "previews/bd-655960dde9e5/page-005.webp",
-          "previews/bd-655960dde9e5/page-006.webp",
-          "previews/bd-655960dde9e5/page-007.webp",
-          "previews/bd-655960dde9e5/page-008.webp",
-          "previews/bd-655960dde9e5/page-009.webp",
-          "previews/bd-655960dde9e5/page-010.webp"
-        ],
-        "pageCount": 10,
-        "sourcePageCount": 322
-      },
-      "subcats": [
-        "geometry-topology"
-      ],
-      "ownerAccess": {
-        "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/e64d3b1e24059558660cc152d997014376454490/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E5%87%A0%E4%BD%95%E4%B8%8E%E6%8B%93%E6%89%91/%E5%9F%BA%E7%A1%80%E6%8B%93%E6%89%91%E5%AD%A6%EF%BC%88%E7%82%B9%E9%9B%86%EF%BC%8B%E4%BB%A3%E6%95%B0%E5%88%9D%E6%AD%A5%EF%BC%89/%E5%9F%BA%E7%A1%80%E6%8B%93%E6%89%91%E5%AD%A6%E5%8F%8A%E5%BA%94%E7%94%A8%281%29%281%29.pdf",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/e64d3b1e24059558660cc152d997014376454490/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E5%87%A0%E4%BD%95%E4%B8%8E%E6%8B%93%E6%89%91/%E5%9F%BA%E7%A1%80%E6%8B%93%E6%89%91%E5%AD%A6%EF%BC%88%E7%82%B9%E9%9B%86%EF%BC%8B%E4%BB%A3%E6%95%B0%E5%88%9D%E6%AD%A5%EF%BC%89/%E5%9F%BA%E7%A1%80%E6%8B%93%E6%89%91%E5%AD%A6%E5%8F%8A%E5%BA%94%E7%94%A8%281%29%281%29.pdf"
-      },
-      "cats": [
-        "university-math"
-      ],
-      "subcat": "geometry-topology"
     },
     {
       "id": "bd-e1d11154bcbf",
@@ -3306,7 +3263,7 @@
       "title": "GTM 数学资料",
       "author": "Springer GTM 系列各卷作者",
       "catName": "大学数学",
-      "desc": "Springer GTM 系列按卷号排列，新增第40、191、281卷。第73卷的两个重印版本分别保留并标明，避免遗漏不同前置页；第211卷仍采用原藏版本，新传同版原件保留于私有归档。附可点击总目录与原书签。",
+      "desc": "34 卷 Springer Graduate Texts in Mathematics，按卷号排列，附可点击总目录和原书签。第 42 卷《有限群的线性表示》在第 1681–1858 页。第 73 卷 Hungerford《Algebra》采用含可搜索文字和完整索引的 523 页重印本。",
       "year": 2026,
       "tags": [
         "GTM",
@@ -3319,7 +3276,10 @@
         "应用数学",
         "领军资料",
         "分析",
-        "Springer"
+        "Springer",
+        "有限群",
+        "表示论",
+        "Serre"
       ],
       "searchTitles": [
         "GTM 数学资料",
@@ -3656,10 +3616,15 @@
         "GTM191_Fundamentals_of_Differential_Geometry.pdf",
         "GTM073_代数.pdf",
         "大学数学/GTM211_代数.pdf",
-        "GTM211_代数.pdf"
+        "GTM211_代数.pdf",
+        "gtm-042",
+        "Linear Representations of Finite Groups",
+        "GTM042_Linear_Representations_Of_Finite_Groups.pdf",
+        "GTM 第42卷",
+        "Leonard L. Scott"
       ],
-      "bytes": 919130615,
-      "size": "876.6 MB",
+      "bytes": 879853537,
+      "size": "839.1 MB",
       "format": "PDF",
       "cat": "university-math",
       "cats": [
@@ -3673,11 +3638,11 @@
         "analysis"
       ],
       "ownerAccess": {
-        "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/releases/tag/shelf-organized-20261116",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/releases/download/shelf-organized-20261116/library-3860f6eee27d67a3ead7966758ae44b7b75a44117f0672d88a5a86100ede753f.pdf"
+        "provider": "owner-service",
+        "view": "owner-original.html?book=gtm-20261207&intent=view",
+        "download": "owner-original.html?book=gtm-20261207&intent=download"
       },
-      "pages": 15039,
+      "pages": 14513,
       "preview": {
         "images": [
           "previews/upload-737626449/page-001.webp",
@@ -3692,7 +3657,7 @@
           "previews/upload-737626449/page-010.webp"
         ],
         "pageCount": 10,
-        "sourcePageCount": 15039
+        "sourcePageCount": 14513
       },
       "subcat": "algebra"
     },
@@ -3897,27 +3862,40 @@
     },
     {
       "id": "upload-735649236",
-      "title": "Munkres 拓扑学资料",
-      "author": "原资料作者（见各来源）",
+      "title": "拓扑学（原书第2版）",
+      "author": "James R. Munkres（芒克里斯）；熊金城、吕杰、谭枫译",
       "catName": "大学数学",
-      "desc": "2 份同机构、作者或系列资料合订，保留 972 页原始正文，附可点击目录与书签。",
-      "year": null,
+      "desc": "华章数学译丛第 17 册。前半讲拓扑空间、连通性与紧致性，后半讲基本群和覆盖空间。机械工业出版社 2006 年中译本。",
+      "year": 2006,
       "tags": [
         "Munkres 拓扑学",
-        "同源资料合订",
         "领军资料",
         "几何与拓扑",
-        "拓扑学"
+        "拓扑学",
+        "点集拓扑",
+        "代数拓扑"
       ],
       "searchTitles": [
         "Topology 2E",
         "华章数学译丛17拓扑学  原书第2版,（美）James R. Munkres著；熊金城，吕杰，谭枫译(1)",
         "华章数学译丛17拓扑学 原书第2版,（美）James R. Munkres著；熊金城，吕杰，谭枫译",
         "bd-f9c98bd272e1",
-        "bd-40b388cc636d"
+        "bd-40b388cc636d",
+        "Munkres 拓扑学资料",
+        "拓扑学（原书第2版）",
+        "James R. Munkres",
+        "芒克里斯",
+        "芒克雷斯",
+        "Topology",
+        "Topology, Second Edition",
+        "点集拓扑",
+        "Topology 2E.pdf",
+        "华章数学译丛17拓扑学  原书第2版,（美）James R. Munkres著；熊金城，吕杰，谭枫译(1).pdf",
+        "James R. Munkres Topology Second Edition",
+        "library-78896dada9c4865227b980a3bd8b4fca08f20bb93fa8b4481012b6c21c9a5c20.pdf"
       ],
-      "bytes": 29774123,
-      "size": "28.4 MB",
+      "bytes": 21908251,
+      "size": "20.9 MB",
       "format": "PDF",
       "cat": "university-math",
       "cats": [
@@ -3928,10 +3906,10 @@
       ],
       "ownerAccess": {
         "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/releases/tag/origin-collections-20261111",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/releases/download/origin-collections-20261111/library-78896dada9c4865227b980a3bd8b4fca08f20bb93fa8b4481012b6c21c9a5c20.pdf"
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/60686b75f2eb43902312b939ecb3b9b78fcd4147/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E5%87%A0%E4%BD%95%E4%B8%8E%E6%8B%93%E6%89%91/%E5%9F%BA%E7%A1%80%E6%8B%93%E6%89%91%E5%AD%A6%EF%BC%88%E7%82%B9%E9%9B%86%EF%BC%8B%E4%BB%A3%E6%95%B0%E5%88%9D%E6%AD%A5%EF%BC%89/%E5%8D%8E%E7%AB%A0%E6%95%B0%E5%AD%A6%E8%AF%91%E4%B8%9B17%E6%8B%93%E6%89%91%E5%AD%A6%20%20%E5%8E%9F%E4%B9%A6%E7%AC%AC2%E7%89%88%2C%EF%BC%88%E7%BE%8E%EF%BC%89James%20R.%20Munkres%E8%91%97%EF%BC%9B%E7%86%8A%E9%87%91%E5%9F%8E%EF%BC%8C%E5%90%95%E6%9D%B0%EF%BC%8C%E8%B0%AD%E6%9E%AB%E8%AF%91%281%29.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/60686b75f2eb43902312b939ecb3b9b78fcd4147/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E5%87%A0%E4%BD%95%E4%B8%8E%E6%8B%93%E6%89%91/%E5%9F%BA%E7%A1%80%E6%8B%93%E6%89%91%E5%AD%A6%EF%BC%88%E7%82%B9%E9%9B%86%EF%BC%8B%E4%BB%A3%E6%95%B0%E5%88%9D%E6%AD%A5%EF%BC%89/%E5%8D%8E%E7%AB%A0%E6%95%B0%E5%AD%A6%E8%AF%91%E4%B8%9B17%E6%8B%93%E6%89%91%E5%AD%A6%20%20%E5%8E%9F%E4%B9%A6%E7%AC%AC2%E7%89%88%2C%EF%BC%88%E7%BE%8E%EF%BC%89James%20R.%20Munkres%E8%91%97%EF%BC%9B%E7%86%8A%E9%87%91%E5%9F%8E%EF%BC%8C%E5%90%95%E6%9D%B0%EF%BC%8C%E8%B0%AD%E6%9E%AB%E8%AF%91%281%29.pdf"
       },
-      "pages": 974,
+      "pages": 418,
       "preview": {
         "images": [
           "previews/upload-735649236/page-001.webp",
@@ -3946,7 +3924,7 @@
           "previews/upload-735649236/page-010.webp"
         ],
         "pageCount": 10,
-        "sourcePageCount": 974
+        "sourcePageCount": 418
       },
       "subcat": "geometry-topology"
     },
@@ -4001,56 +3979,6 @@
         "probability-statistics"
       ],
       "subcat": "probability-statistics"
-    },
-    {
-      "id": "bd-b160648a0199",
-      "title": "Ordinary Differential Equations（Arnold，290页版本）",
-      "author": "V. I. Arnold",
-      "cat": "university-math",
-      "catName": "大学数学",
-      "desc": "Arnold 常微分方程教材的 290 页版本，与书架上的 293 页版本分别保留。",
-      "pages": 290,
-      "size": "50.6 MB",
-      "year": null,
-      "format": "PDF",
-      "bytes": 50564536,
-      "tags": [
-        "领军资料",
-        "分析",
-        "常微分方程"
-      ],
-      "searchTitles": [
-        "OrdinaryDifferentialEquations(V.I.ARNOLDetc.)(z-library.sk,1lib.sk,z-lib.sk)",
-        "Ordinary Differential Equations（Arnold，290页版本）"
-      ],
-      "preview": {
-        "images": [
-          "previews/bd-b160648a0199/page-001.webp",
-          "previews/bd-b160648a0199/page-002.webp",
-          "previews/bd-b160648a0199/page-003.webp",
-          "previews/bd-b160648a0199/page-004.webp",
-          "previews/bd-b160648a0199/page-005.webp",
-          "previews/bd-b160648a0199/page-006.webp",
-          "previews/bd-b160648a0199/page-007.webp",
-          "previews/bd-b160648a0199/page-008.webp",
-          "previews/bd-b160648a0199/page-009.webp",
-          "previews/bd-b160648a0199/page-010.webp"
-        ],
-        "pageCount": 10,
-        "sourcePageCount": 290
-      },
-      "subcats": [
-        "analysis"
-      ],
-      "ownerAccess": {
-        "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/e64d3b1e24059558660cc152d997014376454490/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/OrdinaryDifferentialEquations%28V.I.ARNOLDetc.%29%28z-library.sk%2C1lib.sk%2Cz-lib.sk%29.pdf",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/e64d3b1e24059558660cc152d997014376454490/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/OrdinaryDifferentialEquations%28V.I.ARNOLDetc.%29%28z-library.sk%2C1lib.sk%2Cz-lib.sk%29.pdf"
-      },
-      "cats": [
-        "university-math"
-      ],
-      "subcat": "analysis"
     },
     {
       "id": "bd-b5bfba451978",
@@ -4154,26 +4082,36 @@
     },
     {
       "id": "upload-735650508",
-      "title": "Rudin 教材资料",
-      "author": "原资料作者（见各来源）",
+      "title": "实分析和复分析（英文版）",
+      "author": "Walter Rudin（鲁丁）",
       "catName": "大学数学",
-      "desc": "2 份同机构、作者或系列资料合订，保留 934 页原始正文，附可点击目录与书签。",
-      "year": null,
+      "desc": "Real and Complex Analysis，McGraw-Hill 国际学生版，1970 年。全书从抽象积分和测度讲到解析函数、解析延拓与傅里叶变换，含作者序及索引。",
+      "year": 1970,
       "tags": [
         "Rudin 教材",
-        "同源资料合订",
         "领军资料",
-        "分析"
+        "分析",
+        "实分析",
+        "复分析"
       ],
       "searchTitles": [
         "2.Real and Complex Analysis",
         "实分析和复分析（Rudin_著）中文版(2)",
         "实分析和复分析（Rudin_著）中文版",
         "bd-ff2855d67c4a",
-        "bd-14b97ae3ad6a"
+        "bd-14b97ae3ad6a",
+        "Rudin 教材资料",
+        "实分析和复分析（英文版）",
+        "Real and Complex Analysis",
+        "实分析与复分析",
+        "沃尔特·鲁丁",
+        "Walter Rudin",
+        "2.Real and Complex Analysis.pdf",
+        "实分析和复分析（Rudin_著）中文版(2).pdf",
+        "library-ab2a334d824bb5c0059bd6a98a2357fdf58be22ed68d42f9565100917ba4c5e7.pdf"
       ],
-      "bytes": 21675798,
-      "size": "20.7 MB",
+      "bytes": 14469550,
+      "size": "13.8 MB",
       "format": "PDF",
       "cat": "university-math",
       "cats": [
@@ -4184,10 +4122,10 @@
       ],
       "ownerAccess": {
         "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/releases/tag/origin-collections-20261111",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/releases/download/origin-collections-20261111/library-ab2a334d824bb5c0059bd6a98a2357fdf58be22ed68d42f9565100917ba4c5e7.pdf"
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/60686b75f2eb43902312b939ecb3b9b78fcd4147/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/%E5%AE%9E%E5%88%86%E6%9E%90/2.Real%20and%20Complex%20Analysis.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/60686b75f2eb43902312b939ecb3b9b78fcd4147/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/%E5%AE%9E%E5%88%86%E6%9E%90/2.Real%20and%20Complex%20Analysis.pdf"
       },
-      "pages": 936,
+      "pages": 424,
       "preview": {
         "images": [
           "previews/upload-735650508/page-001.webp",
@@ -4202,7 +4140,7 @@
           "previews/upload-735650508/page-010.webp"
         ],
         "pageCount": 10,
-        "sourcePageCount": 936
+        "sourcePageCount": 424
       },
       "subcat": "analysis"
     },
@@ -4788,54 +4726,6 @@
       }
     },
     {
-      "id": "bd-324df6a8eeec",
-      "title": "电磁学与电动力学（上册，第2版）",
-      "author": "胡友秋、程福臻、叶邦角、刘之景",
-      "cat": "university-physics",
-      "catName": "大学物理",
-      "desc": "电磁学与电动力学（上册，第2版）。主题：电磁学与电动力学。保留原文及原始页序。",
-      "pages": 330,
-      "size": "30.2 MB",
-      "year": null,
-      "format": "PDF",
-      "bytes": 30201733,
-      "tags": [
-        "物理",
-        "领军资料",
-        "电磁学与电动力学",
-        "普通物理"
-      ],
-      "searchTitles": [
-        "电磁学与电动力学_上册_第二版(胡友秋_程福臻_叶邦角_刘之景)(z-library.sk_1lib",
-        "电磁学与电动力学（上册，第2版）"
-      ],
-      "preview": {
-        "images": [
-          "previews/bd-324df6a8eeec/page-001.webp",
-          "previews/bd-324df6a8eeec/page-002.webp",
-          "previews/bd-324df6a8eeec/page-003.webp",
-          "previews/bd-324df6a8eeec/page-004.webp",
-          "previews/bd-324df6a8eeec/page-005.webp",
-          "previews/bd-324df6a8eeec/page-006.webp",
-          "previews/bd-324df6a8eeec/page-007.webp",
-          "previews/bd-324df6a8eeec/page-008.webp",
-          "previews/bd-324df6a8eeec/page-009.webp",
-          "previews/bd-324df6a8eeec/page-010.webp"
-        ],
-        "pageCount": 10,
-        "sourcePageCount": 330
-      },
-      "subcats": [],
-      "ownerAccess": {
-        "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/60686b75f2eb43902312b939ecb3b9b78fcd4147/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E7%94%B5%E7%A3%81%E5%AD%A6%E4%B8%8E%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6_%E4%B8%8A%E5%86%8C_%E7%AC%AC%E4%BA%8C%E7%89%88%28%E8%83%A1%E5%8F%8B%E7%A7%8B_%E7%A8%8B%E7%A6%8F%E8%87%BB_%E5%8F%B6%E9%82%A6%E8%A7%92_%E5%88%98%E4%B9%8B%E6%99%AF%29%28z-library.sk_1lib.pdf",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/60686b75f2eb43902312b939ecb3b9b78fcd4147/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E7%94%B5%E7%A3%81%E5%AD%A6%E4%B8%8E%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6_%E4%B8%8A%E5%86%8C_%E7%AC%AC%E4%BA%8C%E7%89%88%28%E8%83%A1%E5%8F%8B%E7%A7%8B_%E7%A8%8B%E7%A6%8F%E8%87%BB_%E5%8F%B6%E9%82%A6%E8%A7%92_%E5%88%98%E4%B9%8B%E6%99%AF%29%28z-library.sk_1lib.pdf"
-      },
-      "cats": [
-        "university-physics"
-      ]
-    },
-    {
       "id": "bd-059466bee516",
       "title": "电动力学讲义（陶鑫）",
       "author": "陶鑫",
@@ -5149,7 +5039,7 @@
       "title": "刘川物理教材资料",
       "author": "刘川",
       "catName": "大学物理",
-      "desc": "刘川的《理论力学》和《热力学与统计物理》两册合订，保留 460 页原文，附可点击目录与书签。",
+      "desc": "刘川《理论力学》与《热力学与统计物理》两册合订。《理论力学》位于第 3–215 页；《热力学与统计物理》为北京大学出版社 2022 年版，位于第 216–462 页。可从目录或书签跳转。",
       "year": null,
       "tags": [
         "刘川",
@@ -5158,7 +5048,9 @@
         "同源资料合订",
         "物理",
         "领军资料",
-        "四大力学"
+        "四大力学",
+        "101计划",
+        "配套参考书"
       ],
       "searchTitles": [
         "理论力学（刘川）",
@@ -5168,7 +5060,11 @@
         "bd-2bc4835d1a3d",
         "upload-736068889",
         "刘川",
-        "理论力学 (刘川)"
+        "理论力学 (刘川)",
+        "p101-111",
+        "热力学与统计物理",
+        "101计划 热力学与统计物理",
+        "P101-111_热力学与统计物理.pdf"
       ],
       "bytes": 45854567,
       "size": "43.7 MB",
@@ -5497,15 +5393,14 @@
     },
     {
       "id": "upload-736097082",
-      "title": "Griffiths 物理教材资料",
-      "author": "David J. Griffiths / 格里菲斯",
+      "title": "电动力学导论（英文第4版）",
+      "author": "David J. Griffiths（格里菲斯）",
       "catName": "大学物理",
-      "desc": "2 份同作者、机构或系列资料合订，保留 1001 页原始正文，附可点击目录与书签。",
-      "year": null,
+      "desc": "英文原书 Introduction to Electrodynamics。Pearson 第 4 版修正了前版错处，增改了习题和例题。内容从静电场、静磁场延伸到电磁波、辐射与狭义相对论。",
+      "year": 2013,
       "tags": [
         "Griffiths",
         "电动力学",
-        "同源资料合订",
         "物理",
         "领军资料",
         "电磁学与电动力学",
@@ -5520,10 +5415,20 @@
         "David J. Griffiths - Introduction to Electrodynamics-(2017)",
         "bd-68cf7eb7d918",
         "upload-736040451",
-        "David J. Griffiths / 格里菲斯"
+        "David J. Griffiths / 格里菲斯",
+        "Griffiths 物理教材资料",
+        "电动力学导论（英文第4版）",
+        "Introduction to Electrodynamics",
+        "Introduction to Electrodynamics, Fourth Edition",
+        "Introduction to Electrodynamics Fourth Edition",
+        "格里菲斯电动力学导论",
+        "格里菲斯",
+        "David J. Griffiths - Introduction to Electrodynamics-(2017).pdf",
+        "library-d25c5c63859dccfc1bb77906b6f8cc14250b1ed70fee39c7509a580d143656f4.pdf",
+        "Griffiths 电动力学导论 第3版 default.pdf"
       ],
-      "bytes": 88176434,
-      "size": "84.1 MB",
+      "bytes": 4772354,
+      "size": "4.6 MB",
       "format": "PDF",
       "cat": "university-physics",
       "cats": [
@@ -5531,10 +5436,10 @@
       ],
       "ownerAccess": {
         "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/releases/tag/physics-additions-collections-20261111",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/releases/download/physics-additions-collections-20261111/library-d25c5c63859dccfc1bb77906b6f8cc14250b1ed70fee39c7509a580d143656f4.pdf"
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/60686b75f2eb43902312b939ecb3b9b78fcd4147/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E5%9B%9B%E5%A4%A7%E5%8A%9B%E5%AD%A6/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/David%20J.%20Griffiths%20-%20Introduction%20to%20Electrodynamics-%282017%29.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/60686b75f2eb43902312b939ecb3b9b78fcd4147/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E5%9B%9B%E5%A4%A7%E5%8A%9B%E5%AD%A6/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/David%20J.%20Griffiths%20-%20Introduction%20to%20Electrodynamics-%282017%29.pdf"
       },
-      "pages": 1003,
+      "pages": 623,
       "preview": {
         "images": [
           "previews/upload-736097082/page-001.webp",
@@ -5549,7 +5454,7 @@
           "previews/upload-736097082/page-010.webp"
         ],
         "pageCount": 10,
-        "sourcePageCount": 1003
+        "sourcePageCount": 623
       }
     },
     {
@@ -8569,7 +8474,7 @@
       "subcats": [
         "analysis"
       ],
-      "desc": "按作者及原有册次合订：数学分析（上册）；数学分析（下册）。完整保留原文，新增封面、可点击目录及原书签。",
+      "desc": "楼红卫《数学分析》上下册。上册为 2022 年出版的拔尖计划配套教材，位于合订本第 3–379 页；下册从第 380 页开始。可从目录或书签跳转。",
       "year": 2026,
       "format": "PDF",
       "bytes": 117130389,
@@ -8578,7 +8483,11 @@
         "楼红卫",
         "数学分析",
         "上下册合订",
-        "本科教材"
+        "本科教材",
+        "101计划",
+        "微积分",
+        "配套参考书",
+        "拔尖计划教材"
       ],
       "searchTitles": [
         "大学数学/数学分析_上册_楼红卫_2022.pdf",
@@ -8591,7 +8500,11 @@
         "bd-math-louhongwei-up",
         "bd-math-louhongwei-down",
         "数学分析_上册_楼红卫_2022.pdf",
-        "数学分析_下册_楼红卫.pdf"
+        "数学分析_下册_楼红卫.pdf",
+        "p101-001",
+        "数学分析（上册·楼红卫）",
+        "101计划 数学分析（上册）",
+        "P101-001_数学分析_上册.pdf"
       ],
       "subcat": "analysis",
       "ownerAccess": {
@@ -11845,61 +11758,6 @@
       "subcat": "analysis"
     },
     {
-      "id": "gtm-042",
-      "title": "Linear Representations of Finite Groups",
-      "author": "Jean-Pierre Serre",
-      "cat": "university-math",
-      "catName": "大学数学",
-      "desc": "Springer GTM 第 42 卷，Jean-Pierre Serre 著，Leonard L. Scott 英译。书库的 GTM 合集中亦收有此书。",
-      "pages": 180,
-      "size": "5.4 MB",
-      "year": 1977,
-      "format": "PDF",
-      "bytes": 5387551,
-      "tags": [
-        "GTM",
-        "Springer",
-        "研究生教材",
-        "有限群",
-        "表示论",
-        "Serre",
-        "代数"
-      ],
-      "searchTitles": [
-        "GTM 42",
-        "Linear Representations of Finite Groups",
-        "GTM042_Linear_Representations_Of_Finite_Groups.pdf",
-        "GTM042",
-        "GTM 第42卷",
-        "Leonard L. Scott"
-      ],
-      "preview": {
-        "images": [
-          "previews/gtm-042/page-001.webp",
-          "previews/gtm-042/page-002.webp",
-          "previews/gtm-042/page-003.webp",
-          "previews/gtm-042/page-004.webp",
-          "previews/gtm-042/page-005.webp",
-          "previews/gtm-042/page-006.webp",
-          "previews/gtm-042/page-007.webp",
-          "previews/gtm-042/page-008.webp",
-          "previews/gtm-042/page-009.webp",
-          "previews/gtm-042/page-010.webp"
-        ],
-        "pageCount": 10,
-        "sourcePageCount": 180
-      },
-      "subcats": [
-        "algebra"
-      ],
-      "ownerAccess": {
-        "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM042_Linear_Representations_Of_Finite_Groups.pdf",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM042_Linear_Representations_Of_Finite_Groups.pdf"
-      },
-      "subcat": "algebra"
-    },
-    {
       "id": "gtm-043",
       "title": "Rings of Continuous Functions",
       "author": "Leonard Gillman, Meyer Jerison",
@@ -12332,55 +12190,6 @@
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/daeda06160896e310b2587b74fec22d8d8bf8ddc/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM055_Introduction_To_Operator_Theory_I_Elements_Of_Functional.pdf"
       },
       "subcat": "analysis"
-    },
-    {
-      "id": "p101-001",
-      "title": "数学分析（上册·楼红卫）",
-      "author": "楼红卫",
-      "cat": "university-math",
-      "catName": "大学数学",
-      "desc": "楼红卫编著，高等教育出版社，2022 年第一版。「基础学科拔尖学生培养计划配套教材·数学专业系列」，ISBN 978-7-04-058873-6。",
-      "pages": 377,
-      "size": "58.0 MB",
-      "year": 2022,
-      "format": "PDF",
-      "bytes": 58009377,
-      "tags": [
-        "101计划",
-        "数学分析",
-        "微积分",
-        "配套参考书",
-        "拔尖计划教材"
-      ],
-      "searchTitles": [
-        "101计划 数学分析（上册）",
-        "数学分析（上册）",
-        "P101-001_数学分析_上册.pdf"
-      ],
-      "preview": {
-        "images": [
-          "previews/p101-001/page-001.webp",
-          "previews/p101-001/page-002.webp",
-          "previews/p101-001/page-003.webp",
-          "previews/p101-001/page-004.webp",
-          "previews/p101-001/page-005.webp",
-          "previews/p101-001/page-006.webp",
-          "previews/p101-001/page-007.webp",
-          "previews/p101-001/page-008.webp",
-          "previews/p101-001/page-009.webp",
-          "previews/p101-001/page-010.webp"
-        ],
-        "pageCount": 10,
-        "sourcePageCount": 377
-      },
-      "ownerAccess": {
-        "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-001_%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90_%E4%B8%8A%E5%86%8C.pdf",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-001_%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90_%E4%B8%8A%E5%86%8C.pdf"
-      },
-      "subcats": [
-        "analysis"
-      ]
     },
     {
       "id": "p101-002",
@@ -13123,7 +12932,9 @@
         "101计划 基础拓扑学及应用",
         "基础拓扑学及应用",
         "P101-016_基础拓扑学及应用.pdf",
-        "基础拓扑学及应用(1)(1)"
+        "基础拓扑学及应用(1)(1)",
+        "bd-655960dde9e5",
+        "基础拓扑学及应用(1)(1).pdf"
       ],
       "preview": {
         "images": [
@@ -13639,7 +13450,7 @@
     {
       "id": "p101-105",
       "title": "电磁学与电动力学（上册·第二版）",
-      "author": "胡友秋",
+      "author": "胡友秋、程福臻、叶邦角、刘之景",
       "cat": "university-physics",
       "catName": "大学物理",
       "desc": "胡友秋等编著，科学出版社，2014 年第二版。上册讲电磁场的性质及物质中的电磁场，ISBN 978-7-03-041175-4。",
@@ -13652,12 +13463,19 @@
         "101计划",
         "普通物理",
         "电磁学",
-        "配套参考书"
+        "配套参考书",
+        "物理",
+        "领军资料",
+        "电磁学与电动力学"
       ],
       "searchTitles": [
         "101计划 电磁学",
         "电磁学",
-        "P101-105_电磁学.pdf"
+        "P101-105_电磁学.pdf",
+        "bd-324df6a8eeec",
+        "电磁学与电动力学（上册，第2版）",
+        "电磁学与电动力学_上册_第二版(胡友秋_程福臻_叶邦角_刘之景)(z-library.sk_1lib",
+        "电磁学与电动力学_上册_第二版(胡友秋_程福臻_叶邦角_刘之景)(z-library.sk_1lib.pdf"
       ],
       "preview": {
         "images": [
@@ -14088,51 +13906,6 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/e5041a9321dddecaab759f61279c79c1f75c1159/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-117_%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C_%E7%AC%AC%E4%B8%89%E5%86%8C.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/e5041a9321dddecaab759f61279c79c1f75c1159/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-117_%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C_%E7%AC%AC%E4%B8%89%E5%86%8C.pdf"
-      }
-    },
-    {
-      "id": "p101-111",
-      "title": "热力学与统计物理",
-      "author": "刘川",
-      "cat": "university-physics",
-      "catName": "大学物理",
-      "desc": "刘川编著，北京大学出版社，2022 年。收录于「21世纪物理规划教材·基础课系列」，ISBN 978-7-301-32855-2。",
-      "pages": 247,
-      "size": "19.9 MB",
-      "year": 2022,
-      "format": "PDF",
-      "bytes": 19947239,
-      "tags": [
-        "101计划",
-        "四大力学",
-        "热力学与统计物理",
-        "配套参考书"
-      ],
-      "searchTitles": [
-        "101计划 热力学与统计物理",
-        "热力学与统计物理",
-        "P101-111_热力学与统计物理.pdf"
-      ],
-      "preview": {
-        "images": [
-          "previews/p101-111/page-001.webp",
-          "previews/p101-111/page-002.webp",
-          "previews/p101-111/page-003.webp",
-          "previews/p101-111/page-004.webp",
-          "previews/p101-111/page-005.webp",
-          "previews/p101-111/page-006.webp",
-          "previews/p101-111/page-007.webp",
-          "previews/p101-111/page-008.webp",
-          "previews/p101-111/page-009.webp",
-          "previews/p101-111/page-010.webp"
-        ],
-        "pageCount": 10,
-        "sourcePageCount": 247
-      },
-      "ownerAccess": {
-        "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/e674ac3878383c43080438958005df32a309441d/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-111_%E7%83%AD%E5%8A%9B%E5%AD%A6%E4%B8%8E%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86.pdf",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/e674ac3878383c43080438958005df32a309441d/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-111_%E7%83%AD%E5%8A%9B%E5%AD%A6%E4%B8%8E%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86.pdf"
       }
     },
     {

@@ -12,6 +12,8 @@
 
 ## 按学科打开试读书架
 
+同一本书只陈列一个版本。单行本已完整收入合集时，可用旧文件名找到合集，书卡简介会标明分册所在页码。GTM 合订本共 34 卷、14,513 页；展开「本人原件与学习版」即可查看或下载整本 PDF。它使用书架上传服务的本人登录，原件存放在私有存储，打开试读无需登录。
+
 | 学科大类 | 分类选读 |
 | --- | --- |
 | [数学](https://nicole8206929.github.io/study-materials/?group=mathematics) | [大学数学](https://nicole8206929.github.io/study-materials/?cat=university-math)、[竞赛数学](https://nicole8206929.github.io/study-materials/?cat=competition-math) |
