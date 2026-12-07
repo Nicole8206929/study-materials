@@ -1,6 +1,6 @@
 "use strict";
 import {initializeShelfManagement} from '../tools/shelf-management.mjs';
-import {createCatalogueModel} from '../tools/catalogue-model.mjs?v=20261123';
+import {createCatalogueModel} from '../tools/catalogue-model.mjs?v=20261207';
 
 const $ = id => document.getElementById(id);
 let books = [];
@@ -11,6 +11,11 @@ let studyEditions = new Map();
 let management;
 let managementReady;
 let currentCards = new WeakMap();
+const pageSize = 24;
+const titleOrder = new Intl.Collator("zh-CN", {numeric:true});
+let resultLimit = pageSize;
+let lastFilters = '';
+const expandedFacets = new Set();
 const getManagement=()=>managementReady||=initializeShelfManagement({
   onChange:removed=>{setVisibleBooks(removed);refreshCatalogue();},
   onModeChange:()=>{currentCards = new WeakMap(); if(loaded)render();}
@@ -168,7 +173,7 @@ async function loadBooks() {
     await getManagement();
     const removed=await management.visibility();
     setVisibleBooks(removed);
-    model=createCatalogueModel(data);
+    model=createCatalogueModel(data, studyEditions);
     categoryGroups=data.categoryGroups||[];
     const declared = data.categories || [];
     if (!Array.isArray(declared) || declared.some(category => !category || typeof category.id !== "string" || category.id === "all" || !category.id.trim() || typeof category.name !== "string" || !category.name.trim())) throw new Error("Invalid categories");
@@ -286,6 +291,8 @@ function renderCategories() {
     const button = filterButton("", group.id, "subject-hub", state.group === group.id,
       () => selectSubject(state.group === group.id ? "" : group.id, "all", group.id));
     button.dataset.group = group.id;
+    button.dataset.current = String(state.group === group.id || group.ids.includes(state.cat));
+    if (group.ids.includes(state.cat)) button.setAttribute("aria-current", "true");
     button.append(node("span", "hub-name", group.name), node("span", "hub-count", count + " 份"));
     return button;
   });
@@ -332,11 +339,33 @@ function renderTags() {
     state.tag=tag;renderTags();render();saveState();
     [...$("tagFilter").querySelectorAll('button')].find(b=>b.dataset.value===tag)?.focus();
   };
-  const sections=groups.map(group=>{
-    const section=node('section','facet-group');section.append(node('h3','',group.name));
-    const list=node('div','facet-options');
-    for(const {tag,count}of group.tags){const button=filterButton(tag,tag,'tag-chip',state.tag===tag,()=>select(tag));button.append(node('span','tag-count',String(count)));list.append(button);}
-    section.append(list);return section;
+  const sections = groups.map(group => {
+    const section = node('section', 'facet-group');
+    section.append(node('h3', '', group.name));
+    const list = node('div', 'facet-options');
+    const expanded = expandedFacets.has(group.name);
+    const visible = query || expanded ? group.tags : group.tags.filter(({tag}, index) => index < 8 || tag === state.tag);
+    for (const {tag, count} of visible) {
+      const button = filterButton(tag, tag, 'tag-chip', state.tag === tag, () => select(tag));
+      button.append(node('span', 'tag-count', String(count)));
+      list.append(button);
+    }
+    section.append(list);
+    if (!query && group.tags.length > 8) {
+      const more = node('button', 'facet-more', expanded ? '收起' : '查看全部 ' + group.tags.length + ' 项');
+      more.type = 'button';
+      more.dataset.facet = group.name;
+      more.setAttribute('aria-label', more.textContent + '（' + group.name + '）');
+      more.setAttribute('aria-expanded', String(expanded));
+      more.addEventListener('click', () => {
+        if (expanded) expandedFacets.delete(group.name);
+        else expandedFacets.add(group.name);
+        renderTags();
+        [...$('tagFilter').querySelectorAll('.facet-more')].find(b => b.dataset.facet === group.name)?.focus();
+      });
+      section.append(more);
+    }
+    return section;
   });
   $("tagFilter").replaceChildren(filterButton('全部标签','','tag-chip',!state.tag,()=>select('')),...sections);
   if(!groups.length)$("tagFilter").append(node('p','muted','当前条件下没有匹配的标签。'));
@@ -384,6 +413,40 @@ function studyEditionSection(edition) {
   return section;
 }
 
+function attachStudyEditions(originals, editions) {
+  if (!editions.length) return;
+  function show() {
+    if (!originals.open) return;
+    originals.removeEventListener('toggle', show);
+    const panel = node('div', 'edition-browser');
+    const sections = editions.map(studyEditionSection);
+    if (editions.length >= 8) {
+      const label = node('label', 'edition-query');
+      const input = node('input');
+      input.type = 'search';
+      input.placeholder = '章节名、题解或范围';
+      const count = node('p', 'edition-count', '共 ' + editions.length + ' 份学习版');
+      count.setAttribute('role', 'status');
+      label.append(node('span', '', '查找本书学习版'), input);
+      const texts = editions.map(edition => (edition.title + ' ' + edition.scope).normalize('NFKC').toLowerCase());
+      input.addEventListener('input', () => {
+        const terms = input.value.normalize('NFKC').trim().toLowerCase().split(/\s+/).filter(Boolean);
+        let matches = 0;
+        sections.forEach((section, index) => {
+          section.hidden = !terms.every(term => texts[index].includes(term));
+          if (!section.hidden) matches++;
+        });
+        count.textContent = matches ? '显示 ' + matches + ' 份，共 ' + editions.length + ' 份学习版' : '没有找到对应学习版，试试章节名或更短的关键词。';
+      });
+      panel.append(label, count);
+    }
+    panel.append(...sections);
+    originals.append(panel);
+  }
+  originals.addEventListener('toggle', show);
+  show();
+}
+
 function editionAvailability(book) {
   const editions = (book.ownerAccess && studyEditions.get(book.id)) || [];
   return {
@@ -429,7 +492,8 @@ function bookCard(book) {
       ownerLink(book.ownerAccess.view, '查看原件', 'owner-view', book.title),
       ownerLink(book.ownerAccess.download, sourcesOnly ? '下载PDF' : editions.length ? '下载原书' : '本人下载', 'owner-download', book.title)
     );
-    originals.append(links, ...editions.map(studyEditionSection));
+    originals.append(links);
+    attachStudyEditions(originals, editions);
     const locations = replacementLocations.get(book.id);
     if (locations?.length) {
       const list = node("ul", "replacement-locations");
@@ -508,14 +572,14 @@ function bookGrid(orderedBooks) {
   return grid;
 }
 
-function bookGroups(filtered) {
+function bookGroups(filtered, limit) {
   if (!filtered.length) return [];
-  if (state.sort !== "default" || state.q.trim() || state.tag || state.subcat) return [bookGrid(filtered)];
+  if (state.sort !== "default" || state.q.trim() || state.tag || state.subcat) return [bookGrid(filtered.slice(0, limit))];
 
   const group = model.groups.get(state.group);
   const scopedCategories = group?.ids || [...categories.keys()];
   const subdivisions = state.cat === "all" ? [] : subcategories.filter(item => item.parent === state.cat);
-  if (state.cat !== "all" && !subdivisions.length) return [bookGrid(filtered)];
+  if (state.cat !== "all" && !subdivisions.length) return [bookGrid(filtered.slice(0, limit))];
 
   const names = state.cat === "all"
     ? new Map(scopedCategories.map(id => [id, categories.get(id)]))
@@ -533,8 +597,13 @@ function bookGroups(filtered) {
     names.set("general", "其他资料");
   }
   const populated = [...grouped].filter(([, items]) => items.length);
-  if (populated.length < 2) return [bookGrid(filtered)];
-  return populated.map(([key, items]) => {
+  if (populated.length < 2) return [bookGrid(filtered.slice(0, limit))];
+  const sections = [];
+  let remaining = limit;
+  for (const [key, items] of populated) {
+    if (!remaining) break;
+    const visible = items.slice(0, remaining);
+    remaining -= visible.length;
     const section = node("div", "result-section");
     const header = node("div", "result-section-heading");
     const label = node("p", "", names.get(key));
@@ -542,18 +611,32 @@ function bookGroups(filtered) {
     section.setAttribute("role", "group");
     section.setAttribute("aria-labelledby", label.id);
     header.append(label, node("span", "", items.length + " 份"));
-    section.append(header, bookGrid(items));
-    return section;
-  });
+    section.append(header, bookGrid(visible));
+    sections.push(section);
+  }
+  return sections;
 }
 
 function render() {
   if (!loaded) return;
   const filtered = books.filter(model.filterFor(state)).filter(matchesEdition);
-  if (state.sort === "default" || state.sort === "title") filtered.sort((a, b) => a.title.localeCompare(b.title, "zh-CN"));
+  const filterKey = JSON.stringify(state);
+  if (lastFilters !== filterKey) resultLimit = pageSize;
+  lastFilters = filterKey;
+  if (state.sort === "default" || state.sort === "title") {
+    const byTitle = (a, b) => titleOrder.compare(a.title, b.title);
+    if (state.sort === "default" && state.q.trim()) {
+      const relevance = model.relevanceFor(state.q);
+      const scores = new Map(filtered.map(book => [book, relevance(book)]));
+      filtered.sort((a,b) => scores.get(b) - scores.get(a) || byTitle(a,b));
+    } else filtered.sort(byTitle);
+  }
   if (state.sort === "year") filtered.sort((a, b) => (b.year || 0) - (a.year || 0));
   if (state.sort === "size") filtered.sort((a, b) => sizeBytes(a) - sizeBytes(b));
-  $("books").replaceChildren(...bookGroups(filtered));
+  $("books").replaceChildren(...bookGroups(filtered, resultLimit));
+  $("moreBooksPanel").hidden = resultLimit >= filtered.length;
+  $("pageSummary").textContent = `已显示 ${Math.min(filtered.length, resultLimit)} 份，共 ${filtered.length} 份`;
+  $("moreBooks").textContent = `再显示 ${Math.min(pageSize, Math.max(0, filtered.length - resultLimit))} 份`;
   $("emptyState").hidden = filtered.length !== 0;
   const emptyCategory = state.cat !== "all" && !books.some(book => inCategory(book,state.cat));
   const emptySubcategory=state.subcat&&!books.some(b=>inCategory(b,state.cat)&&bookSubcategories(b).includes(state.subcat));
@@ -583,6 +666,18 @@ function render() {
   if(state.format!=='all')add(state.format.toUpperCase(),'format');
   $("activeFilters").replaceChildren(...active);$("activeFilters").hidden=!active.length;
 }
+
+$("moreBooks").addEventListener("click", () => {
+  const previousCount = $("books").querySelectorAll(".book").length;
+  resultLimit += pageSize;
+  render();
+  const firstNew = $("books").querySelectorAll(".book h3")[previousCount];
+  if (firstNew) {
+    firstNew.tabIndex = -1;
+    firstNew.focus({preventScroll:true});
+    firstNew.scrollIntoView({block:"start"});
+  }
+});
 
 function previewBook(book) {
   $("previewTitle").textContent = book.title;
@@ -626,6 +721,8 @@ $("tagSearch").addEventListener("input",renderTags);
 function resetFilters() {
   $("tagSearch").value="";
   state = allFilters();
+  resultLimit = pageSize;
+  expandedFacets.clear();
   syncControls();
   renderCategories(); renderSubcategories();renderTags(); render(); saveState(); $("search").focus();
 }

@@ -4,6 +4,7 @@ const {AxeBuilder} = require('@axe-core/playwright');
 const {spawn} = require('node:child_process');
 const path = require('node:path');
 const catalog = require('../books.json');
+const {assertFirstPage, showAllBooks} = require('./catalogue-pagination.cjs');
 const studyEditions = require('../study-editions.json').books;
 const total = catalog.books.length;
 const bookBySearchTitle = text => {
@@ -12,7 +13,7 @@ const bookBySearchTitle = text => {
   return book.id;
 };
 (async () => {
-  const server = spawn('python3', ['-m','http.server','8765','--bind','127.0.0.1'], {cwd:path.join(__dirname,'..'),stdio:['ignore','pipe','pipe']});
+  const server = spawn('python3', ['-m','http.server','8765','--bind','127.0.0.1'], {cwd:path.join(__dirname,'..'),stdio:'ignore'});
   let browser;
   try {
     for(let n=0;n<30;n++) { try { if((await fetch('http://127.0.0.1:8765/')).ok) break; } catch {} await new Promise(r=>setTimeout(r,100)); }
@@ -25,7 +26,7 @@ const bookBySearchTitle = text => {
     await page.goto('http://127.0.0.1:8765/');
     await page.waitForSelector('.book');
     assert.equal(await page.locator('input[type=password]').count(),0);
-    assert.equal(await page.locator('.book').count(),total);
+    await assertFirstPage(page, total);
     assert.equal(await page.locator('.category').count(),catalog.categories.length + 1);
     for (const [id, name] of [
       ['high-school-physics','高中物理'], ['university-physics','大学物理'],
@@ -36,12 +37,12 @@ const bookBySearchTitle = text => {
       const count = catalog.books.filter(book=>(book.cats||[book.cat]).includes(id)).length;
       assert.equal(await category.locator('.category-count').innerText(),String(count));
       await category.click();
-      assert.equal(await page.locator('.book').count(),count);
+      await assertFirstPage(page, count);
       if (!count) assert.equal(await page.locator('#emptyStateTitle').innerText(),`${name}暂未添加书籍`);
       await page.reload();
       await page.waitForFunction(()=>document.querySelector('#books').getAttribute('aria-busy')==='false');
       assert.equal(await page.locator(`.category[data-value="${id}"]`).getAttribute('aria-pressed'),'true');
-      assert.equal(await page.locator('.book').count(),count);
+      await assertFirstPage(page, count);
       if (!count) assert(await page.locator('#emptyState').isVisible());
     }
     await page.locator('#resetFilters').click();
@@ -53,11 +54,12 @@ const bookBySearchTitle = text => {
       await page.reload();await page.waitForFunction(()=>document.querySelector('#books').getAttribute('aria-busy')==='false');
       assert.equal(await page.locator(`.subcategory[data-value="${id}"]`).getAttribute('aria-pressed'),'true');
       const expected=catalog.books.filter(b=>(b.cats||[b.cat]).includes('university-math')&&(b.subcats||(b.subcat?[b.subcat]:[])).includes(id)).length;
-      assert.equal(await page.locator('.book').count(),expected);
+      await assertFirstPage(page, expected);
       if(!expected)assert.equal(await page.locator('#emptyStateTitle').innerText(),`${name}暂未添加书籍`);
     }
     await page.locator('#resetFilters').click();
-    assert.equal(await page.locator('.book').count(),total);
+    const completeIds = await showAllBooks(page, total);
+    assert.deepEqual(completeIds.slice().sort(), catalog.books.map(book => book.id).sort());
     assert.equal(await page.locator('a[download],.download,iframe').count(),0);
     assert.equal(await page.locator('.book-access').count(),total);
     assert.equal(await page.locator('.owner-download').count(),catalog.books.filter(b=>b.ownerAccess).length);
@@ -67,6 +69,8 @@ const bookBySearchTitle = text => {
     }
     const matchingBooks = catalog.books.filter(book => Object.hasOwn(studyEditions, book.id));
     assert.equal(await page.locator('.has-study-editions').count(), matchingBooks.length);
+    let searchedEditions = false;
+    assert.equal(await page.locator('.study-edition').count(), 0, 'closed owner menus load study editions on demand');
     for (const book of matchingBooks) {
       const card = page.locator('.book[data-id="'+book.id+'"]');
       const details = card.locator('.owner-originals');
@@ -74,44 +78,61 @@ const bookBySearchTitle = text => {
       await details.getByText(sourcesOnly ? '本人PDF与源码' : '本人原件与学习版', {exact: true}).click();
       assert.equal(await details.locator('.owner-download').getAttribute('href'), book.ownerAccess.download);
       const sections = details.locator('.study-edition');
-      assert.equal(await sections.count(), studyEditions[book.id].length);
+      await sections.first().waitFor();
+      const actualEditions = await sections.evaluateAll(nodes => nodes.map(section => ({
+        scope: section.querySelector('.study-edition-scope').textContent,
+        sample: Boolean(section.querySelector('.study-edition-sample')),
+        links: Array.from(section.querySelectorAll('a'), link => ({
+          text: link.textContent,
+          href: link.getAttribute('href'),
+          target: link.target,
+          rel: link.rel,
+          name: link.getAttribute('aria-label')
+        }))
+      })));
+      assert.equal(actualEditions.length, studyEditions[book.id].length);
       for (const [index, edition] of studyEditions[book.id].entries()) {
-        const section = sections.nth(index);
-        assert.equal(await section.locator('.study-edition-scope').innerText(), edition.scope);
-        assert.equal(await section.locator('.study-edition-sample').count(), Number(edition.sample));
-        const downloads = [[edition.pdf ? '预览重排' : edition.answers ? '预览题解' : '查看文件目录', edition.preview]];
-        if (edition.pdf) {
-          downloads.push(['下载 LaTeX 重排', edition.pdf]);
-        } else {
-          assert.equal(await section.getByRole('link', {name: /重排/}).count(), 0);
+        const entry = actualEditions[index];
+        assert.equal(entry.scope, edition.scope);
+        assert.equal(entry.sample, edition.sample);
+        const label = edition.pdf ? '预览重排' : edition.answers ? '预览题解' : '查看文件目录';
+        const expectedLinks = [[label, edition.preview]];
+        if (edition.original) expectedLinks.push(['下载本份原件', edition.original]);
+        if (edition.pdf) expectedLinks.push(['下载 LaTeX 重排', edition.pdf]);
+        if (edition.answers) expectedLinks.push(['下载参考答案', edition.answers]);
+        if (edition.source) expectedLinks.push(['下载源码（ZIP）', edition.source]);
+        if (edition.combined) expectedLinks.push(['下载原件与重排合订', edition.combined]);
+        assert.equal(entry.links.length, expectedLinks.length);
+        assert.deepEqual(Object.fromEntries(entry.links.map(link => [link.text, link.href])), Object.fromEntries(expectedLinks));
+        for (const link of entry.links) {
+          assert(link.name.includes(link.text));
+          assert.equal(link.target, '_blank');
+          assert.equal(link.rel, 'noopener noreferrer');
         }
-        if (edition.answers) {
-          downloads.push(['下载参考答案', edition.answers]);
-        } else {
-          assert.equal(await section.getByRole('link', {name: /下载参考答案/}).count(), 0);
-        }
-        for (const [label, url] of downloads) {
-          const action = section.getByRole('link', {name: new RegExp(label)});
-          assert.equal(await action.getAttribute('href'), url);
-          assert.equal(await action.getAttribute('rel'), 'noopener noreferrer');
-        }
-        if (edition.combined) {
-          assert.equal(await section.getByRole('link', {name: /下载原件与重排合订/}).getAttribute('href'), edition.combined);
-        }
-        if (edition.original) {
-          assert.equal(await section.getByRole('link', {name: /下载本份原件/}).getAttribute('href'), edition.original);
-        }
-        if (edition.source) {
-          const action = section.getByRole('link', {name: /下载源码/});
-          assert.equal(await action.getAttribute('href'), edition.source);
-          assert.equal(await action.getAttribute('rel'), 'noopener noreferrer');
-          assert.equal(await action.getAttribute('target'), '_blank');
-        } else {
-          assert.equal(await section.getByRole('link', {name: /源码/}).count(), 0);
-        }
+      }
+      if (!searchedEditions && studyEditions[book.id].length >= 8) {
+        const input = details.getByRole('searchbox', {name:'查找本书学习版'});
+        await input.fill('no-such-chapter-7391');
+        assert.equal(await details.locator('.study-edition:visible').count(), 0);
+        assert.match(await details.getByRole('status').innerText(), /没有找到/);
+        await input.fill(studyEditions[book.id][0].title);
+        assert(await sections.first().isVisible());
+        await input.fill('');
+        assert.equal(await details.locator('.study-edition:visible').count(), studyEditions[book.id].length);
+        searchedEditions = true;
       }
       await details.locator('summary').click();
     }
+    assert(searchedEditions);
+    // Re-sort an expanded shelf, then find a book that was beyond the initial batch.
+    const lateBook = catalog.books.find(book => book.id === completeIds.at(-1));
+    await page.locator('#sort').selectOption('title');
+    await assertFirstPage(page, total);
+    await page.locator('#sort').selectOption('default');
+    assert.equal(await page.locator('.book[data-id="'+lateBook.id+'"]').count(), 0);
+    await page.locator('#search').fill(lateBook.title);
+    assert(await page.locator('.book[data-id="'+lateBook.id+'"]').isVisible());
+    await page.locator('#resetFilters').click();
     // A malformed source attachment must not hide the book's valid PDF.
     const sourceBook = matchingBooks.find(book => studyEditions[book.id].some(edition => edition.source));
     assert(sourceBook, 'Missing source-download fixture');
@@ -119,11 +140,14 @@ const bookBySearchTitle = text => {
     unsafeEditions[sourceBook.id] = unsafeEditions[sourceBook.id].map(edition => ({...edition, source:'https://example.com/source.zip'}));
     await page.route('**/study-editions.json', route => route.fulfill({json:{version:1, books:unsafeEditions}}));
     await page.reload(); await page.waitForSelector('.book');
+    await page.locator('#search').fill(sourceBook.title);
     const sourceCard = page.locator('.book[data-id="'+sourceBook.id+'"]');
     assert.equal(await sourceCard.getByRole('link', {name:/下载源码/}).count(), 0);
     assert.equal(await sourceCard.locator('.owner-download').getAttribute('href'), sourceBook.ownerAccess.download);
     await page.unroute('**/study-editions.json');
     await page.reload(); await page.waitForSelector('.book');
+    const managementBook = catalog.books.find(book => book.id === 'robbins-ob');
+    await page.locator('#search').fill(managementBook.title);
     assert.equal(await page.locator('[data-id="robbins-ob"] .book-top span').first().innerText(),'管理');
     await page.locator('#search').fill('宏观经济学原理');
     assert(await page.locator(`[data-id="${bookBySearchTitle('宏观经济学原理')}"]`).isVisible());
@@ -173,7 +197,7 @@ const bookBySearchTitle = text => {
     await page.reload(); await page.waitForSelector('#loadError:not([hidden])');
     await page.route('**/books.json',route=>route.fulfill({json:catalog}));
     await page.locator('#retryLoad').click(); await page.waitForSelector('.book');
-    assert.equal(await page.locator('.book').count(),total);
+    await assertFirstPage(page, total);
     const hostile={...catalog,books:[{...catalog.books[0],title:'<img src=x onerror=alert(1)>'}]};
     await page.route('**/books.json',route=>route.fulfill({json:hostile}));
     await page.reload(); await page.waitForSelector('.book');

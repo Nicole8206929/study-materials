@@ -47,6 +47,23 @@ test('subject hubs count unique books and respect specific and legacy subject li
   assert.equal(model.normalizeState({group:'unknown'}).group, '');
   assert.equal(model.normalizeState({group:'business', cat:'statistics'}).group, '');
 });
+test('a subject search prioritizes its main books over cross-listed works and incidental mentions', () => {
+  const primary = {id:'a', title:'算法导论', author:'甲', cat:'computer-science', tags:[]};
+  const secondary = {id:'b', title:'学术英语', author:'乙', cat:'english', cats:['english','artificial-intelligence'], tags:[]};
+  const mention = {id:'c', title:'英语词汇', author:'丙', cat:'english', tags:[], searchTitles:['计算机词汇补充材料']};
+  const scores = model.relevanceFor('计算机');
+  for (const book of [primary, secondary, mention]) assert(model.matches(book, {q:'计算机'}));
+  assert(scores(primary) > scores(secondary));
+  assert(scores(secondary) > scores(mention));
+});
+test('a learning edition title can locate its parent and still respects the selected subject', () => {
+  const book = {id:'a', title:'讲义汇编', author:'甲', cat:'university-math', tags:[]};
+  const editions = new Map([['a', [{title:'Euler-Lagrange 方程习题'}]]]);
+  const scopedModel = createCatalogueModel(data, editions);
+  assert(scopedModel.matches(book, {q:'eUlEr 方程', cat:'university-math'}));
+  assert(!scopedModel.matches(book, {q:'Euler', cat:'university-physics'}));
+  assert(!model.matches(book, {q:'Euler'}));
+});
 test('search supports author and subject aliases both in filenames and on tags', () => {
   const find = q => data.books.filter(model.filterFor({q})).map(b => b.id);
   for (const [a, b] of [['松松饼','高新雨'], ['Griffiths','格里菲斯'], ['普通物理','普物']]) {

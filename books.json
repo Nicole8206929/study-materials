@@ -5259,14 +5259,14 @@
     },
     {
       "id": "bd-0153e7d96087",
-      "title": "热学（刘玉鑫）",
+      "title": "热学（21世纪物理规划教材）",
       "author": "刘玉鑫",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "基础物理课程热学教材。",
+      "desc": "刘玉鑫著，北京大学出版社，2016 年。收录于「21世纪物理规划教材·基础课系列」，ISBN 978-7-301-27019-6。",
       "pages": 604,
       "size": "46.8 MB",
-      "year": null,
+      "year": 2016,
       "format": "PDF",
       "bytes": 46782067,
       "tags": [
@@ -7364,7 +7364,7 @@
       "bytes": 77680460,
       "tags": [
         "商业教材",
-        "中文版",
+        "中文教材",
         "战略管理",
         "竞争优势"
       ],
@@ -7409,8 +7409,8 @@
       "bytes": 62960671,
       "tags": [
         "商业教材",
-        "中文版",
-        "组织行为",
+        "中文教材",
+        "组织行为学",
         "管理学"
       ],
       "searchTitles": [
@@ -8148,7 +8148,7 @@
         "最优化",
         "线性规划",
         "课程讲义",
-        "原文合订"
+        "同源资料合订"
       ],
       "searchTitles": [
         "优化理论.pdf",
@@ -8355,8 +8355,9 @@
       "bytes": 101537281,
       "tags": [
         "概率论",
-        "101计划核心教材",
-        "本科教材"
+        "本科教材",
+        "101计划",
+        "核心教材"
       ],
       "searchTitles": [
         "概率论 核心教材 上册",
@@ -9522,7 +9523,7 @@
       "tags": [
         "数学核心基础课",
         "数学分析",
-        "Rudin",
+        "Rudin 教材",
         "英文原版",
         "经典教材"
       ],
@@ -9647,13 +9648,15 @@
         "sourcePageCount": 263
       },
       "subcats": [
-        "applied-math"
+        "applied-math",
+        "algebra"
       ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%80%BC%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0_%E5%BE%90%E6%A0%91%E6%96%B9_%E7%AC%AC2%E7%89%88.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%80%BC%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0_%E5%BE%90%E6%A0%91%E6%96%B9_%E7%AC%AC2%E7%89%88.pdf"
-      }
+      },
+      "subcat": "applied-math"
     },
     {
       "id": "core-trefethen-bau",
@@ -9696,13 +9699,15 @@
         "sourcePageCount": 376
       },
       "subcats": [
-        "applied-math"
+        "applied-math",
+        "algebra"
       ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/NumericalLinearAlgebra_Trefethen_Bau.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/NumericalLinearAlgebra_Trefethen_Bau.pdf"
-      }
+      },
+      "subcat": "applied-math"
     },
     {
       "id": "core-chen-jiading",
@@ -9818,8 +9823,7 @@
       "tags": [
         "数学核心基础课",
         "泛函分析",
-        "北京大学",
-        "数学基础课"
+        "北京大学"
       ],
       "searchTitles": [
         "泛函分析讲义（上册·第2版）",
@@ -9945,13 +9949,15 @@
         "sourcePageCount": 372
       },
       "subcats": [
-        "analysis"
+        "analysis",
+        "algebra"
       ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/DifferentialEquations_DynamicalSystems_LinearAlgebra_HirschSmale.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/DifferentialEquations_DynamicalSystems_LinearAlgebra_HirschSmale.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "core-chen-weihuan",
@@ -10143,13 +10149,19 @@
         "sourcePageCount": 350
       },
       "subcats": [
-        "applied-math"
+        "applied-math",
+        "geometry-topology"
       ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/MathematicalPrinciples_TopologicalGeometricDataAnalysis_JoharinadJost.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/MathematicalPrinciples_TopologicalGeometricDataAnalysis_JoharinadJost.pdf"
-      }
+      },
+      "subcat": "applied-math",
+      "cats": [
+        "university-math",
+        "computer-science"
+      ]
     },
     {
       "id": "core-tao-measure",
@@ -10243,13 +10255,15 @@
         "sourcePageCount": 1091
       },
       "subcats": [
-        "geometry-topology"
+        "geometry-topology",
+        "algebra"
       ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/534368fa6e013b7bf7d21073c938ff6deab4c9ee/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/NotesOnDifferentialGeometry_LieGroups_Gallier.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/534368fa6e013b7bf7d21073c938ff6deab4c9ee/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/NotesOnDifferentialGeometry_LieGroups_Gallier.pdf"
-      }
+      },
+      "subcat": "geometry-topology"
     },
     {
       "id": "gtm-002",
@@ -10267,12 +10281,18 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "测度论",
+        "点集拓扑",
+        "Baire 纲定理",
+        "分析",
+        "几何与拓扑"
       ],
       "searchTitles": [
         "GTM 2",
         "Measure and Category – A Survey of the Analogies between Topological and Measure Spaces",
-        "GTM002_Measure_And_Category_A_Survey_Of_The_Analogies.pdf"
+        "GTM002_Measure_And_Category_A_Survey_Of_The_Analogies.pdf",
+        "GTM002",
+        "GTM 第2卷"
       ],
       "preview": {
         "images": [
@@ -10291,13 +10311,15 @@
         "sourcePageCount": 115
       },
       "subcats": [
-        "analysis"
+        "analysis",
+        "geometry-topology"
       ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/f2a88dcb96acf604df397f0f5279cdefd01b5342/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM002_Measure_And_Category_A_Survey_Of_The_Analogies.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/f2a88dcb96acf604df397f0f5279cdefd01b5342/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM002_Measure_And_Category_A_Survey_Of_The_Analogies.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "gtm-003",
@@ -10315,12 +10337,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "泛函分析",
+        "拓扑向量空间",
+        "分析"
       ],
       "searchTitles": [
         "GTM 3",
         "Topological Vector Spaces",
-        "GTM003_Topological_Vector_Spaces.pdf"
+        "GTM003_Topological_Vector_Spaces.pdf",
+        "GTM003",
+        "GTM 第3卷"
       ],
       "preview": {
         "images": [
@@ -10345,7 +10371,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/f2a88dcb96acf604df397f0f5279cdefd01b5342/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM003_Topological_Vector_Spaces.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/f2a88dcb96acf604df397f0f5279cdefd01b5342/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM003_Topological_Vector_Spaces.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "gtm-004",
@@ -10363,12 +10390,15 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "algebra"
+        "同调代数",
+        "代数"
       ],
       "searchTitles": [
         "GTM 4",
         "A Course in Homological Algebra",
-        "GTM004_A_Course_In_Homological_Algebra.pdf"
+        "GTM004_A_Course_In_Homological_Algebra.pdf",
+        "GTM004",
+        "GTM 第4卷"
       ],
       "preview": {
         "images": [
@@ -10393,7 +10423,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/f2a88dcb96acf604df397f0f5279cdefd01b5342/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM004_A_Course_In_Homological_Algebra.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/f2a88dcb96acf604df397f0f5279cdefd01b5342/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM004_A_Course_In_Homological_Algebra.pdf"
-      }
+      },
+      "subcat": "algebra"
     },
     {
       "id": "gtm-001",
@@ -10411,12 +10442,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "集合论",
+        "公理集合论",
+        "数学基础"
       ],
       "searchTitles": [
         "GTM 1",
         "Introduction to Axiomatic Set Theory",
-        "GTM001_Introduction_To_Axiomatic_Set_Theory.pdf"
+        "GTM001_Introduction_To_Axiomatic_Set_Theory.pdf",
+        "GTM001",
+        "GTM 第1卷"
       ],
       "preview": {
         "images": [
@@ -10434,9 +10469,6 @@
         "pageCount": 10,
         "sourcePageCount": 264
       },
-      "subcats": [
-        "analysis"
-      ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/f47ff75aa5eb05b6769fc2966d7479e7657070f9/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM001_Introduction_To_Axiomatic_Set_Theory.pdf",
@@ -10459,12 +10491,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "射影几何",
+        "射影平面",
+        "几何与拓扑"
       ],
       "searchTitles": [
         "GTM 6",
         "Projective Planes",
-        "GTM006_Projective_Planes.pdf"
+        "GTM006_Projective_Planes.pdf",
+        "GTM006",
+        "GTM 第6卷"
       ],
       "preview": {
         "images": [
@@ -10483,13 +10519,14 @@
         "sourcePageCount": 300
       },
       "subcats": [
-        "analysis"
+        "geometry-topology"
       ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM006_Projective_Planes.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM006_Projective_Planes.pdf"
-      }
+      },
+      "subcat": "geometry-topology"
     },
     {
       "id": "gtm-007",
@@ -10507,12 +10544,18 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "数论",
+        "二次型",
+        "模形式",
+        "Serre",
+        "代数"
       ],
       "searchTitles": [
         "GTM 7",
         "A Course in Arithmetic",
-        "GTM007_A_Course_In_Arithmetic.pdf"
+        "GTM007_A_Course_In_Arithmetic.pdf",
+        "GTM007",
+        "GTM 第7卷"
       ],
       "preview": {
         "images": [
@@ -10531,13 +10574,14 @@
         "sourcePageCount": 124
       },
       "subcats": [
-        "analysis"
+        "algebra"
       ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM007_A_Course_In_Arithmetic.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM007_A_Course_In_Arithmetic.pdf"
-      }
+      },
+      "subcat": "algebra"
     },
     {
       "id": "gtm-008",
@@ -10555,12 +10599,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "集合论",
+        "公理集合论",
+        "数学基础"
       ],
       "searchTitles": [
         "GTM 8",
         "Axiomatic Set Theory",
-        "GTM008_Axiomatic_Set_Theory.pdf"
+        "GTM008_Axiomatic_Set_Theory.pdf",
+        "GTM008",
+        "GTM 第8卷"
       ],
       "preview": {
         "images": [
@@ -10578,9 +10626,6 @@
         "pageCount": 10,
         "sourcePageCount": 244
       },
-      "subcats": [
-        "analysis"
-      ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM008_Axiomatic_Set_Theory.pdf",
@@ -10603,12 +10648,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "algebra"
+        "李代数",
+        "表示论",
+        "代数"
       ],
       "searchTitles": [
         "GTM 9",
         "Introduction to Lie Algebras and Representation Theory",
-        "GTM009_Introduction_To_Lie_Algebras_And_Representation_Theory.pdf"
+        "GTM009_Introduction_To_Lie_Algebras_And_Representation_Theory.pdf",
+        "GTM009",
+        "GTM 第9卷"
       ],
       "preview": {
         "images": [
@@ -10633,15 +10682,16 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM009_Introduction_To_Lie_Algebras_And_Representation_Theory.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM009_Introduction_To_Lie_Algebras_And_Representation_Theory.pdf"
-      }
+      },
+      "subcat": "algebra"
     },
     {
       "id": "gtm-010",
       "title": "A Course in Simple-Homotopy Theory",
-      "author": "Marshall. M. Cohen",
+      "author": "Marshall M. Cohen",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第10卷：A Course in Simple-Homotopy Theory。作者：Marshall. M. Cohen。",
+      "desc": "Springer GTM 第 10 卷，主题为单同伦论。",
       "pages": 126,
       "size": "4.6 MB",
       "year": 1973,
@@ -10651,12 +10701,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "geometry-topology"
+        "代数拓扑",
+        "单同伦论",
+        "几何与拓扑"
       ],
       "searchTitles": [
         "GTM 10",
         "A Course in Simple-Homotopy Theory",
-        "GTM010_A_Course_In_Simple_Homotopy_Theory.pdf"
+        "GTM010_A_Course_In_Simple_Homotopy_Theory.pdf",
+        "GTM010",
+        "GTM 第10卷"
       ],
       "preview": {
         "images": [
@@ -10681,7 +10735,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM010_A_Course_In_Simple_Homotopy_Theory.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM010_A_Course_In_Simple_Homotopy_Theory.pdf"
-      }
+      },
+      "subcat": "geometry-topology"
     },
     {
       "id": "gtm-011",
@@ -10699,12 +10754,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "复分析",
+        "单复变函数",
+        "分析"
       ],
       "searchTitles": [
         "GTM 11",
         "Functions of One Complex Variable I",
-        "GTM011_Functions_Of_One_Complex_Variable_I.pdf"
+        "GTM011_Functions_Of_One_Complex_Variable_I.pdf",
+        "GTM011",
+        "GTM 第11卷"
       ],
       "preview": {
         "images": [
@@ -10729,7 +10788,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM011_Functions_Of_One_Complex_Variable_I.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM011_Functions_Of_One_Complex_Variable_I.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "gtm-012",
@@ -10747,12 +10807,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "数学分析",
+        "广义函数",
+        "分析"
       ],
       "searchTitles": [
         "GTM 12",
         "Advanced Mathematical Analysis",
-        "GTM012_Advanced_Mathematical_Analysis.pdf"
+        "GTM012_Advanced_Mathematical_Analysis.pdf",
+        "GTM012",
+        "GTM 第12卷"
       ],
       "preview": {
         "images": [
@@ -10777,7 +10841,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM012_Advanced_Mathematical_Analysis.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM012_Advanced_Mathematical_Analysis.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "gtm-013",
@@ -10785,22 +10850,27 @@
       "author": "Frank W. Anderson, Kent R. Fuller",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第13卷：Rings and Categories of Modules。作者：Frank W. Anderson, Kent R. Fuller。",
+      "desc": "Springer GTM 第 13 卷，1992 年第二版。主题为环、模和模范畴。",
       "pages": 385,
       "size": "26.9 MB",
-      "year": 1974,
+      "year": 1992,
       "format": "PDF",
       "bytes": 26887030,
       "tags": [
         "GTM",
         "Springer",
         "研究生教材",
-        "algebra"
+        "环论",
+        "模论",
+        "代数"
       ],
       "searchTitles": [
         "GTM 13",
         "Rings and Categories of Modules",
-        "GTM013_Rings_And_Categories_Of_Modules.pdf"
+        "GTM013_Rings_And_Categories_Of_Modules.pdf",
+        "GTM013",
+        "GTM 第13卷",
+        "Rings and Categories of Modules, Second Edition"
       ],
       "preview": {
         "images": [
@@ -10825,7 +10895,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM013_Rings_And_Categories_Of_Modules.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM013_Rings_And_Categories_Of_Modules.pdf"
-      }
+      },
+      "subcat": "algebra"
     },
     {
       "id": "gtm-015",
@@ -10843,12 +10914,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "泛函分析",
+        "算子理论",
+        "分析"
       ],
       "searchTitles": [
         "GTM 15",
         "Lectures in Functional Analysis and Operator Theory",
-        "GTM015_Lectures_In_Functional_Analysis_And_Operator_Theory.pdf"
+        "GTM015_Lectures_In_Functional_Analysis_And_Operator_Theory.pdf",
+        "GTM015",
+        "GTM 第15卷"
       ],
       "preview": {
         "images": [
@@ -10873,7 +10948,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM015_Lectures_In_Functional_Analysis_And_Operator_Theory.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM015_Lectures_In_Functional_Analysis_And_Operator_Theory.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "gtm-016",
@@ -10891,12 +10967,15 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "algebra"
+        "域论",
+        "代数"
       ],
       "searchTitles": [
         "GTM 16",
         "The Structure of Fields",
-        "GTM016_The_Structure_Of_Fields.pdf"
+        "GTM016_The_Structure_Of_Fields.pdf",
+        "GTM016",
+        "GTM 第16卷"
       ],
       "preview": {
         "images": [
@@ -10921,7 +11000,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM016_The_Structure_Of_Fields.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM016_The_Structure_Of_Fields.pdf"
-      }
+      },
+      "subcat": "algebra"
     },
     {
       "id": "gtm-017",
@@ -10939,12 +11019,15 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "probability-statistics"
+        "随机过程",
+        "概率与统计"
       ],
       "searchTitles": [
         "GTM 17",
         "Random Processes",
-        "GTM017_Random_Processes.pdf"
+        "GTM017_Random_Processes.pdf",
+        "GTM017",
+        "GTM 第17卷"
       ],
       "preview": {
         "images": [
@@ -10969,7 +11052,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM017_Random_Processes.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM017_Random_Processes.pdf"
-      }
+      },
+      "subcat": "probability-statistics"
     },
     {
       "id": "gtm-018",
@@ -10987,12 +11071,15 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "测度论",
+        "分析"
       ],
       "searchTitles": [
         "GTM 18",
         "Measure Theory",
-        "GTM018_Measure_Theory.pdf"
+        "GTM018_Measure_Theory.pdf",
+        "GTM018",
+        "GTM 第18卷"
       ],
       "preview": {
         "images": [
@@ -11017,7 +11104,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM018_Measure_Theory.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM018_Measure_Theory.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "gtm-020",
@@ -11035,12 +11123,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "代数拓扑",
+        "纤维丛",
+        "几何与拓扑"
       ],
       "searchTitles": [
         "GTM 20",
         "Fibre Bundles",
-        "GTM020_Fibre_Bundles.pdf"
+        "GTM020_Fibre_Bundles.pdf",
+        "GTM020",
+        "GTM 第20卷"
       ],
       "preview": {
         "images": [
@@ -11059,13 +11151,14 @@
         "sourcePageCount": 313
       },
       "subcats": [
-        "analysis"
+        "geometry-topology"
       ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM020_Fibre_Bundles.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM020_Fibre_Bundles.pdf"
-      }
+      },
+      "subcat": "geometry-topology"
     },
     {
       "id": "gtm-021",
@@ -11083,12 +11176,17 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "algebra"
+        "代数群",
+        "代数几何",
+        "代数",
+        "几何与拓扑"
       ],
       "searchTitles": [
         "GTM 21",
         "Linear Algebraic Groups",
-        "GTM021_Linear_Algebraic_Groups.pdf"
+        "GTM021_Linear_Algebraic_Groups.pdf",
+        "GTM021",
+        "GTM 第21卷"
       ],
       "preview": {
         "images": [
@@ -11107,13 +11205,15 @@
         "sourcePageCount": 267
       },
       "subcats": [
-        "algebra"
+        "algebra",
+        "geometry-topology"
       ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM021_Linear_Algebraic_Groups.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM021_Linear_Algebraic_Groups.pdf"
-      }
+      },
+      "subcat": "algebra"
     },
     {
       "id": "gtm-022",
@@ -11131,12 +11231,17 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "algebra"
+        "数理逻辑",
+        "代数逻辑",
+        "数学基础",
+        "代数"
       ],
       "searchTitles": [
         "GTM 22",
         "An Algebraic Introduction to Mathematical Logic",
-        "GTM022_An_Algebraic_Introduction_To_Mathematical_Logic.pdf"
+        "GTM022_An_Algebraic_Introduction_To_Mathematical_Logic.pdf",
+        "GTM022",
+        "GTM 第22卷"
       ],
       "preview": {
         "images": [
@@ -11161,7 +11266,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM022_An_Algebraic_Introduction_To_Mathematical_Logic.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/a61f00cb1d325ff6d67138d6ddecc44fb5c3afbf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM022_An_Algebraic_Introduction_To_Mathematical_Logic.pdf"
-      }
+      },
+      "subcat": "algebra"
     },
     {
       "id": "gtm-023",
@@ -11179,12 +11285,15 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "algebra"
+        "线性代数",
+        "代数"
       ],
       "searchTitles": [
         "GTM 23",
         "Linear Algebra",
-        "GTM023_Linear_Algebra.pdf"
+        "GTM023_Linear_Algebra.pdf",
+        "GTM023",
+        "GTM 第23卷"
       ],
       "preview": {
         "images": [
@@ -11209,7 +11318,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM023_Linear_Algebra.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM023_Linear_Algebra.pdf"
-      }
+      },
+      "subcat": "algebra"
     },
     {
       "id": "gtm-024",
@@ -11227,12 +11337,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "泛函分析",
+        "凸分析",
+        "分析"
       ],
       "searchTitles": [
         "GTM 24",
         "Geometric Functional Analysis and Its Applications",
-        "GTM024_Geometric_Functional_Analysis_And_Its_Applications.pdf"
+        "GTM024_Geometric_Functional_Analysis_And_Its_Applications.pdf",
+        "GTM024",
+        "GTM 第24卷"
       ],
       "preview": {
         "images": [
@@ -11257,7 +11371,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM024_Geometric_Functional_Analysis_And_Its_Applications.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM024_Geometric_Functional_Analysis_And_Its_Applications.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "gtm-025",
@@ -11275,12 +11390,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "实分析",
+        "测度论",
+        "分析"
       ],
       "searchTitles": [
         "GTM 25",
         "Real and Abstract Analysis",
-        "GTM025_Real_And_Abstract_Analysis.pdf"
+        "GTM025_Real_And_Abstract_Analysis.pdf",
+        "GTM025",
+        "GTM 第25卷"
       ],
       "preview": {
         "images": [
@@ -11305,7 +11424,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM025_Real_And_Abstract_Analysis.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM025_Real_And_Abstract_Analysis.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "gtm-026",
@@ -11323,12 +11443,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "algebra"
+        "范畴论",
+        "泛代数",
+        "代数"
       ],
       "searchTitles": [
         "GTM 26",
         "Algebraic Theories",
-        "GTM026_Algebraic_Theories.pdf"
+        "GTM026_Algebraic_Theories.pdf",
+        "GTM026",
+        "GTM 第26卷"
       ],
       "preview": {
         "images": [
@@ -11353,7 +11477,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM026_Algebraic_Theories.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/ab087ea9bd2e286130e89647d8e8240bf419a2bd/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM026_Algebraic_Theories.pdf"
-      }
+      },
+      "subcat": "algebra"
     },
     {
       "id": "gtm-028",
@@ -11371,12 +11496,15 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "algebra"
+        "交换代数",
+        "代数"
       ],
       "searchTitles": [
         "GTM 28",
         "Commutative Algebra I",
-        "GTM028_Commutative_Algebra_I.pdf"
+        "GTM028_Commutative_Algebra_I.pdf",
+        "GTM028",
+        "GTM 第28卷"
       ],
       "preview": {
         "images": [
@@ -11401,7 +11529,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM028_Commutative_Algebra_I.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM028_Commutative_Algebra_I.pdf"
-      }
+      },
+      "subcat": "algebra"
     },
     {
       "id": "gtm-029",
@@ -11419,12 +11548,15 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "algebra"
+        "交换代数",
+        "代数"
       ],
       "searchTitles": [
         "GTM 29",
         "Commutative Algebra II",
-        "GTM029_Commutative_Algebra_Ii.pdf"
+        "GTM029_Commutative_Algebra_Ii.pdf",
+        "GTM029",
+        "GTM 第29卷"
       ],
       "preview": {
         "images": [
@@ -11449,7 +11581,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM029_Commutative_Algebra_Ii.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM029_Commutative_Algebra_Ii.pdf"
-      }
+      },
+      "subcat": "algebra"
     },
     {
       "id": "gtm-033",
@@ -11467,12 +11600,15 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "geometry-topology"
+        "微分拓扑",
+        "几何与拓扑"
       ],
       "searchTitles": [
         "GTM 33",
         "Differential Topology",
-        "GTM033_Differential_Topology.pdf"
+        "GTM033_Differential_Topology.pdf",
+        "GTM033",
+        "GTM 第33卷"
       ],
       "preview": {
         "images": [
@@ -11497,7 +11633,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM033_Differential_Topology.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM033_Differential_Topology.pdf"
-      }
+      },
+      "subcat": "geometry-topology"
     },
     {
       "id": "gtm-034",
@@ -11505,7 +11642,7 @@
       "author": "Frank Spitzer",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第34卷：Principles of Random Walk。作者：Frank Spitzer。",
+      "desc": "Springer GTM 第 34 卷，1976 年第二版。主题为随机游走。",
       "pages": 427,
       "size": "6.8 MB",
       "year": 1976,
@@ -11515,12 +11652,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "probability-statistics"
+        "概率论",
+        "随机游走",
+        "概率与统计"
       ],
       "searchTitles": [
         "GTM 34",
         "Principles of Random Walk",
-        "GTM034_Principles_Of_Random_Walk.pdf"
+        "GTM034_Principles_Of_Random_Walk.pdf",
+        "GTM034",
+        "GTM 第34卷"
       ],
       "preview": {
         "images": [
@@ -11545,7 +11686,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM034_Principles_Of_Random_Walk.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM034_Principles_Of_Random_Walk.pdf"
-      }
+      },
+      "subcat": "probability-statistics"
     },
     {
       "id": "gtm-036",
@@ -11563,12 +11705,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "泛函分析",
+        "拓扑向量空间",
+        "分析"
       ],
       "searchTitles": [
         "GTM 36",
         "Linear Topological Spaces",
-        "GTM036_Linear_Topological_Spaces.pdf"
+        "GTM036_Linear_Topological_Spaces.pdf",
+        "GTM036",
+        "GTM 第36卷"
       ],
       "preview": {
         "images": [
@@ -11593,7 +11739,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM036_Linear_Topological_Spaces.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM036_Linear_Topological_Spaces.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "gtm-037",
@@ -11611,12 +11758,15 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "数理逻辑",
+        "数学基础"
       ],
       "searchTitles": [
         "GTM 37",
         "Mathematical Logic",
-        "GTM037_Mathematical_Logic.pdf"
+        "GTM037_Mathematical_Logic.pdf",
+        "GTM037",
+        "GTM 第37卷"
       ],
       "preview": {
         "images": [
@@ -11634,9 +11784,6 @@
         "pageCount": 10,
         "sourcePageCount": 552
       },
-      "subcats": [
-        "analysis"
-      ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM037_Mathematical_Logic.pdf",
@@ -11645,11 +11792,11 @@
     },
     {
       "id": "gtm-039",
-      "title": "An Invitation to C∗-Algebras",
+      "title": "An Invitation to C*-Algebras",
       "author": "William Arveson",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第39卷：An Invitation to C∗-Algebras。作者：William Arveson。",
+      "desc": "Springer GTM 第 39 卷，William Arveson 著。C* 代数与算子理论入门。",
       "pages": 128,
       "size": "6.8 MB",
       "year": 1976,
@@ -11659,12 +11806,17 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "algebra"
+        "泛函分析",
+        "算子代数",
+        "C*代数",
+        "分析"
       ],
       "searchTitles": [
         "GTM 39",
         "An Invitation to C∗-Algebras",
-        "GTM039_An_Invitation_To_C_Algebras.pdf"
+        "GTM039_An_Invitation_To_C_Algebras.pdf",
+        "GTM039",
+        "GTM 第39卷"
       ],
       "preview": {
         "images": [
@@ -11683,21 +11835,22 @@
         "sourcePageCount": 128
       },
       "subcats": [
-        "algebra"
+        "analysis"
       ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM039_An_Invitation_To_C_Algebras.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM039_An_Invitation_To_C_Algebras.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "gtm-042",
       "title": "Linear Representations of Finite Groups",
-      "author": "Jean-Pierre Serre, Leonhard L. Scott",
+      "author": "Jean-Pierre Serre",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第42卷：Linear Representations of Finite Groups。作者：Jean-Pierre Serre, Leonhard L. Scott。",
+      "desc": "Springer GTM 第 42 卷，Jean-Pierre Serre 著，Leonard L. Scott 英译。书库的 GTM 合集中亦收有此书。",
       "pages": 180,
       "size": "5.4 MB",
       "year": 1977,
@@ -11707,12 +11860,18 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "algebra"
+        "有限群",
+        "表示论",
+        "Serre",
+        "代数"
       ],
       "searchTitles": [
         "GTM 42",
         "Linear Representations of Finite Groups",
-        "GTM042_Linear_Representations_Of_Finite_Groups.pdf"
+        "GTM042_Linear_Representations_Of_Finite_Groups.pdf",
+        "GTM042",
+        "GTM 第42卷",
+        "Leonard L. Scott"
       ],
       "preview": {
         "images": [
@@ -11737,7 +11896,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM042_Linear_Representations_Of_Finite_Groups.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM042_Linear_Representations_Of_Finite_Groups.pdf"
-      }
+      },
+      "subcat": "algebra"
     },
     {
       "id": "gtm-043",
@@ -11755,12 +11915,18 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "algebra"
+        "交换代数",
+        "点集拓扑",
+        "连续函数环",
+        "代数",
+        "几何与拓扑"
       ],
       "searchTitles": [
         "GTM 43",
         "Rings of Continuous Functions",
-        "GTM043_Rings_Of_Continuous_Functions.pdf"
+        "GTM043_Rings_Of_Continuous_Functions.pdf",
+        "GTM043",
+        "GTM 第43卷"
       ],
       "preview": {
         "images": [
@@ -11779,13 +11945,15 @@
         "sourcePageCount": 307
       },
       "subcats": [
-        "algebra"
+        "algebra",
+        "geometry-topology"
       ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM043_Rings_Of_Continuous_Functions.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM043_Rings_Of_Continuous_Functions.pdf"
-      }
+      },
+      "subcat": "algebra"
     },
     {
       "id": "gtm-044",
@@ -11803,12 +11971,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "algebra"
+        "代数几何",
+        "几何与拓扑",
+        "代数"
       ],
       "searchTitles": [
         "GTM 44",
         "Elementary Algebraic Geometry",
-        "GTM044_Elementary_Algebraic_Geometry.pdf"
+        "GTM044_Elementary_Algebraic_Geometry.pdf",
+        "GTM044",
+        "GTM 第44卷"
       ],
       "preview": {
         "images": [
@@ -11827,13 +11999,15 @@
         "sourcePageCount": 315
       },
       "subcats": [
+        "geometry-topology",
         "algebra"
       ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM044_Elementary_Algebraic_Geometry.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM044_Elementary_Algebraic_Geometry.pdf"
-      }
+      },
+      "subcat": "geometry-topology"
     },
     {
       "id": "gtm-048",
@@ -11851,12 +12025,17 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "微分几何",
+        "广义相对论",
+        "数学物理",
+        "几何与拓扑"
       ],
       "searchTitles": [
         "GTM 48",
         "General Relativity for Mathematicians",
-        "GTM048_General_Relativity_For_Mathematicians.pdf"
+        "GTM048_General_Relativity_For_Mathematicians.pdf",
+        "GTM048",
+        "GTM 第48卷"
       ],
       "preview": {
         "images": [
@@ -11875,13 +12054,18 @@
         "sourcePageCount": 301
       },
       "subcats": [
-        "analysis"
+        "geometry-topology"
       ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM048_General_Relativity_For_Mathematicians.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM048_General_Relativity_For_Mathematicians.pdf"
-      }
+      },
+      "subcat": "geometry-topology",
+      "cats": [
+        "university-math",
+        "university-physics"
+      ]
     },
     {
       "id": "gtm-049",
@@ -11899,12 +12083,17 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "geometry-topology"
+        "线性几何",
+        "线性代数",
+        "几何与拓扑",
+        "代数"
       ],
       "searchTitles": [
         "GTM 49",
         "Linear Geometry",
-        "GTM049_Linear_Geometry.pdf"
+        "GTM049_Linear_Geometry.pdf",
+        "GTM049",
+        "GTM 第49卷"
       ],
       "preview": {
         "images": [
@@ -11923,13 +12112,15 @@
         "sourcePageCount": 105
       },
       "subcats": [
-        "geometry-topology"
+        "geometry-topology",
+        "algebra"
       ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM049_Linear_Geometry.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM049_Linear_Geometry.pdf"
-      }
+      },
+      "subcat": "geometry-topology"
     },
     {
       "id": "gtm-050",
@@ -11947,12 +12138,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "algebra"
+        "代数数论",
+        "费马大定理",
+        "代数"
       ],
       "searchTitles": [
         "GTM 50",
         "Fermat's Last Theorem: A Genetic Introduction to Algebraic Number Theory",
-        "GTM050_Fermat_S_Last_Theorem_A_Genetic_Introduction_To.pdf"
+        "GTM050_Fermat_S_Last_Theorem_A_Genetic_Introduction_To.pdf",
+        "GTM050",
+        "GTM 第50卷"
       ],
       "preview": {
         "images": [
@@ -11977,7 +12172,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM050_Fermat_S_Last_Theorem_A_Genetic_Introduction_To.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM050_Fermat_S_Last_Theorem_A_Genetic_Introduction_To.pdf"
-      }
+      },
+      "subcat": "algebra"
     },
     {
       "id": "gtm-052",
@@ -11995,12 +12191,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "algebra"
+        "代数几何",
+        "几何与拓扑",
+        "代数"
       ],
       "searchTitles": [
         "GTM 52",
         "Algebraic Geometry",
-        "GTM052_Algebraic_Geometry.pdf"
+        "GTM052_Algebraic_Geometry.pdf",
+        "GTM052",
+        "GTM 第52卷"
       ],
       "preview": {
         "images": [
@@ -12019,36 +12219,44 @@
         "sourcePageCount": 514
       },
       "subcats": [
+        "geometry-topology",
         "algebra"
       ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM052_Algebraic_Geometry.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/d5396cbce206c174e9bc3baf83e3d8ab0be155aa/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM052_Algebraic_Geometry.pdf"
-      }
+      },
+      "subcat": "geometry-topology"
     },
     {
       "id": "gtm-054",
-      "title": "Combinatorics with Emphasis on the Theory of Graphs",
-      "author": "Mark E. Watkins, Jack E. Graver",
+      "title": "Graph Theory and Combinatorics",
+      "author": "Robin J. Wilson（编）",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第54卷：Combinatorics with Emphasis on the Theory of Graphs。作者：Mark E. Watkins, Jack E. Graver。",
+      "desc": "Pitman 的 Research Notes in Mathematics 第 34 卷，Robin J. Wilson 编。原上传文件名标作 GTM 054，扉页与版权页所载为本书。",
       "pages": 155,
       "size": "98.1 MB",
-      "year": 1977,
+      "year": 1979,
       "format": "PDF",
       "bytes": 98069309,
       "tags": [
-        "GTM",
-        "Springer",
-        "研究生教材",
-        "analysis"
+        "组合数学",
+        "图论",
+        "离散数学",
+        "Pitman 数学研究笔记",
+        "论文集"
       ],
       "searchTitles": [
         "GTM 54",
         "Combinatorics with Emphasis on the Theory of Graphs",
-        "GTM054_Combinatorics_With_Emphasis_On_The_Theory_Of_Graphs.pdf"
+        "GTM054_Combinatorics_With_Emphasis_On_The_Theory_Of_Graphs.pdf",
+        "GTM054",
+        "GTM 第54卷",
+        "R. J. Wilson",
+        "Pitman Research Notes in Mathematics 34",
+        "图论与组合数学"
       ],
       "preview": {
         "images": [
@@ -12066,9 +12274,6 @@
         "pageCount": 10,
         "sourcePageCount": 155
       },
-      "subcats": [
-        "analysis"
-      ],
       "ownerAccess": {
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/daeda06160896e310b2587b74fec22d8d8bf8ddc/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM054_Combinatorics_With_Emphasis_On_The_Theory_Of_Graphs.pdf",
@@ -12091,12 +12296,16 @@
         "GTM",
         "Springer",
         "研究生教材",
-        "analysis"
+        "算子理论",
+        "泛函分析",
+        "分析"
       ],
       "searchTitles": [
         "GTM 55",
         "Introduction to Operator Theory I: Elements of Functional Analysis",
-        "GTM055_Introduction_To_Operator_Theory_I_Elements_Of_Functional.pdf"
+        "GTM055_Introduction_To_Operator_Theory_I_Elements_Of_Functional.pdf",
+        "GTM055",
+        "GTM 第55卷"
       ],
       "preview": {
         "images": [
@@ -12121,24 +12330,27 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/daeda06160896e310b2587b74fec22d8d8bf8ddc/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM055_Introduction_To_Operator_Theory_I_Elements_Of_Functional.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/daeda06160896e310b2587b74fec22d8d8bf8ddc/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/GTM%E7%B3%BB%E5%88%97/GTM055_Introduction_To_Operator_Theory_I_Elements_Of_Functional.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "p101-001",
-      "title": "数学分析（上册）",
-      "author": "楼红卫、杨家忠、梅加强",
+      "title": "数学分析（上册·楼红卫）",
+      "author": "楼红卫",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：数学分析（上册）。作者：楼红卫、杨家忠、梅加强。",
+      "desc": "楼红卫编著，高等教育出版社，2022 年第一版。「基础学科拔尖学生培养计划配套教材·数学专业系列」，ISBN 978-7-04-058873-6。",
       "pages": 377,
       "size": "58.0 MB",
-      "year": 2025,
+      "year": 2022,
       "format": "PDF",
       "bytes": 58009377,
       "tags": [
         "101计划",
-        "核心教材",
-        "数学"
+        "数学分析",
+        "微积分",
+        "配套参考书",
+        "拔尖计划教材"
       ],
       "searchTitles": [
         "101计划 数学分析（上册）",
@@ -12173,10 +12385,10 @@
     {
       "id": "p101-002",
       "title": "数学分析（中册）",
-      "author": "楼红卫、杨家忠、梅加强",
+      "author": "杨家忠、梅加强、楼红卫",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：数学分析（中册）。作者：楼红卫、杨家忠、梅加强。",
+      "desc": "数学「101计划」教材。杨家忠、梅加强、楼红卫编著，内容包括 Riemann 积分、数项级数和函数项级数等。",
       "pages": 331,
       "size": "37.2 MB",
       "year": 2025,
@@ -12185,7 +12397,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "数学分析",
+        "微积分"
       ],
       "searchTitles": [
         "101计划 数学分析（中册）",
@@ -12232,7 +12445,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "数学分析",
+        "微积分"
       ],
       "searchTitles": [
         "101计划 数学分析（下册）",
@@ -12279,7 +12493,7 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "复分析"
       ],
       "searchTitles": [
         "101计划 基础复分析",
@@ -12326,7 +12540,7 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "代数学"
       ],
       "searchTitles": [
         "101计划 代数学（一）",
@@ -12373,7 +12587,7 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "代数学"
       ],
       "searchTitles": [
         "101计划 代数学（二）",
@@ -12420,7 +12634,7 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "代数学"
       ],
       "searchTitles": [
         "101计划 代数学（三）",
@@ -12467,7 +12681,7 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "代数学"
       ],
       "searchTitles": [
         "101计划 代数学（四）",
@@ -12514,7 +12728,7 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "代数学"
       ],
       "searchTitles": [
         "101计划 代数学（五）",
@@ -12561,7 +12775,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "实分析",
+        "测度论"
       ],
       "searchTitles": [
         "101计划 实变函数",
@@ -12608,7 +12823,7 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "微分几何"
       ],
       "searchTitles": [
         "101计划 微分几何",
@@ -12655,7 +12870,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "偏微分方程",
+        "数学物理"
       ],
       "searchTitles": [
         "101计划 数学物理方程",
@@ -12684,8 +12900,10 @@
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-013_%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E7%A8%8B.pdf"
       },
       "subcats": [
-        "analysis"
-      ]
+        "analysis",
+        "applied-math"
+      ],
+      "subcat": "analysis"
     },
     {
       "id": "p101-014",
@@ -12702,7 +12920,7 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "数理统计"
       ],
       "searchTitles": [
         "101计划 数理统计",
@@ -12751,7 +12969,7 @@
         "机器学习",
         "零基础",
         "Python",
-        "中文版",
+        "中文教材",
         "从零实现"
       ],
       "searchTitles": [
@@ -12803,7 +13021,7 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "泛函分析"
       ],
       "searchTitles": [
         "101计划 泛函分析",
@@ -12850,7 +13068,7 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "最优化"
       ],
       "searchTitles": [
         "101计划 最优化方法与理论",
@@ -12897,12 +13115,15 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "拓扑学",
+        "领军资料",
+        "几何与拓扑"
       ],
       "searchTitles": [
         "101计划 基础拓扑学及应用",
         "基础拓扑学及应用",
-        "P101-016_基础拓扑学及应用.pdf"
+        "P101-016_基础拓扑学及应用.pdf",
+        "基础拓扑学及应用(1)(1)"
       ],
       "preview": {
         "images": [
@@ -12944,7 +13165,7 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "概率论"
       ],
       "searchTitles": [
         "101计划 概率论（下册）",
@@ -12991,7 +13212,7 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数学"
+        "数论"
       ],
       "searchTitles": [
         "101计划 数论基础",
@@ -13025,20 +13246,20 @@
     },
     {
       "id": "p101-020",
-      "title": "微分方程Ⅱ",
+      "title": "偏微分方程",
       "author": "周蜀林",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：微分方程Ⅱ。作者：周蜀林。",
+      "desc": "周蜀林编著，北京大学出版社，2005 年第一版，所藏本为 2008 年重印。「北京大学数学教学系列丛书」，ISBN 978-7-301-08529-5。",
       "pages": 130,
       "size": "23.6 MB",
-      "year": 2025,
+      "year": 2005,
       "format": "PDF",
       "bytes": 23632361,
       "tags": [
         "101计划",
-        "核心教材",
-        "数学"
+        "配套参考书",
+        "偏微分方程"
       ],
       "searchTitles": [
         "101计划 微分方程Ⅱ",
@@ -13072,7 +13293,7 @@
     },
     {
       "id": "p101-101",
-      "title": "力学",
+      "title": "力学（张汉壮等著）",
       "author": "张汉壮、纪文宇、王鑫、王磊、张涵",
       "cat": "university-physics",
       "catName": "大学物理",
@@ -13085,7 +13306,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "物理"
+        "普通物理",
+        "力学"
       ],
       "searchTitles": [
         "101计划 力学",
@@ -13116,25 +13338,27 @@
     },
     {
       "id": "p101-102",
-      "title": "力学",
+      "title": "力学（第三版）",
       "author": "郑永令、贾起民、方小敏、蒋最敏",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：力学。作者：郑永令、贾起民、方小敏、蒋最敏。",
+      "desc": "郑永令等著，高等教育出版社，2018 年第三版。ISBN 978-7-04-049771-7。",
       "pages": 438,
       "size": "59.5 MB",
-      "year": 2025,
+      "year": 2018,
       "format": "PDF",
       "bytes": 59461747,
       "tags": [
         "101计划",
-        "核心教材",
-        "物理"
+        "普通物理",
+        "力学",
+        "配套参考书"
       ],
       "searchTitles": [
         "101计划 力学",
         "力学",
-        "P101-102_力学.pdf"
+        "P101-102_力学.pdf",
+        "力学（郑永令等著）"
       ],
       "preview": {
         "images": [
@@ -13160,25 +13384,27 @@
     },
     {
       "id": "p101-103",
-      "title": "热学",
+      "title": "热学基础教程",
       "author": "宋峰",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：热学。作者：宋峰。",
+      "desc": "宋峰编著，科学出版社，2023 年。面向本科热学、高中物理竞赛及强基备考。ISBN 978-7-03-075242-0。",
       "pages": 287,
       "size": "46.4 MB",
-      "year": 2025,
+      "year": 2023,
       "format": "PDF",
       "bytes": 46389667,
       "tags": [
         "101计划",
-        "核心教材",
-        "物理"
+        "普通物理",
+        "热学",
+        "配套参考书"
       ],
       "searchTitles": [
         "101计划 热学",
         "热学",
-        "P101-103_热学.pdf"
+        "P101-103_热学.pdf",
+        "热学（宋峰著）"
       ],
       "preview": {
         "images": [
@@ -13200,29 +13426,35 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-103_%E7%83%AD%E5%AD%A6.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-103_%E7%83%AD%E5%AD%A6.pdf"
-      }
+      },
+      "cats": [
+        "university-physics",
+        "high-school-physics-competition"
+      ]
     },
     {
       "id": "p101-104",
-      "title": "热学",
+      "title": "大学物理通用教程·热学",
       "author": "刘玉鑫",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：热学。作者：刘玉鑫。",
+      "desc": "刘玉鑫著，北京大学出版社，2002 年第一版。ISBN 7-301-04590-5。",
       "pages": 246,
       "size": "7.8 MB",
-      "year": 2025,
+      "year": 2002,
       "format": "PDF",
       "bytes": 7834403,
       "tags": [
         "101计划",
-        "核心教材",
-        "物理"
+        "普通物理",
+        "热学",
+        "配套参考书"
       ],
       "searchTitles": [
         "101计划 热学",
         "热学",
-        "P101-104_热学.pdf"
+        "P101-104_热学.pdf",
+        "热学（刘玉鑫著）"
       ],
       "preview": {
         "images": [
@@ -13249,19 +13481,21 @@
     {
       "id": "p101-106",
       "title": "光学",
-      "author": "钱列加、赵福利",
+      "author": "钱列加",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：光学。作者：钱列加、赵福利。",
+      "desc": "钱列加主编，高等教育出版社，2024 年第一版，所藏本为 2025 年重印。「基础学科拔尖学生培养计划配套教材·物理学专业系列」，ISBN 978-7-04-062196-9。",
       "pages": 320,
       "size": "99.4 MB",
-      "year": 2025,
+      "year": 2024,
       "format": "PDF",
       "bytes": 99402086,
       "tags": [
         "101计划",
-        "核心教材",
-        "物理"
+        "普通物理",
+        "光学",
+        "配套参考书",
+        "拔尖计划教材"
       ],
       "searchTitles": [
         "101计划 光学",
@@ -13298,7 +13532,9 @@
         "C++",
         "算法与数据结构",
         "完整题解",
-        "全书修订稿"
+        "全书修订稿",
+        "数据结构",
+        "算法竞赛"
       ],
       "searchTitles": [
         "信息学竞赛讲义",
@@ -13337,7 +13573,13 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/8deb7f1e5b1c505230c671586b7177fbff5fa8ef/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/8deb7f1e5b1c505230c671586b7177fbff5fa8ef/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf"
-      }
+      },
+      "subcat": "ic-basics",
+      "subcats": [
+        "ic-basics",
+        "ic-data-structures",
+        "ic-advanced"
+      ]
     },
     {
       "id": "psychology-economics-finance-management",
@@ -13396,20 +13638,21 @@
     },
     {
       "id": "p101-105",
-      "title": "电磁学",
+      "title": "电磁学与电动力学（上册·第二版）",
       "author": "胡友秋",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：电磁学。作者：胡友秋。",
+      "desc": "胡友秋等编著，科学出版社，2014 年第二版。上册讲电磁场的性质及物质中的电磁场，ISBN 978-7-03-041175-4。",
       "pages": 330,
       "size": "30.2 MB",
-      "year": 2025,
+      "year": 2014,
       "format": "PDF",
       "bytes": 30201733,
       "tags": [
         "101计划",
-        "核心教材",
-        "物理"
+        "普通物理",
+        "电磁学",
+        "配套参考书"
       ],
       "searchTitles": [
         "101计划 电磁学",
@@ -13444,16 +13687,17 @@
       "author": "刘玉鑫",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：原子物理学。作者：刘玉鑫。",
+      "desc": "刘玉鑫编著，高等教育出版社，2024 年。物理学「101计划」核心教材，ISBN 978-7-04-062734-3。",
       "pages": 443,
       "size": "81.1 MB",
-      "year": 2025,
+      "year": 2024,
       "format": "PDF",
       "bytes": 81120762,
       "tags": [
         "101计划",
         "核心教材",
-        "物理"
+        "普通物理",
+        "原子物理"
       ],
       "searchTitles": [
         "101计划 原子物理学",
@@ -13497,7 +13741,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "物理"
+        "四大力学",
+        "量子力学"
       ],
       "searchTitles": [
         "101计划 量子力学",
@@ -13541,7 +13786,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "物理"
+        "四大力学",
+        "理论力学"
       ],
       "searchTitles": [
         "101计划 理论力学",
@@ -13585,7 +13831,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "物理"
+        "四大力学",
+        "电动力学"
       ],
       "searchTitles": [
         "101计划 电动力学",
@@ -13629,7 +13876,7 @@
       "tags": [
         "101计划",
         "核心教材",
-        "物理"
+        "固体物理"
       ],
       "searchTitles": [
         "101计划 固体物理学",
@@ -13673,7 +13920,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "物理"
+        "计算物理",
+        "数值方法"
       ],
       "searchTitles": [
         "101计划 计算物理学",
@@ -13700,7 +13948,15 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/e5041a9321dddecaab759f61279c79c1f75c1159/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-114_%E8%AE%A1%E7%AE%97%E7%89%A9%E7%90%86%E5%AD%A6.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/e5041a9321dddecaab759f61279c79c1f75c1159/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-114_%E8%AE%A1%E7%AE%97%E7%89%A9%E7%90%86%E5%AD%A6.pdf"
-      }
+      },
+      "cats": [
+        "university-physics",
+        "university-math"
+      ],
+      "subcat": "applied-math",
+      "subcats": [
+        "applied-math"
+      ]
     },
     {
       "id": "p101-115",
@@ -13717,7 +13973,7 @@
       "tags": [
         "101计划",
         "核心教材",
-        "物理"
+        "大学物理实验"
       ],
       "searchTitles": [
         "101计划 大学物理实验（第一册）",
@@ -13761,7 +14017,7 @@
       "tags": [
         "101计划",
         "核心教材",
-        "物理"
+        "大学物理实验"
       ],
       "searchTitles": [
         "101计划 大学物理实验（第二册）",
@@ -13805,7 +14061,7 @@
       "tags": [
         "101计划",
         "核心教材",
-        "物理"
+        "大学物理实验"
       ],
       "searchTitles": [
         "101计划 大学物理实验（第三册）",
@@ -13840,16 +14096,17 @@
       "author": "刘川",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：热力学与统计物理。作者：刘川。",
+      "desc": "刘川编著，北京大学出版社，2022 年。收录于「21世纪物理规划教材·基础课系列」，ISBN 978-7-301-32855-2。",
       "pages": 247,
       "size": "19.9 MB",
-      "year": 2025,
+      "year": 2022,
       "format": "PDF",
       "bytes": 19947239,
       "tags": [
         "101计划",
-        "核心教材",
-        "物理"
+        "四大力学",
+        "热力学与统计物理",
+        "配套参考书"
       ],
       "searchTitles": [
         "101计划 热力学与统计物理",
@@ -13893,7 +14150,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "物理"
+        "数学物理",
+        "数学物理方法"
       ],
       "searchTitles": [
         "101计划 数学物理方法",
@@ -13920,7 +14178,15 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/e674ac3878383c43080438958005df32a309441d/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-113_%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/e674ac3878383c43080438958005df32a309441d/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-113_%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95.pdf"
-      }
+      },
+      "cats": [
+        "university-physics",
+        "university-math"
+      ],
+      "subcat": "applied-math",
+      "subcats": [
+        "applied-math"
+      ]
     }
   ],
   "subcategories": [
@@ -14043,7 +14309,15 @@
     "普物": "普通物理",
     "大物": "普通物理",
     "热学与统计物理": "热力学与统计物理",
-    "热统": "热力学与统计物理"
+    "热统": "热力学与统计物理",
+    "analysis": "分析",
+    "algebra": "代数",
+    "geometry-topology": "几何与拓扑",
+    "probability-statistics": "概率与统计",
+    "applied-math": "应用数学",
+    "101计划核心教材": "101计划",
+    "数学基础课": "数学核心基础课",
+    "Rudin": "Rudin 教材"
   },
   "tagGroups": [
     {
@@ -14090,7 +14364,7 @@
         "钟玉泉",
         "全国大学生数学竞赛丛书",
         "余志坤",
-        "101计划核心教材",
+        "101计划",
         "Serre",
         "樊启斌",
         "程稼夫",
@@ -14098,7 +14372,23 @@
         "江四喜",
         "中学物理奥赛辅导",
         "樱井纯",
-        "津巴多"
+        "津巴多",
+        "数学核心基础课",
+        "北京大学",
+        "CCF",
+        "OI Wiki",
+        "Trefethen",
+        "Brezis",
+        "Hirsch",
+        "Smale",
+        "Sauer",
+        "Jost",
+        "Tao",
+        "刘汝佳",
+        "李煜东",
+        "秋叶拓哉",
+        "Pitman 数学研究笔记",
+        "拔尖计划教材"
       ]
     },
     {
@@ -14106,7 +14396,6 @@
       "tags": [
         "同源资料合订",
         "高中数学讲义",
-        "手写讲义",
         "系统讲义",
         "完整题解",
         "课内总结",
@@ -14137,7 +14426,6 @@
         "英文原版",
         "中文教材",
         "第三版",
-        "第三版修订本",
         "工具书",
         "数学工具书",
         "随身带",
@@ -14161,7 +14449,15 @@
         "研究论文",
         "CC BY-NC 4.0",
         "中英双语",
-        "A4打印"
+        "A4打印",
+        "核心教材",
+        "竞赛大纲",
+        "资源索引",
+        "全书修订稿",
+        "大学物理实验",
+        "三册合订",
+        "配套参考书",
+        "论文集"
       ]
     }
   ]

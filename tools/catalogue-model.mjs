@@ -10,7 +10,7 @@ function searchIndex(fields) {
 
 const hasTerm = (index, term) => index.text.includes(term) || index.compact.includes(term.replaceAll(' ', ''));
 
-export function createCatalogueModel(data) {
+export function createCatalogueModel(data, studyEditions = new Map()) {
   const categories = new Map(data.categories.map(c => [c.id, c.name]));
   const categoryTerms = new Map(data.categories.map(c => [c.id, [c.name, ...(c.searchNames || [])]]));
   const groups = new Map((data.categoryGroups || []).filter(g => g.id).map(g => [g.id, g]));
@@ -34,11 +34,39 @@ export function createCatalogueModel(data) {
   const inGroup = (b, group) => catsOf(b).some(cat => group.ids.includes(cat));
   const records = new WeakMap();
   function indexOf(book) {
-    if (!records.has(book)) records.set(book, searchIndex([
-      book.title, book.author, ...(book.searchTitles || []), ...tagsOf(book).flatMap(namesOfTag),
-      ...catsOf(book).flatMap(cat => categoryTerms.get(cat) || []), ...subsOf(book).map(id => branchNames.get(id))
-    ]));
+    if (!records.has(book)) {
+      const subjects = [...catsOf(book).flatMap(cat => categoryTerms.get(cat) || []),
+        ...subsOf(book).map(id => branchNames.get(id)), ...[...groups.values()].filter(g => inGroup(book,g)).map(g => g.name)];
+      const primary = [...(categoryTerms.get(book.cat) || []), branchNames.get(book.subcat),
+        ...[...groups.values()].filter(group => group.ids.includes(book.cat)).map(group => group.name)];
+      const filenames = (book.searchTitles || []).map(fold);
+      const editionNames = (studyEditions.get(book.id) || []).map(edition => edition.title);
+      const tags = tagsOf(book).flatMap(namesOfTag);
+      const title = fold(book.title), author = fold(book.author);
+      records.set(book, {
+        all: searchIndex([title, author, ...filenames, ...tags, ...subjects, ...editionNames]),
+        title, author, filenames, primary:searchIndex(primary), subjects:searchIndex(subjects), tags:searchIndex(tags),
+        editions:searchIndex(editionNames)
+      });
+    }
     return records.get(book);
+  }
+
+  // Keep secondary mentions searchable, while putting the named book or subject first.
+  function relevanceFor(query) {
+    const phrase = fold(query);
+    return book => {
+      const record = indexOf(book);
+      if (record.title === phrase) return 10;
+      if (record.title.includes(phrase)) return 9;
+      if (record.author.includes(phrase)) return 8;
+      if (record.filenames.includes(phrase)) return 7;
+      if (hasTerm(record.primary, phrase)) return 6;
+      if (hasTerm(record.subjects, phrase)) return 5;
+      if (hasTerm(record.tags, phrase)) return 4;
+      if (hasTerm(record.editions, phrase)) return 3;
+      return 0;
+    };
   }
 
   const normalizeState = input => {
@@ -64,7 +92,7 @@ export function createCatalogueModel(data) {
       if (s.subcat && !subsOf(book).includes(s.subcat)) return false;
       if (!ignoreTag && s.tag && !tagsOf(book).includes(s.tag)) return false;
       if (s.format !== 'all' && book.format.toLowerCase() !== s.format) return false;
-      return !terms.length || terms.every(choices => choices.some(term => hasTerm(indexOf(book), term)));
+      return !terms.length || terms.every(choices => choices.some(term => hasTerm(indexOf(book).all, term)));
     };
   }
 
@@ -87,5 +115,5 @@ export function createCatalogueModel(data) {
         .sort((a,b) => b.count - a.count || a.tag.localeCompare(b.tag, 'zh-CN'))
     })).filter(g => g.tags.length);
   }
-  return {categories, groups, subcategories, normalizeState, filterFor, matches:(b, s, options) => filterFor(s, options)(b), tagGroups, tagsOf, inGroup};
+  return {categories, groups, subcategories, normalizeState, filterFor, relevanceFor, matches:(b, s, options) => filterFor(s, options)(b), tagGroups, tagsOf, inGroup};
 }

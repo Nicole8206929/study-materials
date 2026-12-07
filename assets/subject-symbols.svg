@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 28" fill="none" stroke="#000" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+  <g><path d="m3 23 9-19 13 19H3Z"/><path d="m8 13 10 4-6-13M8 13l-5 10 15-6 7 6"/><circle cx="18" cy="17" r="1.5" fill="#000"/></g>
+  <g transform="translate(28)"><circle cx="14" cy="14" r="1.6" fill="#000"/><ellipse cx="14" cy="14" rx="12" ry="4.7" transform="rotate(-30 14 14)"/><ellipse cx="14" cy="14" rx="12" ry="4.7" transform="rotate(30 14 14)"/><ellipse cx="14" cy="14" rx="4.7" ry="12"/></g>
+  <g transform="translate(56)"><rect x="3" y="4.5" width="22" height="16" rx="2"/><path d="m7 10 3 3-3 3m6 0h5m-8 8h8m-4-3.5V24"/></g>
+  <g transform="translate(84)"><path d="M3 6.5q6.5-1 11 3 4.5-4 11-3v15q-6.5-1-11 2.8-4.5-3.8-11-2.8Zm11 3v14.8M6.5 11q2.5 0 4.2 1.2m6.6 0q1.8-1.2 4.2-1.2M6.5 15q2.5 0 4.2 1.2"/></g>
+  <g transform="translate(112)"><path d="M3 24h22M4.5 21v-5.5h4V21m3.5 0V12h4v9m3.5 0V8h4v13M4 11l7.5-5 4 1.5L22 3.5"/></g>
+</svg>

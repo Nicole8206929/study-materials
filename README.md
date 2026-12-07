@@ -20,7 +20,7 @@
 | [语言与心理](https://nicole8206929.github.io/study-materials/?group=humanities) | [英语](https://nicole8206929.github.io/study-materials/?cat=english)、[心理](https://nicole8206929.github.io/study-materials/?cat=psych) |
 | [经济与管理](https://nicole8206929.github.io/study-materials/?group=business) | [经济](https://nicole8206929.github.io/study-materials/?cat=econ)、[金融](https://nicole8206929.github.io/study-materials/?cat=finance) |
 
-默认按分类分段显示，标题旁列出该段的书目数。进入分类后可继续搜索书名、作者或主题词。需要译排或参考答案时，可切到「学习版」。手机浏览器可将当前筛选结果存为书签。
+书架默认按分类分段，每次显示 24 份，分段标题旁列出这一类的总数。搜索会查找当前筛选范围内的全部资料，包括尚未显示的书卡。输入学习版标题也能找到所属书目，在学习版较多的书卡里还可以按标题或覆盖范围查找附件。手机浏览器可将当前筛选结果存为书签。
 
 ## 上传并自动分类
 
