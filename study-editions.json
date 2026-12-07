@@ -6585,13 +6585,13 @@
     ],
     "ai-rl": [
       {
-        "title": "《强化学习导论》第二版 · 第 1–6 章中文转译",
+        "title": "《强化学习导论》第二版 · 第 1–7 章中文转译",
         "sample": false,
-        "scope": "第二版第 1–6 章与第一部分导读（印刷页 1–140），保留编号图、公式、示例、算法及书目说明。共 84 道原号习题详解，附随机游走、赛车与有风网格的可复算实验。 重排 99 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a3195ccd326ae519043d4bc537581c0dd6193420/latex-editions/2026-12-07-sutton-barto-temporal-difference/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a3195ccd326ae519043d4bc537581c0dd6193420/latex-editions/2026-12-07-sutton-barto-temporal-difference/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a3195ccd326ae519043d4bc537581c0dd6193420/latex-editions/2026-12-07-sutton-barto-temporal-difference/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a3195ccd326ae519043d4bc537581c0dd6193420/latex-editions/2026-12-07-sutton-barto-temporal-difference/original-and-edition.pdf"
+        "scope": "第二版第 1–7 章与第一部分导读（印刷页 1–158），保留编号图、公式、示例、算法及书目说明。共 95 道原号习题详解，附随机游走、赛车、有风网格和多步学习的可复算实验。 重排 111 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/84829a900f64a4db7edc9f93ee0115cb1f39abe5/latex-editions/2026-12-07-sutton-barto-n-step-bootstrapping/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/84829a900f64a4db7edc9f93ee0115cb1f39abe5/latex-editions/2026-12-07-sutton-barto-n-step-bootstrapping/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/84829a900f64a4db7edc9f93ee0115cb1f39abe5/latex-editions/2026-12-07-sutton-barto-n-step-bootstrapping/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/84829a900f64a4db7edc9f93ee0115cb1f39abe5/latex-editions/2026-12-07-sutton-barto-n-step-bootstrapping/original-and-edition.pdf"
       }
     ],
     "p101-009": [
