@@ -3957,14 +3957,14 @@
     ],
     "qf-mathfinance": [
       {
-        "title": "Capiński《金融数学》 · 中文连续版至 9.1.1",
-        "scope": "第 9 章章首、9.1.1 Delta 对冲、命题 9.1、情景表和练习 9.1–9.4。",
+        "title": "Capiński《金融数学》 · 中文连续版至 9.1.2",
+        "scope": "9.1.2 五项希腊字母敏感度、偏微分方程、练习 9.5–9.6。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/32d067471a2d8533cca822daa81b72ca87333307/latex-editions/2026-12-07-capinski-through-section-9.1.1-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/32d067471a2d8533cca822daa81b72ca87333307/latex-editions/2026-12-07-capinski-through-section-9.1.1-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/32d067471a2d8533cca822daa81b72ca87333307/latex-editions/2026-12-07-capinski-through-section-9.1.1-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/32d067471a2d8533cca822daa81b72ca87333307/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/32d067471a2d8533cca822daa81b72ca87333307/latex-editions/2026-12-07-capinski-through-section-9.1.1-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2fa920c2044e1c2d7d71e3fb21f963bb4c461112/latex-editions/2026-12-07-capinski-through-section-9.1.2-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2fa920c2044e1c2d7d71e3fb21f963bb4c461112/latex-editions/2026-12-07-capinski-through-section-9.1.2-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2fa920c2044e1c2d7d71e3fb21f963bb4c461112/latex-editions/2026-12-07-capinski-through-section-9.1.2-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/2fa920c2044e1c2d7d71e3fb21f963bb4c461112/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2fa920c2044e1c2d7d71e3fb21f963bb4c461112/latex-editions/2026-12-07-capinski-through-section-9.1.2-continuous/answers.pdf"
       },
       {
         "title": "金融数学：金融工程导论 · 第 1 章 1.1 基本概念和假设",
@@ -6294,14 +6294,14 @@
     ],
     "bd-8395f525eab9": [
       {
-        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版至 5.2",
-        "scope": "5.2 质点动力学、例 5.6–5.12、十幅原图、讨论 Q5.4–Q5.7 与习题至 5.7。",
+        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版至 5.3",
+        "scope": "5.3 摩擦力、动静摩擦与流体终端速率、六道例题，讨论和习题至 Q5.11、5.10。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b7e9c64ad94eff7643e3783bb4708d3bc2c74aa2/latex-editions/2026-12-07-young-freedman-13e-through-section-5.2-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b7e9c64ad94eff7643e3783bb4708d3bc2c74aa2/latex-editions/2026-12-07-young-freedman-13e-through-section-5.2-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b7e9c64ad94eff7643e3783bb4708d3bc2c74aa2/latex-editions/2026-12-07-young-freedman-13e-through-section-5.2-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/b7e9c64ad94eff7643e3783bb4708d3bc2c74aa2/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b7e9c64ad94eff7643e3783bb4708d3bc2c74aa2/latex-editions/2026-12-07-young-freedman-13e-through-section-5.2-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2fa920c2044e1c2d7d71e3fb21f963bb4c461112/latex-editions/2026-12-07-young-freedman-13e-through-section-5.3-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2fa920c2044e1c2d7d71e3fb21f963bb4c461112/latex-editions/2026-12-07-young-freedman-13e-through-section-5.3-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2fa920c2044e1c2d7d71e3fb21f963bb4c461112/latex-editions/2026-12-07-young-freedman-13e-through-section-5.3-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/2fa920c2044e1c2d7d71e3fb21f963bb4c461112/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2fa920c2044e1c2d7d71e3fb21f963bb4c461112/latex-editions/2026-12-07-young-freedman-13e-through-section-5.3-continuous/answers.pdf"
       },
       {
         "title": "Young–Freedman《大学物理学（含近代物理）》第 13 版 · 1.1–1.3",
