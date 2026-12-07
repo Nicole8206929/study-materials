@@ -6636,13 +6636,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 2 章中文转译",
+        "title": "《动手学深度学习》· 前言至第 3.1 节中文转译",
         "sample": false,
-        "scope": "前言、安装、符号及第 1–2 章，正文至印刷页 81。独立题解覆盖 52 道原题，附张量、线性代数、自动微分及概率的复算。 中文正文 54 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/0e4b1f157f3ec80fc7070b7a2bd327edb67e6021/latex-editions/2026-12-07-d2l-preliminaries-complete/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/0e4b1f157f3ec80fc7070b7a2bd327edb67e6021/latex-editions/2026-12-07-d2l-preliminaries-complete/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/0e4b1f157f3ec80fc7070b7a2bd327edb67e6021/latex-editions/2026-12-07-d2l-preliminaries-complete/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/0e4b1f157f3ec80fc7070b7a2bd327edb67e6021/latex-editions/2026-12-07-d2l-preliminaries-complete/original-and-edition.pdf"
+        "scope": "前言、第 1–2 章及第 3.1 节线性回归。独立题解覆盖 60 道原题，含线性回归的原题小问。 中文正文 61 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/547e42128978c96bf71ca7fd093687c181610e05/latex-editions/2026-12-07-d2l-linear-regression/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/547e42128978c96bf71ca7fd093687c181610e05/latex-editions/2026-12-07-d2l-linear-regression/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/547e42128978c96bf71ca7fd093687c181610e05/latex-editions/2026-12-07-d2l-linear-regression/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/547e42128978c96bf71ca7fd093687c181610e05/latex-editions/2026-12-07-d2l-linear-regression/original-and-edition.pdf"
       }
     ],
     "p101-015": [
