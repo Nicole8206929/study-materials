@@ -6636,13 +6636,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 第 1 章及第 2.1–2.2 节中文转译",
+        "title": "《动手学深度学习》· 前言至第 2.3 节中文转译",
         "sample": false,
-        "scope": "第 1 章和第 2.1–2.2 节，原书印刷页 1–41 的相应段落。保留原号和 PyTorch 示例，独立题解覆盖 11 道原题。 中文正文 22 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5b8d763c0f5bef7d43672cf8c45fa27bcb3941b7/latex-editions/2026-12-07-d2l-tensors-and-data/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5b8d763c0f5bef7d43672cf8c45fa27bcb3941b7/latex-editions/2026-12-07-d2l-tensors-and-data/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5b8d763c0f5bef7d43672cf8c45fa27bcb3941b7/latex-editions/2026-12-07-d2l-tensors-and-data/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5b8d763c0f5bef7d43672cf8c45fa27bcb3941b7/latex-editions/2026-12-07-d2l-tensors-and-data/original-and-edition.pdf"
+        "scope": "前言、安装、符号、第 1 章及第 2.1–2.3 节。正文保留原号、公式和 PyTorch 示例。独立题解共 26 道，附原数据与矩阵运算的复算结果。 中文正文 39 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8a6069ffed7e43de8bed8adcaee2da504c81deae/latex-editions/2026-12-07-d2l-front-matter-and-linear-algebra/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8a6069ffed7e43de8bed8adcaee2da504c81deae/latex-editions/2026-12-07-d2l-front-matter-and-linear-algebra/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8a6069ffed7e43de8bed8adcaee2da504c81deae/latex-editions/2026-12-07-d2l-front-matter-and-linear-algebra/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8a6069ffed7e43de8bed8adcaee2da504c81deae/latex-editions/2026-12-07-d2l-front-matter-and-linear-algebra/original-and-edition.pdf"
       }
     ],
     "p101-015": [
