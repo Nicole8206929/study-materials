@@ -6585,13 +6585,13 @@
     ],
     "ai-rl": [
       {
-        "title": "《强化学习导论》第二版 · 第 1–14 章中文转译",
+        "title": "《强化学习导论》第二版 · 第 1–17 章中文转译",
         "sample": false,
-        "scope": "第二版第 1–14 章及第一部分导读与总结、第二、三部分导读（印刷页 1–376），保留编号图、公式、示例、算法及书目说明。共 143 道原号习题详解，附随机游走、赛车、有风网格、多步学习及规划的可复算实验。 重排 242 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/94912adf700f61c50e6276822dccabed482688d2/latex-editions/2026-12-07-sutton-barto-policy-gradients-and-psychology/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/94912adf700f61c50e6276822dccabed482688d2/latex-editions/2026-12-07-sutton-barto-policy-gradients-and-psychology/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/94912adf700f61c50e6276822dccabed482688d2/latex-editions/2026-12-07-sutton-barto-policy-gradients-and-psychology/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/94912adf700f61c50e6276822dccabed482688d2/latex-editions/2026-12-07-sutton-barto-policy-gradients-and-psychology/original-and-edition.pdf"
+        "scope": "第二版第 1–17 章、卷首与卷末材料，以及全书 144 道原号习题详解。第 16–17 章部分案例和讨论为节译，索引保留底本页码并列出主要术语中文，完整逐段校译仍在进行。 重排 339 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8c3036e31e0ff7d18a2fb10dba7636b7652d9ea5/latex-editions/2026-12-07-sutton-barto-all-chapters/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8c3036e31e0ff7d18a2fb10dba7636b7652d9ea5/latex-editions/2026-12-07-sutton-barto-all-chapters/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8c3036e31e0ff7d18a2fb10dba7636b7652d9ea5/latex-editions/2026-12-07-sutton-barto-all-chapters/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8c3036e31e0ff7d18a2fb10dba7636b7652d9ea5/latex-editions/2026-12-07-sutton-barto-all-chapters/original-and-edition.pdf"
       }
     ],
     "p101-009": [
