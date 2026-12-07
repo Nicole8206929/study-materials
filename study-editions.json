@@ -5090,14 +5090,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至 4.2.3",
-        "scope": "4.2.3 巴普斯定理、练习 4-2–4-6 与四幅原图，逐式核算。",
+        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至练习 4-9",
+        "scope": "4.2.4 动量定理和冲量、练习 4-7 原题位置及课堂模型，逐小问核 4-8–4-9。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2a7dad07fc6b86f2eddf542a29780d29d533861f/latex-editions/2026-12-07-cheng-mechanics-through-section-4.2.3-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2a7dad07fc6b86f2eddf542a29780d29d533861f/latex-editions/2026-12-07-cheng-mechanics-through-section-4.2.3-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2a7dad07fc6b86f2eddf542a29780d29d533861f/latex-editions/2026-12-07-cheng-mechanics-through-section-4.2.3-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/2a7dad07fc6b86f2eddf542a29780d29d533861f/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2a7dad07fc6b86f2eddf542a29780d29d533861f/latex-editions/2026-12-07-cheng-mechanics-through-section-4.2.3-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b796f3a1ecda4171555fdf89dea2bec49b90eb20/latex-editions/2026-12-07-cheng-mechanics-through-exercise-4-9-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b796f3a1ecda4171555fdf89dea2bec49b90eb20/latex-editions/2026-12-07-cheng-mechanics-through-exercise-4-9-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b796f3a1ecda4171555fdf89dea2bec49b90eb20/latex-editions/2026-12-07-cheng-mechanics-through-exercise-4-9-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/b796f3a1ecda4171555fdf89dea2bec49b90eb20/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b796f3a1ecda4171555fdf89dea2bec49b90eb20/latex-editions/2026-12-07-cheng-mechanics-through-exercise-4-9-continuous/answers.pdf"
       },
       {
         "title": "程稼夫《中学奥林匹克竞赛物理教程·力学篇》第 2 版 · 1.1–1.2",
@@ -6294,14 +6294,14 @@
     ],
     "bd-8395f525eab9": [
       {
-        "title": "Young–Freedman《大学物理学》第 13 版 · 第 4 章连续版",
-        "scope": "第 4 章综合题至 4.61、挑战题 4.62、两图与逐问题解。4.45 留原题位置。",
+        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版至 5.1",
+        "scope": "第 5 章章首、5.1 质点平衡、例 5.1–5.5、章首题、自测和六道题。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2a7dad07fc6b86f2eddf542a29780d29d533861f/latex-editions/2026-12-07-young-freedman-13e-through-chapter-4-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2a7dad07fc6b86f2eddf542a29780d29d533861f/latex-editions/2026-12-07-young-freedman-13e-through-chapter-4-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2a7dad07fc6b86f2eddf542a29780d29d533861f/latex-editions/2026-12-07-young-freedman-13e-through-chapter-4-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/2a7dad07fc6b86f2eddf542a29780d29d533861f/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2a7dad07fc6b86f2eddf542a29780d29d533861f/latex-editions/2026-12-07-young-freedman-13e-through-chapter-4-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b796f3a1ecda4171555fdf89dea2bec49b90eb20/latex-editions/2026-12-07-young-freedman-13e-through-section-5.1-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b796f3a1ecda4171555fdf89dea2bec49b90eb20/latex-editions/2026-12-07-young-freedman-13e-through-section-5.1-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b796f3a1ecda4171555fdf89dea2bec49b90eb20/latex-editions/2026-12-07-young-freedman-13e-through-section-5.1-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/b796f3a1ecda4171555fdf89dea2bec49b90eb20/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b796f3a1ecda4171555fdf89dea2bec49b90eb20/latex-editions/2026-12-07-young-freedman-13e-through-section-5.1-continuous/answers.pdf"
       },
       {
         "title": "Young–Freedman《大学物理学（含近代物理）》第 13 版 · 1.1–1.3",
