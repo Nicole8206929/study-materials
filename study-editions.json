@@ -6636,13 +6636,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 6.4 节中文转译",
+        "title": "《动手学深度学习》· 前言至第 6 章中文转译",
         "sample": false,
-        "scope": "卷首、第 1–5 章和第 6.1–6.4 节。独立题解收录 175 道原题，其中 172 道有完整解答。测试集恢复构造、CPU/GPU 硬件对照及 Kaggle 官方评分三项留有待补记录。 中文正文 146 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3d71dd5799a83929513b85205e47b520d43ee1a2/latex-editions/2026-12-07-d2l-modules-and-parameters/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3d71dd5799a83929513b85205e47b520d43ee1a2/latex-editions/2026-12-07-d2l-modules-and-parameters/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3d71dd5799a83929513b85205e47b520d43ee1a2/latex-editions/2026-12-07-d2l-modules-and-parameters/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3d71dd5799a83929513b85205e47b520d43ee1a2/latex-editions/2026-12-07-d2l-modules-and-parameters/original-and-edition.pdf"
+        "scope": "卷首与第 1–6 章。独立题解收录 184 道原题，其中 178 道有完整解答。六道题含部分解答，待补项见题解和逐题覆盖记录。 中文正文 154 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d162dc8b22c9466872f547d089ac56ec69fc6a78/latex-editions/2026-12-07-d2l-builders-guide/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d162dc8b22c9466872f547d089ac56ec69fc6a78/latex-editions/2026-12-07-d2l-builders-guide/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d162dc8b22c9466872f547d089ac56ec69fc6a78/latex-editions/2026-12-07-d2l-builders-guide/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d162dc8b22c9466872f547d089ac56ec69fc6a78/latex-editions/2026-12-07-d2l-builders-guide/original-and-edition.pdf"
       }
     ],
     "p101-015": [
