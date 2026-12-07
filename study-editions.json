@@ -6636,13 +6636,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 2.3 节中文转译",
+        "title": "《动手学深度学习》· 前言至第 2 章中文转译",
         "sample": false,
-        "scope": "前言、安装、符号、第 1 章及第 2.1–2.3 节。正文保留原号、公式和 PyTorch 示例。独立题解共 26 道，附原数据与矩阵运算的复算结果。 中文正文 39 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8a6069ffed7e43de8bed8adcaee2da504c81deae/latex-editions/2026-12-07-d2l-front-matter-and-linear-algebra/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8a6069ffed7e43de8bed8adcaee2da504c81deae/latex-editions/2026-12-07-d2l-front-matter-and-linear-algebra/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8a6069ffed7e43de8bed8adcaee2da504c81deae/latex-editions/2026-12-07-d2l-front-matter-and-linear-algebra/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8a6069ffed7e43de8bed8adcaee2da504c81deae/latex-editions/2026-12-07-d2l-front-matter-and-linear-algebra/original-and-edition.pdf"
+        "scope": "前言、安装、符号及第 1–2 章，正文至印刷页 81。独立题解覆盖 52 道原题，附张量、线性代数、自动微分及概率的复算。 中文正文 54 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/0e4b1f157f3ec80fc7070b7a2bd327edb67e6021/latex-editions/2026-12-07-d2l-preliminaries-complete/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/0e4b1f157f3ec80fc7070b7a2bd327edb67e6021/latex-editions/2026-12-07-d2l-preliminaries-complete/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/0e4b1f157f3ec80fc7070b7a2bd327edb67e6021/latex-editions/2026-12-07-d2l-preliminaries-complete/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/0e4b1f157f3ec80fc7070b7a2bd327edb67e6021/latex-editions/2026-12-07-d2l-preliminaries-complete/original-and-edition.pdf"
       }
     ],
     "p101-015": [
