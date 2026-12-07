@@ -6636,13 +6636,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 第 1 章中文转译",
+        "title": "《动手学深度学习》· 第 1 章及第 2.1–2.2 节中文转译",
         "sample": false,
-        "scope": "第 1 章引言，原书印刷页 1–29。保留全部图表和原题，独立题解含 4 道开放题。 中文正文 16 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/336fd7ddf7a0dfe1ad1b9adc126937e63057c67c/latex-editions/2026-12-07-d2l-introduction/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/336fd7ddf7a0dfe1ad1b9adc126937e63057c67c/latex-editions/2026-12-07-d2l-introduction/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/336fd7ddf7a0dfe1ad1b9adc126937e63057c67c/latex-editions/2026-12-07-d2l-introduction/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/336fd7ddf7a0dfe1ad1b9adc126937e63057c67c/latex-editions/2026-12-07-d2l-introduction/original-and-edition.pdf"
+        "scope": "第 1 章和第 2.1–2.2 节，原书印刷页 1–41 的相应段落。保留原号和 PyTorch 示例，独立题解覆盖 11 道原题。 中文正文 22 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5b8d763c0f5bef7d43672cf8c45fa27bcb3941b7/latex-editions/2026-12-07-d2l-tensors-and-data/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5b8d763c0f5bef7d43672cf8c45fa27bcb3941b7/latex-editions/2026-12-07-d2l-tensors-and-data/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5b8d763c0f5bef7d43672cf8c45fa27bcb3941b7/latex-editions/2026-12-07-d2l-tensors-and-data/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5b8d763c0f5bef7d43672cf8c45fa27bcb3941b7/latex-editions/2026-12-07-d2l-tensors-and-data/original-and-edition.pdf"
       }
     ],
     "p101-015": [
