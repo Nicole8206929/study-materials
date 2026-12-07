@@ -3957,14 +3957,14 @@
     ],
     "qf-mathfinance": [
       {
-        "title": "Capiński《金融数学》 · 中文连续版至 10.1.2",
-        "scope": "10.1.2 久期、例 10.4，练习 10.8–10.10 与同版选答。",
+        "title": "Capiński《金融数学》 · 中文连续版至 10.1.4",
+        "scope": "10.1.3–10.1.4，例 10.5–10.8，练习 10.11–10.15 与同版选答。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9493a36e28a71aad2108de522c64b00f4db5d829/latex-editions/2026-12-07-capinski-through-section-10.1.2-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9493a36e28a71aad2108de522c64b00f4db5d829/latex-editions/2026-12-07-capinski-through-section-10.1.2-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9493a36e28a71aad2108de522c64b00f4db5d829/latex-editions/2026-12-07-capinski-through-section-10.1.2-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/9493a36e28a71aad2108de522c64b00f4db5d829/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9493a36e28a71aad2108de522c64b00f4db5d829/latex-editions/2026-12-07-capinski-through-section-10.1.2-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c59dc4566f15c7cfc52919e82ed8039b900e400b/latex-editions/2026-12-07-capinski-through-section-10.1.4-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c59dc4566f15c7cfc52919e82ed8039b900e400b/latex-editions/2026-12-07-capinski-through-section-10.1.4-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c59dc4566f15c7cfc52919e82ed8039b900e400b/latex-editions/2026-12-07-capinski-through-section-10.1.4-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c59dc4566f15c7cfc52919e82ed8039b900e400b/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c59dc4566f15c7cfc52919e82ed8039b900e400b/latex-editions/2026-12-07-capinski-through-section-10.1.4-continuous/answers.pdf"
       },
       {
         "title": "金融数学：金融工程导论 · 第 1 章 1.1 基本概念和假设",
@@ -5090,14 +5090,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《力学篇》第 2 版 · 中文连续版及第 4 章题解至 4-9",
-        "scope": "习题 4-1–4-9，独立题解、六幅原图及同版选答。4-4 留原题定位。",
+        "title": "程稼夫《力学篇》第 2 版 · 中文连续版及第 4 章题解至 4-18",
+        "scope": "习题 4-10–4-18，质心、相对运动、冲量与流体反力及四幅原图。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/0c0f17e7707936a396cd67c0343c253fbe0cca5b/latex-editions/2026-12-07-cheng-mechanics-through-question-4-9-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/0c0f17e7707936a396cd67c0343c253fbe0cca5b/latex-editions/2026-12-07-cheng-mechanics-through-question-4-9-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/0c0f17e7707936a396cd67c0343c253fbe0cca5b/latex-editions/2026-12-07-cheng-mechanics-through-question-4-9-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/0c0f17e7707936a396cd67c0343c253fbe0cca5b/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/0c0f17e7707936a396cd67c0343c253fbe0cca5b/latex-editions/2026-12-07-cheng-mechanics-through-question-4-9-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c59dc4566f15c7cfc52919e82ed8039b900e400b/latex-editions/2026-12-07-cheng-mechanics-through-question-4-18-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c59dc4566f15c7cfc52919e82ed8039b900e400b/latex-editions/2026-12-07-cheng-mechanics-through-question-4-18-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c59dc4566f15c7cfc52919e82ed8039b900e400b/latex-editions/2026-12-07-cheng-mechanics-through-question-4-18-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c59dc4566f15c7cfc52919e82ed8039b900e400b/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c59dc4566f15c7cfc52919e82ed8039b900e400b/latex-editions/2026-12-07-cheng-mechanics-through-question-4-18-continuous/answers.pdf"
       },
       {
         "title": "程稼夫《中学奥林匹克竞赛物理教程·力学篇》第 2 版 · 1.1–1.2",
@@ -6154,14 +6154,14 @@
     ],
     "qf-investmentscience": [
       {
-        "title": "Luenberger《投资科学》第二版 · 中文连续版至 6.5",
-        "scope": "6.5 可行集、三幅原图及习题 7(a–c)。",
+        "title": "Luenberger《投资科学》第二版 · 中文连续版至 6.6",
+        "scope": "6.6 Markowitz 模型、例 6.9、图 6.12及习题 8(a–b)。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a4d5c9c70ffc3a70a63a628968f89e66ea48009b/latex-editions/2026-12-07-luenberger-through-section-6.5-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a4d5c9c70ffc3a70a63a628968f89e66ea48009b/latex-editions/2026-12-07-luenberger-through-section-6.5-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a4d5c9c70ffc3a70a63a628968f89e66ea48009b/latex-editions/2026-12-07-luenberger-through-section-6.5-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/a4d5c9c70ffc3a70a63a628968f89e66ea48009b/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a4d5c9c70ffc3a70a63a628968f89e66ea48009b/latex-editions/2026-12-07-luenberger-through-section-6.5-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c59dc4566f15c7cfc52919e82ed8039b900e400b/latex-editions/2026-12-07-luenberger-through-section-6.6-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c59dc4566f15c7cfc52919e82ed8039b900e400b/latex-editions/2026-12-07-luenberger-through-section-6.6-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c59dc4566f15c7cfc52919e82ed8039b900e400b/latex-editions/2026-12-07-luenberger-through-section-6.6-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c59dc4566f15c7cfc52919e82ed8039b900e400b/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c59dc4566f15c7cfc52919e82ed8039b900e400b/latex-editions/2026-12-07-luenberger-through-section-6.6-continuous/answers.pdf"
       },
       {
         "title": "Luenberger《投资科学》第二版 · 导论与 2.1 本金和利息",
