@@ -6154,14 +6154,14 @@
     ],
     "qf-investmentscience": [
       {
-        "title": "Luenberger《投资科学》第二版 · 中文连续版至 6.7",
-        "scope": "6.6 非负约束末段、6.7 两基金定理、表 6.2、例 6.10 和习题 9。",
+        "title": "Luenberger《投资科学》第二版 · 中文连续版至 6.9",
+        "scope": "6.8–6.9 无风险资产与单基金定理、两幅原图、三例与习题 10–12。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/10497560e26a0b4dbd6269bc365d91ce1ebb2a53/latex-editions/2026-12-07-luenberger-through-section-6.7-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/10497560e26a0b4dbd6269bc365d91ce1ebb2a53/latex-editions/2026-12-07-luenberger-through-section-6.7-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/10497560e26a0b4dbd6269bc365d91ce1ebb2a53/latex-editions/2026-12-07-luenberger-through-section-6.7-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/10497560e26a0b4dbd6269bc365d91ce1ebb2a53/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/10497560e26a0b4dbd6269bc365d91ce1ebb2a53/latex-editions/2026-12-07-luenberger-through-section-6.7-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ff94cefad82ede00b0701059c55b2c11c8b2391e/latex-editions/2026-12-07-luenberger-through-section-6.9-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ff94cefad82ede00b0701059c55b2c11c8b2391e/latex-editions/2026-12-07-luenberger-through-section-6.9-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ff94cefad82ede00b0701059c55b2c11c8b2391e/latex-editions/2026-12-07-luenberger-through-section-6.9-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ff94cefad82ede00b0701059c55b2c11c8b2391e/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ff94cefad82ede00b0701059c55b2c11c8b2391e/latex-editions/2026-12-07-luenberger-through-section-6.9-continuous/answers.pdf"
       },
       {
         "title": "Luenberger《投资科学》第二版 · 导论与 2.1 本金和利息",
