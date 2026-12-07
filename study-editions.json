@@ -3807,14 +3807,14 @@
     ],
     "upload-750427450": [
       {
-        "title": "《数学与物理积木》 · 原书与至 4.4 的连续校注",
-        "scope": "4.4 数值线性代数二十二块正文和八组独立校算。",
+        "title": "《数学与物理积木》 · 原书与至 4.5 的连续校注",
+        "scope": "4.5 非线性方程与数值优化，二十二块正文及八组独立校算。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ae1d95490fb4e9547af84c943f2b63235ba6d154/latex-editions/2026-12-07-math-physics-blocks-through-numerical-4.4-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ae1d95490fb4e9547af84c943f2b63235ba6d154/latex-editions/2026-12-07-math-physics-blocks-through-numerical-4.4-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ae1d95490fb4e9547af84c943f2b63235ba6d154/latex-editions/2026-12-07-math-physics-blocks-through-numerical-4.4-continuous/original-and-edition.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6cca5e0f741aae1ca01609d7cfe88bde65fd33b4/latex-editions/2026-12-07-math-physics-blocks-through-numerical-4.5-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6cca5e0f741aae1ca01609d7cfe88bde65fd33b4/latex-editions/2026-12-07-math-physics-blocks-through-numerical-4.5-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6cca5e0f741aae1ca01609d7cfe88bde65fd33b4/latex-editions/2026-12-07-math-physics-blocks-through-numerical-4.5-continuous/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ae1d95490fb4e9547af84c943f2b63235ba6d154/latex-editions/2026-12-07-math-physics-blocks-through-numerical-4.4-continuous/answers.pdf"
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6cca5e0f741aae1ca01609d7cfe88bde65fd33b4/latex-editions/2026-12-07-math-physics-blocks-through-numerical-4.5-continuous/answers.pdf"
       },
       {
         "title": "数学与物理积木 · 卷首、目录及 1.1 核心积木",
@@ -6294,14 +6294,14 @@
     ],
     "bd-8395f525eab9": [
       {
-        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版及第 5 章题解至 5.81",
-        "scope": "习题 5.71–5.81 各小问，摩擦平衡、斜面、电梯、加速度图和四幅原图。",
+        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版及第 5 章题解至 5.98",
+        "scope": "习题 5.82–5.98 全部小问、八幅原图；复核 5.75 的微克单位与力值。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e82dc640eb1594360fc035be5d08a31155ed28b5/latex-editions/2026-12-07-young-freedman-13e-through-exercise-5.81-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e82dc640eb1594360fc035be5d08a31155ed28b5/latex-editions/2026-12-07-young-freedman-13e-through-exercise-5.81-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e82dc640eb1594360fc035be5d08a31155ed28b5/latex-editions/2026-12-07-young-freedman-13e-through-exercise-5.81-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e82dc640eb1594360fc035be5d08a31155ed28b5/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e82dc640eb1594360fc035be5d08a31155ed28b5/latex-editions/2026-12-07-young-freedman-13e-through-exercise-5.81-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6cca5e0f741aae1ca01609d7cfe88bde65fd33b4/latex-editions/2026-12-07-young-freedman-13e-through-exercise-5.98-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6cca5e0f741aae1ca01609d7cfe88bde65fd33b4/latex-editions/2026-12-07-young-freedman-13e-through-exercise-5.98-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6cca5e0f741aae1ca01609d7cfe88bde65fd33b4/latex-editions/2026-12-07-young-freedman-13e-through-exercise-5.98-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6cca5e0f741aae1ca01609d7cfe88bde65fd33b4/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6cca5e0f741aae1ca01609d7cfe88bde65fd33b4/latex-editions/2026-12-07-young-freedman-13e-through-exercise-5.98-continuous/answers.pdf"
       },
       {
         "title": "Young–Freedman《大学物理学（含近代物理）》第 13 版 · 1.1–1.3",
