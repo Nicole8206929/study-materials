@@ -2057,14 +2057,14 @@
     ],
     "upload-735637065": [
       {
-        "title": "OpenStax《金融学原理》第二版 · 中文连续版至 17.4",
-        "scope": "17.4 资本结构、MM 命题、利息税盾、三张原表及四道独立题解。",
+        "title": "OpenStax《金融学原理》第二版 · 中文连续版至 17.5",
+        "scope": "17.5 最优资本结构、财务困境、十九行业原表与四道独立题解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3343d7500111e84650060b726041493bd103c66f/latex-editions/2026-12-07-finance-through-section-17.4-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3343d7500111e84650060b726041493bd103c66f/latex-editions/2026-12-07-finance-through-section-17.4-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3343d7500111e84650060b726041493bd103c66f/latex-editions/2026-12-07-finance-through-section-17.4-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/3343d7500111e84650060b726041493bd103c66f/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/PrinciplesFinance2e_OpenStax.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3343d7500111e84650060b726041493bd103c66f/latex-editions/2026-12-07-finance-through-section-17.4-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/06c7e4abfabe044688de0bab647037a07a4abbf4/latex-editions/2026-12-07-finance-through-section-17.5-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/06c7e4abfabe044688de0bab647037a07a4abbf4/latex-editions/2026-12-07-finance-through-section-17.5-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/06c7e4abfabe044688de0bab647037a07a4abbf4/latex-editions/2026-12-07-finance-through-section-17.5-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/06c7e4abfabe044688de0bab647037a07a4abbf4/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/PrinciplesFinance2e_OpenStax.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/06c7e4abfabe044688de0bab647037a07a4abbf4/latex-editions/2026-12-07-finance-through-section-17.5-continuous/answers.pdf"
       },
       {
         "title": "OpenStax《心理学》第二版 · 中文连续版至 14.1 图 14.5",
@@ -3807,14 +3807,14 @@
     ],
     "upload-750427450": [
       {
-        "title": "《数学与物理积木》 · 原书与至概率论 3.15 的连续校注",
-        "scope": "概率论 3.15 随机过程与随机分析补充，十四块与七组校算。",
+        "title": "《数学与物理积木》 · 原书与至概率统计补充 的连续校注",
+        "scope": "概率统计补充 5.1–5.14，十三块与六组校算。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4e6596f792761d62ecc88a75a3d362f02a8144c4/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.15-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4e6596f792761d62ecc88a75a3d362f02a8144c4/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.15-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4e6596f792761d62ecc88a75a3d362f02a8144c4/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.15-continuous/original-and-edition.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/06c7e4abfabe044688de0bab647037a07a4abbf4/latex-editions/2026-12-07-math-physics-blocks-probability-supplement-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/06c7e4abfabe044688de0bab647037a07a4abbf4/latex-editions/2026-12-07-math-physics-blocks-probability-supplement-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/06c7e4abfabe044688de0bab647037a07a4abbf4/latex-editions/2026-12-07-math-physics-blocks-probability-supplement-continuous/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4e6596f792761d62ecc88a75a3d362f02a8144c4/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.15-continuous/answers.pdf"
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/06c7e4abfabe044688de0bab647037a07a4abbf4/latex-editions/2026-12-07-math-physics-blocks-probability-supplement-continuous/answers.pdf"
       },
       {
         "title": "数学与物理积木 · 卷首、目录及 1.1 核心积木",
