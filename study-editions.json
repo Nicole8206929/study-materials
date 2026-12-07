@@ -6617,11 +6617,11 @@
     "p101-012": [
       {
         "title": "《微分几何》· 习题补解",
-        "scope": "第一章与第二章习题 2.1–2.25，共 65 道编号习题及原题小问，另附 2 项留作习题的证明，成品 21 页。",
+        "scope": "第一、二章共 79 道编号习题及原题小问，另附 2 项留作习题的证明，成品 25 页。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-012_%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/543461b7af812219f2769dfbba367d40ae1117f0/latex-editions/2026-12-07-p101-012-differential-geometry-up-through-ch2b/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/543461b7af812219f2769dfbba367d40ae1117f0/latex-editions/2026-12-07-p101-012-differential-geometry-up-through-ch2b/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a0fc74ea996b96dbff4c803e7ececfef80f18a9d/latex-editions/2026-12-07-p101-012-differential-geometry-up-through-ch2c/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a0fc74ea996b96dbff4c803e7ececfef80f18a9d/latex-editions/2026-12-07-p101-012-differential-geometry-up-through-ch2c/answers.pdf"
       }
     ]
   }
