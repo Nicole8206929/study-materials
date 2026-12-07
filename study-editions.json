@@ -3957,14 +3957,14 @@
     ],
     "qf-mathfinance": [
       {
-        "title": "Capiński《金融数学》 · 中文连续版至 8.2",
-        "scope": "8.2 美式期权，向后递推、两道例题与三道同版练习。",
+        "title": "Capiński《金融数学》 · 中文连续版至 8.3",
+        "scope": "8.3 Black–Scholes 公式、连续鞅、定理 8.6、图 8.2 和练习 8.13–8.15。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7ce8debb2efbf225412dd84e332eeef19120b158/latex-editions/2026-12-07-capinski-through-section-8.2-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7ce8debb2efbf225412dd84e332eeef19120b158/latex-editions/2026-12-07-capinski-through-section-8.2-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7ce8debb2efbf225412dd84e332eeef19120b158/latex-editions/2026-12-07-capinski-through-section-8.2-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/7ce8debb2efbf225412dd84e332eeef19120b158/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7ce8debb2efbf225412dd84e332eeef19120b158/latex-editions/2026-12-07-capinski-through-section-8.2-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5f96a0dade3ac56bd1e6861f134d8a5b0ed18911/latex-editions/2026-12-07-capinski-through-section-8.3-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5f96a0dade3ac56bd1e6861f134d8a5b0ed18911/latex-editions/2026-12-07-capinski-through-section-8.3-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5f96a0dade3ac56bd1e6861f134d8a5b0ed18911/latex-editions/2026-12-07-capinski-through-section-8.3-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/5f96a0dade3ac56bd1e6861f134d8a5b0ed18911/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5f96a0dade3ac56bd1e6861f134d8a5b0ed18911/latex-editions/2026-12-07-capinski-through-section-8.3-continuous/answers.pdf"
       },
       {
         "title": "金融数学：金融工程导论 · 第 1 章 1.1 基本概念和假设",
