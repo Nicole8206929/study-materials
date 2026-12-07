@@ -6582,6 +6582,17 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9e9a9ab1f15d6a5c4081e99347ffcd0231c79365/latex-editions/2026-12-06-p101-008-algebra-iv-complete-exercise-supplement/answers.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9e9a9ab1f15d6a5c4081e99347ffcd0231c79365/latex-editions/2026-12-06-p101-008-algebra-iv-complete-exercise-supplement/answers.pdf"
       }
+    ],
+    "ai-rl": [
+      {
+        "title": "《强化学习导论》第二版 · 第 1 章中文转译",
+        "sample": false,
+        "scope": "第二版第 1 章（印刷页 1–22）中文转译，含第 1.1–1.7 节、两幅井字棋示意图和书目说明。习题 1.1–1.5 共 5 道，附独立详解。 重排 13 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/29a31c23d6e571148882a1a71ea38ce1d7ddc148/latex-editions/2026-12-07-sutton-barto-introduction/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/29a31c23d6e571148882a1a71ea38ce1d7ddc148/latex-editions/2026-12-07-sutton-barto-introduction/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/29a31c23d6e571148882a1a71ea38ce1d7ddc148/latex-editions/2026-12-07-sutton-barto-introduction/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/29a31c23d6e571148882a1a71ea38ce1d7ddc148/latex-editions/2026-12-07-sutton-barto-introduction/original-and-edition.pdf"
+      }
     ]
   }
 }
