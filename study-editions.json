@@ -6555,11 +6555,11 @@
     "p101-007": [
       {
         "title": "《代数学（三）》· 习题补解",
-        "scope": "第一章至第五章可见习题全部 332 道及原书小问，成品 89 页。题面印刷页 8–9、12–13、15–16、18、28–29、35–36、45–46、50–51、55、61、67–68、74、80、90、99、104、109–110、118–119、127–128、139–141、146、153–154、161–163、171–172、176–177、185–186、192、195–196、206–207、213–214、221。",
+        "scope": "第一章至第 6.1 节可见习题全部 356 道及原书小问，成品 95 页。题面印刷页 8–9、12–13、15–16、18、28–29、35–36、45–46、50–51、55、61、67–68、74、80、90、99、104、109–110、118–119、127–128、139–141、146、153–154、161–163、171–172、176–177、185–186、192、195–196、206–207、213–214、221、237–239。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-007_%E4%BB%A3%E6%95%B0%E5%AD%A6_%E4%B8%89_compressed.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/01c9086245bfe4bf4875f29a17a2ce1cf1112677/latex-editions/2026-12-06-p101-007-algebra-iii-up-through-5-6/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/01c9086245bfe4bf4875f29a17a2ce1cf1112677/latex-editions/2026-12-06-p101-007-algebra-iii-up-through-5-6/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/0575ff4d75432c0e3c9829b1bd0ce43dfa025047/latex-editions/2026-12-06-p101-007-algebra-iii-up-through-6-1/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/0575ff4d75432c0e3c9829b1bd0ce43dfa025047/latex-editions/2026-12-06-p101-007-algebra-iii-up-through-6-1/answers.pdf"
       }
     ],
     "ai-deeplearning": [
