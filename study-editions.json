@@ -6674,6 +6674,16 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a6b73f600715d473f2c7fc007cdb2b631b2617a2/latex-editions/2026-12-07-p101-018-probability-lower-complete-exercise-supplement/answers.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a6b73f600715d473f2c7fc007cdb2b631b2617a2/latex-editions/2026-12-07-p101-018-probability-lower-complete-exercise-supplement/answers.pdf"
       }
+    ],
+    "p101-019": [
+      {
+        "title": "《数论基础》· 习题补解",
+        "scope": "第一章全组，41 道题及原题小问，题解 12 页。",
+        "sample": false,
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-019_%E6%95%B0%E8%AE%BA%E5%9F%BA%E7%A1%80.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4de3d678823bc1c4736a51d26f7e4e3126009164/latex-editions/2026-12-07-p101-019-number-theory-through-ch1/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4de3d678823bc1c4736a51d26f7e4e3126009164/latex-editions/2026-12-07-p101-019-number-theory-through-ch1/answers.pdf"
+      }
     ]
   }
 }
