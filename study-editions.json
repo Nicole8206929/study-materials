@@ -6005,13 +6005,13 @@
     ],
     "ai-deeplearning": [
       {
-        "title": "《深度学习》 · 第 1–6 章中文转译",
+        "title": "《深度学习》 · 第 1–7 章中文转译",
         "sample": false,
-        "scope": "卷首致谢、符号表、第一、二部分导读及第 1–6 章中文转译。保留 47 幅原编号图和算法 4.1、6.1–6.4，附 3 道正文证明的独立详解。 重排 80 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7b29ec1c9a863f7e8773cb5d818f81d7f548e690/latex-editions/2026-12-07-goodfellow-feedforward/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7b29ec1c9a863f7e8773cb5d818f81d7f548e690/latex-editions/2026-12-07-goodfellow-feedforward/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7b29ec1c9a863f7e8773cb5d818f81d7f548e690/latex-editions/2026-12-07-goodfellow-feedforward/original-and-edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7b29ec1c9a863f7e8773cb5d818f81d7f548e690/latex-editions/2026-12-07-goodfellow-feedforward/answers.pdf"
+        "scope": "卷首致谢、符号表、第一、二部分导读及第 1–7 章中文转译。涵盖 54 个原编号图及算法 4.1、6.1–6.4、7.1–7.3，附 3 道正文证明的独立详解。 重排 93 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/469b90d98fbf2ac5573211ccba9dcb200a28c1e0/latex-editions/2026-12-07-goodfellow-regularization/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/469b90d98fbf2ac5573211ccba9dcb200a28c1e0/latex-editions/2026-12-07-goodfellow-regularization/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/469b90d98fbf2ac5573211ccba9dcb200a28c1e0/latex-editions/2026-12-07-goodfellow-regularization/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/469b90d98fbf2ac5573211ccba9dcb200a28c1e0/latex-editions/2026-12-07-goodfellow-regularization/answers.pdf"
       }
     ],
     "ai-dls": [
