@@ -2067,14 +2067,14 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3343d7500111e84650060b726041493bd103c66f/latex-editions/2026-12-07-finance-through-section-17.4-continuous/answers.pdf"
       },
       {
-        "title": "OpenStax《心理学》第二版 · 中文连续版至第 13 章",
-        "scope": "13.3 管理与文化、13.4 人因、图 13.15、表 13.3–13.4、27 条术语及章末题解。",
+        "title": "OpenStax《心理学》第二版 · 中文连续版至 14.1 图 14.5",
+        "scope": "第 14 章开篇、14.1 至图 14.5，教材五图及复习、思考和个人应用三题。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5b871481c959567292069c1a6f0a304a1137ef99/latex-editions/2026-12-07-psychology-through-chapter-13-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5b871481c959567292069c1a6f0a304a1137ef99/latex-editions/2026-12-07-psychology-through-chapter-13-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5b871481c959567292069c1a6f0a304a1137ef99/latex-editions/2026-12-07-psychology-through-chapter-13-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/5b871481c959567292069c1a6f0a304a1137ef99/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/Psychology2e_OpenStax.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5b871481c959567292069c1a6f0a304a1137ef99/latex-editions/2026-12-07-psychology-through-chapter-13-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/38ebbac653f90cf18a5463ebe14932a1cae42655/latex-editions/2026-12-07-psychology-through-section-14.1-appraisals-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/38ebbac653f90cf18a5463ebe14932a1cae42655/latex-editions/2026-12-07-psychology-through-section-14.1-appraisals-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/38ebbac653f90cf18a5463ebe14932a1cae42655/latex-editions/2026-12-07-psychology-through-section-14.1-appraisals-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/38ebbac653f90cf18a5463ebe14932a1cae42655/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/Psychology2e_OpenStax.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/38ebbac653f90cf18a5463ebe14932a1cae42655/latex-editions/2026-12-07-psychology-through-section-14.1-appraisals-continuous/answers.pdf"
       },
       {
         "title": "《金融学原理》第二版 · 金融导论（第 1 章）",
@@ -3957,14 +3957,14 @@
     ],
     "qf-mathfinance": [
       {
-        "title": "Capiński《金融数学》 · 中文连续版至 11.1",
-        "scope": "第 11 章开篇、11.1 二叉树、八幅原图与练习 11.1–11.4。",
+        "title": "Capiński《金融数学》 · 中文连续版至 11.2",
+        "scope": "11.2 无套利定价、11.2.1 逐节点风险中性概率与六道习题。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3343d7500111e84650060b726041493bd103c66f/latex-editions/2026-12-07-capinski-through-section-11.1-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3343d7500111e84650060b726041493bd103c66f/latex-editions/2026-12-07-capinski-through-section-11.1-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3343d7500111e84650060b726041493bd103c66f/latex-editions/2026-12-07-capinski-through-section-11.1-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/3343d7500111e84650060b726041493bd103c66f/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3343d7500111e84650060b726041493bd103c66f/latex-editions/2026-12-07-capinski-through-section-11.1-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/38ebbac653f90cf18a5463ebe14932a1cae42655/latex-editions/2026-12-07-capinski-through-section-11.2-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/38ebbac653f90cf18a5463ebe14932a1cae42655/latex-editions/2026-12-07-capinski-through-section-11.2-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/38ebbac653f90cf18a5463ebe14932a1cae42655/latex-editions/2026-12-07-capinski-through-section-11.2-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/38ebbac653f90cf18a5463ebe14932a1cae42655/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/38ebbac653f90cf18a5463ebe14932a1cae42655/latex-editions/2026-12-07-capinski-through-section-11.2-continuous/answers.pdf"
       },
       {
         "title": "金融数学：金融工程导论 · 第 1 章 1.1 基本概念和假设",
