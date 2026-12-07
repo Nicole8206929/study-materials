@@ -3,13 +3,157 @@
   "books": {
     "ods-cpp-morin": [
       {
-        "title": "《开放数据结构》 · C++ 版全卷正文及题解补充",
+        "title": "《开放数据结构》· 中文译排与题解汇编",
+        "scope": "封面、目录、第 1–14 章、文献与索引 · 225 页译排、175 页题解。166 道原题全解，5.2(2) 和 5.11 为部分覆盖。",
         "sample": false,
-        "scope": "卷首、第 1–14 章、参考文献与索引。166 道原题全解。5.2(2) 增补四位数模型，5.11 增补抽象桶长实验及防护复核。 正文 181 页，题解 137 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/ods/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/ods/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/ods/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9e4ef4176224de25a3f8cbc1fd00b4455bf47e36/latex-editions/2026-12-06-computing-next-chapters/ods/original-and-edition.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2d8df7b99b0829a73f6949722ac842fc8b28b11e/latex-editions/2026-12-02-ods-volume/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2d8df7b99b0829a73f6949722ac842fc8b28b11e/latex-editions/2026-12-02-ods-volume/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2d8df7b99b0829a73f6949722ac842fc8b28b11e/latex-editions/2026-12-02-ods-volume/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2d8df7b99b0829a73f6949722ac842fc8b28b11e/latex-editions/2026-12-02-ods-volume/original-and-edition.pdf"
+      },
+      {
+        "title": "第 1 章绪论 · 完整中文译排",
+        "scope": "原书第 1–28 页 · 13 页重排，附章末 7 题详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e284993bc7db378650ce8d50c2412b8592743cd6/latex-editions/2026-12-02-batch2/ods-cpp/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e284993bc7db378650ce8d50c2412b8592743cd6/latex-editions/2026-12-02-batch2/ods-cpp/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e284993bc7db378650ce8d50c2412b8592743cd6/latex-editions/2026-12-02-batch2/ods-cpp/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/134aa60684015ae1cfe6e50901d582c15c16237b/latex-editions/2026-12-02-batch2/ods-cpp/original-and-edition.pdf"
+      },
+      {
+        "title": "第 2 章 · 基于数组的线性表",
+        "scope": "原书第 29–62 页 · 全章中文重排，另附习题 2.1–2.12 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/99035db87640ea0e2e22f447902732aabbd85d76/latex-editions/2026-12-02-ods-ch02-complete/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/99035db87640ea0e2e22f447902732aabbd85d76/latex-editions/2026-12-02-ods-ch02-complete/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/99035db87640ea0e2e22f447902732aabbd85d76/latex-editions/2026-12-02-ods-ch02-complete/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/99035db87640ea0e2e22f447902732aabbd85d76/latex-editions/2026-12-02-ods-ch02-complete/original-and-edition.pdf"
+      },
+      {
+        "title": "第 3 章 · 链表",
+        "scope": "原书第 63–86 页 · 全章中文重排，另附习题 3.1–3.19 及全部小问详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e1ddb6b67730f3120b100df96be907e0b6a5af07/latex-editions/2026-12-02-ods-ch03-complete/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e1ddb6b67730f3120b100df96be907e0b6a5af07/latex-editions/2026-12-02-ods-ch03-complete/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e1ddb6b67730f3120b100df96be907e0b6a5af07/latex-editions/2026-12-02-ods-ch03-complete/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e1ddb6b67730f3120b100df96be907e0b6a5af07/latex-editions/2026-12-02-ods-ch03-complete/original-and-edition.pdf"
+      },
+      {
+        "title": "第 4 章 · 跳表",
+        "scope": "原书第 87–105 页 · 全章中文译排，附习题 4.1–4.15 及全部小问详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/be101a34d9e87a1287bb7207d4f846309689e0dc/latex-editions/2026-12-02-ods-ch04-complete/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/be101a34d9e87a1287bb7207d4f846309689e0dc/latex-editions/2026-12-02-ods-ch04-complete/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/be101a34d9e87a1287bb7207d4f846309689e0dc/latex-editions/2026-12-02-ods-ch04-complete/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/be101a34d9e87a1287bb7207d4f846309689e0dc/latex-editions/2026-12-02-ods-ch04-complete/original-and-edition.pdf"
+      },
+      {
+        "title": "第 5 章 · 散列表",
+        "scope": "原书第 107–132 页 · 正文、讨论和章末题号，附 5.1、5.2(1)、5.3–5.10 详解，5.2(2) 计数及 5.11 防护分析。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/220625a94f69092dd944d03fbb904b71065aa5d0/latex-editions/2026-12-02-ods-ch05/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/220625a94f69092dd944d03fbb904b71065aa5d0/latex-editions/2026-12-02-ods-ch05/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/220625a94f69092dd944d03fbb904b71065aa5d0/latex-editions/2026-12-02-ods-ch05/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/220625a94f69092dd944d03fbb904b71065aa5d0/latex-editions/2026-12-02-ods-ch05/original-and-edition.pdf"
+      },
+      {
+        "title": "第 6 章 · 二叉树",
+        "scope": "原书第 133–151 页 · 全章中文译排、图 6.1–6.10，附习题 6.1–6.19 与小问详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8eae94ef00119ef94039de63750e10ac9dbecf8f/latex-editions/2026-12-02-ods-ch06/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8eae94ef00119ef94039de63750e10ac9dbecf8f/latex-editions/2026-12-02-ods-ch06/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8eae94ef00119ef94039de63750e10ac9dbecf8f/latex-editions/2026-12-02-ods-ch06/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8eae94ef00119ef94039de63750e10ac9dbecf8f/latex-editions/2026-12-02-ods-ch06/original-and-edition.pdf"
+      },
+      {
+        "title": "第 7 章 · 随机二叉搜索树",
+        "scope": "原书第 153–172 页 · 全章中文译排、图 7.1–7.8，附习题 7.1–7.14 与全部小问详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/634513ac6412f6a9e82fcd4fea85e1955d731670/latex-editions/2026-12-02-ods-ch07/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/634513ac6412f6a9e82fcd4fea85e1955d731670/latex-editions/2026-12-02-ods-ch07/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/634513ac6412f6a9e82fcd4fea85e1955d731670/latex-editions/2026-12-02-ods-ch07/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/634513ac6412f6a9e82fcd4fea85e1955d731670/latex-editions/2026-12-02-ods-ch07/original-and-edition.pdf"
+      },
+      {
+        "title": "第 8 章 · 替罪羊树",
+        "scope": "原书第 173–184 页 · 全章中文译排、图 8.1–8.2，另附习题 8.1–8.11、全部小问与程序详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6b3069b38a4d765f4e3fc7720ee21022ed4c3bad/latex-editions/2026-12-02-ods-ch08/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6b3069b38a4d765f4e3fc7720ee21022ed4c3bad/latex-editions/2026-12-02-ods-ch08/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6b3069b38a4d765f4e3fc7720ee21022ed4c3bad/latex-editions/2026-12-02-ods-ch08/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6b3069b38a4d765f4e3fc7720ee21022ed4c3bad/latex-editions/2026-12-02-ods-ch08/original-and-edition.pdf"
+      },
+      {
+        "title": "第 9 章 · 红黑树",
+        "scope": "原书第 185–210 页 · 全章中文译排、图 9.1–9.11，附习题 9.1–9.14 全部小问、AVL 实现与实测结果。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ed8314ad9fcb5940d5b039d5f26b5dfeb3275339/latex-editions/2026-12-02-ods-ch09/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ed8314ad9fcb5940d5b039d5f26b5dfeb3275339/latex-editions/2026-12-02-ods-ch09/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ed8314ad9fcb5940d5b039d5f26b5dfeb3275339/latex-editions/2026-12-02-ods-ch09/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ed8314ad9fcb5940d5b039d5f26b5dfeb3275339/latex-editions/2026-12-02-ods-ch09/original-and-edition.pdf"
+      },
+      {
+        "title": "第 10 章 · 堆",
+        "scope": "原书第 211–223 页 · 全章中文译排、图 10.1–10.4，附习题 10.1–10.11 全部要求、可合并堆代码和 d 叉堆实测。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4b1424c1a698e229ca8803bad20bf02526e5595b/latex-editions/2026-12-02-ods-ch10/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4b1424c1a698e229ca8803bad20bf02526e5595b/latex-editions/2026-12-02-ods-ch10/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4b1424c1a698e229ca8803bad20bf02526e5595b/latex-editions/2026-12-02-ods-ch10/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4b1424c1a698e229ca8803bad20bf02526e5595b/latex-editions/2026-12-02-ods-ch10/original-and-edition.pdf"
+      },
+      {
+        "title": "第 11 章 · 排序算法",
+        "scope": "原书第 225–245 页 · 全章中文译排、图 11.1–11.8，附习题 11.1–11.13 全部要求、计算修订和 C++ 实现。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c397cbbda8016842ef345ff6edd1ac0f067f8a13/latex-editions/2026-12-02-ods-ch11/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c397cbbda8016842ef345ff6edd1ac0f067f8a13/latex-editions/2026-12-02-ods-ch11/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c397cbbda8016842ef345ff6edd1ac0f067f8a13/latex-editions/2026-12-02-ods-ch11/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c397cbbda8016842ef345ff6edd1ac0f067f8a13/latex-editions/2026-12-02-ods-ch11/original-and-edition.pdf"
+      },
+      {
+        "title": "第 12 章 · 图",
+        "scope": "原书第 247–264 页 · 全章中文译排、图 12.1–12.7，附习题 12.1–12.10 及全部小问、逐步遍历和实现。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/46e61c1da72ed6f792993c2e68d961652c4987c7/latex-editions/2026-12-02-ods-ch12/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/46e61c1da72ed6f792993c2e68d961652c4987c7/latex-editions/2026-12-02-ods-ch12/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/46e61c1da72ed6f792993c2e68d961652c4987c7/latex-editions/2026-12-02-ods-ch12/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/46e61c1da72ed6f792993c2e68d961652c4987c7/latex-editions/2026-12-02-ods-ch12/original-and-edition.pdf"
+      },
+      {
+        "title": "第 13 章 · 整数数据结构",
+        "scope": "原书第 265–281 页 · 全章中文译排、图 13.1–13.10，附习题 13.1–13.4 全部实现与两种距离界。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3b7edd26d01b30454c8faaf46e917cc6df0d6738/latex-editions/2026-12-02-ods-ch13/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3b7edd26d01b30454c8faaf46e917cc6df0d6738/latex-editions/2026-12-02-ods-ch13/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3b7edd26d01b30454c8faaf46e917cc6df0d6738/latex-editions/2026-12-02-ods-ch13/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3b7edd26d01b30454c8faaf46e917cc6df0d6738/latex-editions/2026-12-02-ods-ch13/original-and-edition.pdf"
+      },
+      {
+        "title": "第 14 章 · 外存查找",
+        "scope": "原书第 283–307 页 · 全章中文译排、图 14.1–14.11，附习题 14.1–14.8 全部小问、边界反例和 C++17 B+ 树实现。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a6364cda7f8a9b9a1672977f6cba14107b708723/latex-editions/2026-12-02-ods-ch14/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a6364cda7f8a9b9a1672977f6cba14107b708723/latex-editions/2026-12-02-ods-ch14/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a6364cda7f8a9b9a1672977f6cba14107b708723/latex-editions/2026-12-02-ods-ch14/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a6364cda7f8a9b9a1672977f6cba14107b708723/latex-editions/2026-12-02-ods-ch14/original-and-edition.pdf"
+      },
+      {
+        "title": "《开放数据结构》· 参考文献与索引",
+        "scope": "原书第 309–322 页 · 76 项参考文献、363 个索引条目，附原书印刷页码和文献检索说明。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/70c319fc66b5ec807fd0297d33d4e0e266756511/latex-editions/2026-12-02-ods-back-matter/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/70c319fc66b5ec807fd0297d33d4e0e266756511/latex-editions/2026-12-02-ods-back-matter/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/70c319fc66b5ec807fd0297d33d4e0e266756511/latex-editions/2026-12-02-ods-back-matter/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/70c319fc66b5ec807fd0297d33d4e0e266756511/latex-editions/2026-12-02-ods-back-matter/original-and-edition.pdf"
+      },
+      {
+        "title": "《开放数据结构》· 封面、目录与前言",
+        "scope": "原书书前第 i–xiv 页 · 封面、目录 147 项、致谢、写作缘起和 C++ 版前言，附阅读说明。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/364b5c9c0c7deb406e4a1827cbeac1c55a8d249d/latex-editions/2026-12-02-ods-front-matter/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/364b5c9c0c7deb406e4a1827cbeac1c55a8d249d/latex-editions/2026-12-02-ods-front-matter/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/364b5c9c0c7deb406e4a1827cbeac1c55a8d249d/latex-editions/2026-12-02-ods-front-matter/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/364b5c9c0c7deb406e4a1827cbeac1c55a8d249d/latex-editions/2026-12-02-ods-front-matter/original-and-edition.pdf"
       }
     ],
     "upload-735647630": [
@@ -185,196 +329,6 @@
       }
     ],
     "upload-735644213": [
-      {
-        "title": "预科物理 · 连续版",
-        "scope": "原件 PDF 1–54，第 1–16 章连续正文及既有推导。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-prelim-physics-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-prelim-physics-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-prelim-physics-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/%E9%A2%84%E7%A7%91%E7%89%A9%E7%90%86.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-prelim-physics-continuous/answers.pdf"
-      },
-      {
-        "title": "求真讲义 第 1 次作业（运动学） · 连续版",
-        "scope": "原件 PDF 1–2，原编号 1–4 题面及配套题解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw01-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw01-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw01-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw01.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw01-continuous/answers.pdf"
-      },
-      {
-        "title": "求真讲义 第 2 次作业（运动学与动力学） · 连续版",
-        "scope": "原件 PDF 1–2，原编号 1–4 题面及配套题解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw02-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw02-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw02-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw02.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw02-continuous/answers.pdf"
-      },
-      {
-        "title": "求真讲义 第 3 次作业（能量与动量） · 连续版",
-        "scope": "原件 PDF 1–2，原编号 1–4 题面及配套题解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw03-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw03-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw03-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw03.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw03-continuous/answers.pdf"
-      },
-      {
-        "title": "求真讲义 第 4 次作业（引力） · 连续版",
-        "scope": "原件 PDF 1–2，原编号 1–4 题面及配套题解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw04-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw04-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw04-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw04.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw04-continuous/answers.pdf"
-      },
-      {
-        "title": "求真讲义 第 5 次作业（变分法） · 连续版",
-        "scope": "原件 PDF 1–1，原编号 1–2 题面及配套题解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw05-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw05-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw05-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw05.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw05-continuous/answers.pdf"
-      },
-      {
-        "title": "Homework 6: Analytical Mechanics · 连续版",
-        "scope": "原件 PDF 1–2，原编号 1–4 题面及配套题解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw06-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw06-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw06-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw06.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw06-continuous/answers.pdf"
-      },
-      {
-        "title": "Homework 7: Electrostatics · 连续版",
-        "scope": "原件 PDF 1–1，原编号 1–4 题面及配套题解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw07-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw07-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw07-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw07.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw07-continuous/answers.pdf"
-      },
-      {
-        "title": "Homework 8: Electrostatics - Part 2 · 连续版",
-        "scope": "原件 PDF 1–1，原编号 1–4 题面及配套题解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw08-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw08-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw08-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw08.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw08-continuous/answers.pdf"
-      },
-      {
-        "title": "Homework 9: Capacity · 连续版",
-        "scope": "原件 PDF 1–1，原编号 1–2 题面及配套题解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw09-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw09-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw09-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw09.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw09-continuous/answers.pdf"
-      },
-      {
-        "title": "Homework 10: Magnetism · 连续版",
-        "scope": "原件 PDF 1–2，原编号 1–4 题面及配套题解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw10-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw10-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw10-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/hw10.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-physics-hw10-continuous/answers.pdf"
-      },
-      {
-        "title": "求真 Physics-0 讲义 · 全册中文连续版",
-        "scope": "原件 PDF 1–161，含封面、目录及两章。正文 106 页，独立题解 21 页，汇集原题、例题和推导补注。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/17d563ae827b1fa7ca2389585b58e34db2d06d3b/latex-editions/2026-12-06-physics0-complete-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/17d563ae827b1fa7ca2389585b58e34db2d06d3b/latex-editions/2026-12-06-physics0-complete-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/17d563ae827b1fa7ca2389585b58e34db2d06d3b/latex-editions/2026-12-06-physics0-complete-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/17d563ae827b1fa7ca2389585b58e34db2d06d3b/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Physics_0%281%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/17d563ae827b1fa7ca2389585b58e34db2d06d3b/latex-editions/2026-12-06-physics0-complete-continuous/answers.pdf"
-      },
-      {
-        "title": "求真物理手写讲义 Lecture 1：物理学简史与基础概念 · 连续版",
-        "scope": "原件 PDF 1–13，全册手写讲义既有译排。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-01-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-01-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-01-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture1.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-01-continuous/answers.pdf"
-      },
-      {
-        "title": "求真物理手写讲义 Lecture 2：牛顿定律与惯性参考系 · 连续版",
-        "scope": "原件 PDF 1–12，全册手写讲义既有译排。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-02-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-02-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-02-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture2.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-02-continuous/answers.pdf"
-      },
-      {
-        "title": "求真物理手写讲义 Lecture 3：支持力和摩擦 · 连续版",
-        "scope": "原件 PDF 1–12，全册手写讲义既有译排。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-03-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-03-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-03-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture3.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-03-continuous/answers.pdf"
-      },
-      {
-        "title": "求真物理手写讲义 Lecture 4：机械能与能量守恒 · 连续版",
-        "scope": "原件 PDF 1–14，全册手写讲义既有译排。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-04-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-04-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-04-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture4.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-04-continuous/answers.pdf"
-      },
-      {
-        "title": "求真物理手写讲义 Lecture 5：开普勒问题 · 连续版",
-        "scope": "原件 PDF 1–12，全册手写讲义既有译排。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-05-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-05-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-05-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture5.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-05-continuous/answers.pdf"
-      },
-      {
-        "title": "求真物理手写讲义 Lecture 6：力学变分原理 · 连续版",
-        "scope": "原件 PDF 1–13，全册手写讲义既有译排。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-06-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-06-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-06-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture6.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-06-continuous/answers.pdf"
-      },
-      {
-        "title": "求真物理手写讲义 Lecture 7：虚功原理 · 连续版",
-        "scope": "原件 PDF 1–14，全册手写讲义既有译排。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-07-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-07-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-07-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E6%B1%82%E7%9C%9F%E8%AE%B2%E4%B9%89/Lecture7.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e37736accf4d25ec25e28ebaeba26847b1fecf89/latex-editions/2026-12-06-qiuzhen-written-lecture-07-continuous/answers.pdf"
-      },
       {
         "title": "《预科物理》第 1–2 章 · 测量、单位与直线运动",
         "scope": "原件第 1–4 页及第 5 页至第 3 章前 · 附同资料包的运动学作业详解。",
@@ -1912,26 +1866,6 @@
       }
     ],
     "upload-735637065": [
-      {
-        "title": "OpenStax《金融学原理》第二版 · 中文连续版至 15.5",
-        "scope": "15.5 Excel 算例、图 15.4–15.8、章末小结和术语、选择 11、习题 7–8、视频 1–4。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/45b828bdb29344c0fd985aa0cf36ff8d89dcb1f4/latex-editions/2026-12-06-finance-through-section-15.5-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/45b828bdb29344c0fd985aa0cf36ff8d89dcb1f4/latex-editions/2026-12-06-finance-through-section-15.5-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/45b828bdb29344c0fd985aa0cf36ff8d89dcb1f4/latex-editions/2026-12-06-finance-through-section-15.5-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/45b828bdb29344c0fd985aa0cf36ff8d89dcb1f4/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/PrinciplesFinance2e_OpenStax.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/45b828bdb29344c0fd985aa0cf36ff8d89dcb1f4/latex-editions/2026-12-06-finance-through-section-15.5-continuous/answers.pdf"
-      },
-      {
-        "title": "OpenStax《心理学》第二版 · 中文连续版至 12.5 节末",
-        "scope": "12.5 偏见与歧视，图 12.21–12.23、表 12.3、节末小结及九道题。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/339f2ec6487fd906c1601c663292a2f9e2c4abb2/latex-editions/2026-12-07-psychology-through-section-12.5-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/339f2ec6487fd906c1601c663292a2f9e2c4abb2/latex-editions/2026-12-07-psychology-through-section-12.5-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/339f2ec6487fd906c1601c663292a2f9e2c4abb2/latex-editions/2026-12-07-psychology-through-section-12.5-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/339f2ec6487fd906c1601c663292a2f9e2c4abb2/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/Psychology2e_OpenStax.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/339f2ec6487fd906c1601c663292a2f9e2c4abb2/latex-editions/2026-12-07-psychology-through-section-12.5-continuous/answers.pdf"
-      },
       {
         "title": "《金融学原理》第二版 · 金融导论（第 1 章）",
         "scope": "原书印刷页 7–36 · 全章、术语和题干，附选择题 1–19、复习题 1–9 与视频活动 1–4 参考解答。",
@@ -3549,26 +3483,119 @@
     ],
     "cph-laaksonen": [
       {
-        "title": "《算法竞赛手册》 · 全册中文重排",
+        "title": "《算法竞赛手册》第 1 章 · 绪论",
+        "scope": "原书第 3–16 页 · 全章中文译排，附 C++11 原例实测、求和公式、集合、逻辑和进制位数详解。",
         "sample": false,
-        "scope": "卷首、原书目录、第 1–30 章与 70 条参考文献。独立题解复核全册原例、算法和思考题。全册没有单列的编号课后题。第 29、30 章补明多边形面积的绝对值、线段相交边界、最近点对和凸包。 正文 169 页，题解 41 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cfc802870972e9d5a255953a6572e35e7a31c645/latex-editions/2026-12-06-cph-complete/cph/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cfc802870972e9d5a255953a6572e35e7a31c645/latex-editions/2026-12-06-cph-complete/cph/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cfc802870972e9d5a255953a6572e35e7a31c645/latex-editions/2026-12-06-cph-complete/cph/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cfc802870972e9d5a255953a6572e35e7a31c645/latex-editions/2026-12-06-cph-complete/cph/original-and-edition.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6f041cf02151b5dc0aa4095cbcaa67b46de14994/latex-editions/2026-12-02-cph-ch01/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6f041cf02151b5dc0aa4095cbcaa67b46de14994/latex-editions/2026-12-02-cph-ch01/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6f041cf02151b5dc0aa4095cbcaa67b46de14994/latex-editions/2026-12-02-cph-ch01/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6f041cf02151b5dc0aa4095cbcaa67b46de14994/latex-editions/2026-12-02-cph-ch01/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 2 章 · 时间复杂度",
+        "scope": "原书第 17–24 页 · 全章中文译排，附循环计数、递归和三个最大子数组和算法详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3b194d1edf62f92ef7859e6162a8ef2e6580d1c6/latex-editions/2026-12-02-cph-ch02/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3b194d1edf62f92ef7859e6162a8ef2e6580d1c6/latex-editions/2026-12-02-cph-ch02/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3b194d1edf62f92ef7859e6162a8ef2e6580d1c6/latex-editions/2026-12-02-cph-ch02/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3b194d1edf62f92ef7859e6162a8ef2e6580d1c6/latex-editions/2026-12-02-cph-ch02/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 3 章 · 排序",
+        "scope": "原书第 25–34 页 · 全章中文译排，附排序、C++ 比较器、二分查找、最小解和单峰最大值详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f5234e971be7406773f0ec7629373378f169ca71/latex-editions/2026-12-02-cph-ch03/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f5234e971be7406773f0ec7629373378f169ca71/latex-editions/2026-12-02-cph-ch03/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f5234e971be7406773f0ec7629373378f169ca71/latex-editions/2026-12-02-cph-ch03/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f5234e971be7406773f0ec7629373378f169ca71/latex-editions/2026-12-02-cph-ch03/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 4 章 · 数据结构",
+        "scope": "2018 年 7 月 3 日稿第 35–46 页 · 全章中文译排，附容器、最近值、顺序统计与三种交集计数的自学参考。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/360afe4767df1dc26185c473fe3512f56abf5f28/latex-editions/2026-12-02-cph-ch04/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/360afe4767df1dc26185c473fe3512f56abf5f28/latex-editions/2026-12-02-cph-ch04/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/360afe4767df1dc26185c473fe3512f56abf5f28/latex-editions/2026-12-02-cph-ch04/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/360afe4767df1dc26185c473fe3512f56abf5f28/latex-editions/2026-12-02-cph-ch04/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 5 章 · 完全搜索",
+        "scope": "2018 年 7 月 3 日稿第 47–55 页 · 全章中文译排，附八皇后、网格剪枝证明和折半搜索的自学参考。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d598b75386d893884e29298a40173751486f7468/latex-editions/2026-12-02-cph-ch05/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d598b75386d893884e29298a40173751486f7468/latex-editions/2026-12-02-cph-ch05/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d598b75386d893884e29298a40173751486f7468/latex-editions/2026-12-02-cph-ch05/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d598b75386d893884e29298a40173751486f7468/latex-editions/2026-12-02-cph-ch05/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 6 章 · 贪心算法",
+        "scope": "2018 年 7 月 3 日稿第 57–64 页 · 全章中文译排，附硬币、调度、最小偏差与 Huffman 编码的证明。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7f91cf0c255ec3430fe331ea70fbaa01c84472fa/latex-editions/2026-12-02-cph-ch06/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7f91cf0c255ec3430fe331ea70fbaa01c84472fa/latex-editions/2026-12-02-cph-ch06/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7f91cf0c255ec3430fe331ea70fbaa01c84472fa/latex-editions/2026-12-02-cph-ch06/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7f91cf0c255ec3430fe331ea70fbaa01c84472fa/latex-editions/2026-12-02-cph-ch06/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 7 章 · 动态规划",
+        "scope": "印刷页 65–76 · 全章译排，含网格路径、背包、编辑距离与骨牌铺法。附原书最长递增子序列思考题详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a22cccb64aeaa0287f4dc65b680df87b4364a040/latex-editions/2026-12-03-cph-ch07/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a22cccb64aeaa0287f4dc65b680df87b4364a040/latex-editions/2026-12-03-cph-ch07/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a22cccb64aeaa0287f4dc65b680df87b4364a040/latex-editions/2026-12-03-cph-ch07/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a22cccb64aeaa0287f4dc65b680df87b4364a040/latex-editions/2026-12-03-cph-ch07/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 8 章 · 摊还分析",
+        "scope": "印刷页 77–82 · 全章译排，含双指针、单调栈、滑动窗口最小值及原书三数和思考题详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-cph-ch08/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-cph-ch08/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-cph-ch08/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cb7274160b366cb0024bb6e36a9962b5bc57ddf5/latex-editions/2026-12-03-cph-ch08/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 9 章 · 静态区间查询与树状数组",
+        "scope": "印刷页 83–88 · 前缀和、静态区间最小值和树状数组。本段无编号课后题。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-cph-ch09-prefix-fenwick/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-cph-ch09-prefix-fenwick/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-cph-ch09-prefix-fenwick/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 9 章 · 线段树与区间修改",
+        "scope": "印刷页 89–94 · 数组实现、区间最值、下标压缩和差分数组。第 9 章全文已核，原章无编号课后题。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/31a1d74a5cd6057cd03f926b5d47cbcbb1d3abe9/latex-editions/2026-12-03-cph-ch09-segment-tree/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/31a1d74a5cd6057cd03f926b5d47cbcbb1d3abe9/latex-editions/2026-12-03-cph-ch09-segment-tree/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/31a1d74a5cd6057cd03f926b5d47cbcbb1d3abe9/latex-editions/2026-12-03-cph-ch09-segment-tree/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 10 章 · 整数的位表示与集合掩码",
+        "scope": "印刷页 95–99 · 补码、位计数、集合运算及子集枚举。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9f74689ceabe0afbacbc9a31bc70637998ba1c98/latex-editions/2026-12-03-cph-ch10-bitmasks/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9f74689ceabe0afbacbc9a31bc70637998ba1c98/latex-editions/2026-12-03-cph-ch10-bitmasks/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9f74689ceabe0afbacbc9a31bc70637998ba1c98/latex-editions/2026-12-03-cph-ch10-bitmasks/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 10 章 · 汉明距离与矩形计数",
+        "scope": "印刷页 100–101 · 位运算优化全节，含四角为黑格的矩形计数。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6df7bc7335a658cf395cbc8ec1f0fbe9f2f6f114/latex-editions/2026-12-03-cph-ch10-bit-optimizations/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6df7bc7335a658cf395cbc8ec1f0fbe9f2f6f114/latex-editions/2026-12-03-cph-ch10-bit-optimizations/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6df7bc7335a658cf395cbc8ec1f0fbe9f2f6f114/latex-editions/2026-12-03-cph-ch10-bit-optimizations/original-and-edition.pdf"
+      },
+      {
+        "title": "《算法竞赛手册》第 10 章 · 子集状态的动态规划",
+        "scope": "印刷页 102–106 · 最优购买、电梯问题与子集和。第 10 章已完整译排，无编号课后题。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6ae44a2731692b2c0547d991da7c5b42652925d1/latex-editions/2026-12-03-cph-ch10-subset-dp/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6ae44a2731692b2c0547d991da7c5b42652925d1/latex-editions/2026-12-03-cph-ch10-subset-dp/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6ae44a2731692b2c0547d991da7c5b42652925d1/latex-editions/2026-12-03-cph-ch10-subset-dp/original-and-edition.pdf"
       }
     ],
     "upload-750427450": [
-      {
-        "title": "《数学与物理积木》 · 原书与至概率论 3.5 的连续校注",
-        "scope": "概率论 3.5 连续分布与变换，二十五块与八组校算。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/da957566942ae630b54c9546e6d51d9108711676/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.5-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/da957566942ae630b54c9546e6d51d9108711676/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.5-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/da957566942ae630b54c9546e6d51d9108711676/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.5-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/da957566942ae630b54c9546e6d51d9108711676/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.5-continuous/answers.pdf"
-      },
       {
         "title": "数学与物理积木 · 卷首、目录及 1.1 核心积木",
         "scope": "原件第 1–9 页及第 10 页 1.2 节标题前，含六页卷首和目录、17 条核心积木及逐条推导。",
@@ -3709,16 +3736,6 @@
       }
     ],
     "qf-mathfinance": [
-      {
-        "title": "Capiński《金融数学》 · 中文连续版至 8.2",
-        "scope": "8.2 美式期权，向后递推、两道例题与三道同版练习。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7ce8debb2efbf225412dd84e332eeef19120b158/latex-editions/2026-12-07-capinski-through-section-8.2-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7ce8debb2efbf225412dd84e332eeef19120b158/latex-editions/2026-12-07-capinski-through-section-8.2-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7ce8debb2efbf225412dd84e332eeef19120b158/latex-editions/2026-12-07-capinski-through-section-8.2-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/7ce8debb2efbf225412dd84e332eeef19120b158/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/MathematicsForFinance_Capinski.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7ce8debb2efbf225412dd84e332eeef19120b158/latex-editions/2026-12-07-capinski-through-section-8.2-continuous/answers.pdf"
-      },
       {
         "title": "金融数学：金融工程导论 · 第 1 章 1.1 基本概念和假设",
         "scope": "Capiński 与 Zastawniak 第一版，印刷页 1–4 及第 5 页 1.2 节标题前，附习题 1.1–1.2 全部问项的详解。",
@@ -3960,16 +3977,6 @@
       }
     ],
     "upload-735648158": [
-      {
-        "title": "李思《电磁与几何》 · 全册中文连续版",
-        "scope": "原件 PDF 1–156，含封面及印刷页 1–155。正文 107 页，独立题解 10 页，覆盖 11 处原留题。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/17d563ae827b1fa7ca2389585b58e34db2d06d3b/latex-editions/2026-12-06-lisi-complete-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/17d563ae827b1fa7ca2389585b58e34db2d06d3b/latex-editions/2026-12-06-lisi-complete-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/17d563ae827b1fa7ca2389585b58e34db2d06d3b/latex-editions/2026-12-06-lisi-complete-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/17d563ae827b1fa7ca2389585b58e34db2d06d3b/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E5%9B%9B%E5%A4%A7%E5%8A%9B%E5%AD%A6/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2_%E6%9D%8E%E6%80%9D%E8%AE%B2%E4%B9%89-Electromagnetism%20and%20Geometry.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/17d563ae827b1fa7ca2389585b58e34db2d06d3b/latex-editions/2026-12-06-lisi-complete-continuous/answers.pdf"
-      },
       {
         "title": "《电磁与几何》（李思） · 前言、章首与 1.1 Hodge 星算子",
         "scope": "印刷页 5–8 以及第 9 页 1.2 节标题前，附命题 1.1.2、1.1.4 的证明、符号及例子详解。",
@@ -4347,26 +4354,328 @@
     ],
     "ai-mml": [
       {
-        "title": "《机器学习的数学》 · 全册中文译排",
+        "title": "《机器学习的数学》第 1 章 · 引言与动机",
+        "scope": "2024 年 1 月 15 日稿第 11–16 页 · 全章中文译排、图 1.1，附预测、训练与泛化的数学示例。",
         "sample": false,
-        "scope": "卷首、全 12 章、261 条参考文献、460 条双语索引。第 2–7 章全部编号习题，其他各章含例题或概念验算。 正文 265 页，题解 42 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2e711f684f2d940e138cc94033a1fc19804cf150/latex-editions/2026-12-06-mml-complete/mml/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2e711f684f2d940e138cc94033a1fc19804cf150/latex-editions/2026-12-06-mml-complete/mml/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2e711f684f2d940e138cc94033a1fc19804cf150/latex-editions/2026-12-06-mml-complete/mml/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2e711f684f2d940e138cc94033a1fc19804cf150/latex-editions/2026-12-06-mml-complete/mml/original-and-edition.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/183872eb79b7114c2c6b4256a91478d906b13f7e/latex-editions/2026-12-02-ai-mml-ch01/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/183872eb79b7114c2c6b4256a91478d906b13f7e/latex-editions/2026-12-02-ai-mml-ch01/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/183872eb79b7114c2c6b4256a91478d906b13f7e/latex-editions/2026-12-02-ai-mml-ch01/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/183872eb79b7114c2c6b4256a91478d906b13f7e/latex-editions/2026-12-02-ai-mml-ch01/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 2 章 · 线性方程组",
+        "scope": "2024 年 1 月 15 日稿第 17–22 页至 2.2 节前 · 图 2.1–2.3、例 2.1–2.2 和习题 2.5(a)–(b) 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cb77becc4e7df6815f7485cb16f9e4add90bd79a/latex-editions/2026-12-02-ai-mml-ch02-systems/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cb77becc4e7df6815f7485cb16f9e4add90bd79a/latex-editions/2026-12-02-ai-mml-ch02-systems/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cb77becc4e7df6815f7485cb16f9e4add90bd79a/latex-editions/2026-12-02-ai-mml-ch02-systems/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cb77becc4e7df6815f7485cb16f9e4add90bd79a/latex-editions/2026-12-02-ai-mml-ch02-systems/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 2.2 节 · 矩阵",
+        "scope": "2024 年 1 月 15 日稿第 22–26 页 · 矩阵运算、图 2.4–2.5 与公式 2.11–2.36，附习题 2.3 及 2.4(a–e) 的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/54ac040958b4ba3d9ee14ca27ae7d544ee72a1a0/latex-editions/2026-12-02-ai-mml-ch02-matrices/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/54ac040958b4ba3d9ee14ca27ae7d544ee72a1a0/latex-editions/2026-12-02-ai-mml-ch02-matrices/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/54ac040958b4ba3d9ee14ca27ae7d544ee72a1a0/latex-editions/2026-12-02-ai-mml-ch02-matrices/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/54ac040958b4ba3d9ee14ca27ae7d544ee72a1a0/latex-editions/2026-12-02-ai-mml-ch02-matrices/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 2.3 节 · 求解线性方程组",
+        "scope": "2024 年 1 月 15 日稿第 27–35 页至 2.4 前 · 高斯消元、零空间与求逆，附习题 2.6、例 2.6–2.9 的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d6c8b3709d5e936e0d31aa35732db33fd208fa3d/latex-editions/2026-12-02-ai-mml-ch02-solving/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d6c8b3709d5e936e0d31aa35732db33fd208fa3d/latex-editions/2026-12-02-ai-mml-ch02-solving/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d6c8b3709d5e936e0d31aa35732db33fd208fa3d/latex-editions/2026-12-02-ai-mml-ch02-solving/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d6c8b3709d5e936e0d31aa35732db33fd208fa3d/latex-editions/2026-12-02-ai-mml-ch02-solving/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》2.4 节 · 向量空间",
+        "scope": "印刷页 35–40 · 群、向量空间和子空间，另附印刷页 64、66 的习题 2.1(a–b)、2.2(a–d)、2.9(a–d) 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d90984f7245b8e439460dd7efed246b9fa45c5ea/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d90984f7245b8e439460dd7efed246b9fa45c5ea/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d90984f7245b8e439460dd7efed246b9fa45c5ea/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d90984f7245b8e439460dd7efed246b9fa45c5ea/latex-editions/2026-12-03-ai-mml-ch02-vector-spaces/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》2.5 节 · 线性无关性",
+        "scope": "印刷页 40–44 · 定义、图 2.7 与例 2.13–2.15。另附印刷页 66 的习题 2.7、2.8(a–b)、2.10(a–b)、2.11 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b214a527bc4fb4ff4c1d2a9e95efba2d88a3c372/latex-editions/2026-12-03-ai-mml-ch02-independence/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b214a527bc4fb4ff4c1d2a9e95efba2d88a3c372/latex-editions/2026-12-03-ai-mml-ch02-independence/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b214a527bc4fb4ff4c1d2a9e95efba2d88a3c372/latex-editions/2026-12-03-ai-mml-ch02-independence/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b214a527bc4fb4ff4c1d2a9e95efba2d88a3c372/latex-editions/2026-12-03-ai-mml-ch02-independence/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》2.6 节 · 基与秩",
+        "scope": "印刷页 44–48 · 生成集、基、维数与秩。另附印刷页 67 的习题 2.12–2.15 及全部小问详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/28a1b44cc18a470fadb14308d17e117d7936c881/latex-editions/2026-12-03-ai-mml-ch02-basis-rank/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/28a1b44cc18a470fadb14308d17e117d7936c881/latex-editions/2026-12-03-ai-mml-ch02-basis-rank/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/28a1b44cc18a470fadb14308d17e117d7936c881/latex-editions/2026-12-03-ai-mml-ch02-basis-rank/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/28a1b44cc18a470fadb14308d17e117d7936c881/latex-editions/2026-12-03-ai-mml-ch02-basis-rank/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》2.7 节开头 · 线性映射与同构",
+        "scope": "印刷页 48–50 · 线性、单射、满射、双射、同构及图 2.8。另附印刷页 67–68 的习题 2.16–2.19 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-ai-mml-ch02-linear-mappings/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-ai-mml-ch02-linear-mappings/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-ai-mml-ch02-linear-mappings/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-ai-mml-ch02-linear-mappings/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》2.7.1 · 线性映射的矩阵表示",
+        "scope": "印刷页 50–53 · 坐标、变换矩阵、图 2.9–2.10。另附印刷页 68–69 的习题 2.20(a–f) 全部小问详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-ai-mml-ch02-matrix-representation/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-ai-mml-ch02-matrix-representation/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-ai-mml-ch02-matrix-representation/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-ai-mml-ch02-matrix-representation/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》2.7.2 · 换基",
+        "scope": "印刷页 53–58 · 换基定理、图 2.11、等价与相似及两个换基算例。参考答案沿用同版习题 2.20 的全部小问详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/168841828badbef33c7fd73783cfb4a31cad19e3/latex-editions/2026-12-03-ai-mml-ch02-basis-change/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/168841828badbef33c7fd73783cfb4a31cad19e3/latex-editions/2026-12-03-ai-mml-ch02-basis-change/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c9d0b0ac052be30912b803f05c94ef222a78edc5/latex-editions/2026-12-03-ai-mml-ch02-matrix-representation/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/168841828badbef33c7fd73783cfb4a31cad19e3/latex-editions/2026-12-03-ai-mml-ch02-basis-change/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 2 章 · 像、核与仿射空间",
+        "scope": "印刷页 58–63 · 2.7.3–2.9、图 2.12–2.13 与章末延伸阅读。参考答案沿用同版习题 2.16–2.19。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6a5b83a81f3be1d50b2cbb424b8861b1c9bb04d6/latex-editions/2026-12-03-ai-mml-ch02-closing/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6a5b83a81f3be1d50b2cbb424b8861b1c9bb04d6/latex-editions/2026-12-03-ai-mml-ch02-closing/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d7ebe6e308f23cb8e6eba500bdddaad93c2633fb/latex-editions/2026-12-03-ai-mml-ch02-linear-mappings/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6a5b83a81f3be1d50b2cbb424b8861b1c9bb04d6/latex-editions/2026-12-03-ai-mml-ch02-closing/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 3 章 · 范数与内积",
+        "scope": "印刷页 70–74 · 第 3 章章首、3.1 范数与 3.2 内积。另附印刷页 96 的习题 3.1、3.2 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-ai-mml-ch03-inner-products/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-ai-mml-ch03-inner-products/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-ai-mml-ch03-inner-products/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1860e964de817db2381c018a73430f7602f44e16/latex-editions/2026-12-03-ai-mml-ch03-inner-products/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 3 章 · 长度、距离与正交",
+        "scope": "印刷页 75–78 · 3.3 长度与距离、3.4 夹角与正交。另附习题 3.3(a–b)、3.4(a–b) 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bdfa98dc3a05897b88d1ffaaf56480d7dd325f4a/latex-editions/2026-12-03-ai-mml-ch03-lengths-angles/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/bdfa98dc3a05897b88d1ffaaf56480d7dd325f4a/latex-editions/2026-12-03-ai-mml-ch03-lengths-angles/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bdfa98dc3a05897b88d1ffaaf56480d7dd325f4a/latex-editions/2026-12-03-ai-mml-ch03-lengths-angles/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/bdfa98dc3a05897b88d1ffaaf56480d7dd325f4a/latex-editions/2026-12-03-ai-mml-ch03-lengths-angles/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 3 章 · 正交归一基、正交补与函数内积",
+        "scope": "印刷页 78–81 · 3.5–3.7 全节，另附习题 3.5–3.10 全部小问详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 3 章 · 直线上的正交投影",
+        "scope": "印刷页 81–85 · 3.8 引入与 3.8.1 全节，沿用已验收的习题 3.5–3.10 题解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b0fc6bfa2024e989d24a41f306c25a00b4406e0a/latex-editions/2026-12-03-ai-mml-ch03-line-projection/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b0fc6bfa2024e989d24a41f306c25a00b4406e0a/latex-editions/2026-12-03-ai-mml-ch03-line-projection/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b0fc6bfa2024e989d24a41f306c25a00b4406e0a/latex-editions/2026-12-03-ai-mml-ch03-line-projection/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 3 章 · 一般子空间的正交投影",
+        "scope": "印刷页 85–88 · 图 3.11 与 3.8.2 全节，沿用已验收的习题 3.5–3.10 题解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7a8b776f85164d3f9d00b8b68a1b882b594dd492/latex-editions/2026-12-03-ai-mml-ch03-general-subspaces/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7a8b776f85164d3f9d00b8b68a1b882b594dd492/latex-editions/2026-12-03-ai-mml-ch03-general-subspaces/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7a8b776f85164d3f9d00b8b68a1b882b594dd492/latex-editions/2026-12-03-ai-mml-ch03-general-subspaces/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 3 章 · 格拉姆–施密特正交化与仿射投影",
+        "scope": "印刷页 89–90 · 3.8.3–3.8.4 全节、图 3.12–3.13 与例 3.12，沿用已验收的习题 3.5–3.10 题解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/14afca89f86ea3fdb77f5bd4c12b13a069547fdc/latex-editions/2026-12-03-ai-mml-ch03-gram-schmidt-affine/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/14afca89f86ea3fdb77f5bd4c12b13a069547fdc/latex-editions/2026-12-03-ai-mml-ch03-gram-schmidt-affine/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/14afca89f86ea3fdb77f5bd4c12b13a069547fdc/latex-editions/2026-12-03-ai-mml-ch03-gram-schmidt-affine/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 3 章 · 旋转与进一步阅读",
+        "scope": "印刷页 91–95 · 3.9 旋转与 3.10 进一步阅读，沿用已验收的习题 3.5–3.10 题解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/96dfd39e7872e75839e623161ebc202b720d05d4/latex-editions/2026-12-03-ai-mml-ch03-rotations/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/96dfd39e7872e75839e623161ebc202b720d05d4/latex-editions/2026-12-03-ai-mml-ch03-rotations/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e2cd55292aff69c8e46c717a6a731bc7952824bc/latex-editions/2026-12-03-ai-mml-ch03-bases-functions/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/96dfd39e7872e75839e623161ebc202b720d05d4/latex-editions/2026-12-03-ai-mml-ch03-rotations/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 行列式与迹",
+        "scope": "印刷页 98–105 · 第 4 章章首与 4.1 全节，附习题 4.1 和 4.2 的完整解答。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-ai-mml-ch04-determinants/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-ai-mml-ch04-determinants/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-ai-mml-ch04-determinants/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/60f674953159eeadacddb511608cec7ce79e4bce/latex-editions/2026-12-03-ai-mml-ch04-determinants/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 特征值与特征空间",
+        "scope": "印刷页 105–108 · 4.2 节开头至例 4.6，附习题 4.3(a)、4.3(b) 和 4.4 的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b2a352b675c6d91ece0400a3d53f87b88f893a44/latex-editions/2026-12-03-ai-mml-ch04-eigenspaces/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b2a352b675c6d91ece0400a3d53f87b88f893a44/latex-editions/2026-12-03-ai-mml-ch04-eigenspaces/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b2a352b675c6d91ece0400a3d53f87b88f893a44/latex-editions/2026-12-03-ai-mml-ch04-eigenspaces/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b2a352b675c6d91ece0400a3d53f87b88f893a44/latex-editions/2026-12-03-ai-mml-ch04-eigenspaces/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 二维几何直观",
+        "scope": "印刷页 108–110 · 图 4.4 和五种二维线性变换，附习题 4.5 四个矩阵的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/25bb80fdf6cb6bec6c9fd5141553d891f602fcb4/latex-editions/2026-12-03-ai-mml-ch04-geometric-intuition/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/25bb80fdf6cb6bec6c9fd5141553d891f602fcb4/latex-editions/2026-12-03-ai-mml-ch04-geometric-intuition/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/25bb80fdf6cb6bec6c9fd5141553d891f602fcb4/latex-editions/2026-12-03-ai-mml-ch04-geometric-intuition/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/25bb80fdf6cb6bec6c9fd5141553d891f602fcb4/latex-editions/2026-12-03-ai-mml-ch04-geometric-intuition/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 生物神经网络的特征谱",
+        "scope": "印刷页 110 · 例 4.7 和图 4.5，附习题 4.6(a)、(b) 的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-ai-mml-ch04-neural-eigenspectrum/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-ai-mml-ch04-neural-eigenspectrum/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-ai-mml-ch04-neural-eigenspectrum/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d641b79b0ba4902028c8f83d3273e49ddfb2289f/latex-editions/2026-12-03-ai-mml-ch04-neural-eigenspectrum/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 特征向量与谱定理",
+        "scope": "印刷页 111–112 · 定理 4.12 至例 4.8，附习题 4.7(a)–(d) 的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-ai-mml-ch04-spectral-theorem/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-ai-mml-ch04-spectral-theorem/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-ai-mml-ch04-spectral-theorem/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-ai-mml-ch04-spectral-theorem/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 行列式、迹与特征值",
+        "scope": "印刷页 112–113 · 定理 4.16–4.17 和图 4.6，附习题 4.8–4.10 的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · PageRank 与乔列斯基分解",
+        "scope": "印刷页 113–115 · 例 4.9 与 4.3 节全文，附习题 4.11–4.12 的详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-ai-mml-ch04-pagerank-cholesky/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-ai-mml-ch04-pagerank-cholesky/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-ai-mml-ch04-pagerank-cholesky/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-ai-mml-ch04-pagerank-cholesky/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 特征分解与对角化",
+        "scope": "印刷页 115–119 · 4.4 节全文，含图 4.7 与例 4.11，沿用习题 4.7 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2c42d1d9c5ee79a3beec8a11cd59dead9572c449/latex-editions/2026-12-03-ai-mml-ch04-diagonalization/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2c42d1d9c5ee79a3beec8a11cd59dead9572c449/latex-editions/2026-12-03-ai-mml-ch04-diagonalization/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b76b292e5596e5c3ac19039c1b26645390ef37da/latex-editions/2026-12-03-ai-mml-ch04-spectral-theorem/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2c42d1d9c5ee79a3beec8a11cd59dead9572c449/latex-editions/2026-12-03-ai-mml-ch04-diagonalization/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 奇异值分解的形式",
+        "scope": "印刷页 119–120 · 定理 4.22、矩形补零和图 4.8，沿用习题 4.8–4.10 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a16fbadf13707d3b0e3e8d0ce26e3e09923c7eac/latex-editions/2026-12-03-ai-mml-ch04-svd-start/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a16fbadf13707d3b0e3e8d0ce26e3e09923c7eac/latex-editions/2026-12-03-ai-mml-ch04-svd-start/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a16fbadf13707d3b0e3e8d0ce26e3e09923c7eac/latex-editions/2026-12-03-ai-mml-ch04-svd-start/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 奇异值分解的几何直观",
+        "scope": "印刷页 120–122 · 4.5.1 节、例 4.12 和图 4.9，沿用习题 4.8–4.10 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8e2cc73b758cf2ffb2535ba85fee9ae8909fea89/latex-editions/2026-12-03-ai-mml-ch04-svd-geometry/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8e2cc73b758cf2ffb2535ba85fee9ae8909fea89/latex-editions/2026-12-03-ai-mml-ch04-svd-geometry/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8e2cc73b758cf2ffb2535ba85fee9ae8909fea89/latex-editions/2026-12-03-ai-mml-ch04-svd-geometry/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 奇异值分解的构造",
+        "scope": "印刷页 122–125 · 4.5.2 节开头至式 (4.80)，沿用习题 4.11–4.12 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-ai-mml-ch04-svd-construction/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-ai-mml-ch04-svd-construction/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a596b9bc03f7e9bdd69b86fb6498f1f2d26fb88d/latex-editions/2026-12-03-ai-mml-ch04-svd-construction/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9d1d61ba0c657186d9f8cd9b44490b3a9e1e9226/latex-editions/2026-12-03-ai-mml-ch04-pagerank-cholesky/answers.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 例 4.13 奇异值分解",
+        "scope": "印刷页 125–126 · 例 4.13 及式 (4.81)–(4.88)，沿用习题 4.8–4.10 详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/025b9fabebbcf00ae21cc9cfd703864dbb76beb2/latex-editions/2026-12-03-ai-mml-ch04-svd-example/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/025b9fabebbcf00ae21cc9cfd703864dbb76beb2/latex-editions/2026-12-03-ai-mml-ch04-svd-example/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/025b9fabebbcf00ae21cc9cfd703864dbb76beb2/latex-editions/2026-12-03-ai-mml-ch04-svd-example/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/48ec8d1535f7086abf6b92598999a21e8e93f0f4/latex-editions/2026-12-03-ai-mml-ch04-eigenvalue-invariants/answers.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 特征分解、SVD 与电影评分",
+        "scope": "印刷页 126–129 · 4.5.3 至 4.5 节末，图 4.10、例 4.14 和式 (4.89)。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-svd-comparison/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-svd-comparison/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-svd-comparison/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-phylogeny/answers.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 矩阵近似",
+        "scope": "印刷页 129–133 · 4.6 全节，图 4.11–4.12、例 4.15 和式 (4.90)–(4.103)。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-low-rank/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-low-rank/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-low-rank/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-phylogeny/answers.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 4 章 · 矩阵分类与延伸阅读",
+        "scope": "印刷页 134–136 · 4.7–4.8，重绘图 4.13。附习题 4.1–4.12 的参考答案。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-phylogeny/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-phylogeny/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-phylogeny/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d14ebde2ec5a1c1e884deda10d1ea9ddb2a54fe7/latex-editions/2026-12-03-ai-mml-ch04-phylogeny/answers.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 5 章 · 向量微积分与导数",
+        "scope": "印刷页 139–141 · 章首、图 5.1–5.3、例 5.1、定义 5.1–5.2。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9f74689ceabe0afbacbc9a31bc70637998ba1c98/latex-editions/2026-12-03-ai-mml-ch05-opening/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9f74689ceabe0afbacbc9a31bc70637998ba1c98/latex-editions/2026-12-03-ai-mml-ch05-opening/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9f74689ceabe0afbacbc9a31bc70637998ba1c98/latex-editions/2026-12-03-ai-mml-ch05-opening/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 5 章 · 多项式求导与泰勒级数",
+        "scope": "印刷页 142–145 · 例 5.2–5.4、图 5.4 与 5.1.1 全节。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6df7bc7335a658cf395cbc8ec1f0fbe9f2f6f114/latex-editions/2026-12-03-ai-mml-ch05-taylor/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6df7bc7335a658cf395cbc8ec1f0fbe9f2f6f114/latex-editions/2026-12-03-ai-mml-ch05-taylor/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6df7bc7335a658cf395cbc8ec1f0fbe9f2f6f114/latex-editions/2026-12-03-ai-mml-ch05-taylor/original-and-edition.pdf"
+      },
+      {
+        "title": "《机器学习的数学》第 5 章 · 求导法则",
+        "scope": "印刷页 145–146 · 5.1.2 全节、式 (5.29)–(5.38) 及例 5.5。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6ae44a2731692b2c0547d991da7c5b42652925d1/latex-editions/2026-12-03-ai-mml-ch05-differentiation-rules/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6ae44a2731692b2c0547d991da7c5b42652925d1/latex-editions/2026-12-03-ai-mml-ch05-differentiation-rules/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6ae44a2731692b2c0547d991da7c5b42652925d1/latex-editions/2026-12-03-ai-mml-ch05-differentiation-rules/original-and-edition.pdf"
       }
     ],
     "upload-735648625": [
-      {
-        "title": "清华《大学物理》习题库 · 第九章磁学选择至 623",
-        "scope": "磁学选择题 614–623、九幅原图及独立详解。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/45b828bdb29344c0fd985aa0cf36ff8d89dcb1f4/latex-editions/2026-12-06-tsinghua-bank-through-623-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/45b828bdb29344c0fd985aa0cf36ff8d89dcb1f4/latex-editions/2026-12-06-tsinghua-bank-through-623-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/45b828bdb29344c0fd985aa0cf36ff8d89dcb1f4/latex-editions/2026-12-06-tsinghua-bank-through-623-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/45b828bdb29344c0fd985aa0cf36ff8d89dcb1f4/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/%E3%80%8A%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E3%80%8B%E9%A2%98%E5%BA%93-%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%281%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/45b828bdb29344c0fd985aa0cf36ff8d89dcb1f4/latex-editions/2026-12-06-tsinghua-bank-through-623-continuous/answers.pdf"
-      },
       {
         "title": "《大学物理》习题库（清华大学） · 力学选择题 1–11",
         "scope": "原件印刷页 1–3 的第一部分扉页及力学选择题 1–11，保留原题库编号，附完整详解。",
@@ -4530,16 +4839,6 @@
       }
     ],
     "collection-cheng-jiafu": [
-      {
-        "title": "程稼夫《力学篇》第 2 版 · 第 4 章至练习 4-1",
-        "scope": "第 4 章动量至质心位置的负质量法和练习 4-1。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/38e329556bc36ac174edcc3ac07af8c097ac15bb/latex-editions/2026-12-07-cheng-mechanics-through-exercise-4-1-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/38e329556bc36ac174edcc3ac07af8c097ac15bb/latex-editions/2026-12-07-cheng-mechanics-through-exercise-4-1-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/38e329556bc36ac174edcc3ac07af8c097ac15bb/latex-editions/2026-12-07-cheng-mechanics-through-exercise-4-1-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/38e329556bc36ac174edcc3ac07af8c097ac15bb/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/38e329556bc36ac174edcc3ac07af8c097ac15bb/latex-editions/2026-12-07-cheng-mechanics-through-exercise-4-1-continuous/answers.pdf"
-      },
       {
         "title": "程稼夫《中学奥林匹克竞赛物理教程·力学篇》第 2 版 · 1.1–1.2",
         "scope": "印刷页 1–3（PDF 第 14–16 页），物体的运动与时间及其量度。附原例推导，核对时间单位和历史定年数值。",
@@ -5365,16 +5664,6 @@
     ],
     "bd-eb3158191de1": [
       {
-        "title": "Kardar《粒子统计物理》 · 全册中文连续版",
-        "scope": "全册 7 章、89 道章末题和 330 条双语索引，附独立题解及原件在前的合订本。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/dc2df01919bc531b8026f8aaa5bfeca9fc6646c6/latex-editions/2026-12-06-kardar-statistical-physics-complete-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/dc2df01919bc531b8026f8aaa5bfeca9fc6646c6/latex-editions/2026-12-06-kardar-statistical-physics-complete-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/dc2df01919bc531b8026f8aaa5bfeca9fc6646c6/latex-editions/2026-12-06-kardar-statistical-physics-complete-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/dc2df01919bc531b8026f8aaa5bfeca9fc6646c6/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E5%9B%9B%E5%A4%A7%E5%8A%9B%E5%AD%A6/%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E5%8F%82%E8%80%83%E4%B9%A62.Statistical%20Physics%20of%20Particles%20-%20Mehran%20Kardar.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/dc2df01919bc531b8026f8aaa5bfeca9fc6646c6/latex-editions/2026-12-06-kardar-statistical-physics-complete-continuous/answers.pdf"
-      },
-      {
         "title": "Kardar《粒子统计物理》 · 1.1–1.3 热力学",
         "scope": "印刷页 1–8 至 1.4 前，式（1.1）–（1.15）、五幅原图、表 1.1。核章末题 1(a–c)，复用同版原解并校正 (c) 一处数值。",
         "sample": false,
@@ -5595,16 +5884,6 @@
     ],
     "qf-investmentscience": [
       {
-        "title": "Luenberger《投资科学》第二版 · 中文连续版至 6.1",
-        "scope": "第二编、均值–方差章首、6.1 资产收益、例 6.1、表 6.1 与习题 1。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/fd015d81709fb4de63fb05e9fb78d88808c0c230/latex-editions/2026-12-07-luenberger-through-section-6.1-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/fd015d81709fb4de63fb05e9fb78d88808c0c230/latex-editions/2026-12-07-luenberger-through-section-6.1-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/fd015d81709fb4de63fb05e9fb78d88808c0c230/latex-editions/2026-12-07-luenberger-through-section-6.1-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/fd015d81709fb4de63fb05e9fb78d88808c0c230/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/fd015d81709fb4de63fb05e9fb78d88808c0c230/latex-editions/2026-12-07-luenberger-through-section-6.1-continuous/answers.pdf"
-      },
-      {
         "title": "Luenberger《投资科学》第二版 · 导论与 2.1 本金和利息",
         "scope": "印刷页 1–11 与 15–20 的 2.1 部分，三幅原图和表 2.1。题 1、3 复用书末同版选答，补题 2 和 6 两小问。",
         "sample": false,
@@ -5734,16 +6013,6 @@
       }
     ],
     "bd-8395f525eab9": [
-      {
-        "title": "Young–Freedman《大学物理学》第 13 版 · 第 4 章习题至 4.44",
-        "scope": "第 4 章剩余讨论题 Q4.33–Q4.41、综合题 4.33–4.44 与三幅原图。",
-        "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a83a872cfef87557fef6fc0b8b515c462af8eaee/latex-editions/2026-12-07-young-freedman-13e-chapter-4-through-44-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a83a872cfef87557fef6fc0b8b515c462af8eaee/latex-editions/2026-12-07-young-freedman-13e-chapter-4-through-44-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a83a872cfef87557fef6fc0b8b515c462af8eaee/latex-editions/2026-12-07-young-freedman-13e-chapter-4-through-44-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/a83a872cfef87557fef6fc0b8b515c462af8eaee/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a83a872cfef87557fef6fc0b8b515c462af8eaee/latex-editions/2026-12-07-young-freedman-13e-chapter-4-through-44-continuous/answers.pdf"
-      },
       {
         "title": "Young–Freedman《大学物理学（含近代物理）》第 13 版 · 1.1–1.3",
         "scope": "印刷页 1–6 的章首与 1.1–1.3，章首图和图 1.1–1.6、表 1.1。复用章首问原解，补 Q1.1、Q1.5–Q1.8。",
@@ -5991,59 +6260,6 @@
         "sample": false,
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e179e2df8a20d39dcf71b241285a2c88ef496df4/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E8%AF%8D%E6%B1%87%E4%B8%8E%E7%94%A8%E6%B3%95-A4-%E5%A4%87%E4%BB%BD-20261205/README.md",
         "source": "https://github.com/Nicole8206929/study-materials-originals/raw/e179e2df8a20d39dcf71b241285a2c88ef496df4/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E8%AF%8D%E6%B1%87%E4%B8%8E%E7%94%A8%E6%B3%95-A4-%E5%A4%87%E4%BB%BD-20261205/Vocabulary-Usage-A4-Source.zip"
-      }
-    ],
-    "p101-007": [
-      {
-        "title": "《代数学（三）》· 习题补解",
-        "scope": "第一章至第 3.2 节可见习题全部 157 道及原书小问，成品 41 页。题面印刷页 8–9、12–13、15–16、18、28–29、35–36、45–46、50–51、55、61、67–68、74、80、90、99。",
-        "sample": false,
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/967931d9587c12caafc89760e5ebf0f00ac1f1bf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-007_%E4%BB%A3%E6%95%B0%E5%AD%A6_%E4%B8%89_compressed.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/40b133f5c8d9504eb0623fde2b81ce1a3f5ca97f/latex-editions/2026-12-06-p101-007-algebra-iii-up-through-3-2/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/40b133f5c8d9504eb0623fde2b81ce1a3f5ca97f/latex-editions/2026-12-06-p101-007-algebra-iii-up-through-3-2/answers.pdf"
-      }
-    ],
-    "ai-deeplearning": [
-      {
-        "title": "《深度学习》 · 第 1–7 章中文转译",
-        "sample": false,
-        "scope": "卷首致谢、符号表、第一、二部分导读及第 1–7 章中文转译。涵盖 54 个原编号图及算法 4.1、6.1–6.4、7.1–7.3，附 3 道正文证明的独立详解。 重排 93 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/469b90d98fbf2ac5573211ccba9dcb200a28c1e0/latex-editions/2026-12-07-goodfellow-regularization/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/469b90d98fbf2ac5573211ccba9dcb200a28c1e0/latex-editions/2026-12-07-goodfellow-regularization/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/469b90d98fbf2ac5573211ccba9dcb200a28c1e0/latex-editions/2026-12-07-goodfellow-regularization/original-and-edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/469b90d98fbf2ac5573211ccba9dcb200a28c1e0/latex-editions/2026-12-07-goodfellow-regularization/answers.pdf"
-      }
-    ],
-    "ai-dls": [
-      {
-        "title": "《深度学习入门：基于 Python 的理论与实现》 · 全书 LaTeX 重排",
-        "sample": false,
-        "scope": "全书第 1–8 章、译者序、前言、附录 A 和 45 条参考文献。图 5-15 随文练习保留原书答案，并在第 5.4.2 节补齐九个空框的推导。编号课后习题为 0。 正文 123 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ee9871be23c54ff5aa2ce9e45e8c0df4ee66b839/latex-editions/2026-12-06-saito-complete/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ee9871be23c54ff5aa2ce9e45e8c0df4ee66b839/latex-editions/2026-12-06-saito-complete/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ee9871be23c54ff5aa2ce9e45e8c0df4ee66b839/latex-editions/2026-12-06-saito-complete/original-and-edition.pdf"
-      }
-    ],
-    "algo-competition-training-guide": [
-      {
-        "title": "《算法竞赛入门经典——训练指南》 · LaTeX 正文与附录重排",
-        "sample": false,
-        "scope": "正文与附录重排，含 159 个例题与 312 幅原编号图。已辨认全书 392 个独立题号，389 道有详解，3 道有原理说明；第 6 章 67 道全部详解。 重排 338 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4760da03ad2bf7a9f77a6b9d277e2500ba942a6d/latex-editions/2026-12-06-liu-training-reflow-and-appendices/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4760da03ad2bf7a9f77a6b9d277e2500ba942a6d/latex-editions/2026-12-06-liu-training-reflow-and-appendices/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4760da03ad2bf7a9f77a6b9d277e2500ba942a6d/latex-editions/2026-12-06-liu-training-reflow-and-appendices/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4760da03ad2bf7a9f77a6b9d277e2500ba942a6d/latex-editions/2026-12-06-liu-training-reflow-and-appendices/original-and-edition.pdf"
-      }
-    ],
-    "algo-erickson": [
-      {
-        "title": "《算法（Jeff Erickson）》 · 全书中文译排及独立题解",
-        "sample": false,
-        "scope": "第 0–12 章中文译排、各节可点击目录、主题／人物／伪代码索引、插图来源和版本说明齐全。321 道原题均设有题解。第 1 章习题 19(c–e) 列出了可证明的上下界，并注明原版的紧界尚未核定。 正文 221 页，题解 152 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1db5a361c4e67d00a82f5d11c60537b41235ba27/latex-editions/2026-12-06-erickson-full-reflow/erickson/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1db5a361c4e67d00a82f5d11c60537b41235ba27/latex-editions/2026-12-06-erickson-full-reflow/erickson/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1db5a361c4e67d00a82f5d11c60537b41235ba27/latex-editions/2026-12-06-erickson-full-reflow/erickson/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1db5a361c4e67d00a82f5d11c60537b41235ba27/latex-editions/2026-12-06-erickson-full-reflow/erickson/original-and-edition.pdf"
       }
     ]
   }
