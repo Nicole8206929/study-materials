@@ -5090,14 +5090,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至 5.2.1",
-        "scope": "5.2.1 质点动能定理、课内练习 5-4–5-6 和图 5-练 4–5。",
+        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至 5.2.2 与练习 5-10",
+        "scope": "5.2.2 质点系动能定理、课内练习 5-7–5-10 和四幅原图。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6d86cc1d8d4f506dd4c7c8606f5452ec78ccd039/latex-editions/2026-12-07-cheng-mechanics-through-section-5.2.1-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6d86cc1d8d4f506dd4c7c8606f5452ec78ccd039/latex-editions/2026-12-07-cheng-mechanics-through-section-5.2.1-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6d86cc1d8d4f506dd4c7c8606f5452ec78ccd039/latex-editions/2026-12-07-cheng-mechanics-through-section-5.2.1-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6d86cc1d8d4f506dd4c7c8606f5452ec78ccd039/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6d86cc1d8d4f506dd4c7c8606f5452ec78ccd039/latex-editions/2026-12-07-cheng-mechanics-through-section-5.2.1-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/218884c33cea265b3e001f48276050cbf952fdeb/latex-editions/2026-12-07-cheng-mechanics-through-exercise-5-10-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/218884c33cea265b3e001f48276050cbf952fdeb/latex-editions/2026-12-07-cheng-mechanics-through-exercise-5-10-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/218884c33cea265b3e001f48276050cbf952fdeb/latex-editions/2026-12-07-cheng-mechanics-through-exercise-5-10-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/218884c33cea265b3e001f48276050cbf952fdeb/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/218884c33cea265b3e001f48276050cbf952fdeb/latex-editions/2026-12-07-cheng-mechanics-through-exercise-5-10-continuous/answers.pdf"
       },
       {
         "title": "程稼夫《中学奥林匹克竞赛物理教程·力学篇》第 2 版 · 1.1–1.2",
@@ -6154,14 +6154,14 @@
     ],
     "qf-investmentscience": [
       {
-        "title": "Luenberger《投资科学》第二版 · 中文连续版至 6.9",
-        "scope": "6.8–6.9 无风险资产与单基金定理、两幅原图、三例与习题 10–12。",
+        "title": "Luenberger《投资科学》第二版 · 中文连续版至第 6 章",
+        "scope": "第 6 章小结、参考文献、第 13 题与状态支付表。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ff94cefad82ede00b0701059c55b2c11c8b2391e/latex-editions/2026-12-07-luenberger-through-section-6.9-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ff94cefad82ede00b0701059c55b2c11c8b2391e/latex-editions/2026-12-07-luenberger-through-section-6.9-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ff94cefad82ede00b0701059c55b2c11c8b2391e/latex-editions/2026-12-07-luenberger-through-section-6.9-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ff94cefad82ede00b0701059c55b2c11c8b2391e/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ff94cefad82ede00b0701059c55b2c11c8b2391e/latex-editions/2026-12-07-luenberger-through-section-6.9-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/218884c33cea265b3e001f48276050cbf952fdeb/latex-editions/2026-12-07-luenberger-through-chapter-6-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/218884c33cea265b3e001f48276050cbf952fdeb/latex-editions/2026-12-07-luenberger-through-chapter-6-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/218884c33cea265b3e001f48276050cbf952fdeb/latex-editions/2026-12-07-luenberger-through-chapter-6-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/218884c33cea265b3e001f48276050cbf952fdeb/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/218884c33cea265b3e001f48276050cbf952fdeb/latex-editions/2026-12-07-luenberger-through-chapter-6-continuous/answers.pdf"
       },
       {
         "title": "Luenberger《投资科学》第二版 · 导论与 2.1 本金和利息",
