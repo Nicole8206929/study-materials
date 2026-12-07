@@ -6564,13 +6564,13 @@
     ],
     "ai-deeplearning": [
       {
-        "title": "《深度学习》 · 第 1–10、12 章中文转译",
+        "title": "《深度学习》 · 第 1–10、12–14 章中文转译",
         "sample": false,
-        "scope": "卷首致谢、符号表、第一、二部分导读及第 1–10、12 章中文转译。涵盖 112 个编号图（图 9.12 按原稿待办补绘）、表 9.1 及算法 4.1、6.1–6.4、7.1–7.3、8.1–10.10，附 4 道正文证明的独立详解。 重排 149 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c1f57f8fece41b43b47be2ae48ec99c6760f1c08/latex-editions/2026-12-07-goodfellow-applications/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c1f57f8fece41b43b47be2ae48ec99c6760f1c08/latex-editions/2026-12-07-goodfellow-applications/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c1f57f8fece41b43b47be2ae48ec99c6760f1c08/latex-editions/2026-12-07-goodfellow-applications/original-and-edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c1f57f8fece41b43b47be2ae48ec99c6760f1c08/latex-editions/2026-12-07-goodfellow-applications/answers.pdf"
+        "scope": "卷首致谢、符号表、第一至三部分导读及第 1–10、12–14 章中文转译。涵盖 126 个编号图（图 9.12 按原稿待办补绘）、表 9.1 及算法 4.1、6.1–6.4、7.1–7.3、8.1–10.10，附 4 道正文证明的独立详解。 重排 161 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/56db5845e6e8fb557e61955722570e609504b6a0/latex-editions/2026-12-07-goodfellow-graphical-models-mcmc/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/56db5845e6e8fb557e61955722570e609504b6a0/latex-editions/2026-12-07-goodfellow-graphical-models-mcmc/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/56db5845e6e8fb557e61955722570e609504b6a0/latex-editions/2026-12-07-goodfellow-graphical-models-mcmc/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/56db5845e6e8fb557e61955722570e609504b6a0/latex-editions/2026-12-07-goodfellow-graphical-models-mcmc/answers.pdf"
       }
     ]
   }
