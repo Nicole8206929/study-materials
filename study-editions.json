@@ -2057,14 +2057,14 @@
     ],
     "upload-735637065": [
       {
-        "title": "OpenStax《金融学原理》第二版 · 中文连续版至第 16 章",
-        "scope": "16.6、章小结与术语，习题 9、视频 1–4（东京为题设情景）。",
+        "title": "OpenStax《金融学原理》第二版 · 中文连续版至 17.1",
+        "scope": "第 17 章开篇、17.1、三幅原图及五道独立题解。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6f78d1b85d7669476d0baae5d28ac0626c7fb557/latex-editions/2026-12-07-finance-through-chapter-16-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6f78d1b85d7669476d0baae5d28ac0626c7fb557/latex-editions/2026-12-07-finance-through-chapter-16-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6f78d1b85d7669476d0baae5d28ac0626c7fb557/latex-editions/2026-12-07-finance-through-chapter-16-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6f78d1b85d7669476d0baae5d28ac0626c7fb557/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/PrinciplesFinance2e_OpenStax.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6f78d1b85d7669476d0baae5d28ac0626c7fb557/latex-editions/2026-12-07-finance-through-chapter-16-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3328113606fabc7a00a19cd35016bfe0b28454bb/latex-editions/2026-12-07-finance-through-section-17.1-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3328113606fabc7a00a19cd35016bfe0b28454bb/latex-editions/2026-12-07-finance-through-section-17.1-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3328113606fabc7a00a19cd35016bfe0b28454bb/latex-editions/2026-12-07-finance-through-section-17.1-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/3328113606fabc7a00a19cd35016bfe0b28454bb/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/PrinciplesFinance2e_OpenStax.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3328113606fabc7a00a19cd35016bfe0b28454bb/latex-editions/2026-12-07-finance-through-section-17.1-continuous/answers.pdf"
       },
       {
         "title": "OpenStax《心理学》第二版 · 中文连续版至 13.2",
@@ -3807,14 +3807,14 @@
     ],
     "upload-750427450": [
       {
-        "title": "《数学与物理积木》 · 原书与至概率论 3.12 的连续校注",
-        "scope": "概率论 3.12 随机矩阵与高维概率，二十四块与六组校算。",
+        "title": "《数学与物理积木》 · 原书与至概率论 3.13 的连续校注",
+        "scope": "概率论 3.13 经典计算补充，十一块与六组校算。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ba2fd195aeafe9e41e4f5f9a2959018761af9d21/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.12-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ba2fd195aeafe9e41e4f5f9a2959018761af9d21/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.12-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ba2fd195aeafe9e41e4f5f9a2959018761af9d21/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.12-continuous/original-and-edition.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3328113606fabc7a00a19cd35016bfe0b28454bb/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.13-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3328113606fabc7a00a19cd35016bfe0b28454bb/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.13-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3328113606fabc7a00a19cd35016bfe0b28454bb/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.13-continuous/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ba2fd195aeafe9e41e4f5f9a2959018761af9d21/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.12-continuous/answers.pdf"
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3328113606fabc7a00a19cd35016bfe0b28454bb/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.13-continuous/answers.pdf"
       },
       {
         "title": "数学与物理积木 · 卷首、目录及 1.1 核心积木",
@@ -5090,14 +5090,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至例题 4-7",
-        "scope": "4.4 例题 4-7，柔绳脱钉、支持力与两种推导。",
+        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至例题 4-8",
+        "scope": "4.4 例题 4-8，变质量动量及上升两段。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ba2fd195aeafe9e41e4f5f9a2959018761af9d21/latex-editions/2026-12-07-cheng-mechanics-through-example-4-7-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ba2fd195aeafe9e41e4f5f9a2959018761af9d21/latex-editions/2026-12-07-cheng-mechanics-through-example-4-7-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ba2fd195aeafe9e41e4f5f9a2959018761af9d21/latex-editions/2026-12-07-cheng-mechanics-through-example-4-7-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ba2fd195aeafe9e41e4f5f9a2959018761af9d21/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ba2fd195aeafe9e41e4f5f9a2959018761af9d21/latex-editions/2026-12-07-cheng-mechanics-through-example-4-7-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3328113606fabc7a00a19cd35016bfe0b28454bb/latex-editions/2026-12-07-cheng-mechanics-through-example-4-8-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3328113606fabc7a00a19cd35016bfe0b28454bb/latex-editions/2026-12-07-cheng-mechanics-through-example-4-8-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3328113606fabc7a00a19cd35016bfe0b28454bb/latex-editions/2026-12-07-cheng-mechanics-through-example-4-8-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/3328113606fabc7a00a19cd35016bfe0b28454bb/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3328113606fabc7a00a19cd35016bfe0b28454bb/latex-editions/2026-12-07-cheng-mechanics-through-example-4-8-continuous/answers.pdf"
       },
       {
         "title": "程稼夫《中学奥林匹克竞赛物理教程·力学篇》第 2 版 · 1.1–1.2",
@@ -6294,14 +6294,14 @@
     ],
     "bd-8395f525eab9": [
       {
-        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版至第 5 章小结",
-        "scope": "5.5 基本相互作用、第 5 章小结与桥梁题，讨论至 Q5.18、习题至 5.17。",
+        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版及第 5 章题解至 5.29",
+        "scope": "第 5 章讨论 Q5.19–Q5.24、习题 5.18–5.29，核原图、受力及原列选答。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a2585ddfa1fbe08425af7b90b243163caf07f029/latex-editions/2026-12-07-young-freedman-13e-chapter-5-summary-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a2585ddfa1fbe08425af7b90b243163caf07f029/latex-editions/2026-12-07-young-freedman-13e-chapter-5-summary-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a2585ddfa1fbe08425af7b90b243163caf07f029/latex-editions/2026-12-07-young-freedman-13e-chapter-5-summary-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/a2585ddfa1fbe08425af7b90b243163caf07f029/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a2585ddfa1fbe08425af7b90b243163caf07f029/latex-editions/2026-12-07-young-freedman-13e-chapter-5-summary-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3328113606fabc7a00a19cd35016bfe0b28454bb/latex-editions/2026-12-07-young-freedman-13e-through-exercise-5.29-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3328113606fabc7a00a19cd35016bfe0b28454bb/latex-editions/2026-12-07-young-freedman-13e-through-exercise-5.29-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3328113606fabc7a00a19cd35016bfe0b28454bb/latex-editions/2026-12-07-young-freedman-13e-through-exercise-5.29-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/3328113606fabc7a00a19cd35016bfe0b28454bb/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3328113606fabc7a00a19cd35016bfe0b28454bb/latex-editions/2026-12-07-young-freedman-13e-through-exercise-5.29-continuous/answers.pdf"
       },
       {
         "title": "Young–Freedman《大学物理学（含近代物理）》第 13 版 · 1.1–1.3",
