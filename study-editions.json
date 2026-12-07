@@ -2057,14 +2057,14 @@
     ],
     "upload-735637065": [
       {
-        "title": "OpenStax《金融学原理》第二版 · 中文连续版至 18.3",
-        "scope": "18.3 预计财务报表，选择 4、复习 3、习题 4–5 和 Excel 工作簿。",
+        "title": "OpenStax《金融学原理》第二版 · 中文连续版至 18.4",
+        "scope": "18.4 完整预测、三张逐月报表、选择 5–6 与复习 4。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/83a0613c191924a29efe4a90b2717ac1483d2e64/latex-editions/2026-12-07-finance-through-section-18.3-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/83a0613c191924a29efe4a90b2717ac1483d2e64/latex-editions/2026-12-07-finance-through-section-18.3-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/83a0613c191924a29efe4a90b2717ac1483d2e64/latex-editions/2026-12-07-finance-through-section-18.3-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/83a0613c191924a29efe4a90b2717ac1483d2e64/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/PrinciplesFinance2e_OpenStax.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/83a0613c191924a29efe4a90b2717ac1483d2e64/latex-editions/2026-12-07-finance-through-section-18.3-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b1f162d5dcae16eb05bf4db694905a69360d900f/latex-editions/2026-12-07-finance-through-section-18.4-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b1f162d5dcae16eb05bf4db694905a69360d900f/latex-editions/2026-12-07-finance-through-section-18.4-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b1f162d5dcae16eb05bf4db694905a69360d900f/latex-editions/2026-12-07-finance-through-section-18.4-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/b1f162d5dcae16eb05bf4db694905a69360d900f/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/PrinciplesFinance2e_OpenStax.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b1f162d5dcae16eb05bf4db694905a69360d900f/latex-editions/2026-12-07-finance-through-section-18.4-continuous/answers.pdf"
       },
       {
         "title": "OpenStax《心理学》第二版 · 中文连续版至 14.4",
@@ -5090,14 +5090,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至 5.2.3 与练习 5-15",
-        "scope": "5.2.3 柯尼希定理、资用能、课内练习 5-11–5-15 和三幅原图。",
+        "title": "程稼夫《力学篇》第 2 版 · 中文连续版及课内练习至 5-22",
+        "scope": "5.3 势能、5.4.1–5.4.2 机械能及 5-17–5-22 详解，附 5-16 等效题。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a5c545d31378b57598e985c082d2060374658e3f/latex-editions/2026-12-07-cheng-mechanics-through-exercise-5-15-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a5c545d31378b57598e985c082d2060374658e3f/latex-editions/2026-12-07-cheng-mechanics-through-exercise-5-15-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a5c545d31378b57598e985c082d2060374658e3f/latex-editions/2026-12-07-cheng-mechanics-through-exercise-5-15-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/a5c545d31378b57598e985c082d2060374658e3f/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a5c545d31378b57598e985c082d2060374658e3f/latex-editions/2026-12-07-cheng-mechanics-through-exercise-5-15-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b1f162d5dcae16eb05bf4db694905a69360d900f/latex-editions/2026-12-07-cheng-mechanics-through-exercise-5-22-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b1f162d5dcae16eb05bf4db694905a69360d900f/latex-editions/2026-12-07-cheng-mechanics-through-exercise-5-22-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b1f162d5dcae16eb05bf4db694905a69360d900f/latex-editions/2026-12-07-cheng-mechanics-through-exercise-5-22-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/b1f162d5dcae16eb05bf4db694905a69360d900f/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b1f162d5dcae16eb05bf4db694905a69360d900f/latex-editions/2026-12-07-cheng-mechanics-through-exercise-5-22-continuous/answers.pdf"
       },
       {
         "title": "程稼夫《中学奥林匹克竞赛物理教程·力学篇》第 2 版 · 1.1–1.2",
