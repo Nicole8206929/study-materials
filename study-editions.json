@@ -6564,13 +6564,13 @@
     ],
     "ai-deeplearning": [
       {
-        "title": "《深度学习》 · 第 1–10、12–19 章中文转译",
+        "title": "《深度学习》 · 第 1–10、12–20 章中文转译",
         "sample": false,
-        "scope": "卷首致谢、符号表、第一至三部分导读及第 1–10、12–19 章中文转译。涵盖 167 个编号图（图 9.12 按原稿待办补绘）、表 9.1 及算法 4.1、6.1–6.4、7.1–7.3、8.1–10.10，附 4 道正文证明的独立详解。 重排 193 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ffad665f5cb93779850526a9b71f16dd6e23c059/latex-editions/2026-12-07-goodfellow-inference/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ffad665f5cb93779850526a9b71f16dd6e23c059/latex-editions/2026-12-07-goodfellow-inference/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ffad665f5cb93779850526a9b71f16dd6e23c059/latex-editions/2026-12-07-goodfellow-inference/original-and-edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ffad665f5cb93779850526a9b71f16dd6e23c059/latex-editions/2026-12-07-goodfellow-inference/answers.pdf"
+        "scope": "书架英文稿本现存第 1–10、12–20 章中文转译，含卷首及三部分导读。第 11 章的印刷页 364–375 缺失。涵盖 178 个编号图（图 9.12 按原稿待办补绘）、表 9.1 及算法 4.1、6.1–6.4、7.1–7.3、8.1–8.10、16.1、18.1–18.3、20.1–20.3，另有 619 条参考文献及卷末索引，附 4 道正文证明的独立详解。 重排 250 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6b584718ec598940c0faaf24c05a97ae887198c6/latex-editions/2026-12-07-goodfellow-available-manuscript/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6b584718ec598940c0faaf24c05a97ae887198c6/latex-editions/2026-12-07-goodfellow-available-manuscript/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6b584718ec598940c0faaf24c05a97ae887198c6/latex-editions/2026-12-07-goodfellow-available-manuscript/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6b584718ec598940c0faaf24c05a97ae887198c6/latex-editions/2026-12-07-goodfellow-available-manuscript/answers.pdf"
       }
     ],
     "p101-008": [
