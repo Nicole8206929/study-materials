@@ -6564,13 +6564,13 @@
     ],
     "ai-deeplearning": [
       {
-        "title": "《深度学习》 · 第 1–10、12–15 章中文转译",
+        "title": "《深度学习》 · 第 1–10、12–16 章中文转译",
         "sample": false,
-        "scope": "卷首致谢、符号表、第一至三部分导读及第 1–10、12–15 章中文转译。涵盖 136 个编号图（图 9.12 按原稿待办补绘）、表 9.1 及算法 4.1、6.1–6.4、7.1–7.3、8.1–10.10，附 4 道正文证明的独立详解。 重排 169 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d9abdaa4867884f30d2926c1bc413a409f0e3058/latex-editions/2026-12-07-goodfellow-autoencoders/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d9abdaa4867884f30d2926c1bc413a409f0e3058/latex-editions/2026-12-07-goodfellow-autoencoders/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d9abdaa4867884f30d2926c1bc413a409f0e3058/latex-editions/2026-12-07-goodfellow-autoencoders/original-and-edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d9abdaa4867884f30d2926c1bc413a409f0e3058/latex-editions/2026-12-07-goodfellow-autoencoders/answers.pdf"
+        "scope": "卷首致谢、符号表、第一至三部分导读及第 1–10、12–16 章中文转译。涵盖 149 个编号图（图 9.12 按原稿待办补绘）、表 9.1 及算法 4.1、6.1–6.4、7.1–7.3、8.1–10.10，附 4 道正文证明的独立详解。 重排 178 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c1549e5145f734c7a85b3003fde8078c41657c95/latex-editions/2026-12-07-goodfellow-representation/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c1549e5145f734c7a85b3003fde8078c41657c95/latex-editions/2026-12-07-goodfellow-representation/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c1549e5145f734c7a85b3003fde8078c41657c95/latex-editions/2026-12-07-goodfellow-representation/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c1549e5145f734c7a85b3003fde8078c41657c95/latex-editions/2026-12-07-goodfellow-representation/answers.pdf"
       }
     ]
   }
