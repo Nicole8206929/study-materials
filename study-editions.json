@@ -6564,13 +6564,13 @@
     ],
     "ai-deeplearning": [
       {
-        "title": "《深度学习》 · 第 1–10 章中文转译",
+        "title": "《深度学习》 · 第 1–10、12 章中文转译",
         "sample": false,
-        "scope": "卷首致谢、符号表、第一、二部分导读及第 1–10 章中文转译。涵盖 102 个编号图（图 9.12 按原稿待办补绘）、表 9.1 及算法 4.1、6.1–6.4、7.1–7.3、8.1–10.10，附 4 道正文证明的独立详解。 重排 139 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3050a390bd61eea01b8a8c0eba92836fae7ffcd6/latex-editions/2026-12-07-goodfellow-sequences/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3050a390bd61eea01b8a8c0eba92836fae7ffcd6/latex-editions/2026-12-07-goodfellow-sequences/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3050a390bd61eea01b8a8c0eba92836fae7ffcd6/latex-editions/2026-12-07-goodfellow-sequences/original-and-edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3050a390bd61eea01b8a8c0eba92836fae7ffcd6/latex-editions/2026-12-07-goodfellow-sequences/answers.pdf"
+        "scope": "卷首致谢、符号表、第一、二部分导读及第 1–10、12 章中文转译。涵盖 112 个编号图（图 9.12 按原稿待办补绘）、表 9.1 及算法 4.1、6.1–6.4、7.1–7.3、8.1–10.10，附 4 道正文证明的独立详解。 重排 149 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c1f57f8fece41b43b47be2ae48ec99c6760f1c08/latex-editions/2026-12-07-goodfellow-applications/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c1f57f8fece41b43b47be2ae48ec99c6760f1c08/latex-editions/2026-12-07-goodfellow-applications/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c1f57f8fece41b43b47be2ae48ec99c6760f1c08/latex-editions/2026-12-07-goodfellow-applications/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c1f57f8fece41b43b47be2ae48ec99c6760f1c08/latex-editions/2026-12-07-goodfellow-applications/answers.pdf"
       }
     ]
   }
