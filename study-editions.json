@@ -6585,13 +6585,13 @@
     ],
     "ai-rl": [
       {
-        "title": "《强化学习导论》第二版 · 第 1 章中文转译",
+        "title": "《强化学习导论》第二版 · 第 1–2 章中文转译",
         "sample": false,
-        "scope": "第二版第 1 章（印刷页 1–22）中文转译，含第 1.1–1.7 节、两幅井字棋示意图和书目说明。习题 1.1–1.5 共 5 道，附独立详解。 重排 13 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/29a31c23d6e571148882a1a71ea38ce1d7ddc148/latex-editions/2026-12-07-sutton-barto-introduction/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/29a31c23d6e571148882a1a71ea38ce1d7ddc148/latex-editions/2026-12-07-sutton-barto-introduction/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/29a31c23d6e571148882a1a71ea38ce1d7ddc148/latex-editions/2026-12-07-sutton-barto-introduction/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/29a31c23d6e571148882a1a71ea38ce1d7ddc148/latex-editions/2026-12-07-sutton-barto-introduction/original-and-edition.pdf"
+        "scope": "第二版第 1–2 章与第一部分导读（印刷页 1–45），含两章书目说明、原编号图和式及习题 1.1–1.5、2.1–2.11 共 16 道详解。两道编程题附实测图和参数比较。 重排 28 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/be6f69ad5d4492981a44bb42a64f34a67f88efd5/latex-editions/2026-12-07-sutton-barto-bandits/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/be6f69ad5d4492981a44bb42a64f34a67f88efd5/latex-editions/2026-12-07-sutton-barto-bandits/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/be6f69ad5d4492981a44bb42a64f34a67f88efd5/latex-editions/2026-12-07-sutton-barto-bandits/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/be6f69ad5d4492981a44bb42a64f34a67f88efd5/latex-editions/2026-12-07-sutton-barto-bandits/original-and-edition.pdf"
       }
     ],
     "p101-009": [
