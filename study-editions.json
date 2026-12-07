@@ -6271,6 +6271,17 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f3886a003acc539fe5d660bf5e12db42c223b62a/latex-editions/2026-12-06-p101-007-algebra-iii-up-through-3-5/answers.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f3886a003acc539fe5d660bf5e12db42c223b62a/latex-editions/2026-12-06-p101-007-algebra-iii-up-through-3-5/answers.pdf"
       }
+    ],
+    "ai-deeplearning": [
+      {
+        "title": "《深度学习》 · 第 1–8 章中文转译",
+        "sample": false,
+        "scope": "卷首致谢、符号表、第一、二部分导读及第 1–8 章中文转译。涵盖 61 个原编号图及算法 4.1、6.1–6.4、7.1–7.3、8.1–8.10，附 3 道正文证明的独立详解。 重排 107 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/954b0ab33b7ef455320008d5a9861f53c786eb55/latex-editions/2026-12-07-goodfellow-optimization/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/954b0ab33b7ef455320008d5a9861f53c786eb55/latex-editions/2026-12-07-goodfellow-optimization/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/954b0ab33b7ef455320008d5a9861f53c786eb55/latex-editions/2026-12-07-goodfellow-optimization/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/954b0ab33b7ef455320008d5a9861f53c786eb55/latex-editions/2026-12-07-goodfellow-optimization/answers.pdf"
+      }
     ]
   }
 }
