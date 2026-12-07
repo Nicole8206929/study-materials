@@ -142,6 +142,8 @@ const bookBySearchTitle = text => {
     await page.reload(); await page.waitForSelector('.book');
     await page.locator('#search').fill(sourceBook.title);
     const sourceCard = page.locator('.book[data-id="'+sourceBook.id+'"]');
+    await sourceCard.locator('.owner-originals > summary').click();
+    assert.equal(await sourceCard.locator('.has-study-editions').count(), 0);
     assert.equal(await sourceCard.getByRole('link', {name:/下载源码/}).count(), 0);
     assert.equal(await sourceCard.locator('.owner-download').getAttribute('href'), sourceBook.ownerAccess.download);
     await page.unroute('**/study-editions.json');
@@ -188,8 +190,8 @@ const bookBySearchTitle = text => {
     await page.screenshot({path:'/tmp/locked-shelf-mobile.png',fullPage:true});
     await page.locator('#search').fill(sourceBook.title);
     await sourceCard.locator('.owner-originals > summary').click();
-    assert(await sourceCard.getByRole('link', {name:/下载源码/}).isVisible());
-    assert(await sourceCard.getByRole('link', {name:/下载PDF/}).isVisible());
+    await sourceCard.getByRole('link', {name:/下载源码/}).waitFor({state:'visible'});
+    await sourceCard.getByRole('link', {name:/下载PDF/}).waitFor({state:'visible'});
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
     await sourceCard.screenshot({path:'/tmp/vocabulary-source-mobile.png'});
     await page.locator('#resetFilters').click();
