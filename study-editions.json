@@ -6564,13 +6564,13 @@
     ],
     "ai-deeplearning": [
       {
-        "title": "《深度学习》 · 第 1–10、12–17 章中文转译",
+        "title": "《深度学习》 · 第 1–10、12–18 章中文转译",
         "sample": false,
-        "scope": "卷首致谢、符号表、第一至三部分导读及第 1–10、12–17 章中文转译。涵盖 163 个编号图（图 9.12 按原稿待办补绘）、表 9.1 及算法 4.1、6.1–6.4、7.1–7.3、8.1–10.10，附 4 道正文证明的独立详解。 重排 184 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5826e787e72418147a7b9fecf90cb50ecb9a3dd0/latex-editions/2026-12-07-goodfellow-manifolds/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5826e787e72418147a7b9fecf90cb50ecb9a3dd0/latex-editions/2026-12-07-goodfellow-manifolds/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5826e787e72418147a7b9fecf90cb50ecb9a3dd0/latex-editions/2026-12-07-goodfellow-manifolds/original-and-edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5826e787e72418147a7b9fecf90cb50ecb9a3dd0/latex-editions/2026-12-07-goodfellow-manifolds/answers.pdf"
+        "scope": "卷首致谢、符号表、第一至三部分导读及第 1–10、12–18 章中文转译。涵盖 165 个编号图（图 9.12 按原稿待办补绘）、表 9.1 及算法 4.1、6.1–6.4、7.1–7.3、8.1–10.10，附 4 道正文证明的独立详解。 重排 189 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f07d181ba68129f43a95b6bffeed798532ac2f18/latex-editions/2026-12-07-goodfellow-partition-function/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f07d181ba68129f43a95b6bffeed798532ac2f18/latex-editions/2026-12-07-goodfellow-partition-function/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f07d181ba68129f43a95b6bffeed798532ac2f18/latex-editions/2026-12-07-goodfellow-partition-function/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f07d181ba68129f43a95b6bffeed798532ac2f18/latex-editions/2026-12-07-goodfellow-partition-function/answers.pdf"
       }
     ],
     "p101-008": [
