@@ -6585,13 +6585,13 @@
     ],
     "ai-rl": [
       {
-        "title": "《强化学习导论》第二版 · 第 1–17 章中文转译",
+        "title": "《强化学习导论》第二版 · 全册中文转译",
         "sample": false,
-        "scope": "第二版第 1–17 章、卷首与卷末材料，以及全书 144 道原号习题详解。第 16–17 章部分案例和讨论为节译，索引保留底本页码并列出主要术语中文，完整逐段校译仍在进行。 重排 339 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8c3036e31e0ff7d18a2fb10dba7636b7652d9ea5/latex-editions/2026-12-07-sutton-barto-all-chapters/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8c3036e31e0ff7d18a2fb10dba7636b7652d9ea5/latex-editions/2026-12-07-sutton-barto-all-chapters/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8c3036e31e0ff7d18a2fb10dba7636b7652d9ea5/latex-editions/2026-12-07-sutton-barto-all-chapters/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8c3036e31e0ff7d18a2fb10dba7636b7652d9ea5/latex-editions/2026-12-07-sutton-barto-all-chapters/original-and-edition.pdf"
+        "scope": "第二版第 1–17 章、两版序、符号表、参考文献及中英索引。全书 144 道原号习题详解。第 16–17 章已补译此前节略的案例、论证和书目。 重排 350 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c8d4e107064a3a224df12332ae36750e51cf8877/latex-editions/2026-12-07-sutton-barto-reviewed-volume/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c8d4e107064a3a224df12332ae36750e51cf8877/latex-editions/2026-12-07-sutton-barto-reviewed-volume/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c8d4e107064a3a224df12332ae36750e51cf8877/latex-editions/2026-12-07-sutton-barto-reviewed-volume/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c8d4e107064a3a224df12332ae36750e51cf8877/latex-editions/2026-12-07-sutton-barto-reviewed-volume/original-and-edition.pdf"
       }
     ],
     "p101-009": [
