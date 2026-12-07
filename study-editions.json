@@ -3807,14 +3807,14 @@
     ],
     "upload-750427450": [
       {
-        "title": "《数学与物理积木》 · 原书与至概率论 3.8 的连续校注",
-        "scope": "概率论 3.8 信息论与概率方法，二十块与六组校算。",
+        "title": "《数学与物理积木》 · 原书与至概率论 3.9 的连续校注",
+        "scope": "概率论 3.9 测度论概率与条件期望，十六块与六组校算。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8d6058d87db9071de6a15eb1c9a6aa1d404e62b2/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.8-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8d6058d87db9071de6a15eb1c9a6aa1d404e62b2/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.8-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8d6058d87db9071de6a15eb1c9a6aa1d404e62b2/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.8-continuous/original-and-edition.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cdf957e62576c3f3dd4452a045bc6e17982f315d/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.9-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cdf957e62576c3f3dd4452a045bc6e17982f315d/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.9-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cdf957e62576c3f3dd4452a045bc6e17982f315d/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.9-continuous/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8d6058d87db9071de6a15eb1c9a6aa1d404e62b2/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.8-continuous/answers.pdf"
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cdf957e62576c3f3dd4452a045bc6e17982f315d/latex-editions/2026-12-07-math-physics-blocks-through-probability-3.9-continuous/answers.pdf"
       },
       {
         "title": "数学与物理积木 · 卷首、目录及 1.1 核心积木",
