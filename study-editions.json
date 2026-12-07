@@ -6585,13 +6585,13 @@
     ],
     "ai-rl": [
       {
-        "title": "《强化学习导论》第二版 · 第 1–8 章中文转译",
+        "title": "《强化学习导论》第二版 · 第 1–10 章中文转译",
         "sample": false,
-        "scope": "第二版第 1–8 章及第一部分导读与总结（印刷页 1–193），保留编号图、公式、示例、算法及书目说明。共 103 道原号习题详解，附随机游走、赛车、有风网格、多步学习及规划的可复算实验。 重排 138 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/055a567627aba4dc3ae248e62bf47d40595cc4d4/latex-editions/2026-12-07-sutton-barto-dyna-and-planning/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/055a567627aba4dc3ae248e62bf47d40595cc4d4/latex-editions/2026-12-07-sutton-barto-dyna-and-planning/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/055a567627aba4dc3ae248e62bf47d40595cc4d4/latex-editions/2026-12-07-sutton-barto-dyna-and-planning/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/055a567627aba4dc3ae248e62bf47d40595cc4d4/latex-editions/2026-12-07-sutton-barto-dyna-and-planning/original-and-edition.pdf"
+        "scope": "第二版第 1–10 章及第一部分导读与总结、第二部分导读（印刷页 1–256），保留编号图、公式、示例、算法及书目说明。共 120 道原号习题详解，附随机游走、赛车、有风网格、多步学习及规划的可复算实验。 重排 181 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8833b43b063891040023d4bc7b5f418837d2dfe3/latex-editions/2026-12-07-sutton-barto-approximate-control/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8833b43b063891040023d4bc7b5f418837d2dfe3/latex-editions/2026-12-07-sutton-barto-approximate-control/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8833b43b063891040023d4bc7b5f418837d2dfe3/latex-editions/2026-12-07-sutton-barto-approximate-control/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8833b43b063891040023d4bc7b5f418837d2dfe3/latex-editions/2026-12-07-sutton-barto-approximate-control/original-and-edition.pdf"
       }
     ],
     "p101-009": [
