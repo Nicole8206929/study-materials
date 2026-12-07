@@ -5090,14 +5090,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至 5.1 与练习 5-3",
-        "scope": "第 5 章章首、5.1 功与功率至练习 5-3。",
+        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至 5.2.1",
+        "scope": "5.2.1 质点动能定理、课内练习 5-4–5-6 和图 5-练 4–5。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1bbc97c062fb857af6e9c4042235ee716328465c/latex-editions/2026-12-07-cheng-mechanics-through-exercise-5-3-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1bbc97c062fb857af6e9c4042235ee716328465c/latex-editions/2026-12-07-cheng-mechanics-through-exercise-5-3-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1bbc97c062fb857af6e9c4042235ee716328465c/latex-editions/2026-12-07-cheng-mechanics-through-exercise-5-3-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/1bbc97c062fb857af6e9c4042235ee716328465c/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1bbc97c062fb857af6e9c4042235ee716328465c/latex-editions/2026-12-07-cheng-mechanics-through-exercise-5-3-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6d86cc1d8d4f506dd4c7c8606f5452ec78ccd039/latex-editions/2026-12-07-cheng-mechanics-through-section-5.2.1-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6d86cc1d8d4f506dd4c7c8606f5452ec78ccd039/latex-editions/2026-12-07-cheng-mechanics-through-section-5.2.1-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6d86cc1d8d4f506dd4c7c8606f5452ec78ccd039/latex-editions/2026-12-07-cheng-mechanics-through-section-5.2.1-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6d86cc1d8d4f506dd4c7c8606f5452ec78ccd039/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6d86cc1d8d4f506dd4c7c8606f5452ec78ccd039/latex-editions/2026-12-07-cheng-mechanics-through-section-5.2.1-continuous/answers.pdf"
       },
       {
         "title": "程稼夫《中学奥林匹克竞赛物理教程·力学篇》第 2 版 · 1.1–1.2",
