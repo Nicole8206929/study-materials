@@ -6636,13 +6636,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 5.3 节中文转译",
+        "title": "《动手学深度学习》· 前言至第 5 章中文转译",
         "sample": false,
-        "scope": "卷首、第 1–4 章和第 5.1–5.3 节。独立题解收录 144 道原题，142 道完整解答；第 4.6.5 节第 2 题的恢复构造、第 5.2.4 节第 7 题的 GPU 跑分及实配位宽待补。 中文正文 121 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/88fd199b1d395d749c4d4b8ec6e34c2c6a0f36ab/latex-editions/2026-12-07-d2l-mlp-backpropagation/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/88fd199b1d395d749c4d4b8ec6e34c2c6a0f36ab/latex-editions/2026-12-07-d2l-mlp-backpropagation/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/88fd199b1d395d749c4d4b8ec6e34c2c6a0f36ab/latex-editions/2026-12-07-d2l-mlp-backpropagation/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/88fd199b1d395d749c4d4b8ec6e34c2c6a0f36ab/latex-editions/2026-12-07-d2l-mlp-backpropagation/original-and-edition.pdf"
+        "scope": "卷首与第 1–5 章。独立题解收录 165 道原题，162 道有完整解答。测试集恢复构造、CPU/GPU 硬件对照及 Kaggle 官方评分三项留有待补记录。 中文正文 136 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6ebc94ef9a25a0f7c03a5769444c074d91ddea0d/latex-editions/2026-12-07-d2l-mlp-chapter/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6ebc94ef9a25a0f7c03a5769444c074d91ddea0d/latex-editions/2026-12-07-d2l-mlp-chapter/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6ebc94ef9a25a0f7c03a5769444c074d91ddea0d/latex-editions/2026-12-07-d2l-mlp-chapter/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6ebc94ef9a25a0f7c03a5769444c074d91ddea0d/latex-editions/2026-12-07-d2l-mlp-chapter/original-and-edition.pdf"
       }
     ],
     "p101-015": [
