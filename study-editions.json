@@ -6633,6 +6633,17 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/0ba0f0a4b5d85db66fdb3df68df9ccf56256ee44/latex-editions/2026-12-07-p101-014-mathematical-statistics-up-through-ch3a/answers.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/0ba0f0a4b5d85db66fdb3df68df9ccf56256ee44/latex-editions/2026-12-07-p101-014-mathematical-statistics-up-through-ch3a/answers.pdf"
       }
+    ],
+    "ai-d2l": [
+      {
+        "title": "《动手学深度学习》· 第 1 章中文转译",
+        "sample": false,
+        "scope": "第 1 章引言，原书印刷页 1–29。保留全部图表和原题，独立题解含 4 道开放题。 中文正文 16 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/336fd7ddf7a0dfe1ad1b9adc126937e63057c67c/latex-editions/2026-12-07-d2l-introduction/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/336fd7ddf7a0dfe1ad1b9adc126937e63057c67c/latex-editions/2026-12-07-d2l-introduction/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/336fd7ddf7a0dfe1ad1b9adc126937e63057c67c/latex-editions/2026-12-07-d2l-introduction/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/336fd7ddf7a0dfe1ad1b9adc126937e63057c67c/latex-editions/2026-12-07-d2l-introduction/original-and-edition.pdf"
+      }
     ]
   }
 }
