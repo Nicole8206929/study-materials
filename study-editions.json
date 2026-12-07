@@ -6636,13 +6636,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 6 章中文转译",
+        "title": "《动手学深度学习》· 前言至第 7.2 节中文转译",
         "sample": false,
-        "scope": "卷首与第 1–6 章。独立题解收录 184 道原题，其中 178 道有完整解答。六道题含部分解答，待补项见题解和逐题覆盖记录。 中文正文 154 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d162dc8b22c9466872f547d089ac56ec69fc6a78/latex-editions/2026-12-07-d2l-builders-guide/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d162dc8b22c9466872f547d089ac56ec69fc6a78/latex-editions/2026-12-07-d2l-builders-guide/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d162dc8b22c9466872f547d089ac56ec69fc6a78/latex-editions/2026-12-07-d2l-builders-guide/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d162dc8b22c9466872f547d089ac56ec69fc6a78/latex-editions/2026-12-07-d2l-builders-guide/original-and-edition.pdf"
+        "scope": "卷首、第 1–6 章及第 7.1–7.2 节。独立题解收录 194 道原题，其中 188 道有完整解答。六道题含部分解答，待补项见题解和逐题覆盖记录。 中文正文 163 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e23edf9cce444fb8e15cf91e84f32b21999ffef9/latex-editions/2026-12-07-d2l-image-convolutions/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e23edf9cce444fb8e15cf91e84f32b21999ffef9/latex-editions/2026-12-07-d2l-image-convolutions/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e23edf9cce444fb8e15cf91e84f32b21999ffef9/latex-editions/2026-12-07-d2l-image-convolutions/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e23edf9cce444fb8e15cf91e84f32b21999ffef9/latex-editions/2026-12-07-d2l-image-convolutions/original-and-edition.pdf"
       }
     ],
     "p101-015": [
