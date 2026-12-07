@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict'),{spawn}=require('node:child_process'),path=require('node:path'),{chromium,firefox}=require('playwright');
 const data=require('../books.json'),endpoint='https://nicole-private-book-upload.vibrantcloth2.chatgpt.site',token='a'.repeat(43);
 const math=data.books.find(b=>b.id==='upload-737626449'),finance=data.books.find(b=>b.id==='qf-quanttrading');assert(math&&finance);
-const curated={...math,id:'shelf-test-curated'};
+const curated={...finance,id:'shelf-test-curated'};
 const fixture={...data,books:[math,finance,curated]};
 (async()=>{const server=spawn('python3',['-m','http.server','8774','--bind','127.0.0.1'],{cwd:path.join(__dirname,'..'),stdio:'ignore'});try{
  for(let n=0;n<30;n++){try{if((await fetch('http://127.0.0.1:8774/')).ok)break;}catch{}await new Promise(r=>setTimeout(r,100));}
