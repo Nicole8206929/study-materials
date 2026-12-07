@@ -6636,13 +6636,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 4 章中文转译",
+        "title": "《动手学深度学习》· 前言至第 5.3 节中文转译",
         "sample": false,
-        "scope": "卷首与第 1–4 章。独立题解收录 123 道原题，122 道完整解答；第 4.6.5 节第 2 题给出信息下界和评估防护，恢复构造待补。含 Fashion-MNIST 实测、原题小问与分布偏移复算。 中文正文 109 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cfea662da8490528d5abcadc1fdf5ba6c62b43b4/latex-editions/2026-12-07-d2l-classification-chapter/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cfea662da8490528d5abcadc1fdf5ba6c62b43b4/latex-editions/2026-12-07-d2l-classification-chapter/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cfea662da8490528d5abcadc1fdf5ba6c62b43b4/latex-editions/2026-12-07-d2l-classification-chapter/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cfea662da8490528d5abcadc1fdf5ba6c62b43b4/latex-editions/2026-12-07-d2l-classification-chapter/original-and-edition.pdf"
+        "scope": "卷首、第 1–4 章和第 5.1–5.3 节。独立题解收录 144 道原题，142 道完整解答；第 4.6.5 节第 2 题的恢复构造、第 5.2.4 节第 7 题的 GPU 跑分及实配位宽待补。 中文正文 121 页。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/88fd199b1d395d749c4d4b8ec6e34c2c6a0f36ab/latex-editions/2026-12-07-d2l-mlp-backpropagation/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/88fd199b1d395d749c4d4b8ec6e34c2c6a0f36ab/latex-editions/2026-12-07-d2l-mlp-backpropagation/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/88fd199b1d395d749c4d4b8ec6e34c2c6a0f36ab/latex-editions/2026-12-07-d2l-mlp-backpropagation/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/88fd199b1d395d749c4d4b8ec6e34c2c6a0f36ab/latex-editions/2026-12-07-d2l-mlp-backpropagation/original-and-edition.pdf"
       }
     ],
     "p101-015": [
