@@ -93,7 +93,7 @@ export function createCatalogueModel(data, studyEditions = new Map()) {
     if (!subcategories.some(c => c.id === s.subcat && c.parent === s.cat)) s.subcat = '';
     s.tag = canonicalTag(s.tag);
     if (!['all','pdf','epub'].includes(s.format)) s.format = 'all';
-    if (!['default','title','year','size'].includes(s.sort)) s.sort = 'default';
+    if (!['default','title','year','size','recent'].includes(s.sort)) s.sort = 'default';
     return s;
   };
 
