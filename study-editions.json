@@ -1438,6 +1438,54 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4dac7fda1ef8b39c79b9c098f6d6ff14d55a38db/latex-editions/2026-12-06-p101-006-algebra-ii-complete-exercise-supplement/answers.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4dac7fda1ef8b39c79b9c098f6d6ff14d55a38db/latex-editions/2026-12-06-p101-006-algebra-ii-complete-exercise-supplement/answers.pdf"
       }
+    ],
+    "huang-xuanguo-geometry": [
+      {
+        "title": "《空间解析几何复习与竞赛进阶》 · v1.3 完整版",
+        "sample": false,
+        "scope": "203 页，100 道正式题，含 41 道 CMC 真题。源码内附修订与数学审校报告。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/067509edce36ce0a7942833eea3cb3bf7cc93f4d/latex-editions/cmc-space-geometry/v1.3/CMC-v1.3.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/067509edce36ce0a7942833eea3cb3bf7cc93f4d/latex-editions/cmc-space-geometry/v1.3/CMC-v1.3.pdf",
+        "source": "https://github.com/Nicole8206929/study-materials-originals/raw/067509edce36ce0a7942833eea3cb3bf7cc93f4d/latex-editions/cmc-space-geometry/v1.3/CMC-v1.3-source.zip"
+      },
+      {
+        "title": "《空间解析几何复习与竞赛进阶》 · v1.3 知识复习版",
+        "sample": false,
+        "scope": "107 页，42 节知识正文与证明。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/067509edce36ce0a7942833eea3cb3bf7cc93f4d/latex-editions/cmc-space-geometry/v1.3/CMC-v1.3-review.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/067509edce36ce0a7942833eea3cb3bf7cc93f4d/latex-editions/cmc-space-geometry/v1.3/CMC-v1.3-review.pdf"
+      },
+      {
+        "title": "《空间解析几何复习与竞赛进阶》 · v1.3 方法速查版",
+        "sample": false,
+        "scope": "12 页，公式、条件、反例与双版回读页码。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/067509edce36ce0a7942833eea3cb3bf7cc93f4d/latex-editions/cmc-space-geometry/v1.3/CMC-v1.3-quick.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/067509edce36ce0a7942833eea3cb3bf7cc93f4d/latex-editions/cmc-space-geometry/v1.3/CMC-v1.3-quick.pdf"
+      }
+    ],
+    "collection-cmc-series": [
+      {
+        "title": "《空间解析几何复习与竞赛进阶》 · v1.3 完整版",
+        "sample": false,
+        "scope": "203 页，100 道正式题，含 41 道 CMC 真题。源码内附修订与数学审校报告。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/067509edce36ce0a7942833eea3cb3bf7cc93f4d/latex-editions/cmc-space-geometry/v1.3/CMC-v1.3.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/067509edce36ce0a7942833eea3cb3bf7cc93f4d/latex-editions/cmc-space-geometry/v1.3/CMC-v1.3.pdf",
+        "source": "https://github.com/Nicole8206929/study-materials-originals/raw/067509edce36ce0a7942833eea3cb3bf7cc93f4d/latex-editions/cmc-space-geometry/v1.3/CMC-v1.3-source.zip"
+      },
+      {
+        "title": "《空间解析几何复习与竞赛进阶》 · v1.3 知识复习版",
+        "sample": false,
+        "scope": "107 页，42 节知识正文与证明。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/067509edce36ce0a7942833eea3cb3bf7cc93f4d/latex-editions/cmc-space-geometry/v1.3/CMC-v1.3-review.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/067509edce36ce0a7942833eea3cb3bf7cc93f4d/latex-editions/cmc-space-geometry/v1.3/CMC-v1.3-review.pdf"
+      },
+      {
+        "title": "《空间解析几何复习与竞赛进阶》 · v1.3 方法速查版",
+        "sample": false,
+        "scope": "12 页，公式、条件、反例与双版回读页码。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/067509edce36ce0a7942833eea3cb3bf7cc93f4d/latex-editions/cmc-space-geometry/v1.3/CMC-v1.3-quick.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/067509edce36ce0a7942833eea3cb3bf7cc93f4d/latex-editions/cmc-space-geometry/v1.3/CMC-v1.3-quick.pdf"
+      }
     ]
   }
 }
