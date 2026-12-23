@@ -82,6 +82,61 @@
   ],
   "books": [
     {
+      "id": "bd-c9ca9940b9e8",
+      "title": "图论及其应用（第4版）",
+      "author": "徐俊明",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "cats": [
+        "university-math"
+      ],
+      "subcat": "applied-math",
+      "subcats": [
+        "applied-math"
+      ],
+      "desc": "从树、平面图讲到网络流、匹配、染色和图与群。中国科学技术大学出版社。整本下载为带书签的手机阅读版，分章保留原扫描画质。",
+      "pages": 381,
+      "size": "12.5 MB",
+      "year": 2019,
+      "format": "PDF",
+      "bytes": 12528778,
+      "tags": [
+        "徐俊明",
+        "图论",
+        "离散数学",
+        "网络流",
+        "图的染色"
+      ],
+      "searchTitles": [
+        "图论及其应用（第4版）徐俊明.pdf",
+        "图论及其应用 第四版",
+        "Graph Theory with Applications",
+        "978-7-312-04453-3",
+        "9787312044533"
+      ],
+      "preview": {
+        "images": [
+          "previews/bd-c9ca9940b9e8/page-001.webp",
+          "previews/bd-c9ca9940b9e8/page-002.webp",
+          "previews/bd-c9ca9940b9e8/page-003.webp",
+          "previews/bd-c9ca9940b9e8/page-004.webp",
+          "previews/bd-c9ca9940b9e8/page-005.webp",
+          "previews/bd-c9ca9940b9e8/page-006.webp",
+          "previews/bd-c9ca9940b9e8/page-007.webp",
+          "previews/bd-c9ca9940b9e8/page-008.webp",
+          "previews/bd-c9ca9940b9e8/page-009.webp",
+          "previews/bd-c9ca9940b9e8/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 381
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/f9fc0a0edbc66b9b99d197310fb4d414e0f5e705/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%BA%94%E7%94%A8%E6%95%B0%E5%AD%A6/%E5%9B%BE%E8%AE%BA/%E5%9B%BE%E8%AE%BA%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8%EF%BC%88%E7%AC%AC4%E7%89%88%EF%BC%89%E5%BE%90%E4%BF%8A%E6%98%8E/reader.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/f9fc0a0edbc66b9b99d197310fb4d414e0f5e705/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%BA%94%E7%94%A8%E6%95%B0%E5%AD%A6/%E5%9B%BE%E8%AE%BA/%E5%9B%BE%E8%AE%BA%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8%EF%BC%88%E7%AC%AC4%E7%89%88%EF%BC%89%E5%BE%90%E4%BF%8A%E6%98%8E/reader.pdf"
+      }
+    },
+    {
       "id": "vocabulary-usage-a4-full",
       "title": "词汇与用法（A4合订本与分周打印）",
       "author": "Nicole 自学资料",
@@ -14218,7 +14273,8 @@
         "李煜东",
         "秋叶拓哉",
         "Pitman 数学研究笔记",
-        "拔尖计划教材"
+        "拔尖计划教材",
+        "徐俊明"
       ]
     },
     {
