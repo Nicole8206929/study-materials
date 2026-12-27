@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 11.7 节中文转译",
+        "title": "《动手学深度学习》· 前言至第 11 章中文转译",
         "sample": false,
-        "scope": "卷首、第 1–10 章及第 11.1–11.7 节。正文 312 页，独立题解 150 页。344 道原题中 336 道完整解答，8 道部分解答。新增注意力机制、位置编码与 Transformer 架构，附多头权重图和英法翻译训练对照。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ddcbe6a9c65ea289447c3a825d3e8a3affc99def/latex-editions/2026-12-27-d2l-multihead/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ddcbe6a9c65ea289447c3a825d3e8a3affc99def/latex-editions/2026-12-27-d2l-multihead/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ddcbe6a9c65ea289447c3a825d3e8a3affc99def/latex-editions/2026-12-27-d2l-multihead/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ddcbe6a9c65ea289447c3a825d3e8a3affc99def/latex-editions/2026-12-27-d2l-multihead/original-and-edition.pdf"
+        "scope": "卷首、第 1–11 章。正文 327 页，独立题解 153 页。351 道原题中 343 道完整解答，8 道部分解答。第 11 章含注意力、视觉 Transformer 与大规模预训练，30 题均已解，附英法翻译和图像分类实测。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/98e8013e75156f6a0b2efc1e221d08303d270188/latex-editions/2026-12-27-d2l-chapter11/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/98e8013e75156f6a0b2efc1e221d08303d270188/latex-editions/2026-12-27-d2l-chapter11/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/98e8013e75156f6a0b2efc1e221d08303d270188/latex-editions/2026-12-27-d2l-chapter11/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/98e8013e75156f6a0b2efc1e221d08303d270188/latex-editions/2026-12-27-d2l-chapter11/original-and-edition.pdf"
       }
     ],
     "p101-015": [
