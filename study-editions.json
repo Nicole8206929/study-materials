@@ -498,14 +498,14 @@
     ],
     "upload-735637065": [
       {
-        "title": "OpenStax《金融学原理》第二版 · 中文连续版至第 19 章",
-        "scope": "正文 424 页，独立题解 167 页，合订 1053 页。第 19 章选择 1–12、复习 1–10、视频 1–4。视频题按题面解答，视频讲述待核。续接第 20 章。",
+        "title": "OpenStax《金融学原理》第二版 · 中文连续版至 20.2",
+        "scope": "正文 429 页，独立题解 169 页，合订 1058 页。第 20 章选择 1–3、复习 1–2、视频 1–2（按题面分析，访谈数据待核）。续接 20.3。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d634f71635e76ffb108bb6922c0429fa95c4dbd0/latex-editions/2026-12-27-finance-through-chapter-19-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d634f71635e76ffb108bb6922c0429fa95c4dbd0/latex-editions/2026-12-27-finance-through-chapter-19-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d634f71635e76ffb108bb6922c0429fa95c4dbd0/latex-editions/2026-12-27-finance-through-chapter-19-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/d634f71635e76ffb108bb6922c0429fa95c4dbd0/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/PrinciplesFinance2e_OpenStax.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d634f71635e76ffb108bb6922c0429fa95c4dbd0/latex-editions/2026-12-27-finance-through-chapter-19-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/19d8ed494d9a2d2caa90e53d4785ae70194acfc6/latex-editions/2026-12-27-finance-through-section-20.2-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/19d8ed494d9a2d2caa90e53d4785ae70194acfc6/latex-editions/2026-12-27-finance-through-section-20.2-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/19d8ed494d9a2d2caa90e53d4785ae70194acfc6/latex-editions/2026-12-27-finance-through-section-20.2-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/19d8ed494d9a2d2caa90e53d4785ae70194acfc6/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/PrinciplesFinance2e_OpenStax.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/19d8ed494d9a2d2caa90e53d4785ae70194acfc6/latex-editions/2026-12-27-finance-through-section-20.2-continuous/answers.pdf"
       },
       {
         "title": "OpenStax《心理学》第二版 · 中文连续版至 15.1",
