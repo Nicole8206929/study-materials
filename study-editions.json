@@ -1952,6 +1952,18 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/418123a7de7196e14a788b4bc6aa91aab4421d64/latex-editions/2026-12-27-D-jiuxue-probability-b95e3bcffcd1/answers.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/418123a7de7196e14a788b4bc6aa91aab4421d64/latex-editions/2026-12-27-D-jiuxue-probability-b95e3bcffcd1/answers.pdf"
       }
+    ],
+    "p101-103": [
+      {
+        "title": "宋峰《热学基础教程》 · 第 1 章分子动理论 · 习题详解与校注",
+        "scope": "沿用中文原版。第 1 章习题 1.1–1.24 核同版书末答案，补推导、三幅原题图与复算校注。答案校注 2 页，独立题解 9 页，原书附校注 289 页。后续章节待核。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1f8e59d4439d2c1c74621920c429df69af033169/latex-editions/2026-12-27-song-thermal-physics-chapter-1-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1f8e59d4439d2c1c74621920c429df69af033169/latex-editions/2026-12-27-song-thermal-physics-chapter-1-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1f8e59d4439d2c1c74621920c429df69af033169/latex-editions/2026-12-27-song-thermal-physics-chapter-1-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/1f8e59d4439d2c1c74621920c429df69af033169/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-103_%E7%83%AD%E5%AD%A6.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1f8e59d4439d2c1c74621920c429df69af033169/latex-editions/2026-12-27-song-thermal-physics-chapter-1-continuous/answers.pdf"
+      }
     ]
   }
 }
