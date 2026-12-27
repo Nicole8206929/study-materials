@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>书库概览与阅读进度 · kees 的学习书架</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/library-overview.css">
+  <script type="module" src="tools/library-overview.mjs"></script>
+</head>
+<body>
+  <header class="top"><a href="./" class="brand">kees 的学习书架</a><nav aria-label="书架导航"><a href="shelf.html">藏书目录</a><a href="./upload.html">上传书籍</a></nav></header>
+  <main>
+    <div class="intro"><h1>书库概览</h1><p>按学科了解藏书规模，在本机记录教材阅读进度。</p></div>
+    <p id="loadState" role="status">正在读取书目…</p>
+    <button type="button" id="retry" hidden>重新加载</button>
+    <div id="content" hidden>
+      <section class="summary" aria-label="书目统计">
+        <div><span>书目</span><strong id="bookCount">—</strong></div>
+        <div><span>登记文件大小</span><strong id="bookBytes">—</strong></div>
+        <div><span>试读页</span><strong id="previewCount">—</strong></div>
+        <div><span>含学习版的书目</span><strong id="editionCount">—</strong></div>
+      </section>
+      <p class="note">统计依据公开书目与静态陈列配置，不读取私人回收站状态。登记文件大小来自当前书目，不等于 GitHub 实际存储量或下载流量；未计历史版本及额外附件。跨学科资料在各分类中均计入，藏书总数只算一次。</p>
+      <div class="body-grid">
+        <section class="panel" aria-labelledby="disciplineTitle">
+          <h2 id="disciplineTitle">学科分布</h2>
+          <ul id="categories" class="disciplines"></ul>
+        </section>
+        <section class="panel" aria-labelledby="readingTitle">
+          <h2 id="readingTitle">阅读进度</h2>
+          <p class="note">只保存在当前浏览器，不会同步到 GitHub，也不代表阅读原件的权限。</p>
+          <form id="progressForm">
+            <label for="bookQuery">查找书籍</label>
+            <input id="bookQuery" type="search" placeholder="输入书名或作者" autocomplete="off">
+            <label for="bookChoice">选择书目</label>
+            <select id="bookChoice" required><option value="">请选择</option></select>
+            <label for="page">已读到 PDF 第几页</label>
+            <div class="page-control"><input id="page" type="number" min="0" step="1" required inputmode="numeric" value="0"><span id="pageLimit">页</span></div>
+            <button id="save" type="submit">保存阅读进度</button>
+            <p id="saveStatus" role="status"></p>
+          </form>
+          <h3>最近记录</h3>
+          <ul id="records" class="records"></ul>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer>完整教材仍通过原有本人入口访问。<a href="shelf.html">返回藏书目录</a></footer>
+</body>
+</html>
