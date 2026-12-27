@@ -631,13 +631,13 @@
       },
       {
         "title": "求真书院 · 林剑峰《拓扑学导论》",
-        "scope": "封面、目录及前八章（原件 PDF 第 1–82 页）。连续中译 64 页，含正文留证在内共 77 项，独立详解 38 页，合订 206 页。定义 6.7 原稿残句已标注。",
+        "scope": "封面、目录及前九章（原件 PDF 第 1–89 页）。连续中译 71 页，含正文留证在内共 84 项，独立详解 42 页，合订 213 页。定义 6.7 原稿残句已标注。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6f344c60318a0eeb552986865cecc6100e5e13cf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E5%87%A0%E4%BD%95%E4%B8%8E%E6%8B%93%E6%89%91/%E5%9F%BA%E7%A1%80%E6%8B%93%E6%89%91%E5%AD%A6%EF%BC%88%E7%82%B9%E9%9B%86%EF%BC%8B%E4%BB%A3%E6%95%B0%E5%88%9D%E6%AD%A5%EF%BC%89/%E6%B1%82%E7%9C%9F%E6%8B%93%E6%89%91%E5%AD%A6%E8%AE%B2%E4%B9%89%28%E6%9E%97%E5%89%91%E5%B3%B0%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1ab2704df935b85edf2155c0bfac1b00abff29c1/latex-editions/2026-12-27-qiuzhen-topology-c8-fa47e629f554/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1ab2704df935b85edf2155c0bfac1b00abff29c1/latex-editions/2026-12-27-qiuzhen-topology-c8-fa47e629f554/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1ab2704df935b85edf2155c0bfac1b00abff29c1/latex-editions/2026-12-27-qiuzhen-topology-c8-fa47e629f554/original-and-edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1ab2704df935b85edf2155c0bfac1b00abff29c1/latex-editions/2026-12-27-qiuzhen-topology-c8-fa47e629f554/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/60dd741bb2c7bfef7f0770767a0bfdfc92397dd8/latex-editions/2026-12-27-qiuzhen-topology-c9-fa47e629f554/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/60dd741bb2c7bfef7f0770767a0bfdfc92397dd8/latex-editions/2026-12-27-qiuzhen-topology-c9-fa47e629f554/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/60dd741bb2c7bfef7f0770767a0bfdfc92397dd8/latex-editions/2026-12-27-qiuzhen-topology-c9-fa47e629f554/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/60dd741bb2c7bfef7f0770767a0bfdfc92397dd8/latex-editions/2026-12-27-qiuzhen-topology-c9-fa47e629f554/answers.pdf"
       },
       {
         "title": "求真书院 · Bin Gui《泛函分析讲义》",
