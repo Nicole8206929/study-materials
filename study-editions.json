@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 17 章中文转译",
+        "title": "《动手学深度学习》· 前言至第 18 章中文转译",
         "sample": false,
-        "scope": "卷首及第 1–17 章，至强化学习。正文 600 页，独立题解 251 页。524 道原题中 492 道完整解答，32 道部分解答。含两种冰湖网格上的价值迭代和 Q 学习实测。前面章节部分全量实验仍待核。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/485b4d7d4ed2336cb88de053e34c4b2bbef8fc92/latex-editions/2026-12-27-d2l-rl/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/485b4d7d4ed2336cb88de053e34c4b2bbef8fc92/latex-editions/2026-12-27-d2l-rl/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/485b4d7d4ed2336cb88de053e34c4b2bbef8fc92/latex-editions/2026-12-27-d2l-rl/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/485b4d7d4ed2336cb88de053e34c4b2bbef8fc92/latex-editions/2026-12-27-d2l-rl/original-and-edition.pdf"
+        "scope": "卷首及第 1–18 章，至高斯过程。正文 622 页，独立题解 261 页。542 道原题中 510 道完整解答，32 道部分解答。含高斯过程核函数对照和一万至四万点的稠密分解计时。前面章节部分全量实验仍待核。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d140dd7165927ea5cb408f76e6fa8a2253366788/latex-editions/2026-12-27-d2l-gp/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d140dd7165927ea5cb408f76e6fa8a2253366788/latex-editions/2026-12-27-d2l-gp/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d140dd7165927ea5cb408f76e6fa8a2253366788/latex-editions/2026-12-27-d2l-gp/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d140dd7165927ea5cb408f76e6fa8a2253366788/latex-editions/2026-12-27-d2l-gp/original-and-edition.pdf"
       }
     ],
     "p101-015": [
