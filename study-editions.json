@@ -2375,14 +2375,14 @@
     ],
     "p101-103": [
       {
-        "title": "宋峰《热学基础教程》 · 第 1 至 7 章习题详解与校注",
-        "scope": "习题答案校注 7 页，独立题解 79 页，原书附校注 294 页。沿用中文原版。第 1 至 7 章 198 道章末题按号对照，另附 16 处随文思考和推导。补绘铁球陷冰轴截面及太阳视角图。部分题面条件及原答有疑点，正文例题待逐页复核。",
+        "title": "宋峰《热学基础教程》 · 七章习题详解及前两章例题校注",
+        "scope": "校注 12 页，独立题解 79 页，原书附校注 299 页。沿用中文原版。复核前两章 39 道例题，补绘玻璃管受力、湖底试管和汞柱平衡曲线。七章 198 道章末题另附 16 处随文思考和推导。第 3–7 章例题待核，部分题面有疑点。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6005bbc90be299388ae27d2b49dd0804db20fd5b/latex-editions/2026-12-27-song-thermal-physics-chapter-7-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6005bbc90be299388ae27d2b49dd0804db20fd5b/latex-editions/2026-12-27-song-thermal-physics-chapter-7-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6005bbc90be299388ae27d2b49dd0804db20fd5b/latex-editions/2026-12-27-song-thermal-physics-chapter-7-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6005bbc90be299388ae27d2b49dd0804db20fd5b/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-103_%E7%83%AD%E5%AD%A6.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6005bbc90be299388ae27d2b49dd0804db20fd5b/latex-editions/2026-12-27-song-thermal-physics-chapter-7-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4ea918101cd1826b756551003932e1e4b859eede/latex-editions/2026-12-27-song-thermal-physics-examples-2-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4ea918101cd1826b756551003932e1e4b859eede/latex-editions/2026-12-27-song-thermal-physics-examples-2-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4ea918101cd1826b756551003932e1e4b859eede/latex-editions/2026-12-27-song-thermal-physics-examples-2-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/4ea918101cd1826b756551003932e1e4b859eede/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-103_%E7%83%AD%E5%AD%A6.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4ea918101cd1826b756551003932e1e4b859eede/latex-editions/2026-12-27-song-thermal-physics-examples-2-continuous/answers.pdf"
       }
     ]
   }
