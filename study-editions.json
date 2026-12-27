@@ -641,13 +641,13 @@
       },
       {
         "title": "求真书院 · Bin Gui《泛函分析讲义》",
-        "scope": "全书目录、前言、第 1 章及第 2 章 2.1–2.2（变分法与矩问题）。连续版 60 页，练习、留证与补充验证 46 组共 25 页，合订 534 页。",
+        "scope": "全书目录、前言、第 1 章及第 2 章 2.1–2.6（至对偶空间与弱星拓扑）。连续版 69 页，练习、留证与补充验证 50 组共 28 页，合订 543 页。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/a81f9fa3946193ab5fe231804ad27aae8d8dfb37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/%E6%B3%9B%E5%87%BD%E5%88%86%E6%9E%90/2025_FA.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/87a3679a0efe5af5eb9456a448af1d1af2bbf7f6/latex-editions/2026-12-27-qiuzhen-fa-2-2-931e83e2b764/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/87a3679a0efe5af5eb9456a448af1d1af2bbf7f6/latex-editions/2026-12-27-qiuzhen-fa-2-2-931e83e2b764/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/87a3679a0efe5af5eb9456a448af1d1af2bbf7f6/latex-editions/2026-12-27-qiuzhen-fa-2-2-931e83e2b764/original-and-edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/87a3679a0efe5af5eb9456a448af1d1af2bbf7f6/latex-editions/2026-12-27-qiuzhen-fa-2-2-931e83e2b764/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/34ce23c32a7473bd84b25c8dbe71aec1f0c118bc/latex-editions/2026-12-27-qiuzhen-fa-2-6-931e83e2b764/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/34ce23c32a7473bd84b25c8dbe71aec1f0c118bc/latex-editions/2026-12-27-qiuzhen-fa-2-6-931e83e2b764/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/34ce23c32a7473bd84b25c8dbe71aec1f0c118bc/latex-editions/2026-12-27-qiuzhen-fa-2-6-931e83e2b764/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/34ce23c32a7473bd84b25c8dbe71aec1f0c118bc/latex-editions/2026-12-27-qiuzhen-fa-2-6-931e83e2b764/answers.pdf"
       }
     ],
     "upload-735637065": [
