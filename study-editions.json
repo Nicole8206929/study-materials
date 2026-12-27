@@ -2392,13 +2392,13 @@
     "p101-103": [
       {
         "title": "宋峰《热学基础教程》 · 七章例题校注与习题详解",
-        "scope": "校注 22 页，独立题解 79 页，原书附校注 309 页。沿用中文原版，核对七章 107 道例题、198 道章末题，另附 16 处随文思考与推导。补绘水银气压计和钢箍受力图。25 道习题的条件或原答存疑，已附条件推导。",
+        "scope": "校注 22 页，独立题解 79 页，原书附校注 309 页。保留中文原版。107 道例题、198 道章末题及 16 处随文思考。重校 25 道习题，补画 5.20 水银液桥并推导曲率关系，3.20 与例 7.2 互核。17 题的条件或原答仍有疑点，列出适用条件。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/889e3de0ee275821ef1ab7940043c355db6a9c27/latex-editions/2026-12-27-song-thermal-physics-examples-7-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/889e3de0ee275821ef1ab7940043c355db6a9c27/latex-editions/2026-12-27-song-thermal-physics-examples-7-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/889e3de0ee275821ef1ab7940043c355db6a9c27/latex-editions/2026-12-27-song-thermal-physics-examples-7-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/889e3de0ee275821ef1ab7940043c355db6a9c27/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-103_%E7%83%AD%E5%AD%A6.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/889e3de0ee275821ef1ab7940043c355db6a9c27/latex-editions/2026-12-27-song-thermal-physics-examples-7-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3e5d802435e833fc2b2674cc7c43d188930da769/latex-editions/2026-12-27-song-thermal-physics-solutions-audit-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3e5d802435e833fc2b2674cc7c43d188930da769/latex-editions/2026-12-27-song-thermal-physics-solutions-audit-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3e5d802435e833fc2b2674cc7c43d188930da769/latex-editions/2026-12-27-song-thermal-physics-solutions-audit-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/3e5d802435e833fc2b2674cc7c43d188930da769/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-103_%E7%83%AD%E5%AD%A6.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3e5d802435e833fc2b2674cc7c43d188930da769/latex-editions/2026-12-27-song-thermal-physics-solutions-audit-continuous/answers.pdf"
       }
     ]
   }
