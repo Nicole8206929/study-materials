@@ -2318,11 +2318,11 @@
       },
       {
         "title": "进阶九学 · 2026 暑期《高等代数学习资料》",
-        "scope": "保留中文讲义 83 页。独立答案 31 页，含第一讲高等代数 47 例、第二讲群论综合 26 例。第二讲例 12 分列原题与课堂手稿的两种条件，例 21 给出两种矩阵的阶。",
+        "scope": "保留中文讲义 83 页。独立答案 38 页，累计高等代数 47 例、群论综合 26 例、李代数 18 例。第三讲含 Engel 定理、不可约模、Cartan 判据及两种 Jordan 分解。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/153c5d9cf248216b61380b6109aa2284caf26612/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%9C%BA%E6%9E%84%E8%B5%84%E6%96%99/%E4%B9%9D%E5%AD%A6/26%E5%B9%B4%E6%9A%91%E5%81%87/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8b7799f20df66c6dbd533855cd688a4cf241376b/latex-editions/2026-12-27-D-jiuxue-higher-algebra-2-a257596ce8bd/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8b7799f20df66c6dbd533855cd688a4cf241376b/latex-editions/2026-12-27-D-jiuxue-higher-algebra-2-a257596ce8bd/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a754e3329cc498cb40b9f7138edd29f39e7dd4a6/latex-editions/2026-12-27-D-jiuxue-higher-algebra-3-a257596ce8bd/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a754e3329cc498cb40b9f7138edd29f39e7dd4a6/latex-editions/2026-12-27-D-jiuxue-higher-algebra-3-a257596ce8bd/answers.pdf"
       }
     ],
     "p101-103": [
