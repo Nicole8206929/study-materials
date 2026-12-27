@@ -1784,6 +1784,18 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/591df0ae26bb53df24c1af164194fadf4ca15ddf/latex-editions/2026-12-27-winter-math-7-7343987d2e27/answers.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/591df0ae26bb53df24c1af164194fadf4ca15ddf/latex-editions/2026-12-27-winter-math-7-7343987d2e27/answers.pdf"
       }
+    ],
+    "upload-735648029": [
+      {
+        "title": "北师大理论力学课件 00 · 引论 · 原版校注与题解",
+        "scope": "正文 11 页，独立题解 2 页，合订 33 页。原课件 22 页逐张保留，另附两道思考题与最速落径详解。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bea73f6b1e237026def632d659eb1e4fcce36ed8/latex-editions/2026-12-27-bnu-mechanics-intro-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/bea73f6b1e237026def632d659eb1e4fcce36ed8/latex-editions/2026-12-27-bnu-mechanics-intro-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/bea73f6b1e237026def632d659eb1e4fcce36ed8/latex-editions/2026-12-27-bnu-mechanics-intro-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/bea73f6b1e237026def632d659eb1e4fcce36ed8/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E5%9B%9B%E5%A4%A7%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E5%8C%97%E5%B8%88%E5%A4%A7PPT/1_00.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bea73f6b1e237026def632d659eb1e4fcce36ed8/latex-editions/2026-12-27-bnu-mechanics-intro-continuous/answers.pdf"
+      }
     ]
   }
 }
