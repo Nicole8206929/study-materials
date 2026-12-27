@@ -1430,13 +1430,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 10.3 节中文转译",
+        "title": "《动手学深度学习》· 前言至第 10 章中文转译",
         "sample": false,
-        "scope": "卷首、第 1–9 章及第 10.1–10.3 节。正文 258 页，独立题解 130 页。305 道原题中 297 道完整解答，8 道部分解答。含长短期记忆网络、门控循环单元、深层循环网络及门控消融和多书训练实验。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7d5474c68347eb79de7ad4cb0a88d85ddf452e2a/latex-editions/2026-12-27-d2l-deep-rnn/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7d5474c68347eb79de7ad4cb0a88d85ddf452e2a/latex-editions/2026-12-27-d2l-deep-rnn/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7d5474c68347eb79de7ad4cb0a88d85ddf452e2a/latex-editions/2026-12-27-d2l-deep-rnn/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7d5474c68347eb79de7ad4cb0a88d85ddf452e2a/latex-editions/2026-12-27-d2l-deep-rnn/original-and-edition.pdf"
+        "scope": "卷首、第 1–10 章。正文 277 页，独立题解 137 页。321 道原题中 313 道完整解答，8 道部分解答。含双向循环网络、英法机器翻译、编码器与解码器、束搜索及训练和解码实测。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1215c5278cc6fe3c5037438b1c282ad068d8d7f2/latex-editions/2026-12-27-d2l-chapter10/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1215c5278cc6fe3c5037438b1c282ad068d8d7f2/latex-editions/2026-12-27-d2l-chapter10/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1215c5278cc6fe3c5037438b1c282ad068d8d7f2/latex-editions/2026-12-27-d2l-chapter10/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1215c5278cc6fe3c5037438b1c282ad068d8d7f2/latex-editions/2026-12-27-d2l-chapter10/original-and-edition.pdf"
       }
     ],
     "p101-015": [
