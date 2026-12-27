@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 12 章中文转译",
+        "title": "《动手学深度学习》· 前言至第 13.4 节中文转译",
         "sample": false,
-        "scope": "卷首及第 1–12 章。正文 394 页，独立题解 182 页。404 道原题中 396 道完整解答，8 道部分解答。第 12 章 53 题均有解答，含 Adam 与 Yogi 收敛对照、学习率调度及完整 EMNIST ByClass 实测。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/af03e6384e5ca0c88f6ac8bab71db51b38679a29/latex-editions/2026-12-27-d2l-optimization/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/af03e6384e5ca0c88f6ac8bab71db51b38679a29/latex-editions/2026-12-27-d2l-optimization/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/af03e6384e5ca0c88f6ac8bab71db51b38679a29/latex-editions/2026-12-27-d2l-optimization/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/af03e6384e5ca0c88f6ac8bab71db51b38679a29/latex-editions/2026-12-27-d2l-optimization/original-and-edition.pdf"
+        "scope": "卷首、第 1–12 章及第 13 章至硬件一节。正文 416 页，独立题解 192 页。424 道原题中 415 道完整解答，9 道部分解答。含 CPU 性能剖析、内存步幅及虚拟以太网实测。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1d2af37b8ced847890b7d6e3f755a640dc5117e3/latex-editions/2026-12-27-d2l-parallelism/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1d2af37b8ced847890b7d6e3f755a640dc5117e3/latex-editions/2026-12-27-d2l-parallelism/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1d2af37b8ced847890b7d6e3f755a640dc5117e3/latex-editions/2026-12-27-d2l-parallelism/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1d2af37b8ced847890b7d6e3f755a640dc5117e3/latex-editions/2026-12-27-d2l-parallelism/original-and-edition.pdf"
       }
     ],
     "p101-015": [
