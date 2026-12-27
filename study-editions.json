@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 18 章中文转译",
+        "title": "《动手学深度学习》· 前言至第 19 章中文转译",
         "sample": false,
-        "scope": "卷首及第 1–18 章，至高斯过程。正文 622 页，独立题解 261 页。542 道原题中 510 道完整解答，32 道部分解答。含高斯过程核函数对照和一万至四万点的稠密分解计时。前面章节部分全量实验仍待核。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d140dd7165927ea5cb408f76e6fa8a2253366788/latex-editions/2026-12-27-d2l-gp/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d140dd7165927ea5cb408f76e6fa8a2253366788/latex-editions/2026-12-27-d2l-gp/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d140dd7165927ea5cb408f76e6fa8a2253366788/latex-editions/2026-12-27-d2l-gp/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d140dd7165927ea5cb408f76e6fa8a2253366788/latex-editions/2026-12-27-d2l-gp/original-and-edition.pdf"
+        "scope": "卷首及第 1–19 章，至超参数优化。正文 659 页，独立题解 268 页。549 道原题中 514 道完整解答，35 道部分解答。含 20 组各 50 轮的随机搜索，局部搜索和并行调优的全量对照仍待核。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8f06bbc34973ac37366ebf5ea3655c634bf72ecf/latex-editions/2026-12-27-d2l-hpo/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8f06bbc34973ac37366ebf5ea3655c634bf72ecf/latex-editions/2026-12-27-d2l-hpo/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8f06bbc34973ac37366ebf5ea3655c634bf72ecf/latex-editions/2026-12-27-d2l-hpo/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8f06bbc34973ac37366ebf5ea3655c634bf72ecf/latex-editions/2026-12-27-d2l-hpo/original-and-edition.pdf"
       }
     ],
     "p101-015": [
