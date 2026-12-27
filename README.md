@@ -1,18 +1,36 @@
-# Nicole 的公开学习书架
+# kees 的学习手记
 
-网址：https://nicole8206929.github.io/study-materials/
+[首页](https://nicole8206929.github.io/study-materials/) · [书架](https://nicole8206929.github.io/study-materials/shelf.html) · [笔记与讲义](https://nicole8206929.github.io/study-materials/notes.html) · [项目](https://nicole8206929.github.io/study-materials/projects.html) · [关于我](https://nicole8206929.github.io/study-materials/about.html)
 
-书架向访客开放，首页可按学科浏览，也可直接搜索书名、原文件名、作者或常用别名。每本书提供最多 10 页图片试读，短篇资料按实际试读页数展示。书架主人展开书卡上的「本人原件」，即可用有权限的 GitHub 账号查看或下载完整文件。
+从一个问题读起，可以试试[把三个人排进三个时段](https://nicole8206929.github.io/study-materials/notes.html?topic=matching)。图上实线是已选的边，虚线是其余可选的边。导读下方可直接试读，点书名能看简介和分册目录。收藏只保存在当前浏览器。
+
+## 修改内容
+
+| 内容 | 维护位置 | 检查方法 |
+| --- | --- | --- |
+| 自述、近况 | `index.html` 的 `welcome` 和 `updates` | 近况使用真实修订日期，首页保留三至五条。 |
+| 关于我 | `about.html` 和 `assets/profile.json` | intro 留空沿用页面自述。now、journey、reading、interests、plans 留空自动隐藏，填入纯文字后显示。只写已确认可公开的内容。 |
+| 问题导读 | `assets/guides.mjs` | 复制同结构条目，指定唯一 slug、明确的 date、已陈列的 book ID 和相关书名。用 `notes.html?topic=slug` 进入，检查书目反向链接。 |
+| 小实验与项目 | `assets/matching.mjs`、`projects.html` | 写清如何试用、参与的部分、来源和已公开代码。 |
+| 搜索、分册 | `books.json` 和 `tools/catalogue-model.mjs` | 保持书目 ID，旧名留在 searchTitles。collectionContents 按 ID 记录 title、start、end，卷名也放入检索词。 |
+| 版本与陈列 | `study-editions.json`、`shelf-curation.json` | 现行稿在前，旧稿可追溯。保持原访问权限。 |
+| 导航与样式 | `assets/site.mjs`、`assets/site.css`、`assets/catalog.css` | 全站用系统明暗模式。书架仍加载原有 styles 和 library 样式，最后一层仅调整目录。 |
+
+静态站从 GitHub Pages 项目路径 `/study-materials/` 运行，当前设置为 main 分支根目录。所有站内文件均用相对路径。根入口的 `assets/entry.js` 只分发旧书架查询和锚点，旧的 #about 转至 about.html，不接管上传页、登录回调和本人阅读页。原 `?group=mathematics` 与 `?cat=university-math&subcat=analysis` 书签继续有效。新书目使用 `shelf.html?book=书目ID`，分享按钮只复制该地址。
+
+### 访问边界
+
+书架向访客开放，在书架可按学科浏览，也可直接搜索书名、原文件名、作者或常用别名。每本书提供最多 10 页图片试读，短篇资料按实际试读页数展示。书架主人展开书卡上的「本人原件」，即可用有权限的 GitHub 账号查看或下载完整文件。
 
 已附学习版的书卡显示「本人原件与学习版」。展开后可下载原书、LaTeX 重排 PDF 和参考答案，也可在私有 GitHub 仓库预览重排。页面按书目 ID 从 `study-editions.json` 读取附件，并标注覆盖范围。
 
 已附完整源码的书卡显示「本人PDF与源码」。展开后可分别下载 PDF 和源码 ZIP；「查看文件目录」提供分周文件、编写数据和保存核验记录。源码与 PDF 原件均保存在私有 GitHub 仓库，书架提供固定版本入口。
 
-完整原件和包含原件的旧Git历史已迁移到私有仓库 `Nicole8206929/study-materials-originals`。本人点击卡片入口取回完整文件，沿用 GitHub 登录。静态网页不会凭前端变量伪造本人身份；访客即使得到同一个入口，也没有读取私有仓库的权限。完整合集已发布在私有 Release 归档中，附件 ID、大小和 SHA256 保持不变，下载不再依赖聊天附件。
+完整原件及旧档案保存在私有存储。本人取回文件需要服务端验证权限，访客只可使用已有授权范围内的试读。不要把完整书、签名地址或凭据放入静态文件。移出陈列只影响检索和展示，已发布的静态图片仍可能经原链接访问。需要撤销公开访问时，另行核查文件、部署副本、缓存和历史。
 
 ## 按学科打开试读书架
 
-同一本书只陈列一个版本。单行本已完整收入合集时，可用旧文件名找到合集，书卡简介会标明分册所在页码。GTM 合订本共 34 卷、14,513 页；展开「本人原件与学习版」即可查看或下载整本 PDF。它使用书架上传服务的本人登录，原件存放在私有存储，打开试读无需登录。
+同一书目只陈列一次，不同版次和译本保留区别。单行本已完整收入合集时，可用旧文件名找到合集，书卡简介会标明分册所在页码。GTM 合订本共 34 卷、14,513 页；展开「本人原件与学习版」即可查看或下载整本 PDF。它使用书架上传服务的本人登录，原件存放在私有存储，打开试读无需登录。
 
 | 学科大类 | 分类选读 |
 | --- | --- |
@@ -32,7 +50,7 @@
 
 本人可在原网页点击 GitHub 登录。首次由本人在预填页面确认创建专用登录应用，只验证 GitHub 账号身份，不申请书籍仓库读写权限；接收服务核实固定账号 ID 后，浏览器保存受限上传会话。原私人启用链接继续作为备用。使用已有私有仓库工作流自动接收，不需要复制 PAT 或配置文件归档应用。访客不能上传、列出或读取接收文件。GitHub 密钥和令牌不下发浏览器，登录返回只携带短期、一次性且绑定本浏览器验证信息的回执。`upload-service.json` 控制接收服务地址和上线状态；它不包含凭据。旧 GitHub 手工交接仅由 `?legacyUpload=1` 显式启用，以兼容已有链接，不作为新资料的默认流程。
 
-首次配置由助手代办，用户只在 GitHub 官方设备授权页确认一次 GitHub CLI 授权。助手配置仅限公开书架的可写部署密钥，将私钥密封到私有仓库 `PUBLIC_SHELF_SSH_KEY`，再运行启用检查；不把用户的 OAuth 令牌当作长期发布密钥。工作流仍兼容既有 `PUBLIC_SHELF_TOKEN`。说明在 `upload-setup.html`。未验证配置时 `upload-automation.json` 保持 `ready:false`，按钮禁用，不宣称自动入库已生效。本网站不接收令牌；不要把 GitHub 凭据放进 URL、聊天或公开仓库。
+配置说明见 [上传设置](upload-setup.html)。不要把 GitHub 凭据放进 URL、聊天或公开仓库。已传输、已归档和已发布是三个不同状态。遇到长时间等待，保留本地原件和批次号，先检查后台接收任务是否启动及其回执。
 
 私有仓库的 GitHub Actions 在新批次发布后处理 PDF、EPUB、PPT 和 PPTX。PDF/EPUB 可分别入库；课件使用已有工具生成静态 PDF，含隐藏页和备注；PDF/课件可按文件名自然顺序使用 LaTeX 合订，不改写原文、不保留音视频。只把书目、最多 10 页 WebP 试读和不含原件地址的状态写入公开仓库。原件及自动处理的结果保留在私有 Release 中，不自动删除未来批次的原件。旧的 97 份物理批次继续使用其独立完成记录和既有清理规则。
 
@@ -55,7 +73,7 @@
 ## 本地运行和检查
 
 ```bash
-python3 -m http.server 8000
+python3 -m http.server 8760 --bind 127.0.0.1  # 在单独的终端运行
 python3 scripts/check_public_shelf.py
 npm ci
 npx playwright install chromium firefox
@@ -64,7 +82,13 @@ npm test
 
 只提交试读图片和公开书目信息，不要将原件、压缩包、令牌或环境文件放回公开仓库。CI会检查原件扩展名、目录中的下载路径及试读数量。
 
-生成试读时使用私有原件仓库中的 `scripts/build_public_shelf.py`，在独立目录生成新的公开发布内容，再运行上述检查。不要将私有仓库的历史推送到此仓库。
+当前自动入库流程增量更新公开目录和获准试读。手工维护时基于最新工作副本，只合并本次涉及的条目，保留其他批次新增的书、学习版关联和原有陈列规则。运行检查前后核对 `git diff --stat`。不要把私有仓库的历史推送到此仓库。
+
+`npm test` 包含书目、路由和浏览器检查。仅调整元数据时，额外运行 `SHELF_BASE=修改前的本地提交号 node --test tests/catalogue-integrity.test.mjs`，检查旧检索词和关联是否仍在。试读上限为十页，短资料避免发出全文，单页文件用题名卡。发布前核对授权。
+
+**找不到书时**，先清掉学科与标签限制，或保留关键词切到全库。检查当前浏览器的收藏筛选、陈列设置和管理回收站。试读缺页可以单页重试。读取可见性失败时，网页会提示重新加载。
+
+**回退时**，对独立的站点变更提交执行 `git revert <提交号>`，核查差异后再发布。若期间有其他入库，逐 ID 保留后续资料。核验 Pages 构建记录、首页、旧收藏、试读及上传入口。不要重置共享分支。
 
 书籍权利归原作者或出版方所有，根目录MIT许可仅覆盖自有代码，不代表第三方书籍授权。
 

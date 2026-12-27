@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="description" content="从浏览器里的图论小实验到使用手势控制的三维影像。">
+  <title>项目 · kees</title>
+
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <script type="module" src="assets/site.mjs"></script>
+  <script type="module" src="assets/matching.mjs"></script>
+</head>
+<body class="journal" id="top">
+  <a class="jump" href="#content">跳到正文</a>
+  <header class="site-head" data-page="projects"><a href="./">kees</a><a href="shelf.html">书架</a></header>
+  <main id="content">
+
+    <div class="reader projects">
+      <h1>项目</h1>
+      <nav aria-label="项目目录" class="contents">
+        <a href="#graph">图论实验</a><a href="#gesture">手势影像查看器</a><a href="#shelf">学习书架</a>
+      </nav>
+      <section id="graph">
+        <p class="kind">站内实验</p>
+        <h2>给三个人排时间</h2>
+        <p>每个时段只留一个名额。点图下方的按钮，在两种分配之间切换。看清哪两条边被撤下，哪三条边被加回，就能找到多安排一个人的办法。</p>
+        <figure data-graph></figure>
+        <a class="byline-link" href="notes.html?topic=matching">读增广路的推导 →</a>
+      </section>
+      <section id="gesture">
+        <p class="kind">个人仓库项目 · AI 协作开发</p>
+        <h2>用手势旋转三维影像</h2>
+        <p>手离开鼠标，怎样让一组三维切片转动？这个浏览器原型把 MediaPipe 识别的手部关键点映射到 Three.js 视角。仓库里的交互实现包括握拳旋转、松开停止、双手捏合缩放和切片查看。</p>
+        <details class="instructions"><summary>在电脑上运行</summary>
+        <p>在电脑上下载仓库，用 Node.js 22.12 或更新版本，在项目目录依次运行下面两条命令。在 Chrome 打开终端给出的本地地址，允许摄像头后张开手掌校准，再试着握拳移动。</p>
+        <pre><code>npm install
+npm run dev</code></pre></details>
+        <p>演示使用公开的 CT 样例，仅供交互技术展示。请勿用于诊断。</p>
+        <div class="choices"><a class="solid" href="https://github.com/Nicole8206929/gesture-surgical-viewer#readme">使用说明</a><a href="https://github.com/Nicole8206929/gesture-surgical-viewer/tree/main/src">查看源码 ↗</a></div>
+      </section>
+      <section id="shelf">
+        <p class="kind">个人网站 · 资料整理</p>
+        <h2>学习书架</h2>
+        <p>一本教材有原版、讲义和几个修订稿，按旧文件名也应该找得到。我把不同入口连到同一条书目。可以试搜“网络流”，打开徐俊明的教材，再从书目回到导读。</p>
+        <p>书架收录的作品归各自作者所有。这里公开书目和有限试读，完整文件按原有权限访问。</p>
+        <div class="choices"><a class="solid" href="shelf.html?q=网络流">试搜网络流</a><a href="https://github.com/Nicole8206929/study-materials">书架仓库 ↗</a></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-foot"><a href="about.html"><em>kees</em> 的学习手记</a><a href="#top">回到顶部 ↑</a></footer>
+</body>
+</html>

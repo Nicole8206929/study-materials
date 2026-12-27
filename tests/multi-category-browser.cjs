@@ -47,7 +47,7 @@ const {assertFirstPage, showAllBooks} = require('./catalogue-pagination.cjs');
     assert.deepEqual(await page.locator('#uploadSubcategories legend').allTextContents(),['大学数学','信息学竞赛']);
     await page.locator('#uploadCategories input[value="university-math"]').uncheck();
     assert.deepEqual(await page.locator('#uploadSubcategories input:checked').evaluateAll(nodes=>nodes.map(node=>node.value)),['ic-basics']);
-    await page.goto('http://127.0.0.1:8769/');await page.waitForSelector('.book');
+    await page.goto('http://127.0.0.1:8769/shelf.html');await page.waitForSelector('.book');
     await assertFirstPage(page, catalogue.books.length);assert.deepEqual(errors,[]);
     console.log(`PASS ${name}: cross-listed books, informatics and mathematics shelf-to-upload branches, private original links and unique counts.`);
    }finally{await browser.close();}

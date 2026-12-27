@@ -26,17 +26,17 @@ const fixture={...data,books:[math,finance,curated]};
    });return c;
   };
   try{
-   const visitor=await(await context()).newPage();await visitor.goto('http://127.0.0.1:8774/');await visitor.waitForSelector('.book');assert.equal(await visitor.locator('.delete-book').count(),0);
-   const c=await context(true),page=await c.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto('http://127.0.0.1:8774/');await page.waitForSelector('.book');assert.equal(await page.locator('.delete-book').count(),0);
+   const visitor=await(await context()).newPage();await visitor.goto('http://127.0.0.1:8774/shelf.html');await visitor.waitForSelector('.book');assert.equal(await visitor.locator('.delete-book').count(),0);
+   const c=await context(true),page=await c.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto('http://127.0.0.1:8774/shelf.html');await page.waitForSelector('.book');assert.equal(await page.locator('.delete-book').count(),0);
    await page.locator('#manageShelf').click();await page.waitForSelector('.delete-book');const target=page.locator(`.book[data-id="${math.id}"]`);
    await target.locator('.delete-book').click();assert((await page.locator('#deleteBookName').innerText()).includes(math.title));assert((await page.locator('#deleteBookDialog').boundingBox()).height<600,'Confirmation should fit its short mobile message');await page.locator('#deleteCancel').click();assert.equal(mutations,0);
    await target.locator('.delete-book').click();await page.locator('#deleteConfirm').click();await page.waitForFunction(id=>!document.querySelector(`.book[data-id="${id}"]`),math.id);assert.equal(await page.locator('.book').count(),1);assert.equal(mutations,1);assert((await page.locator('#totalSummary').innerText()).startsWith('1 份资料'));
-   const fresh=await(await context()).newPage();await fresh.goto('http://127.0.0.1:8774/');await fresh.waitForSelector('.book');assert.equal(await fresh.locator(`[data-id="${math.id}"]`).count(),0);assert.equal(await fresh.locator('.delete-book').count(),0);
+   const fresh=await(await context()).newPage();await fresh.goto('http://127.0.0.1:8774/shelf.html');await fresh.waitForSelector('.book');assert.equal(await fresh.locator(`[data-id="${math.id}"]`).count(),0);assert.equal(await fresh.locator('.delete-book').count(),0);
    assert.equal(await page.locator(`.book[data-id="${finance.id}"] .owner-download`).getAttribute('href'),finance.ownerAccess.download);
    await page.locator('#openTrash').click();await page.getByRole('button',{name:`恢复《${math.title}》`,exact:true}).click();await page.waitForFunction(id=>!!document.querySelector(`.book[data-id="${id}"]`),math.id);await page.locator('#trashClose').click();assert.equal(await page.locator('.book').count(),2);assert.equal(mutations,2);
    assert.equal(await target.locator('.owner-download').getAttribute('href'),math.ownerAccess.download);
    expired=true;await target.locator('.delete-book').click();await page.locator('#deleteConfirm').click();await page.waitForFunction(()=>document.querySelector('#deleteError').textContent.includes('GitHub'));assert.equal(await page.locator('.delete-book').count(),0);assert.equal(mutations,2);await page.locator('#deleteCancel').click();
-   failVisibility=true;const offline=await(await context()).newPage();await offline.goto('http://127.0.0.1:8774/');await offline.waitForSelector('#loadError:visible');assert.equal(await offline.locator('.book').count(),0);failVisibility=false;await offline.locator('#retryLoad').click();await offline.waitForSelector('.book');
+   failVisibility=true;const offline=await(await context()).newPage();await offline.goto('http://127.0.0.1:8774/shelf.html');await offline.waitForSelector('#loadError:visible');assert.equal(await offline.locator('.book').count(),0);failVisibility=false;await offline.locator('#retryLoad').click();await offline.waitForSelector('.book');
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));assert.deepEqual(errors,[]);console.log(`PASS ${engine}: visitor protection, confirmed global removal, cancellation, restore, finance unchanged, expiry and failed-state recovery.`);
   }finally{for(const c of contexts)await c.close();await browser.close();}
  }

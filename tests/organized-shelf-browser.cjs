@@ -10,7 +10,7 @@ const studyEditions=require('../study-editions.json').books;
    await context.route('**/upload-service.json',r=>r.fulfill({json:{version:1,ready:false}}));page.on('pageerror',e=>errors.push(e.message));
    // Keep the catalogue regression fixtures stable when the published curation changes.
    await context.route('**/shelf-curation.json',r=>r.fulfill({status:404}));
-   await page.goto('http://127.0.0.1:8782/');await page.waitForSelector('.book');
+   await page.goto('http://127.0.0.1:8782/shelf.html');await page.waitForSelector('.book');
    assert.equal(await page.locator('#subjectDetails').getAttribute('open'),null);
    // Newly appended records, browser-local favourites and layout preferences.
    const newest = data.books.at(-1);
@@ -89,7 +89,7 @@ const studyEditions=require('../study-editions.json').books;
    await page.route('**/books.json', route => route.fulfill({json:{...data, books:[...data.books, duplicate, unrelated]}}));
    const view = duplicate.ownerAccess.view;
    await page.route('**/shelf-curation.json', route => route.fulfill({json:{version:1, excluded:{[duplicate.id]:{replacement:retained.id, location:'合订本第 11–22 页', view}, [unrelated.id]:{}}}}));
-   await page.goto('http://127.0.0.1:8782/'); await page.waitForSelector('.book');
+   await page.goto('http://127.0.0.1:8782/shelf.html'); await page.waitForSelector('.book');
    const displayedIds = await showAllBooks(page, data.books.length);
    assert.equal(displayedIds.length, data.books.length);
    assert.equal(displayedIds.length, new Set(displayedIds).size);

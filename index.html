@@ -3,117 +3,63 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="Nicole 的学习资料库：按学科、机构、主题和书名查找数学、物理、计算机、英语与人文经管资料，浏览书目和部分试读页，完整原件不在本站公开。">
   <meta name="color-scheme" content="light dark">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self' https://nicole-private-book-upload.vibrantcloth2.chatgpt.site; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f8f8f3">
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101f1e">
-  <title>Nicole 的学习书架</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/styles.css?v=study-room-20261207">
-  <link rel="stylesheet" href="assets/library.css?v=20261212">
-  <script type="module" src="assets/app.js?v=20261212-library"></script>
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="description" content="从一个小问题出发，读数学、物理与计算机。这里收着 kees 的书架、导读和项目。">
+  <title>kees 的学习手记</title>
+  <script src="assets/entry.js"></script>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <script type="module" src="assets/site.mjs"></script>
+  <script type="module" src="assets/matching.mjs"></script>
+  <script type="module" src="assets/topics.mjs"></script>
 </head>
-<body class="shelf-page">
-  <noscript><p class="notice">本页需要 JavaScript 才能搜索和查看试读内容，请在浏览器中启用 JavaScript。</p></noscript>
-  <header class="atlas-header">
-    <a class="skip-link" href="#catalog">跳到资料列表</a>
-    <div class="masthead container">
-      <a class="brand" href="./">
-        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 9c5.2-.4 9.1 1 13 4.1 4-3.1 7.8-4.5 13-4.1v15c-4.9-.1-9 1.1-13 3.9C12 25.1 7.9 23.9 3 24Z"/><path d="M16 13.1v14.3M8 6.8l2.6-3.1M16 7V2m5.4 4.8L24 3.7"/></svg>
-        Nicole 的学习书架
-      </a>
-      <nav class="masthead-tools" aria-label="书架操作">
-        <a class="browse-link" href="#subjectHubs">学科导航</a>
-        <button type="button" id="favorites" aria-pressed="false" title="查看此浏览器收藏的书"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5Z"/></svg>收藏<span id="favoriteCount"></span></button>
-        <a class="owner-entry" href="upload.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></svg>上传书籍</a>
-      </nav>
-    </div>
-    <div class="container">
-      <div class="atlas-hero">
-        <div class="shelf-intro">
-          <h1>藏书目录</h1>
-          <p id="totalSummary">正在读取书目…</p>
-          <form class="atlas-search" id="catalogSearch" role="search">
-            <label class="sr-only" for="search">搜索书名、作者、机构或原文件名</label>
-            <input type="search" id="search" placeholder="搜书名、作者、机构或文件名" autocomplete="off" enterkeyhint="search">
-            <button type="button" id="clearSearch" aria-label="清空搜索">清空</button>
-            <button type="submit" class="search-submit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>搜索</button>
-          </form>
-          <button type="button" id="newArrival" hidden>
-            <span>新入库</span><strong id="newBookName"></strong>
-            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14m-6-6 6 6-6 6"/></svg>
-          </button>
-        </div>
-        <picture class="atlas-art" aria-hidden="true">
-          <source media="(max-width:720px)" srcset="assets/shanshui-small.jpg">
-          <img src="assets/shanshui.jpg" width="2172" height="724" alt="" fetchpriority="high">
-        </picture>
-      </div>
-    </div>
-  </header>
-  <div class="container" id="main">
-    <nav class="subject-hubs" id="subjectHubs" aria-label="按学科大类浏览"></nav>
-    <main id="catalog" tabindex="-1" class="catalog-layout">
-      <aside class="subject-nav" aria-label="学科导航">
-        <details id="subjectDetails" open>
-          <summary><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16M8 4v16m4-16v16m3-15 5 14"/></svg>学科索引</span><span id="currentCategory">全部资料</span><span class="subject-switch">切换</span></summary>
-          <div id="categories" class="categories" role="group" aria-label="学科分类"></div>
-        </details>
-      </aside>
-      <div class="catalog-content">
-        <section class="filters" aria-label="查找资料">
-          <section id="subcategorySection" class="subcategory-section" hidden aria-labelledby="subcategoryTitle"><h2 id="subcategoryTitle">学科小分类</h2><div id="subcategories" class="tag-filter" role="group" aria-labelledby="subcategoryTitle"></div></section>
-          <details class="tag-section" id="tagDetails">
-            <summary><span id="tagSummary">标签</span><span id="selectedTag">机构、主题、用途</span></summary>
-            <h2 class="sr-only">标签筛选</h2>
-            <label class="tag-search-label" for="tagSearch">查找标签<input type="search" id="tagSearch" placeholder="例如：九学、微分几何" autocomplete="off"></label>
-            <div class="tag-filter" id="tagFilter" role="group" aria-label="主题标签"></div>
-          </details>
-          <div class="filter-row">
-            <div class="selects">
-              <label for="edition"><span class="sr-only">学习版</span><span class="short-label" aria-hidden="true">版本</span><select id="edition"><option value="all">全部版本</option><option value="retypeset">有 LaTeX 重排</option><option value="answers">有参考答案</option></select></label>
-              <label for="format"><span class="sr-only">格式</span><span class="short-label" aria-hidden="true">格式</span><select id="format"><option value="all">全部格式</option><option value="pdf">PDF</option><option value="epub">EPUB</option></select></label>
-              <label for="sort"><span class="sr-only">排序</span><span class="short-label" aria-hidden="true">排序</span><select id="sort"><option value="default">按学科</option><option value="recent">最近入库</option><option value="title">按书名</option><option value="year">出版年份由新到旧</option><option value="size">文件由小到大</option></select></label>
-              <button type="button" id="resetFilters" class="text-button">重置<span class="full-label">筛选</span></button>
-            </div>
-          </div>
-          <div id="activeFilters" class="active-filters" aria-label="当前筛选" hidden></div>
-        </section>
-        <div class="results-heading">
-          <div><h2 id="resultsTitle" tabindex="-1">全部资料</h2><p id="stats" role="status" aria-live="polite" aria-atomic="true">正在加载资料…</p></div>
-          <div class="display-modes" role="group" aria-label="书目布局">
-            <button type="button" id="gridView" aria-label="卡片视图" title="卡片视图" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg></button>
-            <button type="button" id="listView" aria-label="紧凑列表" title="紧凑列表" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h2m4 0h12M3 12h2m4 0h12M3 19h2m4 0h12"/></svg></button>
-          </div>
-          <div class="shelf-management"><button id="manageShelf" type="button" aria-pressed="false" hidden>管理书架</button><button id="openTrash" type="button" hidden>回收站</button></div></div>
-        <p id="collectionNotice" class="management-notice" role="status" hidden></p>
-        <p id="managementNotice" class="management-notice" role="status" aria-live="polite" hidden></p>
-        <div id="loadError" class="empty-state" role="alert" hidden><h3>书架暂时没有加载成功</h3><p>请检查网络后重试。</p><button id="retryLoad" class="primary" type="button">重新加载</button></div>
-        <div id="emptyState" class="empty-state" hidden><h3 id="emptyStateTitle">还没有找到匹配的资料</h3><p id="emptyStateHint">试试更短的关键词，或重置分类、格式和标签。</p><button id="emptyReset" type="button" class="primary">查看全部资料</button></div>
-        <div id="books" aria-busy="true"></div>
-        <div id="moreBooksPanel" class="more-books" hidden>
-          <span id="pageSummary"></span>
-          <button id="moreBooks" type="button" aria-controls="books">显示更多书目</button>
+<body class="journal" id="top">
+  <a class="jump" href="#content">跳到正文</a>
+  <header class="site-head" data-page="home"><a href="./">kees</a><a href="shelf.html">书架</a></header>
+  <main id="content">
+
+    <section class="front">
+      <div class="welcome">
+        <h1>你好，我是 <strong>kees</strong></h1>
+        <p>我喜欢数学、物理、计算机和 AI。碰到有意思的问题，我会先画张图，再试着写几行代码。</p>
+        <p>这里放着我常翻的书、笔记和小实验。</p>
+        <div class="choices">
+          <a href="shelf.html" class="solid"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5v14m4-14v14m4-14v14m4-13 5 13"/></svg>浏览书架</a>
+          <a href="about.html">关于我 <span aria-hidden="true">→</span></a>
         </div>
       </div>
-    </main>
-    <footer><a class="back-top" href="#catalogSearch">返回搜索 ↑</a><p>访客可直接试读，每本最多 10 页。书架主人可用有权限的 GitHub 账号查看和下载完整原件。</p><p>各资料的权利归原作者或出版方所有，仓库代码许可不代表书籍授权。<a href="https://github.com/Nicole8206929/study-materials/issues/new">反馈问题 ↗</a></p></footer>
-  </div>
-  <dialog id="previewModal" aria-labelledby="previewTitle">
-    <div class="preview-header"><h2 id="previewTitle">PDF 预览</h2><button type="button" id="previewClose" aria-label="关闭预览">关闭 ×</button></div>
-    <p class="preview-help" id="previewHelp">仅提供部分试读页，完整原件已锁定。</p>
-    <div id="previewPages" class="preview-pages" role="document" aria-label="书籍试读内容"></div>
-  </dialog>
-  <dialog id="deleteBookDialog" class="management-dialog" aria-labelledby="deleteBookTitle">
-    <h2 id="deleteBookTitle">删除书籍</h2><p>确认从书架删除《<span id="deleteBookName"></span>》？</p>
-    <p class="muted">删除后访客将看不到这本书。原文件保留在私有归档，可在回收站恢复。</p>
-    <p id="deleteError" role="alert"></p><div class="dialog-actions"><button id="deleteCancel" type="button">取消</button><button id="deleteConfirm" class="danger" type="button">删除书籍</button></div>
-  </dialog>
-  <dialog id="trashDialog" class="management-dialog" aria-labelledby="trashTitle">
-    <div class="preview-header"><h2 id="trashTitle">回收站</h2><button id="trashClose" type="button">关闭 ×</button></div>
-    <p class="muted">恢复后，这本书会重新出现在书架。私有原件的权限保持不变。</p>
-    <p id="trashEmpty" hidden>回收站是空的。</p><p id="trashError" role="alert"></p><ul id="trashList" class="trash-list"></ul>
-  </dialog>
+      <div class="featured">
+        <figure data-graph></figure>
+        <a class="feature-title" href="notes.html?topic=matching"><span>图论导读</span>二分图匹配怎样变成网络流？</a>
+      </div>
+    </section>
+    <div class="desk">
+      <section id="updates">
+        <h2>最近更新</h2>
+        <ul class="news">
+          <li><a href="shelf.html?book=p101-019"><time datetime="2026-12-27">2026.12.27</time><span>《数论基础》补齐前五章的 139 道习题详解</span></a></li>
+          <li><a href="shelf.html?book=ai-d2l"><time datetime="2026-12-27">2026.12.27</time><span>《动手学深度学习》中文转译更新到第 8 章</span></a></li>
+          <li><a href="shelf.html?book=bd-c9ca9940b9e8"><time datetime="2026-12-23">2026.12.23</time><span>徐俊明《图论及其应用》第 4 版可试读前十页</span></a></li>
+          <li><a href="shelf.html?book=huang-xuanguo-geometry"><time datetime="2026-12-13">2026.12.13</time><span>《空间解析几何复习与竞赛进阶》补上 v1.3.1 三种版本</span></a></li>
+          <li><a href="projects.html#gesture"><time datetime="2026-10-19">2026.10.19</time><span>手势影像查看器加入双手捏合缩放</span></a></li>
+        </ul>
+      </section>
+      <section class="subjects">
+        <h2>按学科找书</h2>
+        <a href="shelf.html?group=mathematics"><i>∑</i>数学</a>
+        <a href="shelf.html?group=natural-sciences"><i>λ</i>物理与自然科学</a>
+        <a href="shelf.html?group=computing"><i>⌘</i>计算机与 AI</a>
+        <a href="shelf.html?group=humanities"><i>Aa</i>语言与心理</a>
+        <a href="shelf.html?group=business"><i>ƒ</i>经济与管理</a>
+      </section>
+    </div>
+    <section class="reading">
+      <div class="section-title"><h2>从一个问题读起</h2><a href="notes.html">全部笔记与讲义 <span aria-hidden="true">→</span></a></div>
+      <div class="topics" data-topics></div>
+    </section>
+  </main>
+  <footer class="site-foot"><a href="about.html"><em>kees</em> 的学习手记</a><a href="#top">回到顶部 ↑</a></footer>
 </body>
 </html>

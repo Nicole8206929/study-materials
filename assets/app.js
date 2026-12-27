@@ -1,6 +1,10 @@
 "use strict";
+import {guides} from './guides.mjs';
+let contents = {};
+let replacements = {};
+
 import {initializeShelfManagement} from '../tools/shelf-management.mjs';
-import {createCatalogueModel} from '../tools/catalogue-model.mjs?v=20261212-library';
+import {createCatalogueModel} from '../tools/catalogue-model.mjs?v=20261227';
 import {originalBookId, originalEntry} from '../tools/owner-original.mjs';
 
 const $ = id => document.getElementById(id);
@@ -28,7 +32,7 @@ let subcategories = [];
 let loaded = false;
 let loading = false;
 const editionLabels = new Map([["retypeset", "有 LaTeX 重排"], ["answers", "有参考答案"]]);
-const allFilters = () => ({ q: "", group: "", cat: "all", subcat: "", tag: "", saved: "", edition: "all", format: "all", sort: "default" });
+const allFilters = () => ({ q: "", group: "", cat: "all", subcat: "", tag: "", kind: "", saved: "", edition: "all", format: "all", sort: "default" });
 let state = allFilters();
 const bookCategories=book=>book.cats||[book.cat];
 const bookSubcategories=book=>book.subcats||(book.subcat?[book.subcat]:[]);
@@ -92,7 +96,7 @@ function setLayout(layout) {
   $("gridView").setAttribute("aria-pressed", String(layout === "grid"));
   $("listView").setAttribute("aria-pressed", String(layout === "list"));
 }
-setLayout(preference("layout") === "list" ? "list" : "grid");
+setLayout(preference("layout") || (matchMedia("(max-width:800px)").matches ? "list" : "grid"));
 for (const layout of ["grid", "list"]) {
   $(layout + "View").addEventListener("click", event => {
     setLayout(layout);
@@ -174,7 +178,7 @@ function validateBook(book) {
       throw new Error('Invalid owner access');
     }
   }
-  if (!book.preview || !Array.isArray(book.preview.images) || !book.preview.images.length || book.preview.images.length > 20) throw new Error("Invalid preview");
+  if (!book.preview || !Array.isArray(book.preview.images) || !book.preview.images.length || book.preview.images.length > 10) throw new Error("Invalid preview");
   return { ...book, format: book.format.toLowerCase(), previewImages: book.preview.images.map(previewURL) };
 }
 
@@ -244,6 +248,8 @@ async function loadBooks() {
     if (!Array.isArray(data.books)) throw new Error("Invalid catalogue");
     allBooks = data.books.map(validateBook);
     applyCuration(allBooks, curation);
+    contents = data.collectionContents || {};
+    replacements = curation;
     studyEditions = editions;
     await getManagement();
     const removed=await management.visibility();
@@ -260,6 +266,8 @@ async function loadBooks() {
     books.forEach(book=>{
       if(bookCategories(book).some(c=>!categories.has(c))||bookSubcategories(book).some(child=>!subcategories.some(s=>s.id===child&&bookCategories(book).includes(s.parent))))throw new Error('Invalid book classification');
     });
+    const kinds=['教材','讲义','题集','试卷','论文','课件','资料汇编','工具书','专著','指南'];
+    $('kind').replaceChildren(new Option('全部类型',''),...kinds.filter(k=>books.some(b=>b.tags.includes(k))).map(k=>new Option(k,k)));
     loaded = true;
     readState();
     $("tagDetails").open=Boolean(state.tag);
@@ -270,6 +278,7 @@ async function loadBooks() {
     renderTags();
     render();
     updateSummary();
+    restoreEntry();
   } catch {
     if(!management)managementReady=null;
     $("loadError").hidden = false;
@@ -310,6 +319,7 @@ function readState() {
     if (params.has(key)) state[key] = params.get(key);
   }
   state = model.normalizeState(state);
+  if (![...$("kind").options].some(option=>option.value===state.kind)) state.kind="";
   if (state.saved !== "1") state.saved = "";
   if (!editionLabels.has(state.edition)) state.edition = "all";
   if (!validTag()) state.tag = "";
@@ -318,13 +328,13 @@ function readState() {
 
 function syncControls() {
   $("search").value = state.q;
-  for (const id of ["edition", "format", "sort"]) $(id).value = state[id];
+  for (const id of ["kind", "edition", "format", "sort"]) $(id).value = state[id];
 }
 
 function saveState(push = false) {
   const url = new URL(location.href);
   for (const [key, value] of Object.entries(state)) {
-    if (!value || value === "all" || value === "default") url.searchParams.delete(key);
+    if (!value || value === allFilters()[key]) url.searchParams.delete(key);
     else url.searchParams.set(key, value);
   }
   if (url.href === location.href) return;
@@ -539,6 +549,7 @@ function editionAvailability(book) {
 }
 
 function matchesEdition(book) {
+  if(state.kind && !book.tags.includes(state.kind))return false;
   return state.edition === "all" || editionAvailability(book)[state.edition];
 }
 
@@ -549,7 +560,7 @@ const bindings = new Map([
   ["upload-735644213", "indigo"], ["upload-735648009", "ink"]
 ]);
 
-function bookCard(book) {
+function bookCard(book, expanded=false) {
   const card = node("article", "book");
   card.dataset.id = book.id;
   card.dataset.subject=book.cat;
@@ -569,7 +580,7 @@ function bookCard(book) {
   const preview = node("button", "view", book.preview.kind === "title-card" ? "查看题名卡" : `试读 ${book.previewImages.length} 页`);
   preview.type = "button";
   preview.setAttribute("aria-label", `${preview.textContent}《${book.title}》`);
-  preview.addEventListener("click", () => previewBook(book));
+  preview.addEventListener("click", () => visit(book, "preview"));
   actions.append(preview);
   if (book.ownerAccess) {
     const editions = studyEditions.get(book.id) || [];
@@ -600,7 +611,7 @@ function bookCard(book) {
     if (editions.length) actions.classList.add('has-study-editions');
     actions.append(originals);
   }
-  if(management?.canManage){
+  if(management?.canManage && !expanded){
     const remove=node('button','delete-book','删除书籍');remove.type='button';remove.setAttribute('aria-label',`删除《${book.title}》`);remove.addEventListener('click',()=>management.remove(book));actions.append(remove);
   }
   const access = node("div", "book-access");
@@ -618,6 +629,7 @@ function bookCard(book) {
     if (!details.open || bookTags.childElementCount) return;
     for (const tag of model.tagsOf(book)) {
       const button = filterButton(tag, tag, 'book-tag', false, () => {
+        if(expanded){location.href='shelf.html?tag='+encodeURIComponent(tag);return;}
         state.tag = tag;
         state.q = $('search').value = $('tagSearch').value = '';
         renderTags(); render(); saveState();
@@ -633,7 +645,48 @@ function bookCard(book) {
   if (edition) {
     title.replaceChildren(edition[1], node("span", "book-edition", `（${edition[2]}）`));
   }
+  if(!expanded) {
+    const link = node("a","book-link");
+    link.href=bookLink(book);
+    link.append(...title.childNodes);
+    title.append(link);
+    link.addEventListener('click',event=>{
+      if(event.ctrlKey || event.shiftKey || event.metaKey || event.altKey)return;
+      event.preventDefault();
+      visit(book,'detail');
+    });
+  }
   heading.append(top, title, node("p", "author", book.author));
+  if(!expanded)heading.append(node('p','synopsis',book.desc.split(/[。；]/)[0]));
+  const guide=guides.find(item=>item.book===book.id);
+  if(guide){
+    const read=node('a','related-guide','导读 · '+guide.title);
+    read.href='notes.html?topic='+guide.slug;
+    heading.append(read);
+  }
+  if(expanded){
+    details.open=true;
+    const parts=Object.hasOwn(contents,book.id)&&contents[book.id];
+    if(parts?.length){
+      const list=node('details','parts'), rows=node('ol');
+      list.append(node('summary','', '分册与页码（'+parts.length+'）'),rows);
+      for(const item of parts){
+        const row=node('li');
+        row.append(node('span','',item.title),node('b','',item.start+'–'+item.end+' 页'));
+        rows.append(row);
+      }
+      list.open=parts.length<=6;
+      list.addEventListener('toggle',()=>{if(list.open && parts.length>6)list.scrollIntoView({block:'start'});});
+      details.append(list);
+    }
+    const share=node('button','share-link','复制书目链接');
+    share.type='button';
+    share.addEventListener('click',async()=>{
+      try {await navigator.clipboard.writeText(bookLink(book));share.textContent='链接已复制';}
+      catch {const copy=node('input');copy.readOnly=true;copy.value=bookLink(book);copy.setAttribute('aria-label','长按复制书目链接');share.replaceWith(copy);copy.select();}
+    });
+    heading.append(share,node('p','shelf-id','书目 ID　'+book.id));
+  }
   const branches=bookSubcategories(book).map(id=>subcategories.find(s=>s.id===id)?.name).filter(Boolean);
   if(branches.length)heading.append(node('p','book-branches',branches.join(' / ')));
   const jacket = node("button", "cover-button");
@@ -651,7 +704,7 @@ function bookCard(book) {
   const identity = node("div", "book-identity");
   jacket.type = "button";
   jacket.setAttribute("aria-label", "打开《" + book.title + "》试读");
-  jacket.addEventListener("click", () => previewBook(book));
+  jacket.addEventListener("click", () => visit(book, "preview"));
   jacket.append(cover);
   // Typeset jackets for plain course title sheets. The reader always shows the actual scan.
   const binding = bindings.get(book.id);
@@ -664,7 +717,8 @@ function bookCard(book) {
     jacket.append(lettering);
   }
   identity.append(heading, jacket);
-  card.append(bookmark(book), identity, meta);
+  if(!expanded) card.append(bookmark(book));
+  card.append(identity, meta);
   if (editionStatus.childElementCount) card.append(editionStatus);
   card.append(details, access, actions);
 
@@ -782,8 +836,16 @@ function render() {
   if (state.subcat) add(subcategories.find(s => s.id === state.subcat).name, 'subcat');
   if(state.q)add("搜索："+state.q,'q');
   if(state.tag)add(state.tag,'tag');
+  if(state.kind)add(state.kind,"kind");
   if (state.edition !== 'all') add(editionLabels.get(state.edition), 'edition');
   if(state.format!=='all')add(state.format.toUpperCase(),'format');
+  const restricted = Boolean(state.group || state.cat!=='all' || state.tag || state.kind || state.saved || state.format!=='all' || state.edition!=='all');
+  $("globalSearch").hidden=!restricted;
+  $("globalSearch").textContent=state.q?'保留关键词，搜全库':'切换到全库搜索';
+  $("emptyGlobal").hidden=!restricted||!state.q;
+  if(!filtered.length && active.length && !emptyCategory) {
+    $("emptyStateHint").textContent='当前条件包含 '+active.map(btn=>btn.textContent.slice(0,-2)).join('、')+'。可以减少筛选条件或重置。';
+  }
   $("activeFilters").replaceChildren(...active);$("activeFilters").hidden=!active.length;
 }
 
@@ -830,7 +892,13 @@ function previewBook(book) {
     picture.alt = titleCard ? `《${book.title}》题名卡` : `《${book.title}》试读第 ${index + 1} 页`;
     picture.loading = index ? "lazy" : "eager";
     picture.decoding = "async";
-    picture.addEventListener("error", () => { picture.hidden = true; figure.append(node("p", "", "此页暂时无法加载，请检查网络后重新打开试读。")); }, { once: true });
+    picture.addEventListener("error", () => {
+      picture.hidden = true;
+      const retry=node("button","primary","第 "+(index+1)+" 页未加载，点此重试");
+      retry.type="button";
+      retry.addEventListener("click",()=>{retry.remove();picture.hidden=false;picture.src=url;});
+      figure.append(retry);
+    });
     figure.append(picture, node("figcaption", "", titleCard ? "书目题名卡" : `第 ${index + 1} 页 · 试读`));
     return figure;
   }));
@@ -839,12 +907,76 @@ function previewBook(book) {
   $("previewClose").focus();
 }
 
-$("previewClose").addEventListener("click", () => $("previewModal").close());
-$("previewModal").addEventListener("close", () => $("previewPages").replaceChildren());
-$("previewModal").addEventListener("click", event => {
-  if (event.target !== $("previewModal")) return;
-  const rect = event.target.getBoundingClientRect();
-  if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) event.target.close();
+function bookLink(book) {
+  const url=new URL('shelf.html',location.href);
+  url.searchParams.set('book',book.id);
+  return url.href;
+}
+
+// Keep transient list state in the history entry, never in the shared link.
+function visit(book,view) {
+  const url=new URL(location.href);
+  url.searchParams.set('book',book.id);
+  url.searchParams.set('view',view);
+  const entry={...history.state,limit:resultLimit,top:scrollY};
+  history.replaceState(entry,'');
+  history.pushState({...entry,fromShelf:true},'',url);
+  showBook(book,view);
+}
+function showBook(book,view) {
+  if(view==='preview'){previewBook(book);return;}
+  $('detailContent').replaceChildren(bookCard(book,true));
+  $('detail').showModal();
+  $('detailContent').scrollTop=0;
+  $('detailClose').focus({preventScroll:true});
+}
+function restoreEntry() {
+  const url=new URL(location.href);
+  const id=url.searchParams.get('book');
+  const replacement=Object.hasOwn(replacements,id)?replacements[id].replacement:null;
+  const book=books.find(item=>item.id===(replacement||id));
+  if(!$('previewModal').open && !$('detail').open && history.state?.limit>resultLimit){
+    resultLimit=Math.min(books.length,history.state.limit);
+    render();
+  }
+  const view=url.searchParams.get('view');
+  if($('previewModal').open)$('previewModal').close();
+  if($('detail').open && (!book || document.querySelector('#detailContent .book')?.dataset.id!==book.id))$('detail').close();
+  if(book && (view==='preview'||!$('detail').open))showBook(book,view);
+  if(id && !book){
+    $('collectionNotice').hidden=false;
+    $('collectionNotice').textContent='书目已移出或链接无效，请重新搜索。';
+  }
+  if(history.state?.top!==undefined)scrollTo({top:history.state.top,behavior:'instant'});
+  else if(location.hash){
+    const anchor=document.getElementById(location.hash.slice(1));
+    if(anchor)anchor.scrollIntoView();
+  }
+}
+function closeBook() {
+  if(history.state?.fromShelf){history.back();return;}
+  const url=new URL(location.href);
+  if(url.searchParams.get('view')!=='preview')url.searchParams.delete('book');
+  url.searchParams.delete('view');
+  history.replaceState(null,'',url);
+  restoreEntry();
+}
+for(const id of ['detail','previewModal']){
+  const dialog=$(id);
+  dialog.addEventListener('cancel',event=>{event.preventDefault();closeBook();});
+  dialog.addEventListener('click',event=>{
+    if(event.target!==dialog)return;
+    const r=dialog.getBoundingClientRect();
+    if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)closeBook();
+  });
+}
+$('detailClose').addEventListener('click',closeBook);
+$('previewClose').addEventListener('click',closeBook);
+$('previewModal').addEventListener('close',()=>{if(!$('previewModal').open)$('previewPages').replaceChildren();});
+$('detail').addEventListener('close',()=>{if(!$('detail').open)$('detailContent').replaceChildren();});
+for(const id of ['globalSearch','emptyGlobal'])$(id).addEventListener('click',()=>{
+  openShelf({q:state.q});
+  if(!state.q)$('search').focus();
 });
 $("search").addEventListener("input", event => { state.q = event.target.value; renderTags();render(); saveState(); });
 function focusResults() {
@@ -856,7 +988,7 @@ $("catalogSearch").addEventListener("submit", event => {
   focusResults();
 });
 $("clearSearch").addEventListener("click", () => { state.q = ""; $("search").value = ""; renderTags();render(); saveState(); $("search").focus(); });
-for (const id of ["edition", "format", "sort"]) $(id).addEventListener("change", event => { state[id] = event.target.value; renderTags();render(); saveState(); });
+for (const id of ["kind", "edition", "format", "sort"]) $(id).addEventListener("change", event => { state[id] = event.target.value; renderTags();render(); saveState(); });
 $("tagSearch").addEventListener("input",renderTags);
 function resetFilters() {
   $("tagSearch").value="";
@@ -874,5 +1006,12 @@ function syncSubjectPanel() {
   $('subjectDetails').open = !narrowScreen.matches || Boolean(state.group);
 }
 narrowScreen.addEventListener('change', syncSubjectPanel);
-window.addEventListener("popstate", () => { if (loaded) { readState(); syncSubjectPanel(); renderCategories();renderSubcategories(); renderTags(); render(); } });
+window.addEventListener("popstate", () => {
+  if(!loaded)return;
+  readState();
+  if(lastFilters!==JSON.stringify(state)){
+    syncSubjectPanel();renderCategories();renderSubcategories();renderTags();render();
+  }
+  restoreEntry();
+});
 loadBooks();

@@ -82,64 +82,9 @@
   ],
   "books": [
     {
-      "id": "bd-c9ca9940b9e8",
-      "title": "图论及其应用（第4版）",
-      "author": "徐俊明",
-      "cat": "university-math",
-      "catName": "大学数学",
-      "cats": [
-        "university-math"
-      ],
-      "subcat": "applied-math",
-      "subcats": [
-        "applied-math"
-      ],
-      "desc": "从树、平面图讲到网络流、匹配、染色和图与群。中国科学技术大学出版社。整本下载为带书签的手机阅读版，分章保留原扫描画质。",
-      "pages": 381,
-      "size": "12.5 MB",
-      "year": 2019,
-      "format": "PDF",
-      "bytes": 12528778,
-      "tags": [
-        "徐俊明",
-        "图论",
-        "离散数学",
-        "网络流",
-        "图的染色"
-      ],
-      "searchTitles": [
-        "图论及其应用（第4版）徐俊明.pdf",
-        "图论及其应用 第四版",
-        "Graph Theory with Applications",
-        "978-7-312-04453-3",
-        "9787312044533"
-      ],
-      "preview": {
-        "images": [
-          "previews/bd-c9ca9940b9e8/page-001.webp",
-          "previews/bd-c9ca9940b9e8/page-002.webp",
-          "previews/bd-c9ca9940b9e8/page-003.webp",
-          "previews/bd-c9ca9940b9e8/page-004.webp",
-          "previews/bd-c9ca9940b9e8/page-005.webp",
-          "previews/bd-c9ca9940b9e8/page-006.webp",
-          "previews/bd-c9ca9940b9e8/page-007.webp",
-          "previews/bd-c9ca9940b9e8/page-008.webp",
-          "previews/bd-c9ca9940b9e8/page-009.webp",
-          "previews/bd-c9ca9940b9e8/page-010.webp"
-        ],
-        "pageCount": 10,
-        "sourcePageCount": 381
-      },
-      "ownerAccess": {
-        "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/f9fc0a0edbc66b9b99d197310fb4d414e0f5e705/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%BA%94%E7%94%A8%E6%95%B0%E5%AD%A6/%E5%9B%BE%E8%AE%BA/%E5%9B%BE%E8%AE%BA%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8%EF%BC%88%E7%AC%AC4%E7%89%88%EF%BC%89%E5%BE%90%E4%BF%8A%E6%98%8E/reader.pdf",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/f9fc0a0edbc66b9b99d197310fb4d414e0f5e705/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%BA%94%E7%94%A8%E6%95%B0%E5%AD%A6/%E5%9B%BE%E8%AE%BA/%E5%9B%BE%E8%AE%BA%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8%EF%BC%88%E7%AC%AC4%E7%89%88%EF%BC%89%E5%BE%90%E4%BF%8A%E6%98%8E/reader.pdf"
-      }
-    },
-    {
       "id": "vocabulary-usage-a4-full",
       "title": "词汇与用法（A4合订本与分周打印）",
-      "author": "Nicole 自学资料",
+      "author": "kees 自学资料",
       "cat": "english",
       "catName": "英语",
       "cats": [
@@ -161,9 +106,12 @@
         "数学英语",
         "金融英语",
         "AI英语",
-        "计算机英语"
+        "计算机英语",
+        "工具书",
+        "资料汇编"
       ],
       "searchTitles": [
+        "Nicole 自学资料",
         "词汇与用法｜A4合订本",
         "词汇与用法",
         "词汇与用法 A4词根词缀版",
@@ -294,7 +242,10 @@
         "竞赛一试",
         "竞赛培优教程",
         "同源资料合订",
-        "高中竞赛"
+        "高中竞赛",
+        "讲义",
+        "资料汇编",
+        "教材"
       ],
       "searchTitles": [
         "高中数学讲义.pdf",
@@ -358,7 +309,8 @@
         "竞赛一试",
         "零基础自学",
         "高中竞赛",
-        "全书修订稿"
+        "全书修订稿",
+        "讲义"
       ],
       "searchTitles": [
         "高中数学一试讲义.pdf",
@@ -416,7 +368,11 @@
         "初中竞赛",
         "数论",
         "组合",
-        "同源资料合订"
+        "同源资料合订",
+        "题集",
+        "资料汇编",
+        "教材",
+        "图论与组合"
       ],
       "searchTitles": [
         "初中卷6（整除.同余与不定方程）.pdf",
@@ -438,7 +394,9 @@
         "数论",
         "组合",
         "原文合订",
-        "初联高考组合数论"
+        "初联高考组合数论",
+        "初中卷 6 · 整除、同余与不定方程",
+        "初中卷 7 · 组合趣题"
       ],
       "bytes": 10087571,
       "size": "9.6 MB",
@@ -472,17 +430,19 @@
     },
     {
       "id": "upload-735645291",
-      "title": "寒假课程资料",
+      "title": "寒假课程题集（七次课）",
       "author": "原资料作者（见各来源）",
       "catName": "竞赛数学",
-      "desc": "7 份同机构、作者或系列资料合订，保留 25 页原始正文，附可点击目录与书签。",
+      "desc": "七次课的题目按原合订顺序编排。找第二次课从第 15 页开始，第四次课从第 18 页开始。",
       "year": null,
       "tags": [
         "寒假课程",
         "同源资料合订",
         "数学竞赛",
         "领军资料",
-        "领军备考"
+        "领军备考",
+        "题集",
+        "资料汇编"
       ],
       "searchTitles": [
         "第一次课题目",
@@ -498,7 +458,8 @@
         "bd-b9d749a58571",
         "bd-9be26a17df73",
         "bd-eb32811797fd",
-        "bd-000a2620a528"
+        "bd-000a2620a528",
+        "寒假课程资料"
       ],
       "bytes": 1754267,
       "size": "1.7 MB",
@@ -533,14 +494,18 @@
     },
     {
       "id": "upload-735645128",
-      "title": "九学资料",
+      "title": "九学课程讲义、模拟题与手稿",
       "author": "北京九学丘班教研组及原资料作者",
       "catName": "竞赛数学",
-      "desc": "同一机构的课程讲义、模拟题与手稿合订，原页保留，附可点击目录与原书签。",
+      "desc": "选代数可从群论、线性代数或内积空间入手。第 459 页起有分科练习，后半部分收录一试与零试模拟题及解析。",
       "year": 2026,
       "tags": [
         "九学",
-        "同源资料合订"
+        "同源资料合订",
+        "讲义",
+        "试卷",
+        "资料汇编",
+        "高等代数"
       ],
       "searchTitles": [
         "81048c907fee7aeb44303d22b64e65f9_6698635806548788498_m_SZX-级数",
@@ -776,7 +741,63 @@
         "9e20f478899dc29eb19741386f9343c8_8348830757598901607_m.pdf",
         "7.24 深圳代数(1).pdf",
         "7.26 深圳代数.pdf",
-        "7.25 深圳代数(1).pdf"
+        "7.25 深圳代数(1).pdf",
+        "SZX 级数",
+        "代数讲稿 2",
+        "微积分 II A9",
+        "群论讲稿 1",
+        "线性代数讲义（第 1–6 讲）",
+        "线性代数讲义（第 3–4 讲，单独讲次版）",
+        "线性代数讲义（第 5–6 讲，单独讲次版）",
+        "零试专项 · 分析与代数",
+        "考前零试 · 几何与拓扑",
+        "考前零试 · 概率统计",
+        "零试专项 · 应用数学",
+        "2026 进阶九学 · 一试模拟 1",
+        "2026 进阶九学 · 一试模拟 2",
+        "2026 进阶九学 · 一试模拟 3",
+        "2026 进阶九学 · 一试模拟 4",
+        "2026 进阶九学 · 一试模拟 5",
+        "2026 进阶九学 · 一试模拟 6",
+        "2026 进阶九学 · 一试模拟 7",
+        "2026 暑期集训 · 模拟测试 1",
+        "2026 暑期集训 · 模拟测试 2",
+        "2026 暑期集训 · 模拟测试 3",
+        "2026 暑期集训 · 模拟测试 4",
+        "五一集训 · 一试模拟 1",
+        "五一集训 · 一试模拟 2",
+        "五一集训 · 一试模拟 3",
+        "2026 进阶九学 · 一试模拟 4 解析",
+        "2026 进阶九学 · 一试模拟 5 解析",
+        "2026 进阶九学 · 一试模拟 6 解析",
+        "2026 进阶九学 · 一试模拟 7 解析",
+        "2026 进阶九学 · 一试模拟 8 解析",
+        "2026 进阶九学 · 一试模拟 9 解析",
+        "一试模拟 1–2（解析版）",
+        "一试模拟 3 解析",
+        "二试模拟 · 概率",
+        "二试讲义 · 概率",
+        "2026 进阶九学 · 零试模拟 3",
+        "2026 进阶九学 · 零试模拟 4",
+        "2026 进阶九学 · 零试模拟 6",
+        "2026 进阶九学 · 零试模拟 7",
+        "零试模拟 1–2（学生版）",
+        "零试模拟 14",
+        "2026 进阶九学 · 零试模拟 4 解析",
+        "2026 进阶九学 · 零试模拟 5 解析",
+        "2026 进阶九学 · 零试模拟 6 解析",
+        "2026 进阶九学 · 零试模拟 7 解析",
+        "2026 进阶九学 · 零试模拟 8 解析",
+        "2026 进阶九学 · 零试模拟 3 解析",
+        "零试模拟 1–2（解析版）",
+        "零试模拟 14 解析",
+        "九学零试模拟 9 解析",
+        "丘班数学讲义",
+        "九学代数手稿 · 高等代数与表示论",
+        "九学代数手稿（7 月 24 日）",
+        "九学代数手稿（7 月 25 日）",
+        "九学代数手稿（7 月 26 日）",
+        "九学资料"
       ],
       "bytes": 235122107,
       "size": "224.2 MB",
@@ -819,11 +840,11 @@
     },
     {
       "id": "bd-8d25c289170c",
-      "title": "普特南试题1985-2019",
-      "author": "原资料作者（见原文件）",
+      "title": "普特南数学竞赛试题（1985–2019）",
+      "author": "Kiran S. Kedlaya、Bjorn Poonen、Ravi Vakil（1985–2000 部分）",
       "cat": "competition-math",
       "catName": "竞赛数学",
-      "desc": "普特南试题1985-2019。主题：大学数学竞赛。保留原文及原始页序。",
+      "desc": "开头为 The William Lowell Putnam Mathematical Competition 1985–2000，含原题、解答与评注。合订范围沿用原目录题名。",
       "pages": 524,
       "size": "7.2 MB",
       "year": null,
@@ -832,10 +853,14 @@
       "tags": [
         "数学竞赛",
         "领军资料",
-        "大学数学竞赛"
+        "大学数学竞赛",
+        "题集",
+        "试卷"
       ],
       "searchTitles": [
-        "普特南试题1985-2019"
+        "普特南试题1985-2019",
+        "Putnam",
+        "The William Lowell Putnam Mathematical Competition 1985–2000"
       ],
       "preview": {
         "images": [
@@ -866,14 +891,18 @@
     },
     {
       "id": "upload-735647630",
-      "title": "清北学堂资料",
+      "title": "清北学堂讲义、模拟题与手稿",
       "author": "清北学堂及原资料作者",
       "catName": "竞赛数学",
-      "desc": "同一机构的课程讲义、模拟题与手稿合订，原页保留，附可点击目录与原书签。",
+      "desc": "按原目录保留日期和讲次。专题包括有限域上的多项式、Gronwall 不等式和非负矩阵。",
       "year": 2026,
       "tags": [
         "清北学堂",
-        "同源资料合订"
+        "同源资料合订",
+        "讲义",
+        "题集",
+        "试卷",
+        "资料汇编"
       ],
       "searchTitles": [
         "251001上午",
@@ -1086,7 +1115,71 @@
         "清北学堂及原资料作者",
         "upload-735647630",
         "bd-4b2274204128",
-        "数学练习题-模拟题1答案.pdf"
+        "数学练习题-模拟题1答案.pdf",
+        "251001 上午",
+        "251002 上午",
+        "251002 晚上",
+        "251003 下午",
+        "251004 上午",
+        "251004 晚上",
+        "251005 下午",
+        "251006 上午",
+        "251006 晚上",
+        "251007 下午",
+        "Problems from the Book",
+        "扫描件（目录第 12 项）",
+        "250711 上午",
+        "250711 下午",
+        "250712 上午",
+        "250712 下午",
+        "250713 上午",
+        "250713 下午",
+        "250714 上午",
+        "250714 下午",
+        "250715 上午",
+        "250715 下午",
+        "250716 上午",
+        "250716 下午",
+        "250717 上午",
+        "250717 下午",
+        "250718 上午",
+        "250718 下午",
+        "250402 晚上",
+        "250403 下午",
+        "250404 上午",
+        "250404 晚上",
+        "250405 下午",
+        "250406 上午",
+        "2026 年 5 月新领军一试模拟题 1–5",
+        "2026 年 5 月新领军一试模拟题 1–5 答案",
+        "7 月 13 日上午",
+        "7 月 13 日下午",
+        "7 月 14 日上午",
+        "7 月 14 日下午",
+        "7 月 15 日上午",
+        "7 月 15 日下午",
+        "7 月 15 日下午手稿（第 1–4 页 LaTeX 誊录）",
+        "7 月 15 日下午补发页",
+        "7 月 15 日下午补发页（LaTeX 誊录）",
+        "7 月 16 日上午",
+        "7 月 16 日下午",
+        "7 月 17 日上午",
+        "7 月 17 日下午",
+        "7 月 18 日上午",
+        "7 月 18 日下午",
+        "7 月 19 日全天手稿",
+        "7 月 20 日上午",
+        "7 月 20 日下午",
+        "7 月 21 日上午",
+        "7 月 21 日下午手稿",
+        "数学模拟题 1",
+        "Finite Field Polynomials",
+        "Gronwall 不等式及应用",
+        "TACA 一试讲义",
+        "一维自治 ODE 的长时间估计",
+        "暑假丘班讲义",
+        "清北学堂数学模拟题 1 答案",
+        "清北学堂资料"
       ],
       "bytes": 276678510,
       "size": "263.9 MB",
@@ -1127,15 +1220,24 @@
     },
     {
       "id": "upload-735644213",
-      "title": "求真资料",
+      "title": "求真书院课程讲义与练习",
       "author": "求真书院课程教师及原资料作者",
       "catName": "竞赛数学",
-      "desc": "求真书院课程资料合订，补入 Putnam 课程说明、数论与实分析材料、实分析第13周讲义，以及林剑峰拓扑学讲义。新444页文件中370页经逐页图像与文字比对确认已收录，仅补入其余74页；私有原件保留。",
+      "desc": "从初等代数、组合和概率到实分析与拓扑。另收预科物理、Putnam 课程补充和第 13 周实分析讲义。",
       "year": 2026,
       "tags": [
         "求真",
         "同源资料合订",
-        "普通物理"
+        "普通物理",
+        "讲义",
+        "题集",
+        "资料汇编",
+        "图论与组合",
+        "组合数学",
+        "实分析",
+        "拓扑学",
+        "数论",
+        "概率论"
       ],
       "searchTitles": [
         "homework_1_ymsc_creative_problem_solving__fall_202-2",
@@ -1273,7 +1375,38 @@
         "bd-d8b5e45160b5",
         "math-docs-combined.pdf",
         "week-13-real-analysis-iii.pdf",
-        "求真拓扑学讲义(林剑峰).pdf"
+        "求真拓扑学讲义(林剑峰).pdf",
+        "Creative Problem Solving · Homework 1",
+        "Creative Problem Solving · Homework 2",
+        "Creative Problem Solving · Homework 3",
+        "Creative Problem Solving · Homework 4",
+        "第 1 周 · 初等代数 I",
+        "第 2 周 · 几何与三角 I",
+        "第 3 周 · 组合数学",
+        "第 5 周 · 概率论",
+        "第 7 周 · 数论 II",
+        "第 8 周 · 抽象代数",
+        "第 9 周 · 线性代数 I",
+        "第 10 周 · 线性代数 II",
+        "第 11 周 · 实分析 I",
+        "2023 Analysis",
+        "2025 FA",
+        "Lecture 1",
+        "Lecture 2",
+        "Lecture 3",
+        "Lecture 4",
+        "Lecture 5",
+        "Lecture 6",
+        "Lecture 7",
+        "Lecture 8",
+        "Lecture 9",
+        "Lecture 10",
+        "Lecture 11",
+        "Lecture 12",
+        "Physics 0",
+        "Putnam 课程补充 · 课程说明、数论与实分析",
+        "求真 Putnam 讲义 · 实分析 III（第 13 周）",
+        "求真资料"
       ],
       "bytes": 328756744,
       "size": "313.5 MB",
@@ -1316,17 +1449,20 @@
     },
     {
       "id": "upload-735648009",
-      "title": "豌豆与清疏资料",
+      "title": "豌豆与清疏竞赛班讲义与题库",
       "author": "原资料作者（见各来源）",
       "catName": "竞赛数学",
-      "desc": "11 份同机构、作者或系列资料合订，保留 3,290 页原始正文，附可点击目录与书签。",
+      "desc": "同一门课有留白版和常规讲义。可按数学类、非数学类及学年查找，补充题库从第 1659 页开始。",
       "year": null,
       "tags": [
         "豌豆与清疏",
         "同源资料合订",
         "数学竞赛",
         "领军资料",
-        "领军备考"
+        "领军备考",
+        "讲义",
+        "题集",
+        "资料汇编"
       ],
       "searchTitles": [
         "清疏最终版",
@@ -1350,7 +1486,8 @@
         "bd-a99885de7a9a",
         "bd-3e573c77a5d5",
         "bd-7b5cc2dd5fe1",
-        "bd-de1ae17525b4"
+        "bd-de1ae17525b4",
+        "豌豆与清疏资料"
       ],
       "bytes": 25618989,
       "size": "24.4 MB",
@@ -1385,11 +1522,11 @@
     },
     {
       "id": "bd-ef63b976620a",
-      "title": "CMC数学类真题汇编",
+      "title": "全国大学生数学竞赛（CMC）数学类真题汇编",
       "author": "原资料作者（见原文件）",
       "cat": "competition-math",
       "catName": "竞赛数学",
-      "desc": "CMC数学类真题汇编。主题：大学数学竞赛。保留原文及原始页序。",
+      "desc": "按届次查找数学类赛题。试读从预赛第一届开始，可先练解析几何与矩阵问题。",
       "pages": 84,
       "size": "2.1 MB",
       "year": null,
@@ -1398,10 +1535,14 @@
       "tags": [
         "数学竞赛",
         "领军资料",
-        "大学数学竞赛"
+        "大学数学竞赛",
+        "试卷",
+        "高等代数"
       ],
       "searchTitles": [
-        "CMC数学类真题汇编"
+        "CMC数学类真题汇编",
+        "中国大学生数学竞赛",
+        "CMC 数学类"
       ],
       "preview": {
         "images": [
@@ -1432,11 +1573,11 @@
     },
     {
       "id": "bd-114707cbb5b5",
-      "title": "Vojtěch Jarník 国际大学生数学竞赛",
+      "title": "Vojtěch Jarník 国际大学生数学竞赛试题与解答",
       "author": "原资料作者（见原文件）",
       "cat": "competition-math",
       "catName": "竞赛数学",
-      "desc": "Vojtěch Jarník 国际大学生数学竞赛。主题：大学数学竞赛。保留原文及原始页序。",
+      "desc": "英文赛题附解答。试读可见 1991 年第一届 Category I 的题目与推导。",
       "pages": 268,
       "size": "7.2 MB",
       "year": null,
@@ -1445,11 +1586,15 @@
       "tags": [
         "数学竞赛",
         "领军资料",
-        "大学数学竞赛"
+        "大学数学竞赛",
+        "题集",
+        "试卷"
       ],
       "searchTitles": [
         "Vojtěch Jarník International Mathematical Compet",
-        "Vojtěch Jarník 国际大学生数学竞赛"
+        "Vojtěch Jarník 国际大学生数学竞赛",
+        "Vojtěch Jarník International Mathematical Competition",
+        "VJIMC"
       ],
       "preview": {
         "images": [
@@ -1484,7 +1629,7 @@
       "author": "王高雄等",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "常微分方程教材第四版。",
+      "desc": "王高雄等编的第四版。可先看一阶方程的解法，再对照解的存在性与唯一性条件。",
       "pages": 264,
       "size": "44.8 MB",
       "year": null,
@@ -1493,7 +1638,8 @@
       "tags": [
         "领军资料",
         "分析",
-        "常微分方程"
+        "常微分方程",
+        "教材"
       ],
       "searchTitles": [
         "常微分方程  第四版 王高雄电子教材 (1)",
@@ -1543,7 +1689,9 @@
       "tags": [
         "领军资料",
         "分析",
-        "常微分方程"
+        "常微分方程",
+        "教材",
+        "译本"
       ],
       "searchTitles": [
         "[Arnold]_常微分方程_阿诺尔德_OrdinaryDifferentialEquations",
@@ -1591,7 +1739,7 @@
       "author": "丁同仁、李承治",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "常微分方程教程。主题：常微分方程。保留原文及原始页序。",
+      "desc": "读常微分方程时，可把求显式解和判断解的性质分成两次练习。",
       "pages": 390,
       "size": "14.1 MB",
       "year": null,
@@ -1600,7 +1748,8 @@
       "tags": [
         "领军资料",
         "分析",
-        "常微分方程"
+        "常微分方程",
+        "教材"
       ],
       "searchTitles": [
         "常微分方程教程(1)",
@@ -1638,22 +1787,30 @@
     },
     {
       "id": "upload-735649405",
-      "title": "陈维桓教材资料",
-      "author": "原资料作者（见各来源）",
+      "title": "微分几何（第 2 版）与例题详解、习题汇编",
+      "author": "陈维桓",
       "catName": "大学数学",
-      "desc": "2 份同机构、作者或系列资料合订，保留 777 页原始正文，附可点击目录与书签。",
+      "desc": "先读《微分几何》第二版，再按专题查例题与习题。后者从第 456 页开始。",
       "year": null,
       "tags": [
         "陈维桓教材",
         "同源资料合订",
         "领军资料",
-        "微分几何"
+        "微分几何",
+        "题集",
+        "资料汇编",
+        "教材",
+        "陈维桓"
       ],
       "searchTitles": [
         "微分几何(第二版) (陈维桓)",
         "微分几何例题详解和习题汇编 (陈维桓)",
         "bd-27403cc2b8a7",
-        "bd-0d4d921180a4"
+        "bd-0d4d921180a4",
+        "微分几何（第二版）",
+        "微分几何例题详解和习题汇编",
+        "陈维桓教材资料",
+        "陈维桓 微分几何 第二版"
       ],
       "bytes": 19377452,
       "size": "18.5 MB",
@@ -1695,7 +1852,7 @@
       "author": "冯克勤",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "代数数论简明讲义（冯克勤）。主题：代数数论。保留原文及原始页序。",
+      "desc": "从整数环里的整除问题出发，思考在数域里怎样描述因子分解。",
       "pages": 176,
       "size": "2.3 MB",
       "year": null,
@@ -1704,7 +1861,8 @@
       "tags": [
         "领军资料",
         "代数",
-        "代数数论"
+        "代数数论",
+        "讲义"
       ],
       "searchTitles": [
         "冯克勤 = 代数数论简明讲义",
@@ -1745,7 +1903,7 @@
       "author": "聂灵沼 / 丁石孙",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "代数学引论（第3版，聂灵沼、丁石孙）。主题：抽象代数。保留原文及原始页序。",
+      "desc": "适合在学过线性代数后读。比较群、环和域的同态，找出定义中共同的部分。",
       "pages": 370,
       "size": "19.6 MB",
       "year": null,
@@ -1754,7 +1912,8 @@
       "tags": [
         "领军资料",
         "代数",
-        "抽象代数"
+        "抽象代数",
+        "教材"
       ],
       "searchTitles": [
         "代数学引论, 第三版 (聂灵沼, 丁石孙) (Z-Library)",
@@ -1805,7 +1964,11 @@
         "钟玉泉",
         "复分析",
         "教材与习题",
-        "同源资料合订"
+        "同源资料合订",
+        "题集",
+        "资料汇编",
+        "教材",
+        "复变函数"
       ],
       "searchTitles": [
         "复变函数论(第五版)学习指导书 (钟玉泉) (Z-Library)",
@@ -1818,7 +1981,8 @@
         "bd-complex-zhong",
         "bd-7626873ad965",
         "复变函数论(第五版)学习指导书 (钟玉泉) (Z-Library).pdf",
-        "复变函数论_第五版_钟玉泉.pdf"
+        "复变函数论_第五版_钟玉泉.pdf",
+        "复变函数论学习指导书（第 5 版）"
       ],
       "preview": {
         "images": [
@@ -1855,7 +2019,7 @@
       "author": "谢启鸿",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "复旦大学高等代数习题集。主题：线性代数。保留原文及原始页序。",
+      "desc": "用高等代数习题检查矩阵计算和证明。做完一道题后，可试着换到线性映射的角度重写。",
       "pages": 229,
       "size": "1.9 MB",
       "year": null,
@@ -1866,7 +2030,8 @@
         "代数",
         "线性代数",
         "谢启鸿",
-        "高等代数"
+        "高等代数",
+        "题集"
       ],
       "searchTitles": [
         "复旦大学高等代数习题集"
@@ -1902,7 +2067,7 @@
     },
     {
       "id": "bd-780d713ae23f",
-      "title": "丘维声代数与解析几何资料",
+      "title": "高等代数与解析几何（丘维声）",
       "author": "丘维声",
       "cat": "university-math",
       "catName": "大学数学",
@@ -1916,7 +2081,9 @@
         "丘维声",
         "高等代数",
         "解析几何",
-        "同源资料合订"
+        "同源资料合订",
+        "资料汇编",
+        "教材"
       ],
       "searchTitles": [
         "高等代数 (丘维声) (z-library.sk, 1lib.sk, z-lib.sk)",
@@ -1929,7 +2096,9 @@
         "bd-780d713ae23f",
         "bd-geometry-qiuweisheng",
         "解析几何_第3版_丘维声.pdf",
-        "高等代数 (丘维声) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
+        "高等代数 (丘维声) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+        "丘维声代数与解析几何资料",
+        "丘维声 高等代数"
       ],
       "preview": {
         "images": [
@@ -1967,7 +2136,7 @@
       "author": "尤承业",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "基础拓扑学讲义（尤承业）。主题：拓扑学。保留原文及原始页序。",
+      "desc": "从开集和连续映射入手，比较一般拓扑空间与熟悉的度量空间。",
       "pages": 314,
       "size": "8.3 MB",
       "year": null,
@@ -1976,7 +2145,8 @@
       "tags": [
         "领军资料",
         "几何与拓扑",
-        "拓扑学"
+        "拓扑学",
+        "讲义"
       ],
       "searchTitles": [
         "基础拓扑学讲义+尤承业",
@@ -2013,16 +2183,22 @@
     },
     {
       "id": "upload-735649640",
-      "title": "李文威教材资料",
-      "author": "原资料作者（见各来源）",
+      "title": "代数学方法（卷一、卷二）与代数学讲义",
+      "author": "李文威",
       "catName": "大学数学",
-      "desc": "3 份同机构、作者或系列资料合订，保留 1,802 页原始正文，附可点击目录与书签。",
+      "desc": "《代数学方法》第一卷讲基础架构，第二卷讲线性代数。另附《代数学讲义》，从第 1096 页开始。",
       "year": null,
       "tags": [
         "李文威教材",
         "同源资料合订",
         "领军资料",
-        "代数"
+        "代数",
+        "讲义",
+        "资料汇编",
+        "教材",
+        "李文威",
+        "线性代数",
+        "抽象代数"
       ],
       "searchTitles": [
         "李文威 - 代数学方法(第二卷)_ 线性代数",
@@ -2033,7 +2209,10 @@
         "代数学讲义",
         "bd-aec1e8fd4137",
         "bd-a4226dd578ee",
-        "bd-6e1927a6ef3c"
+        "bd-6e1927a6ef3c",
+        "李文威教材资料",
+        "李文威 代数学方法 第一卷",
+        "李文威 代数学方法 第二卷"
       ],
       "bytes": 15001057,
       "size": "14.3 MB",
@@ -2075,7 +2254,7 @@
       "author": "章俊彦",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "偏微分方程讲义Ⅰ：古典偏微分方程（章俊彦）。主题：偏微分方程。保留原文及原始页序。",
+      "desc": "古典偏微分方程讲义。可把初值、边值条件写在方程旁边，比较它们怎样限制解。",
       "pages": 222,
       "size": "2.3 MB",
       "year": null,
@@ -2084,7 +2263,8 @@
       "tags": [
         "领军资料",
         "分析",
-        "偏微分方程"
+        "偏微分方程",
+        "讲义"
       ],
       "searchTitles": [
         "PDE1LN-20260126",
@@ -2121,10 +2301,10 @@
     },
     {
       "id": "upload-735649051",
-      "title": "阮老师自学资料",
+      "title": "阮老师自学资料（概率、几何、计算与模拟题）",
       "author": "原资料作者（见各来源）",
       "catName": "大学数学",
-      "desc": "33 份同机构、作者或系列资料合订，保留 2,360 页原始正文，附可点击目录与书签。",
+      "desc": "含概率自学讲义、拓扑专题、数值方法与分类模拟题。部分专题分学生册与教师册，页码见分册目录。",
       "year": null,
       "tags": [
         "阮老师自学",
@@ -2133,7 +2313,15 @@
         "应用数学",
         "概率与统计",
         "几何与拓扑",
-        "领军备考"
+        "领军备考",
+        "讲义",
+        "题集",
+        "试卷",
+        "资料汇编",
+        "概率论",
+        "最优化",
+        "数值线性代数",
+        "拓扑学"
       ],
       "searchTitles": [
         "1_最优化理论讲义",
@@ -2236,7 +2424,32 @@
         "bd-813bc793b0d2",
         "bd-9e1123749aff",
         "bd-848e0945e253",
-        "bd-32af448eeadf"
+        "bd-32af448eeadf",
+        "最优化理论讲义",
+        "零试积分专题（两册合印）",
+        "2026 年新领军零试模拟题（学生版）",
+        "2026 年新领军零试模拟题（教师版）",
+        "Curve Geometry R32",
+        "Statistics · Exercise Solutions",
+        "Statistics · Student",
+        "Statistics · Teacher JX28",
+        "Topology 16 · Student P07",
+        "Topology 16 · Teacher P07",
+        "Topology · National Day 5h R04",
+        "几何与拓扑 20 小时自学讲义",
+        "女丘和一试训练题册参考解答",
+        "女丘数学模拟卷 2–5 参考解答",
+        "女丘数学模拟卷 2–5 试题",
+        "数值积分与数值微分（基础知识）",
+        "数值积分与数值微分（完整讲义）",
+        "新领军计划概率自学讲义习题答案 R59",
+        "新领军计划计算应用数学合订本 V25",
+        "新领军计划零试模拟 1–16 分类解答",
+        "新领军计划零试模拟 1–16 分类题册",
+        "清华数学领军备考 · 概率统计 69 题详解",
+        "计算应用数学专题训练（第一至八章，学生题册）",
+        "计算应用数学专题训练（第一至八章，完整解答）",
+        "阮老师自学资料"
       ],
       "bytes": 21205453,
       "size": "20.2 MB",
@@ -2283,7 +2496,7 @@
       "author": "Terence Tao / 陶哲轩",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "实分析（第3版，陶哲轩）。主题：实分析。保留原文及原始页序。",
+      "desc": "可从实数、极限的严格定义读起，练习把直观判断写成带量词的证明。",
       "pages": 459,
       "size": "6.2 MB",
       "year": null,
@@ -2292,11 +2505,14 @@
       "tags": [
         "领军资料",
         "分析",
-        "实分析"
+        "实分析",
+        "教材",
+        "Tao"
       ],
       "searchTitles": [
         "陶哲轩实分析（第3版)（可复制粘贴_字体清晰_PDF占用内存小）(陶哲轩(TerenceTao))(",
-        "实分析（第3版，陶哲轩）"
+        "实分析（第3版，陶哲轩）",
+        "陶哲轩 Analysis"
       ],
       "preview": {
         "images": [
@@ -2329,14 +2545,20 @@
     },
     {
       "id": "upload-735644735",
-      "title": "史济怀教材资料",
+      "title": "数学分析教程（第 3 版，上下册）与复变函数重排版",
       "author": "常庚哲、史济怀",
       "catName": "大学数学",
       "desc": "按作者及原有册次合订：数分史济怀上(第3版)；数学分析教程（下册，第3版，常庚哲、史济怀）；复变函数史济怀LaTeX重排。完整保留原文，新增封面、可点击目录及原书签。",
       "year": 2026,
       "tags": [
         "史济怀教材",
-        "同源资料合订"
+        "同源资料合订",
+        "资料汇编",
+        "教材",
+        "重排版",
+        "数学分析",
+        "复变函数",
+        "复分析"
       ],
       "searchTitles": [
         "数分史济怀上(第3版)",
@@ -2352,7 +2574,11 @@
         "常庚哲、史济怀",
         "upload-735644735",
         "bd-math-shijihuai-down",
-        "数学分析_史济怀_第3版_下册.pdf"
+        "数学分析_史济怀_第3版_下册.pdf",
+        "数学分析教程（上册，第 3 版）",
+        "数学分析教程（下册，第 3 版）",
+        "复变函数（LaTeX 重排）",
+        "史济怀教材资料"
       ],
       "bytes": 113096512,
       "size": "107.9 MB",
@@ -2404,7 +2630,10 @@
         "谢惠民",
         "数学分析",
         "习题与解答",
-        "同源资料合订"
+        "同源资料合订",
+        "讲义",
+        "题集",
+        "资料汇编"
       ],
       "searchTitles": [
         "谢惠民数学分析习题课讲义上册 (2018, 高等教育出版社) - libgen.li",
@@ -2423,7 +2652,10 @@
         "bd-math-xiehuimin",
         "谢惠民数学分析习题课讲义答案.pdf",
         "谢惠民数学分析习题课讲义上册 (2018, 高等教育出版社) - libgen.li.pdf",
-        "数学分析习题课讲义（谢惠民）.下册.pdf"
+        "数学分析习题课讲义（谢惠民）.下册.pdf",
+        "数学分析习题课讲义（上册）",
+        "数学分析习题课讲义（下册）",
+        "配套习题解答（学习者编写）"
       ],
       "preview": {
         "images": [
@@ -2460,7 +2692,7 @@
       "author": "张筑生",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "数学分析新讲（张筑生）。主题：数学分析。保留原文及原始页序。",
+      "desc": "学习数学分析时，可用同一个例子区分逐点收敛与一致收敛，检查哪些结论需要更强的条件。",
       "pages": 849,
       "size": "4.8 MB",
       "year": null,
@@ -2469,7 +2701,8 @@
       "tags": [
         "领军资料",
         "分析",
-        "数学分析"
+        "数学分析",
+        "教材"
       ],
       "searchTitles": [
         "张筑生数学分析新讲Tex",
@@ -2519,7 +2752,8 @@
       "tags": [
         "领军资料",
         "几何与拓扑",
-        "拓扑学"
+        "拓扑学",
+        "讲义"
       ],
       "searchTitles": [
         "王作勤《拓扑学(H)》(1)",
@@ -2607,7 +2841,7 @@
       "author": "王新茂",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "线性代数讲义（王新茂，2026）。主题：线性代数。保留原文及原始页序。",
+      "desc": "从矩阵与线性映射的对应关系入手，练习区分依赖基的表示和不随基改变的性质。",
       "pages": 263,
       "size": "1.7 MB",
       "year": null,
@@ -2616,7 +2850,8 @@
       "tags": [
         "领军资料",
         "代数",
-        "线性代数"
+        "线性代数",
+        "讲义"
       ],
       "searchTitles": [
         "线性代数讲义（王新茂26年） ",
@@ -2653,16 +2888,22 @@
     },
     {
       "id": "upload-735651046",
-      "title": "徐森林教材资料",
-      "author": "原资料作者（见各来源）",
+      "title": "实变函数论与实变函数习题精选",
+      "author": "徐森林、薛春华、胡自胜、金亚东等（分册署名不同）",
       "catName": "大学数学",
-      "desc": "2 份同机构、作者或系列资料合订，保留 928 页原始正文，附可点击目录与书签。",
+      "desc": "《实变函数论》由徐森林、薛春华编著。配套《实变函数习题精选》从第 433 页开始。",
       "year": null,
       "tags": [
         "徐森林教材",
         "同源资料合订",
         "领军资料",
-        "分析"
+        "分析",
+        "题集",
+        "资料汇编",
+        "教材",
+        "徐森林",
+        "实分析",
+        "实变函数"
       ],
       "searchTitles": [
         "实变函数习题精选 (徐森林，胡自胜，金亚东等编, 徐森林 ... [等] 编, 徐森林) (Z-Library)",
@@ -2671,7 +2912,8 @@
         "实变函数论",
         "实变函数习题精选",
         "bd-db28370220d3",
-        "bd-9a02370dde11"
+        "bd-9a02370dde11",
+        "徐森林教材资料"
       ],
       "bytes": 53410004,
       "size": "50.9 MB",
@@ -2709,17 +2951,22 @@
     },
     {
       "id": "upload-735644454",
-      "title": "于品讲义资料",
-      "author": "原资料作者（见各来源）",
+      "title": "于品讲义（Galois 理论与数学分析）",
+      "author": "于品",
       "catName": "大学数学",
-      "desc": "2 份同机构、作者或系列资料合订，保留 1,174 页原始正文，附可点击目录与书签。",
+      "desc": "两份课程讲义合订。2023 年的 Galois 理论在前，数学分析从第 176 页开始。",
       "year": null,
       "tags": [
         "于品讲义",
         "同源资料合订",
         "领军资料",
         "代数",
-        "分析"
+        "分析",
+        "讲义",
+        "资料汇编",
+        "于品",
+        "数学分析",
+        "伽罗瓦理论"
       ],
       "searchTitles": [
         "Galois2023(1) (1)",
@@ -2727,7 +2974,11 @@
         "Galois2023",
         "数学分析之课程讲义(丘成桐数学英才班试⽤) (于品)",
         "bd-baac28983939",
-        "bd-517e482f828e"
+        "bd-517e482f828e",
+        "Galois 理论（2023）",
+        "数学分析之课程讲义",
+        "于品讲义资料",
+        "伽罗瓦理论"
       ],
       "bytes": 13274901,
       "size": "12.7 MB",
@@ -2779,7 +3030,8 @@
       "tags": [
         "领军资料",
         "代数",
-        "抽象代数"
+        "抽象代数",
+        "教材"
       ],
       "searchTitles": [
         "Dummit_Foote_Abstract_Algebra_3E",
@@ -2822,7 +3074,7 @@
       "author": "Michael Artin",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Algebra（第2版，Artin）。主题：抽象代数。保留原文及原始页序。",
+      "desc": "用矩阵群和对称性理解抽象代数。读群的作用时，可从一个正多边形的旋转和反射入手。",
       "pages": 555,
       "size": "9.0 MB",
       "year": null,
@@ -2831,11 +3083,13 @@
       "tags": [
         "领军资料",
         "代数",
-        "抽象代数"
+        "抽象代数",
+        "教材"
       ],
       "searchTitles": [
         "Algebra, Second Edition (Michael Artin) (z-library.sk, 1lib.sk, z-lib.sk)",
-        "Algebra（第2版，Artin）"
+        "Algebra（第2版，Artin）",
+        "阿廷 代数"
       ],
       "preview": {
         "images": [
@@ -2872,7 +3126,7 @@
       "author": "J. S. Milne",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Algebraic Number Theory（Milne）。主题：代数数论。保留原文及原始页序。",
+      "desc": "Milne 的代数数论讲义。可先复习环、理想和域扩张，再读代数整数。",
       "pages": 166,
       "size": "1.3 MB",
       "year": null,
@@ -2881,7 +3135,8 @@
       "tags": [
         "领军资料",
         "代数",
-        "代数数论"
+        "代数数论",
+        "讲义"
       ],
       "searchTitles": [
         "ANT",
@@ -2931,7 +3186,8 @@
       "tags": [
         "领军资料",
         "代数",
-        "代数数论"
+        "代数数论",
+        "教材"
       ],
       "searchTitles": [
         "Neukirch = Algebraic Number Theory",
@@ -2972,7 +3228,7 @@
       "author": "Allen Hatcher",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Algebraic Topology（Hatcher）。主题：拓扑学。保留原文及原始页序。",
+      "desc": "用基本群和同调群区分空间。可先算圆周，再试着处理把几个圆周粘在一起的情况。",
       "pages": 553,
       "size": "3.7 MB",
       "year": null,
@@ -2981,11 +3237,13 @@
       "tags": [
         "领军资料",
         "几何与拓扑",
-        "拓扑学"
+        "拓扑学",
+        "教材"
       ],
       "searchTitles": [
         "Allen Hatcher Algebraic topology",
-        "Algebraic Topology（Hatcher）"
+        "Algebraic Topology（Hatcher）",
+        "哈彻 代数拓扑"
       ],
       "preview": {
         "images": [
@@ -3022,7 +3280,7 @@
       "author": "Joseph J. Rotman",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "An Introduction to Homological Algebra（第2版，Rotman）。主题：同调代数。保留原文及原始页序。",
+      "desc": "Rotman 第二版。先复习模与正合列，再用例子理解投射分解和导出函子。",
       "pages": 722,
       "size": "6.7 MB",
       "year": null,
@@ -3031,11 +3289,13 @@
       "tags": [
         "领军资料",
         "代数",
-        "同调代数"
+        "同调代数",
+        "教材"
       ],
       "searchTitles": [
         "UTX - An Introduction to Homological Algebra",
-        "An Introduction to Homological Algebra（第2版，Rotman）"
+        "An Introduction to Homological Algebra（第2版，Rotman）",
+        "罗特曼 同调代数"
       ],
       "preview": {
         "images": [
@@ -3072,7 +3332,7 @@
       "author": "Charles A. Weibel",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "An Introduction to Homological Algebra（Weibel）。主题：同调代数。保留原文及原始页序。",
+      "desc": "Weibel 的同调代数教材。可从链复形、同调群和正合列进入，再查谱序列。",
       "pages": 464,
       "size": "18.6 MB",
       "year": null,
@@ -3081,11 +3341,13 @@
       "tags": [
         "领军资料",
         "代数",
-        "同调代数"
+        "同调代数",
+        "教材"
       ],
       "searchTitles": [
         "An Introduction to Homological Algebra (Charles A. Weibel) (z-library.sk, 1lib.sk, z-lib.sk)",
-        "An Introduction to Homological Algebra（Weibel）"
+        "An Introduction to Homological Algebra（Weibel）",
+        "韦贝尔 同调代数"
       ],
       "preview": {
         "images": [
@@ -3122,7 +3384,7 @@
       "author": "Lars V. Ahlfors",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Complex Analysis（Ahlfors）。主题：复分析。保留原文及原始页序。",
+      "desc": "从复可微读到复积分。可试着用同一个积分区域比较柯西公式与留数计算。",
       "pages": 347,
       "size": "11.8 MB",
       "year": null,
@@ -3131,11 +3393,13 @@
       "tags": [
         "领军资料",
         "分析",
-        "复分析"
+        "复分析",
+        "教材"
       ],
       "searchTitles": [
         "Lars Ahlfors——Complex Analysis An Introduction to the Theory of Analytic Functions of One Complex Variable",
-        "Complex Analysis（Ahlfors）"
+        "Complex Analysis（Ahlfors）",
+        "阿尔福斯 复分析"
       ],
       "preview": {
         "images": [
@@ -3172,7 +3436,7 @@
       "author": "Manfredo P. do Carmo",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Differential Geometry of Curves and Surfaces（do Carmo）。主题：微分几何。保留原文及原始页序。",
+      "desc": "从曲线的弧长、曲率读到曲面的基本形式。适合配合具体参数方程计算。",
       "pages": 529,
       "size": "10.3 MB",
       "year": null,
@@ -3180,11 +3444,13 @@
       "bytes": 10299841,
       "tags": [
         "领军资料",
-        "微分几何"
+        "微分几何",
+        "教材"
       ],
       "searchTitles": [
         "DifferentialGeometryofCurvesandSurfaces(ManfredoP.doCarmo)(z-library.sk,1lib.sk,z-lib.sk)",
-        "Differential Geometry of Curves and Surfaces（do Carmo）"
+        "Differential Geometry of Curves and Surfaces（do Carmo）",
+        "多卡莫 曲线与曲面的微分几何"
       ],
       "preview": {
         "images": [
@@ -3221,7 +3487,7 @@
       "author": "Theodore Shifrin",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Differential Geometry: A First Course in Curves and Surfaces（Shifrin）。主题：微分几何。保留原文及原始页序。",
+      "desc": "曲线与曲面的微分几何入门。可以球面为例，练习从参数化求切平面和曲率。",
       "pages": 128,
       "size": "11.4 MB",
       "year": null,
@@ -3229,7 +3495,8 @@
       "bytes": 11386088,
       "tags": [
         "领军资料",
-        "微分几何"
+        "微分几何",
+        "讲义"
       ],
       "searchTitles": [
         "Differential Geometry：A First Course in Curves and Surfaces (Theodore Shifrin)",
@@ -3270,7 +3537,7 @@
       "author": "Ib Madsen / Jørgen Tornehave",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "From Calculus to Cohomology: de Rham Cohomology and Characteristic Classes。主题：微分几何。保留原文及原始页序。",
+      "desc": "从微积分过渡到微分形式、de Rham 上同调与示性类，适合已有多元微积分基础的读者。",
       "pages": 278,
       "size": "21.4 MB",
       "year": null,
@@ -3278,7 +3545,8 @@
       "bytes": 21361785,
       "tags": [
         "领军资料",
-        "微分几何"
+        "微分几何",
+        "教材"
       ],
       "searchTitles": [
         "FCtC de Rham cohomology and characteristic classes",
@@ -3315,7 +3583,7 @@
     },
     {
       "id": "upload-737626449",
-      "title": "GTM 数学资料",
+      "title": "GTM 数学资料（34 卷合订本）",
       "author": "Springer GTM 系列各卷作者",
       "catName": "大学数学",
       "desc": "34 卷 Springer Graduate Texts in Mathematics，按卷号排列，附可点击总目录和原书签。第 42 卷《有限群的线性表示》在第 1681–1858 页。第 73 卷 Hungerford《Algebra》采用含可搜索文字和完整索引的 523 页重印本。",
@@ -3334,7 +3602,12 @@
         "Springer",
         "有限群",
         "表示论",
-        "Serre"
+        "Serre",
+        "资料汇编",
+        "教材",
+        "矩阵分析",
+        "代数拓扑",
+        "傅里叶分析"
       ],
       "searchTitles": [
         "GTM 数学资料",
@@ -3676,7 +3949,35 @@
         "Linear Representations of Finite Groups",
         "GTM042_Linear_Representations_Of_Finite_Groups.pdf",
         "GTM 第42卷",
-        "Leonard L. Scott"
+        "Leonard L. Scott",
+        "GTM 27 · General Topology",
+        "GTM 30 · Lectures in Abstract Algebra I · Basic Concepts",
+        "GTM 31 · Lectures in Abstract Algebra II · Linear Algebra",
+        "GTM 32 · Lectures in Abstract Algebra III · Theory of Fields",
+        "GTM 40 · Denumerable Markov Chains",
+        "GTM 42 · Linear Representations of Finite Groups",
+        "GTM 45 · Probability Theory（Loève，第 3 版）",
+        "GTM 46 · Probability Theory II",
+        "GTM 47 · Geometric Topology in Dimensions 2 and 3",
+        "GTM 51 · A Course in Differential Geometry",
+        "GTM 73 · Algebra（Hungerford）",
+        "GTM 82 · Differential Forms in Algebraic Topology",
+        "GTM 95 · Probability（Shiryaev，第 2 版）",
+        "GTM 96 · A Course in Functional Analysis（Conway）",
+        "GTM 110 · Algebraic Number Theory",
+        "GTM 115 · Differential Geometry · Manifolds, Curves, and Surfaces",
+        "GTM 153 · Algebraic Topology · A First Course",
+        "GTM 166 · Differential Geometry",
+        "GTM 176 · Riemannian Manifolds",
+        "GTM 181 · Numerical Analysis",
+        "GTM 202 · Introduction to Topological Manifolds",
+        "GTM 222 · Lie Groups, Lie Algebras, and Representations",
+        "GTM 249 · Classical Fourier Analysis",
+        "GTM 256 · A Course in Commutative Algebra",
+        "GTM 275 · Differential Geometry · Connections, Curvature, and Characteristic Classes（第 1–6 章中文译稿）",
+        "GTM 42 有限群的线性表示",
+        "GTM 169 矩阵分析",
+        "GTM 27 一般拓扑学"
       ],
       "bytes": 879853537,
       "size": "839.1 MB",
@@ -3722,7 +4023,7 @@
       "author": "M. F. Atiyah / I. G. Macdonald",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Introduction to Commutative Algebra。主题：交换代数。保留原文及原始页序。",
+      "desc": "从环与模开始，读局部化、整扩张和 Noether 环。可用多项式环检验抽象定义。",
       "pages": 139,
       "size": "9.2 MB",
       "year": null,
@@ -3731,11 +4032,13 @@
       "tags": [
         "领军资料",
         "代数",
-        "交换代数"
+        "交换代数",
+        "教材"
       ],
       "searchTitles": [
         "Introduction To Commutative Algebra",
-        "Introduction to Commutative Algebra"
+        "Introduction to Commutative Algebra",
+        "阿蒂亚 麦克唐纳 交换代数导论"
       ],
       "preview": {
         "images": [
@@ -3772,7 +4075,7 @@
       "author": "Pavel Etingof 等",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Introduction to Representation Theory（Etingof）。主题：表示论。保留原文及原始页序。",
+      "desc": "表示论入门。把群元素写成可逆矩阵，再检查它们是否保持群的乘法关系。",
       "pages": 108,
       "size": "0.9 MB",
       "year": null,
@@ -3781,7 +4084,8 @@
       "tags": [
         "领军资料",
         "代数",
-        "表示论"
+        "表示论",
+        "讲义"
       ],
       "searchTitles": [
         "Introduction to representation theory Etingof",
@@ -3822,7 +4126,7 @@
       "author": "Sheldon Axler",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Linear Algebra Done Right（第4版，Axler）。主题：线性代数。保留原文及原始页序。",
+      "desc": "第四版从向量空间和线性映射出发。可用基变换检查同一个算子为什么有不同的矩阵。",
       "pages": 404,
       "size": "2.8 MB",
       "year": null,
@@ -3831,11 +4135,15 @@
       "tags": [
         "领军资料",
         "代数",
-        "线性代数"
+        "线性代数",
+        "教材"
       ],
       "searchTitles": [
         "LADR4e",
-        "Linear Algebra Done Right（第4版，Axler）"
+        "Linear Algebra Done Right（第4版，Axler）",
+        "线性代数应该这样学",
+        "阿克斯勒",
+        "LADR"
       ],
       "preview": {
         "images": [
@@ -3872,7 +4180,7 @@
       "author": "Alfred Gray（原著），Elsa Abbena、Simon Salamon（第3版修订）",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Modern Differential Geometry of Curves and Surfaces with Mathematica（第3版）。主题：微分几何。保留原文及原始页序。",
+      "desc": "第三版结合 Mathematica 计算曲线与曲面，可对照参数方程、图形和曲率理解几何量。",
       "pages": 741,
       "size": "19.2 MB",
       "year": null,
@@ -3880,7 +4188,8 @@
       "bytes": 19160800,
       "tags": [
         "领军资料",
-        "微分几何"
+        "微分几何",
+        "教材"
       ],
       "searchTitles": [
         "ModernDifferentialGeometryofCurvesandSurfaceswithM",
@@ -3928,7 +4237,9 @@
         "几何与拓扑",
         "拓扑学",
         "点集拓扑",
-        "代数拓扑"
+        "代数拓扑",
+        "教材",
+        "译本"
       ],
       "searchTitles": [
         "Topology 2E",
@@ -3999,7 +4310,8 @@
         "开放教材",
         "CC-BY-SA",
         "统计学",
-        "统计推断"
+        "统计推断",
+        "教材"
       ],
       "searchTitles": [
         "统计学入门",
@@ -4041,7 +4353,7 @@
       "author": "Lawrence C. Evans",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "偏微分方程教材第二版，归入大学数学分析。",
+      "desc": "第二版讨论偏微分方程的古典解与弱解，可从热方程和波动方程的差异读起。",
       "pages": 758,
       "size": "37.3 MB",
       "year": null,
@@ -4050,11 +4362,14 @@
       "tags": [
         "领军资料",
         "分析",
-        "偏微分方程"
+        "偏微分方程",
+        "教材"
       ],
       "searchTitles": [
         "偏微分方程第二版 Evans",
-        "Partial Differential Equations（第2版，Evans）"
+        "Partial Differential Equations（第2版，Evans）",
+        "埃文斯 偏微分方程",
+        "Evans PDE"
       ],
       "preview": {
         "images": [
@@ -4091,7 +4406,7 @@
       "author": "Rick Durrett",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Probability: Theory and Examples（第5版，Durrett）。主题：概率与统计、概率论。保留原文及原始页序。",
+      "desc": "第五版以测度论为基础。可先对照不同的收敛方式，再进入大数定律与中心极限定理。",
       "pages": 490,
       "size": "2.2 MB",
       "year": null,
@@ -4100,11 +4415,13 @@
       "tags": [
         "领军资料",
         "概率与统计",
-        "概率论"
+        "概率论",
+        "教材"
       ],
       "searchTitles": [
         "PTE5_011119",
-        "Probability: Theory and Examples（第5版，Durrett）"
+        "Probability: Theory and Examples（第5版，Durrett）",
+        "杜雷特 概率论与例解"
       ],
       "preview": {
         "images": [
@@ -4147,7 +4464,8 @@
         "领军资料",
         "分析",
         "实分析",
-        "复分析"
+        "复分析",
+        "教材"
       ],
       "searchTitles": [
         "2.Real and Complex Analysis",
@@ -4205,7 +4523,7 @@
       "author": "George Casella / Roger L. Berger",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Statistical Inference（Casella & Berger）。主题：概率与统计、统计推断。保留原文及原始页序。",
+      "desc": "把概率分布和抽样联系起来，比较点估计、区间估计和假设检验各自回答的问题。",
       "pages": 686,
       "size": "25.1 MB",
       "year": null,
@@ -4214,7 +4532,8 @@
       "tags": [
         "领军资料",
         "概率与统计",
-        "统计推断"
+        "统计推断",
+        "教材"
       ],
       "searchTitles": [
         "StatisticalInference(GeorgeCasella,RogerL.Berger)(z-library.sk,1lib.sk,z-lib.sk) (1)",
@@ -4251,16 +4570,24 @@
     },
     {
       "id": "upload-735650000",
-      "title": "Stein 分析教材资料",
-      "author": "原资料作者（见各来源）",
+      "title": "普林斯顿分析讲义（Stein 四卷与配套解答）",
+      "author": "Elias M. Stein、Rami Shakarchi（教材）",
       "catName": "大学数学",
-      "desc": "5 份同机构、作者或系列资料合订，保留 1,654 页原始正文，附可点击目录与书签。",
+      "desc": "四卷依次涉及傅里叶分析、复分析、实分析和泛函分析。配套解答在第 329–615 页。",
       "year": null,
       "tags": [
         "Stein 分析教材",
         "同源资料合订",
         "领军资料",
-        "分析"
+        "分析",
+        "讲义",
+        "资料汇编",
+        "教材",
+        "Elias M. Stein",
+        "傅里叶分析",
+        "实分析",
+        "复分析",
+        "泛函分析"
       ],
       "searchTitles": [
         "Fourier_Analysis_cropped_top6_left1_bottom15",
@@ -4272,7 +4599,16 @@
         "bd-e20631a45f78",
         "bd-74827cac0883",
         "bd-0f0225bffa60",
-        "bd-61f3cf6284f3"
+        "bd-61f3cf6284f3",
+        "Fourier Analysis · 傅里叶分析导论",
+        "Stein 四册配套解答",
+        "Complex Analysis · 复分析",
+        "Real Analysis · 实分析",
+        "Functional Analysis · 泛函分析",
+        "Stein 分析教材资料",
+        "Princeton Lectures in Analysis",
+        "斯坦分析四件套",
+        "Stein 四件套"
       ],
       "bytes": 31576776,
       "size": "30.1 MB",
@@ -4310,11 +4646,11 @@
     },
     {
       "id": "bd-89bfc59de64e",
-      "title": "USTC 基础数学修课指南（2020）",
-      "author": "原资料作者（见原文件）",
+      "title": "USTC 基础数学修课指南（2020，第三版第一稿）",
+      "author": "山顶洞投资研究中心（出品）",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "基础数学课程选择与学习路线参考，属于修课导读，不作为应用数学教材分类。",
+      "desc": "封面注明第三版第一稿，日期为 2020 年 9 月 26 日。用于了解基础数学选课和学习资料，具体开课情况以当年信息为准。",
       "pages": 193,
       "size": "9.3 MB",
       "year": null,
@@ -4323,7 +4659,8 @@
       "tags": [
         "领军资料",
         "学习指南",
-        "课程规划"
+        "课程规划",
+        "指南"
       ],
       "searchTitles": [
         "ce9f41f2a054b93cf74d3dc5d0615152_7538153514594391871_m_USTC《USTC基础数学修课指南》v2020",
@@ -4372,7 +4709,8 @@
         "高中物理",
         "数学准备",
         "完整题解",
-        "全书修订稿"
+        "全书修订稿",
+        "讲义"
       ],
       "searchTitles": [
         "高中物理系统讲义",
@@ -4409,17 +4747,22 @@
     },
     {
       "id": "upload-730978571",
-      "title": "强基物理",
+      "title": "强基计划物理篇与 2025 清北强基物理",
       "author": "原资料作者（见各文献）",
       "catName": "高中物理",
       "desc": "2 份资料保留原页，以 LaTeX 合订。先安排数学准备与物理专题讲义，再安排 2025 清北强基资料。",
       "year": null,
       "tags": [
-        "强基物理"
+        "强基物理",
+        "讲义",
+        "资料汇编",
+        "力学"
       ],
       "searchTitles": [
         "强基计划物理篇",
-        "2025清北强基物理"
+        "2025清北强基物理",
+        "2025 清北强基物理",
+        "强基物理"
       ],
       "bytes": 5653819,
       "size": "5.4 MB",
@@ -4453,16 +4796,20 @@
     },
     {
       "id": "upload-735639528",
-      "title": "深中物理资料",
+      "title": "深中物理资料（高中课内总结与大学物理讲义）",
       "author": "原资料作者（见各来源）",
       "catName": "高中物理",
-      "desc": "2 份同机构、作者或系列资料合订，保留 4,782 页原始正文，附可点击目录与书签。",
+      "desc": "高中部分可按运动学、力与电磁学等专题检索。大学物理讲义从第 2180 页开始。",
       "year": null,
       "tags": [
         "深中高中物理资料",
         "同源资料合订",
         "课内总结",
-        "普通物理"
+        "普通物理",
+        "讲义",
+        "资料汇编",
+        "力学",
+        "电磁学"
       ],
       "searchTitles": [
         "高中物理课内总结",
@@ -4725,7 +5072,10 @@
         "领军资料",
         "四大力学",
         "理论力学",
-        "课程课件"
+        "课程课件",
+        "课件",
+        "资料汇编",
+        "力学"
       ],
       "searchTitles": [
         "1_00",
@@ -4748,7 +5098,18 @@
         "bd-775bcc656da5",
         "bd-6a481ec2588c",
         "bd-cda70cbeb6d3",
-        "北师大物理资料"
+        "北师大物理资料",
+        "理论力学课件 1_00",
+        "理论力学课件 1_01",
+        "理论力学课件 1_02",
+        "理论力学课件 1_03",
+        "理论力学课件 1_04",
+        "理论力学课件 1_05",
+        "理论力学课件 1_06",
+        "理论力学课件 1_07",
+        "理论力学课件 1_08",
+        "理论力学课件 1_09",
+        "北京师范大学 理论力学 课件"
       ],
       "bytes": 12168703,
       "size": "11.6 MB",
@@ -4786,7 +5147,7 @@
       "author": "陶鑫",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "电动力学讲义（陶鑫）。主题：电磁学与电动力学。保留原文及原始页序。",
+      "desc": "陶鑫的电动力学课程讲义。可用散度定理把电场的局部性质与封闭面的通量联系起来。",
       "pages": 144,
       "size": "1.2 MB",
       "year": null,
@@ -4797,7 +5158,9 @@
         "领军资料",
         "电磁学与电动力学",
         "四大力学",
-        "电动力学"
+        "电动力学",
+        "讲义",
+        "电磁学"
       ],
       "searchTitles": [
         "1_电动力学讲义(添加超链接)(陶鑫)(Z-Library)(1)",
@@ -4835,7 +5198,7 @@
       "author": "周磊",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "电动力学讲义（周磊）。主题：电磁学与电动力学。保留原文及原始页序。",
+      "desc": "周磊的电动力学课程讲义。可先复习矢量分析，再比较电场与磁场满足的方程。",
       "pages": 301,
       "size": "5.7 MB",
       "year": null,
@@ -4846,7 +5209,9 @@
         "领军资料",
         "电磁学与电动力学",
         "四大力学",
-        "电动力学"
+        "电动力学",
+        "讲义",
+        "电磁学"
       ],
       "searchTitles": [
         "电动力学讲义周磊",
@@ -4896,7 +5261,8 @@
         "力学",
         "四大力学",
         "理论力学",
-        "李思讲义"
+        "李思讲义",
+        "讲义"
       ],
       "searchTitles": [
         "经典力学与几何(李思)第5版_202503112134_18959",
@@ -4930,7 +5296,7 @@
     },
     {
       "id": "upload-735648158",
-      "title": "李思讲义资料",
+      "title": "李思讲义（线性代数、代数拓扑与物理中的几何）",
       "author": "李思",
       "catName": "大学物理",
       "desc": "李思的线性代数、代数拓扑、电磁学与几何、量子力学与几何四份讲义合订。线性代数为2024年12月更新版；保留原文和内部跳转，可在大学数学与大学物理中查找。",
@@ -4944,7 +5310,12 @@
         "电磁学与电动力学",
         "量子力学",
         "四大力学",
-        "电动力学"
+        "电动力学",
+        "讲义",
+        "资料汇编",
+        "电磁学",
+        "线性代数",
+        "代数拓扑"
       ],
       "searchTitles": [
         "2_李思讲义-Electromagnetism and Geometry",
@@ -4958,7 +5329,12 @@
         "大学物理/物理/四大力学/电动力学/2_李思讲义-Electromagnetism and Geometry.pdf",
         "大学物理/物理/四大力学/量子力学/Quantum+Mechanics+and+Geometry.pdf",
         "线性代数（2024年12月版）",
-        "李思"
+        "李思",
+        "线性代数（2024 年 12 月版）",
+        "Algebraic Topology（2020）",
+        "Electromagnetism and Geometry",
+        "Quantum Mechanics and Geometry",
+        "李思讲义资料"
       ],
       "bytes": 5361569,
       "size": "5.1 MB",
@@ -5005,11 +5381,13 @@
       "year": 2024,
       "tags": [
         "理论物理",
-        "曹知秋"
+        "曹知秋",
+        "教材"
       ],
       "searchTitles": [
         "理论物理概论——从牛顿力学到统一理论",
-        "曹知秋"
+        "曹知秋",
+        "牛顿力学"
       ],
       "bytes": 2930522,
       "size": "2.8 MB",
@@ -5047,7 +5425,7 @@
       "author": "舒幼生",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "力学（舒幼生）。主题：力学。保留原文及原始页序。",
+      "desc": "普通物理力学教材。遇到多物体问题时，可分别画受力图，再用整体的动量变化核对。",
       "pages": 407,
       "size": "17.1 MB",
       "year": null,
@@ -5057,7 +5435,8 @@
         "物理",
         "领军资料",
         "力学",
-        "普通物理"
+        "普通物理",
+        "教材"
       ],
       "searchTitles": [
         "力学（舒幼生）带目录(舒幼生)(z-library.sk_1lib.sk_z-lib.sk)",
@@ -5091,7 +5470,7 @@
     },
     {
       "id": "upload-736097327",
-      "title": "刘川物理教材资料",
+      "title": "刘川《理论力学》与《热力学与统计物理》",
       "author": "刘川",
       "catName": "大学物理",
       "desc": "刘川《理论力学》与《热力学与统计物理》两册合订。《理论力学》位于第 3–215 页；《热力学与统计物理》为北京大学出版社 2022 年版，位于第 216–462 页。可从目录或书签跳转。",
@@ -5105,7 +5484,11 @@
         "领军资料",
         "四大力学",
         "101计划",
-        "配套参考书"
+        "配套参考书",
+        "资料汇编",
+        "教材",
+        "力学",
+        "热学"
       ],
       "searchTitles": [
         "理论力学（刘川）",
@@ -5119,7 +5502,8 @@
         "p101-111",
         "热力学与统计物理",
         "101计划 热力学与统计物理",
-        "P101-111_热力学与统计物理.pdf"
+        "P101-111_热力学与统计物理.pdf",
+        "刘川物理教材资料"
       ],
       "bytes": 45854567,
       "size": "43.7 MB",
@@ -5153,10 +5537,10 @@
     },
     {
       "id": "upload-735648625",
-      "title": "清华大学资料",
-      "author": "原资料作者（见各来源）",
+      "title": "清华大学资料（概率论讲义与大学物理题库）",
+      "author": "吴昊（概率论讲义）等",
       "catName": "大学物理",
-      "desc": "2 份同机构、作者或系列资料合订，保留 767 页原始正文，附可点击目录与书签。",
+      "desc": "吴昊的概率论讲义在前，大学物理题库从第 117 页开始。两份资料共保留 767 页正文。",
       "year": null,
       "tags": [
         "清华大学",
@@ -5164,14 +5548,22 @@
         "物理",
         "领军资料",
         "概率与统计",
-        "普通物理"
+        "普通物理",
+        "讲义",
+        "题集",
+        "资料汇编",
+        "吴昊",
+        "概率论"
       ],
       "searchTitles": [
         "《大学物理》题库-清华大学(1)",
         "清华吴昊概率论(1)讲义",
         "《大学物理》题库-清华大学",
         "bd-7d986831f7d5",
-        "bd-9a5c5c62cc25"
+        "bd-9a5c5c62cc25",
+        "概率论讲义（吴昊）",
+        "大学物理题库",
+        "清华大学资料"
       ],
       "bytes": 5117568,
       "size": "4.9 MB",
@@ -5224,11 +5616,14 @@
         "物理",
         "领军资料",
         "普通物理",
-        "热学"
+        "热学",
+        "教材"
       ],
       "searchTitles": [
         "热学(21世纪物理规划教材·基础课系列)(刘玉鑫)(z-library.sk_1lib.sk_z-l",
-        "热学（刘玉鑫）"
+        "热学（刘玉鑫）",
+        "978-7-301-27019-6",
+        "9787301270196"
       ],
       "preview": {
         "images": [
@@ -5258,7 +5653,7 @@
     },
     {
       "id": "upload-736097834",
-      "title": "松松饼资料",
+      "title": "松松饼物理讲义与丘赛真题解答",
       "author": "松松饼（高新雨）",
       "catName": "大学物理",
       "desc": "松松饼（高新雨）的 18 份资料合订，收录普通物理的力学与电磁学、热力学与统计物理、量子力学、高考复习清单及历年丘赛统计与量子题解。保留 446 页原文，附目录和书签。",
@@ -5274,7 +5669,11 @@
         "普通物理",
         "四大力学",
         "力学",
-        "电磁学"
+        "电磁学",
+        "讲义",
+        "试卷",
+        "资料汇编",
+        "热学"
       ],
       "searchTitles": [
         "热力学与统计物理1【修订1.1】",
@@ -5317,7 +5716,23 @@
         "upload-735648510",
         "upload-736069923",
         "松松饼（高新雨）",
-        "高新雨"
+        "高新雨",
+        "热力学与统计物理 1（修订 1.1）",
+        "热力学与统计物理 2",
+        "热力学与统计物理 3",
+        "热力学与统计物理 4",
+        "热力学与统计物理 5",
+        "热力学与统计物理 6（修订 1.1）",
+        "量子力学 1",
+        "量子力学 2",
+        "量子力学 3",
+        "专题讲义 S1 · 量纲分析与数量级估计",
+        "大物 1 · 质点运动学（26.1）",
+        "大物 2 · 质点动力学（26.1）",
+        "大物 3 · 刚体力学基础（26.1）",
+        "大物 4 · 电荷与电场（26.1）",
+        "大物 5 · 电流与磁场（26.1）",
+        "大物 6 · 电磁感应与麦克斯韦方程组（26.1）"
       ],
       "bytes": 43583405,
       "size": "41.6 MB",
@@ -5356,7 +5771,7 @@
       "author": "钟锡华",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "现代光学基础教材。",
+      "desc": "现代光学基础教材。复习波动光学时，可先比较双缝干涉与单缝衍射的条纹。",
       "pages": 488,
       "size": "50.1 MB",
       "year": null,
@@ -5366,7 +5781,8 @@
         "物理",
         "领军资料",
         "光学",
-        "普通物理"
+        "普通物理",
+        "教材"
       ],
       "searchTitles": [
         "现代光学基础(钟锡华(编著))(z-library.sk_1lib.sk_z-lib.sk)",
@@ -5404,7 +5820,7 @@
       "author": "Daniel Kleppner / Robert Kolenkow",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "An Introduction to Mechanics（第2版，Kleppner & Kolenkow）。主题：力学。保留原文及原始页序。",
+      "desc": "第二版英文力学教材。可从运动学和牛顿定律读起，再用动量与能量方法重做同一道题。",
       "pages": 564,
       "size": "4.8 MB",
       "year": null,
@@ -5414,7 +5830,8 @@
         "物理",
         "领军资料",
         "力学",
-        "普通物理"
+        "普通物理",
+        "教材"
       ],
       "searchTitles": [
         "An Introduction to Mechanics, Second Edition (Daniel Kleppner, Robert Kolenkow) (Z-Library)",
@@ -5459,7 +5876,11 @@
         "物理",
         "领军资料",
         "电磁学与电动力学",
-        "四大力学"
+        "四大力学",
+        "教材",
+        "电磁学",
+        "高斯定律",
+        "电通量"
       ],
       "searchTitles": [
         "格里菲斯物理教材资料",
@@ -5480,7 +5901,8 @@
         "格里菲斯",
         "David J. Griffiths - Introduction to Electrodynamics-(2017).pdf",
         "library-d25c5c63859dccfc1bb77906b6f8cc14250b1ed70fee39c7509a580d143656f4.pdf",
-        "Griffiths 电动力学导论 第3版 default.pdf"
+        "Griffiths 电动力学导论 第3版 default.pdf",
+        "Griffiths Electrodynamics"
       ],
       "bytes": 4772354,
       "size": "4.6 MB",
@@ -5518,7 +5940,7 @@
       "author": "Mehran Kardar",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "Statistical Physics of Particles（Kardar）。主题：热学与统计物理。保留原文及原始页序。",
+      "desc": "从单个粒子的状态过渡到大量粒子的统计描述。适合学过热力学与基础概率的读者。",
       "pages": 332,
       "size": "2.8 MB",
       "year": null,
@@ -5528,7 +5950,9 @@
         "物理",
         "领军资料",
         "热力学与统计物理",
-        "四大力学"
+        "四大力学",
+        "教材",
+        "热学"
       ],
       "searchTitles": [
         "参考书2.Statistical Physics of Particles - Mehran Kardar",
@@ -5575,7 +5999,8 @@
       "tags": [
         "物理",
         "领军资料",
-        "普通物理"
+        "普通物理",
+        "教材"
       ],
       "searchTitles": [
         "University physics with modern physics 13th-Yound&Freedman",
@@ -5623,7 +6048,8 @@
         "高中",
         "生物",
         "方法册",
-        "复习"
+        "复习",
+        "工具书"
       ],
       "searchTitles": [
         "高中生物",
@@ -5660,7 +6086,7 @@
       "author": "Stuart Russell, Peter Norvig",
       "cat": "computer-science",
       "catName": "计算机科学",
-      "desc": "人工智能领域权威综合教材（第四版）：智能代理、搜索、知识表示、规划、机器学习、概率推理与深度学习，北美高校标准用书。",
+      "desc": "第四版从智能体和搜索出发，讨论知识表示、规划、概率推理、机器学习和深度学习。",
       "pages": 1127,
       "size": "12.9 MB",
       "year": 2020,
@@ -5670,13 +6096,16 @@
         "人工智能",
         "机器学习",
         "英文原版",
-        "经典教材"
+        "经典教材",
+        "教材"
       ],
       "searchTitles": [
         "Artificial Intelligence A Modern Approach",
         "AIMA",
         "人工智能一种现代方法",
-        "Artificial Intelligence: A Modern Approach"
+        "Artificial Intelligence: A Modern Approach",
+        "拉塞尔 诺维格",
+        "人工智能 一种现代的方法"
       ],
       "preview": {
         "images": [
@@ -5711,7 +6140,7 @@
       "author": "Ian Goodfellow, Yoshua Bengio, Aaron Courville",
       "cat": "computer-science",
       "catName": "计算机科学",
-      "desc": "深度学习奠基性教材（花书）：线性代数概率信息论基础、深度网络、正则化优化、卷积/循环网络与研究前沿。",
+      "desc": "先读线性代数、概率与信息论，再看正则化、优化与卷积、循环网络。常称“花书”。",
       "pages": 643,
       "size": "21.7 MB",
       "year": 2016,
@@ -5722,13 +6151,15 @@
         "神经网络",
         "英文原版",
         "经典教材",
-        "人工智能"
+        "人工智能",
+        "教材"
       ],
       "searchTitles": [
         "Deep Learning",
         "Goodfellow Bengio Courville",
         "深度学习花书",
-        "Deep Learning"
+        "古德费洛 本吉奥",
+        "花书"
       ],
       "preview": {
         "images": [
@@ -5763,7 +6194,7 @@
       "author": "Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola",
       "cat": "computer-science",
       "catName": "计算机科学",
-      "desc": "开源交互式深度学习教材：全PyTorch等框架代码实现，覆盖预备知识、CV、NLP、推荐系统等，可直接抽取代码作为实验案例。",
+      "desc": "用代码对照模型推导，涵盖计算机视觉、自然语言处理和推荐系统。可从 PyTorch 的张量操作读起。",
       "pages": 1151,
       "size": "44.7 MB",
       "year": 2023,
@@ -5774,14 +6205,18 @@
         "机器学习",
         "英文原版",
         "免费官方版",
-        "深度学习"
+        "深度学习",
+        "教材",
+        "梯度下降",
+        "学习率"
       ],
       "searchTitles": [
         "Dive into Deep Learning",
         "动手学深度学习",
         "D2L",
-        "动手学深度学习",
-        "Dive into Deep Learning"
+        "李沐",
+        "D2L AI",
+        "动手学深度学习 PyTorch"
       ],
       "preview": {
         "images": [
@@ -5816,7 +6251,7 @@
       "author": "Aurélien Géron",
       "cat": "computer-science",
       "catName": "计算机科学",
-      "desc": "机器学习工程实践标杆（第二版）：端到端项目流程、Scikit-Learn 算法、Keras/TensorFlow 深度网络，含大量可运行代码。",
+      "desc": "第二版用完整项目串起数据准备、模型训练和评估，随后介绍 Keras 与 TensorFlow。",
       "pages": 799,
       "size": "83.1 MB",
       "year": 2019,
@@ -5827,13 +6262,15 @@
         "深度学习",
         "英文原版",
         "工程实践",
-        "人工智能"
+        "人工智能",
+        "教材"
       ],
       "searchTitles": [
         "Hands-On Machine Learning",
         "Scikit-Learn Keras TensorFlow",
         "机器学习实战",
-        "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
+        "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow",
+        "杰龙"
       ],
       "preview": {
         "images": [
@@ -5868,7 +6305,7 @@
       "author": "Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong",
       "cat": "computer-science",
       "catName": "计算机科学",
-      "desc": "衔接本科数学与机器学习：线性代数、解析几何、矩阵分解、微积分、概率统计与优化在ML中的应用，剑桥官方免费教材。",
+      "desc": "将线性代数、矩阵分解、微积分、概率与优化用于机器学习。可用主成分分析回顾特征向量。",
       "pages": 417,
       "size": "17.6 MB",
       "year": 2020,
@@ -5879,14 +6316,14 @@
         "机器学习",
         "英文原版",
         "免费官方版",
-        "机器学习数学"
+        "机器学习数学",
+        "教材"
       ],
       "searchTitles": [
         "Mathematics for Machine Learning",
         "机器学习数学基础",
         "MML",
-        "机器学习数学基础",
-        "Mathematics for Machine Learning"
+        "机器学习中的数学"
       ],
       "preview": {
         "images": [
@@ -5925,7 +6362,7 @@
       "author": "Christopher M. Bishop",
       "cat": "computer-science",
       "catName": "计算机科学",
-      "desc": "统计机器学习经典（PRML）：贝叶斯方法、回归分类、核方法、图模型与近似推断，概率视角术语严谨。",
+      "desc": "从概率分布读到回归、分类、核方法和图模型。可从贝叶斯方法入手，比较分类与回归的推导。",
       "pages": 803,
       "size": "5.8 MB",
       "year": 2006,
@@ -5937,13 +6374,14 @@
         "英文原版",
         "经典教材",
         "人工智能",
-        "统计学习"
+        "统计学习",
+        "教材"
       ],
       "searchTitles": [
         "Pattern Recognition and Machine Learning",
         "PRML",
         "模式识别与机器学习",
-        "Pattern Recognition and Machine Learning"
+        "毕晓普"
       ],
       "preview": {
         "images": [
@@ -5978,7 +6416,7 @@
       "author": "Kevin P. Murphy",
       "cat": "computer-science",
       "catName": "计算机科学",
-      "desc": "以概率视角统一机器学习知识体系：概率模型、高斯过程、图模型与深度生成模型，术语严谨、北美高校核心教材。",
+      "desc": "从概率模型看机器学习，涵盖高斯过程、图模型与深度生成模型。",
       "pages": 860,
       "size": "92.3 MB",
       "year": 2022,
@@ -5989,14 +6427,16 @@
         "机器学习",
         "英文原版",
         "免费官方版",
-        "概率建模"
+        "概率建模",
+        "教材"
       ],
       "searchTitles": [
         "Probabilistic Machine Learning",
         "概率机器学习",
         "PML",
         "概率机器学习导论",
-        "Probabilistic Machine Learning: An Introduction"
+        "Probabilistic Machine Learning: An Introduction",
+        "墨菲"
       ],
       "preview": {
         "images": [
@@ -6031,7 +6471,7 @@
       "author": "Richard S. Sutton, Andrew G. Barto",
       "cat": "computer-science",
       "catName": "计算机科学",
-      "desc": "强化学习标杆教材（第二版）：马尔可夫决策过程、时序差分、策略梯度等完整算法体系与专业术语。",
+      "desc": "第二版从马尔可夫决策过程出发，讨论时序差分学习与策略梯度。",
       "pages": 548,
       "size": "73.1 MB",
       "year": 2020,
@@ -6042,14 +6482,16 @@
         "机器学习",
         "英文原版",
         "免费官方版",
-        "强化学习"
+        "强化学习",
+        "教材"
       ],
       "searchTitles": [
         "Reinforcement Learning",
         "强化学习",
         "RL",
         "强化学习导论",
-        "Reinforcement Learning: An Introduction"
+        "Reinforcement Learning: An Introduction",
+        "萨顿 巴托"
       ],
       "preview": {
         "images": [
@@ -6095,7 +6537,8 @@
         "银行英语",
         "词汇",
         "随身带",
-        "中文教材"
+        "中文教材",
+        "工具书"
       ],
       "searchTitles": [
         "高频8000",
@@ -6135,7 +6578,7 @@
       "author": "吴建业、钟钰",
       "cat": "english",
       "catName": "英语",
-      "desc": "剑桥雅思词汇：按考试使用频率与功能组织词汇，分清主次、高效备考。",
+      "desc": "按考试使用频率与功能组织雅思词汇，便于分组复习。",
       "pages": 416,
       "size": "14.7 MB",
       "year": 2009,
@@ -6145,7 +6588,8 @@
         "英语",
         "词汇",
         "中文教材",
-        "雅思"
+        "雅思",
+        "工具书"
       ],
       "searchTitles": [
         "剑桥雅思词汇",
@@ -6183,7 +6627,7 @@
       "author": "维克多英语",
       "cat": "english",
       "catName": "英语",
-      "desc": "维克多新高中英语词汇：贴合高中课标与高考，覆盖3000+核心词及拓展，高中英语词汇主力书。",
+      "desc": "高中英语词汇与拓展用法，覆盖三千多个核心词。",
       "pages": 202,
       "size": "77.6 MB",
       "year": 2025,
@@ -6193,7 +6637,8 @@
         "英语",
         "词汇",
         "中文教材",
-        "高中英语"
+        "高中英语",
+        "工具书"
       ],
       "searchTitles": [
         "维克多英语",
@@ -6242,7 +6687,8 @@
         "英语",
         "词汇",
         "中文教材",
-        "雅思"
+        "雅思",
+        "工具书"
       ],
       "searchTitles": [
         "雅思红宝书",
@@ -6280,7 +6726,7 @@
       "author": "刘洪波",
       "cat": "english",
       "catName": "英语",
-      "desc": "刘洪波雅思词汇名作：按逻辑词群分类，把同话题词汇集中，契合雅思同义替换特点。",
+      "desc": "按逻辑词群归纳同一话题的词汇，便于比较雅思常见的同义替换。",
       "pages": 336,
       "size": "35.0 MB",
       "year": 2018,
@@ -6290,12 +6736,12 @@
         "英语",
         "词汇",
         "中文教材",
-        "雅思"
+        "雅思",
+        "工具书"
       ],
       "searchTitles": [
         "雅思词汇真经",
-        "刘洪波雅思",
-        "雅思词汇真经"
+        "刘洪波雅思"
       ],
       "preview": {
         "images": [
@@ -6328,7 +6774,7 @@
       "author": "张鸿林、葛显良",
       "cat": "english",
       "catName": "英语",
-      "desc": "英汉数学名词术语权威词典（第三版）：收录纯粹数学与应用数学各分支常见、重要及近年新增术语六万余条，书末附数学家译名表，数学专业必备工具书。",
+      "desc": "第三版收录纯粹数学与应用数学术语六万余条，书末可查数学家译名。",
       "pages": 793,
       "size": "13.9 MB",
       "year": 2018,
@@ -6381,7 +6827,7 @@
       "author": "Mary Wood Cornog",
       "cat": "english",
       "catName": "英语",
-      "desc": "韦小绿：通过250个核心词根串联1200核心词与2500衍生词，配英英释义与例句，适配雅思/托福/GRE。",
+      "desc": "通过 250 个词根串联核心词和衍生词，配有英英释义与例句。常称“韦小绿”。",
       "pages": 2066,
       "size": "4.5 MB",
       "year": 1994,
@@ -6390,7 +6836,8 @@
       "tags": [
         "英语",
         "词汇",
-        "英文原版"
+        "英文原版",
+        "工具书"
       ],
       "searchTitles": [
         "韦小绿",
@@ -6428,7 +6875,7 @@
       "author": "Norman Lewis",
       "cat": "english",
       "catName": "英语",
-      "desc": "小白书：用词根词缀与词源故事串联单词，按主题分类、互动练习丰富，深入理解词汇、告别中式表达。",
+      "desc": "用词根、词缀和词源故事串联单词，各主题配有练习。常称“小白书”。",
       "pages": 562,
       "size": "25.6 MB",
       "year": 1979,
@@ -6437,7 +6884,8 @@
       "tags": [
         "英语",
         "词汇",
-        "英文原版"
+        "英文原版",
+        "工具书"
       ],
       "searchTitles": [
         "小白书",
@@ -6534,14 +6982,17 @@
       "tags": [
         "商业教材",
         "中文教材",
-        "人格理论"
+        "人格理论",
+        "教材",
+        "译本"
       ],
       "searchTitles": [
         "人格心理学",
         "Burger Personality",
         "商业教材",
         "中文版",
-        "人格理论"
+        "人格理论",
+        "伯格 人格心理学"
       ],
       "preview": {
         "images": [
@@ -6584,7 +7035,8 @@
         "商业教材",
         "中文教材",
         "社会心理学",
-        "经典教材"
+        "经典教材",
+        "教材"
       ],
       "searchTitles": [
         "社会心理学",
@@ -6621,17 +7073,19 @@
     },
     {
       "id": "upload-735639440",
-      "title": "Jhangiani 心理学教材资料",
-      "author": "原资料作者（见各来源）",
+      "title": "社会心理学原理与心理学研究方法（Jhangiani 等）",
+      "author": "Rajiv Jhangiani、Hammond Tarry 等（分册署名不同）",
       "catName": "心理",
-      "desc": "2 份同机构、作者或系列资料合订，保留 824 页原始正文，附可点击目录与书签。",
+      "desc": "第 3 页起为社会心理学原理，讨论社会情境中的行为。第 506 页起为心理学研究方法。",
       "year": null,
       "tags": [
         "Jhangiani 心理学教材",
         "同源资料合订",
         "开放教材",
         "研究方法",
-        "社会心理学"
+        "社会心理学",
+        "资料汇编",
+        "教材"
       ],
       "searchTitles": [
         "Research Methods in Psychology",
@@ -6642,7 +7096,9 @@
         "PrinciplesSocialPsychology",
         "ResearchMethods_Psychology",
         "research-methods-psych",
-        "principles-social-psych"
+        "principles-social-psych",
+        "Jhangiani 心理学教材资料",
+        "Jhangiani 社会心理学"
       ],
       "bytes": 17516812,
       "size": "16.7 MB",
@@ -6676,10 +7132,10 @@
     },
     {
       "id": "upload-735637065",
-      "title": "OpenStax 教材资料",
-      "author": "原资料作者（见各来源）",
+      "title": "OpenStax 教材（宏观、微观、金融与心理学）",
+      "author": "OpenStax 各册作者",
       "catName": "心理",
-      "desc": "4 份同机构、作者或系列资料合订，保留 2,614 页原始正文，附可点击目录与书签。",
+      "desc": "四本开放教材合订。宏观与微观经济学均为第三版，金融学原理和心理学均为第二版。",
       "year": null,
       "tags": [
         "OpenStax 教材",
@@ -6689,7 +7145,10 @@
         "普通心理学",
         "公司金融",
         "宏观",
-        "微观"
+        "微观",
+        "资料汇编",
+        "教材",
+        "OpenStax"
       ],
       "searchTitles": [
         "Psychology 2e",
@@ -6713,7 +7172,9 @@
         "psych2e",
         "principles-finance",
         "macro3e",
-        "micro3e"
+        "micro3e",
+        "OpenStax 教材资料",
+        "OpenStax 心理学"
       ],
       "bytes": 146983791,
       "size": "140.2 MB",
@@ -6762,7 +7223,8 @@
       "tags": [
         "商业教材",
         "津巴多",
-        "普通心理学"
+        "普通心理学",
+        "教材"
       ],
       "searchTitles": [
         "心理学核心概念",
@@ -6805,7 +7267,8 @@
       "format": "PDF",
       "tags": [
         "开放教材",
-        "人格理论"
+        "人格理论",
+        "教材"
       ],
       "searchTitles": [
         "人格的平衡",
@@ -6854,7 +7317,8 @@
         "商业教材",
         "货币银行",
         "金融市场",
-        "中文版"
+        "中文版",
+        "教材"
       ],
       "searchTitles": [
         "货币金融学",
@@ -6889,7 +7353,7 @@
       "author": "Richard C. Grinold; Ronald N. Kahn",
       "cat": "finance",
       "catName": "金融",
-      "desc": "主动管理经典：以信息比率、预期收益与风险模型系统化构建超额收益，Grinold 与 Kahn 量化投资代表作。",
+      "desc": "讨论主动管理、信息比率与风险模型的关系，涉及预期收益的估计和不确定性。",
       "pages": 621,
       "size": "5.3 MB",
       "year": 2000,
@@ -6899,7 +7363,8 @@
         "量化投资",
         "主动管理",
         "投资组合",
-        "英文原版"
+        "英文原版",
+        "专著"
       ],
       "searchTitles": [
         "主动投资组合管理",
@@ -6936,7 +7401,7 @@
       "author": "Rishi K. Narang",
       "cat": "finance",
       "catName": "金融",
-      "desc": "量化交易黑箱揭秘（第二版）：系统拆解量化交易的组成——阿尔法模型、风险模型、投资组合构建、执行与数据，入门量化的清晰指南。",
+      "desc": "第二版介绍量化模型中的数据、风险与组合构建，区分模型的不同组成部分。",
       "pages": 337,
       "size": "32.0 MB",
       "year": 2013,
@@ -6946,7 +7411,8 @@
         "量化交易",
         "高频交易",
         "英文原版",
-        "经典教材"
+        "经典教材",
+        "专著"
       ],
       "searchTitles": [
         "Inside the Black Box",
@@ -6983,7 +7449,7 @@
       "author": "David G. Luenberger",
       "cat": "finance",
       "catName": "金融",
-      "desc": "投资科学经典（第二版）：确定性与随机现金流、均值-方差组合、资本资产定价、期权与衍生证券，融合运筹与金融。",
+      "desc": "第二版介绍确定性与随机现金流、均值与方差、资本资产定价及衍生证券。",
       "pages": 640,
       "size": "35.5 MB",
       "year": 2013,
@@ -6993,13 +7459,13 @@
         "投资学",
         "组合理论",
         "英文原版",
-        "经典教材"
+        "经典教材",
+        "教材"
       ],
       "searchTitles": [
         "Investment Science",
         "Luenberger",
-        "投资科学",
-        "Investment Science"
+        "投资科学"
       ],
       "preview": {
         "images": [
@@ -7030,7 +7496,7 @@
       "author": "Marek Capiński, Tomasz Zastawniak",
       "cat": "finance",
       "catName": "金融",
-      "desc": "金融工程数学入门：离散时间模型、无套利定价、利率、二叉树与风险中性概率，数学推导清晰适合量化基础。",
+      "desc": "从离散时间模型讨论利率、二叉树、无套利定价与风险中性概率。",
       "pages": 324,
       "size": "16.3 MB",
       "year": 2003,
@@ -7040,7 +7506,9 @@
         "金融工程",
         "量化金融",
         "英文原版",
-        "数学基础"
+        "数学基础",
+        "教材",
+        "概率论"
       ],
       "searchTitles": [
         "Mathematics for Finance",
@@ -7077,7 +7545,7 @@
       "author": "John C. Hull",
       "cat": "finance",
       "catName": "金融",
-      "desc": "衍生品权威圣经（第九版）：期权期货机制、套期保值、定价模型、希腊字母、利率与信用衍生品，金融工程核心教材。",
+      "desc": "第九版涵盖期权期货机制、定价模型、利率与信用衍生品。",
       "pages": 892,
       "size": "5.9 MB",
       "year": 2017,
@@ -7087,7 +7555,8 @@
         "衍生品",
         "期权期货",
         "英文原版",
-        "经典教材"
+        "经典教材",
+        "教材"
       ],
       "searchTitles": [
         "Options Futures and Other Derivatives",
@@ -7133,7 +7602,8 @@
       "tags": [
         "商业教材",
         "学习指南",
-        "公司金融"
+        "公司金融",
+        "指南"
       ],
       "searchTitles": [
         "公司金融原理",
@@ -7168,7 +7638,7 @@
       "author": "Yves Hilpisch",
       "cat": "finance",
       "catName": "金融",
-      "desc": "用 Python 打通金融数据处理、可视化、回测与衍生品定价，O'Reilly 金融编程实战（第二版）。",
+      "desc": "第二版讨论 Python 在金融数据处理、可视化和衍生品定价中的应用。",
       "pages": 1055,
       "size": "26.4 MB",
       "year": 2019,
@@ -7178,7 +7648,8 @@
         "金融编程",
         "Python",
         "量化回测",
-        "英文原版"
+        "英文原版",
+        "专著"
       ],
       "searchTitles": [
         "Python金融",
@@ -7214,7 +7685,7 @@
       "author": "Ernest P. Chan",
       "cat": "finance",
       "catName": "金融",
-      "desc": "以实战流程串联量化全链路：因子开发、回测、业绩评价与实盘执行，Ernie Chan 量化交易入门。",
+      "desc": "介绍量化研究中的数据、回测与业绩评价，适合与统计学中的过拟合问题对照阅读。",
       "pages": 204,
       "size": "3.6 MB",
       "year": 2009,
@@ -7223,7 +7694,8 @@
       "tags": [
         "量化交易",
         "算法交易",
-        "英文原版"
+        "英文原版",
+        "专著"
       ],
       "searchTitles": [
         "量化交易",
@@ -7255,10 +7727,10 @@
     },
     {
       "id": "upload-735637221",
-      "title": "曼昆经济学资料",
-      "author": "原资料作者（见各来源）",
+      "title": "曼昆经济学原理（第 6 版）与微观经济学原理（第 8 版）",
+      "author": "N. Gregory Mankiw（曼昆）",
       "catName": "经济",
-      "desc": "2 份同机构、作者或系列资料合订，保留 1,928 页原始正文，附可点击目录与书签。",
+      "desc": "《经济学原理》第六版与《微观经济学原理》第八版合订。两册英文教材从第 3 页和第 893 页开始。",
       "year": null,
       "tags": [
         "曼昆经济学",
@@ -7266,7 +7738,9 @@
         "商业教材",
         "曼昆",
         "经济学原理",
-        "微观"
+        "微观",
+        "资料汇编",
+        "教材"
       ],
       "searchTitles": [
         "Principles of Economics 6e",
@@ -7278,7 +7752,10 @@
         "Mankiw_Principles_Economics",
         "Mankiw_Principles_Microeconomics",
         "mankiw-econ",
-        "mankiw-micro"
+        "mankiw-micro",
+        "曼昆经济学资料",
+        "Mankiw",
+        "曼昆 微观经济学原理 第八版"
       ],
       "bytes": 40584665,
       "size": "38.7 MB",
@@ -7326,7 +7803,8 @@
         "商业教材",
         "中文教材",
         "战略管理",
-        "竞争优势"
+        "竞争优势",
+        "专著"
       ],
       "searchTitles": [
         "竞争战略",
@@ -7371,7 +7849,8 @@
         "商业教材",
         "中文教材",
         "组织行为学",
-        "管理学"
+        "管理学",
+        "教材"
       ],
       "searchTitles": [
         "组织行为学",
@@ -7412,7 +7891,8 @@
       "format": "PDF",
       "tags": [
         "开放教材",
-        "组织行为学"
+        "组织行为学",
+        "教材"
       ],
       "searchTitles": [
         "组织行为学开放版",
@@ -7454,7 +7934,8 @@
       "format": "PDF",
       "tags": [
         "开放教材",
-        "战略管理"
+        "战略管理",
+        "教材"
       ],
       "searchTitles": [
         "战略管理",
@@ -7499,7 +7980,8 @@
       "tags": [
         "开放教材",
         "CC-BY-SA",
-        "财务会计"
+        "财务会计",
+        "教材"
       ],
       "searchTitles": [
         "财务会计原理",
@@ -7554,7 +8036,8 @@
         "交叉验证",
         "概率与统计",
         "研究论文",
-        "CC BY-NC 4.0"
+        "CC BY-NC 4.0",
+        "论文"
       ],
       "searchTitles": [
         "回测过拟合的概率",
@@ -7615,7 +8098,8 @@
         "抽象代数",
         "习题与解答",
         "水手练习题集",
-        "中文重编本"
+        "中文重编本",
+        "题集"
       ],
       "searchTitles": [
         "水手练习题集",
@@ -7661,7 +8145,9 @@
         "心理学",
         "经典教材",
         "中文教材",
-        "入门"
+        "入门",
+        "教材",
+        "译本"
       ],
       "searchTitles": [
         "心理学与生活",
@@ -7715,7 +8201,8 @@
         "学术英语",
         "专业英语",
         "中文教材",
-        "词汇"
+        "词汇",
+        "教材"
       ],
       "searchTitles": [
         "人工智能通识学术英语教程",
@@ -7774,7 +8261,8 @@
         "物质结构与性质",
         "有机化学",
         "化学实验",
-        "修订版"
+        "修订版",
+        "讲义"
       ],
       "searchTitles": [
         "高中化学系统讲义_修订版 _1_.pdf",
@@ -7816,7 +8304,8 @@
         "数学分析",
         "微分方程",
         "泛函分析",
-        "系统讲义"
+        "系统讲义",
+        "讲义"
       ],
       "searchTitles": [
         "分析学.pdf",
@@ -7867,7 +8356,8 @@
       "year": 2026,
       "tags": [
         "数值线性代数",
-        "课程讲义"
+        "课程讲义",
+        "讲义"
       ],
       "searchTitles": [
         "数值代数.pdf",
@@ -7918,7 +8408,8 @@
       "year": 2026,
       "tags": [
         "数值分析",
-        "课程讲义"
+        "课程讲义",
+        "讲义"
       ],
       "searchTitles": [
         "数值分析_不等号统一.pdf",
@@ -7974,7 +8465,10 @@
         "量子力学",
         "电磁学与电动力学",
         "普通物理",
-        "四大力学"
+        "四大力学",
+        "讲义",
+        "力学",
+        "电磁学"
       ],
       "searchTitles": [
         "数学与物理积木_合并去重版.pdf",
@@ -8022,7 +8516,7 @@
     },
     {
       "id": "tengtengshe-review-notes",
-      "title": "藤藤蛇复习讲义资料",
+      "title": "藤藤蛇复习讲义（分析、代数、概率及应用数学）",
       "author": "藤藤蛇擅长找东西",
       "cat": "university-math",
       "cats": [
@@ -8046,7 +8540,13 @@
         "藤藤蛇擅长找东西",
         "博士资格考试",
         "期末复习",
-        "同源资料合订"
+        "同源资料合订",
+        "讲义",
+        "资料汇编",
+        "表示论",
+        "概率论",
+        "数论",
+        "偏微分方程"
       ],
       "searchTitles": [
         "分析2复习资料.pdf",
@@ -8061,7 +8561,10 @@
         "表示论复习讲义",
         "概率论复习讲义",
         "计算与应用数学复习讲义",
-        "藤藤蛇擅长找东西"
+        "藤藤蛇擅长找东西",
+        "分析 2 复习资料",
+        "分析与 PDE 复习讲义",
+        "藤藤蛇复习讲义资料"
       ],
       "ownerAccess": {
         "provider": "github-private",
@@ -8108,14 +8611,18 @@
         "最优化",
         "线性规划",
         "课程讲义",
-        "同源资料合订"
+        "同源资料合订",
+        "讲义",
+        "资料汇编"
       ],
       "searchTitles": [
         "优化理论.pdf",
         "优化理论 - Copy.pdf",
         "优化理论：线性规划与无约束优化",
         "优化理论：罚函数与乘子法",
-        "未署名"
+        "未署名",
+        "优化理论 · 线性规划与无约束优化",
+        "优化理论 · 罚函数与乘子法"
       ],
       "ownerAccess": {
         "provider": "github-private",
@@ -8159,14 +8666,16 @@
         "Serre",
         "有限群",
         "代数",
-        "经典教材"
+        "经典教材",
+        "教材"
       ],
       "searchTitles": [
         "有限群导引 Serre",
         "有限群导引",
         "Jean-Pierre Serre",
         "大学数学/有限群导引_Jean-Pierre_Serre.pdf",
-        "有限群导引_Jean-Pierre_Serre.pdf"
+        "有限群导引_Jean-Pierre_Serre.pdf",
+        "塞尔 有限群"
       ],
       "preview": {
         "images": [
@@ -8214,14 +8723,18 @@
         "四大力学",
         "樱井纯",
         "大学物理",
-        "经典教材"
+        "经典教材",
+        "教材",
+        "译本"
       ],
       "searchTitles": [
         "现代量子力学 樱井",
         "现代量子力学（第2版）",
         "现代量子力学（第2版中译本修订版）",
         "J. J. Sakurai（樱井纯）、Jim Napolitano",
-        "modern-quantum-mechanics-sakurai.pdf"
+        "modern-quantum-mechanics-sakurai.pdf",
+        "Sakurai Modern Quantum Mechanics",
+        "樱井纯 现代量子力学"
       ],
       "preview": {
         "images": [
@@ -8264,7 +8777,9 @@
         "樊启斌",
         "高等代数",
         "习题与解答",
-        "本科教材"
+        "本科教材",
+        "题集",
+        "教材"
       ],
       "searchTitles": [
         "高等代数 樊启斌",
@@ -8317,7 +8832,8 @@
         "概率论",
         "本科教材",
         "101计划",
-        "核心教材"
+        "核心教材",
+        "教材"
       ],
       "searchTitles": [
         "概率论 核心教材 上册",
@@ -8372,7 +8888,9 @@
       "tags": [
         "领军备考",
         "模拟试题",
-        "习题与解答"
+        "习题与解答",
+        "试卷",
+        "资料汇编"
       ],
       "searchTitles": [
         "领军 综合资料集",
@@ -8417,7 +8935,7 @@
       "cats": [
         "finance"
       ],
-      "desc": "金融机器学习开山之作：金融数据结构、特征工程、元标签、交叉验证与机器学习资产配置。PDF 版受版权下架，本条目由可下载 EPUB 转换（附原始 EPUB），Wiley 2018。",
+      "desc": "Wiley 2018 年版。讨论金融数据结构、特征工程、元标签与交叉验证。本条目的 PDF 由 EPUB 转换。",
       "pages": 296,
       "size": "15.5 MB",
       "year": 2018,
@@ -8427,7 +8945,8 @@
         "金融量化",
         "机器学习",
         "算法交易",
-        "量化投资"
+        "量化投资",
+        "专著"
       ],
       "searchTitles": [
         "Advances in Financial Machine Learning",
@@ -8478,7 +8997,9 @@
         "陈纪修",
         "数学分析",
         "上下册合订",
-        "本科教材"
+        "本科教材",
+        "资料汇编",
+        "教材"
       ],
       "searchTitles": [
         "大学数学/数学分析_复旦陈纪修_第3版_上册.pdf",
@@ -8542,7 +9063,9 @@
         "101计划",
         "微积分",
         "配套参考书",
-        "拔尖计划教材"
+        "拔尖计划教材",
+        "资料汇编",
+        "教材"
       ],
       "searchTitles": [
         "大学数学/数学分析_上册_楼红卫_2022.pdf",
@@ -8606,7 +9129,10 @@
         "谢启鸿",
         "高等代数",
         "教材与习题",
-        "同源资料合订"
+        "同源资料合订",
+        "题集",
+        "资料汇编",
+        "教材"
       ],
       "searchTitles": [
         "大学数学/高等代数学_第4版_谢启鸿.pdf",
@@ -8621,7 +9147,8 @@
         "bd-algebra-xieqihong",
         "bd-algebra-whitepaper",
         "高等代数白皮书_第4版.pdf",
-        "高等代数学_第4版_谢启鸿.pdf"
+        "高等代数学_第4版_谢启鸿.pdf",
+        "高等代数（第四版配套学习用书）"
       ],
       "subcat": "algebra",
       "ownerAccess": {
@@ -8672,7 +9199,10 @@
         "余志坤",
         "大学数学竞赛",
         "本科教材",
-        "同源资料合订"
+        "同源资料合订",
+        "题集",
+        "资料汇编",
+        "教材"
       ],
       "searchTitles": [
         "大学数学/全国大学生数学竞赛参赛指南_佘志坤.pdf",
@@ -8752,7 +9282,9 @@
         "动力学",
         "静电场",
         "磁场",
-        "高中物理竞赛"
+        "高中物理竞赛",
+        "资料汇编",
+        "教材"
       ],
       "searchTitles": [
         "中学奥林匹克竞赛物理教程·力学篇（第2版）",
@@ -8787,7 +9319,9 @@
         "静磁场",
         "电磁感应",
         "交流电",
-        "电磁振荡与电磁波"
+        "电磁振荡与电磁波",
+        "中学奥林匹克竞赛物理教程·力学篇（第 2 版）",
+        "中学奥林匹克竞赛物理教程·电磁学篇（第 2 版）"
       ],
       "preview": {
         "images": [
@@ -8824,7 +9358,8 @@
         "数学分析",
         "系统讲义",
         "测度论",
-        "傅里叶分析"
+        "傅里叶分析",
+        "讲义"
       ],
       "searchTitles": [
         "丘成桐新领军数学分析备考教程.pdf",
@@ -8891,7 +9426,9 @@
         "电磁学",
         "光学",
         "近代物理",
-        "习题与解答"
+        "习题与解答",
+        "题集",
+        "教材"
       ],
       "searchTitles": [
         "物理竞赛专题精编-江四喜",
@@ -8953,7 +9490,8 @@
         "竞赛大纲",
         "CCF",
         "CSP-S",
-        "学习路线"
+        "学习路线",
+        "指南"
       ],
       "searchTitles": [
         "全国青少年信息学奥林匹克竞赛大纲",
@@ -9010,7 +9548,11 @@
         "图论",
         "计算复杂性",
         "英文教材",
-        "开放教材"
+        "开放教材",
+        "教材",
+        "图论与组合",
+        "最大流",
+        "最小割"
       ],
       "searchTitles": [
         "Algorithms",
@@ -9021,7 +9563,8 @@
         "Algorithms-Jeff-Erickson.pdf",
         "算法设计 Erickson",
         "最大流与最小割",
-        "NP-Hardness"
+        "NP-Hardness",
+        "埃里克森 算法"
       ],
       "preview": {
         "images": [
@@ -9072,7 +9615,9 @@
         "图论",
         "数据结构",
         "英文教材",
-        "开放教材"
+        "开放教材",
+        "教材",
+        "图论与组合"
       ],
       "searchTitles": [
         "Competitive Programmer's Handbook",
@@ -9082,7 +9627,8 @@
         "竞赛编程手册",
         "Competitive-Programmers-Handbook.pdf",
         "Competitive Programmers Handbook",
-        "CP Handbook"
+        "CP Handbook",
+        "竞赛程序设计手册"
       ],
       "preview": {
         "images": [
@@ -9128,7 +9674,10 @@
         "平衡树",
         "哈希表",
         "堆",
-        "开放教材"
+        "开放教材",
+        "教材",
+        "图论与组合",
+        "图论"
       ],
       "searchTitles": [
         "Open Data Structures",
@@ -9138,7 +9687,9 @@
         "数据结构 C++ 开放教材",
         "Open-Data-Structures-in-CPP.pdf",
         "Open Data Structures (in C++)",
-        "开放数据结构 C++"
+        "开放数据结构 C++",
+        "开放数据结构",
+        "ODS C++"
       ],
       "preview": {
         "images": [
@@ -9187,7 +9738,9 @@
         "CSP-S",
         "NOIP",
         "OI Wiki",
-        "同源资料合订"
+        "同源资料合订",
+        "指南",
+        "资料汇编"
       ],
       "searchTitles": [
         "CSP-S NOIP 公开讲义与教材资源下载清单",
@@ -9201,7 +9754,9 @@
         "信息学竞赛 PDF 清单",
         "CSP-S_NOIP全部资源网址与直接PDF清单.pdf",
         "CSP-S与NOIP备赛资源索引（合订本）.pdf",
-        "备赛资源索引"
+        "备赛资源索引",
+        "CSP-S 与 NOIP 备赛讲义、课程和教材入口",
+        "CSP-S 与 NOIP 资源链接及使用说明"
       ],
       "preview": {
         "images": [
@@ -9279,7 +9834,9 @@
         "动态规划",
         "图论",
         "数据结构",
-        "李煜东"
+        "李煜东",
+        "教材",
+        "图论与组合"
       ],
       "searchTitles": [
         "算法竞赛进阶指南",
@@ -9332,7 +9889,12 @@
         "NOI",
         "专题训练",
         "刘汝佳",
-        "ACM/ICPC"
+        "ACM/ICPC",
+        "题集",
+        "教材",
+        "图论与组合",
+        "图论",
+        "数据结构"
       ],
       "searchTitles": [
         "算法竞赛入门经典 训练指南",
@@ -9373,7 +9935,7 @@
     {
       "id": "programming-contest-challenge-2e",
       "title": "挑战程序设计竞赛（第2版）",
-      "author": "秋叶拓哉、岩田阳一、北川宜稔",
+      "author": "秋叶拓哉、岩田阳一、北川宜稔著，巫泽俊、庄俊元、李津羽译",
       "cat": "informatics-competition",
       "catName": "信息学竞赛",
       "desc": "秋叶拓哉、岩田阳一、北川宜稔著，巫泽俊、庄俊元、李津羽译，人民邮电出版社 2013 年 7 月出版。由准备篇和初、中、高级篇组成，从搜索、贪心和动态规划逐步进入网络流、计算几何与数论。",
@@ -9387,7 +9949,14 @@
         "挑战程序设计竞赛",
         "NOI",
         "题解",
-        "秋叶拓哉"
+        "秋叶拓哉",
+        "题集",
+        "教材",
+        "图论与组合",
+        "图论",
+        "译本",
+        "动态规划",
+        "计算几何"
       ],
       "searchTitles": [
         "挑战程序设计竞赛",
@@ -9397,7 +9966,9 @@
         "挑战程序设计竞赛-第2版-秋叶拓哉.pdf",
         "巫泽俊",
         "庄俊元",
-        "李津羽"
+        "李津羽",
+        "秋叶拓哉、岩田阳一、北川宜稔",
+        "挑战程序设计竞赛 第二版"
       ],
       "preview": {
         "images": [
@@ -9443,7 +10014,10 @@
         "数学分析",
         "北京大学",
         "数学教学系列",
-        "三册合订"
+        "三册合订",
+        "讲义",
+        "资料汇编",
+        "教材"
       ],
       "searchTitles": [
         "数学分析讲义（全三册）",
@@ -9474,7 +10048,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E8%AE%B2%E4%B9%89_%E9%99%88%E5%A4%A9%E6%9D%83_%E5%85%A8%E4%B8%89%E5%86%8C.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E8%AE%B2%E4%B9%89_%E9%99%88%E5%A4%A9%E6%9D%83_%E5%85%A8%E4%B8%89%E5%86%8C.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "core-rudin-pma",
@@ -9493,13 +10068,16 @@
         "数学分析",
         "Rudin 教材",
         "英文原版",
-        "经典教材"
+        "经典教材",
+        "教材"
       ],
       "searchTitles": [
         "数学分析原理（第3版）",
         "数学分析原理",
         "Walter Rudin",
-        "数学分析原理_Rudin_第3版.pdf"
+        "数学分析原理_Rudin_第3版.pdf",
+        "鲁丁 数学分析原理",
+        "Principles of Mathematical Analysis"
       ],
       "preview": {
         "images": [
@@ -9524,7 +10102,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E5%8E%9F%E7%90%86_Rudin_%E7%AC%AC3%E7%89%88.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E5%8E%9F%E7%90%86_Rudin_%E7%AC%AC3%E7%89%88.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "core-zhang-pingwen",
@@ -9542,10 +10121,10 @@
         "数学核心基础课",
         "数值分析",
         "计算数学",
-        "北京大学"
+        "北京大学",
+        "教材"
       ],
       "searchTitles": [
-        "数值分析",
         "数值分析",
         "张平文",
         "数值分析_张平文_李铁军.pdf"
@@ -9573,7 +10152,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%80%BC%E5%88%86%E6%9E%90_%E5%BC%A0%E5%B9%B3%E6%96%87_%E6%9D%8E%E9%93%81%E5%86%9B.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%80%BC%E5%88%86%E6%9E%90_%E5%BC%A0%E5%B9%B3%E6%96%87_%E6%9D%8E%E9%93%81%E5%86%9B.pdf"
-      }
+      },
+      "subcat": "applied-math"
     },
     {
       "id": "core-xu-shufang",
@@ -9591,7 +10171,8 @@
         "数学核心基础课",
         "数值线性代数",
         "矩阵计算",
-        "北京大学"
+        "北京大学",
+        "教材"
       ],
       "searchTitles": [
         "数值线性代数（第2版）",
@@ -9642,13 +10223,14 @@
         "数学核心基础课",
         "数值线性代数",
         "Trefethen",
-        "算法"
+        "算法",
+        "教材"
       ],
       "searchTitles": [
         "Numerical Linear Algebra",
-        "Numerical Linear Algebra",
         "Lloyd N. Trefethen, David Bau III",
-        "NumericalLinearAlgebra_Trefethen_Bau.pdf"
+        "NumericalLinearAlgebra_Trefethen_Bau.pdf",
+        "数值线性代数 Trefethen Bau"
       ],
       "preview": {
         "images": [
@@ -9693,7 +10275,8 @@
         "数学核心基础课",
         "概率论",
         "数理统计",
-        "讲义"
+        "讲义",
+        "教材"
       ],
       "searchTitles": [
         "概率统计讲义（第3版）",
@@ -9724,7 +10307,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%A6%82%E7%8E%87%E7%BB%9F%E8%AE%A1%E8%AE%B2%E4%B9%89_%E9%99%88%E5%AE%B6%E9%BC%8E_%E7%AC%AC3%E7%89%88.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/04f63e327eb01ca0afba138f7adf3bbdfcf3ab30/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%A6%82%E7%8E%87%E7%BB%9F%E8%AE%A1%E8%AE%B2%E4%B9%89_%E9%99%88%E5%AE%B6%E9%BC%8E_%E7%AC%AC3%E7%89%88.pdf"
-      }
+      },
+      "subcat": "probability-statistics"
     },
     {
       "id": "core-zhou-minqiang",
@@ -9743,7 +10327,8 @@
         "实分析",
         "测度论",
         "Lebesgue积分",
-        "北京大学"
+        "北京大学",
+        "教材"
       ],
       "searchTitles": [
         "实变函数论（第3版）",
@@ -9774,7 +10359,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E5%AE%9E%E5%8F%98%E5%87%BD%E6%95%B0%E8%AE%BA_%E5%91%A8%E6%B0%91%E5%BC%BA_%E7%AC%AC3%E7%89%88.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E5%AE%9E%E5%8F%98%E5%87%BD%E6%95%B0%E8%AE%BA_%E5%91%A8%E6%B0%91%E5%BC%BA_%E7%AC%AC3%E7%89%88.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "core-zhang-gongqing",
@@ -9791,7 +10377,9 @@
       "tags": [
         "数学核心基础课",
         "泛函分析",
-        "北京大学"
+        "北京大学",
+        "讲义",
+        "教材"
       ],
       "searchTitles": [
         "泛函分析讲义（上册·第2版）",
@@ -9822,7 +10410,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%B3%9B%E5%87%BD%E5%88%86%E6%9E%90%E8%AE%B2%E4%B9%89%E4%B8%8A%E5%86%8C_%E5%BC%A0%E6%81%AD%E5%BA%86_%E6%9E%97%E6%BA%90%E6%B8%A0.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%B3%9B%E5%87%BD%E5%88%86%E6%9E%90%E8%AE%B2%E4%B9%89%E4%B8%8A%E5%86%8C_%E5%BC%A0%E6%81%AD%E5%BA%86_%E6%9E%97%E6%BA%90%E6%B8%A0.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "core-brezis-fa",
@@ -9841,13 +10430,14 @@
         "泛函分析",
         "Sobolev空间",
         "偏微分方程",
-        "Brezis"
+        "Brezis",
+        "教材"
       ],
       "searchTitles": [
         "Functional Analysis, Sobolev Spaces and Partial Differential Equations",
-        "Functional Analysis, Sobolev Spaces and Partial Differential Equations",
         "Haim Brezis",
-        "FunctionalAnalysis_SobolevSpaces_PDE_Brezis.pdf"
+        "FunctionalAnalysis_SobolevSpaces_PDE_Brezis.pdf",
+        "布雷齐斯 泛函分析 索伯列夫空间 偏微分方程"
       ],
       "preview": {
         "images": [
@@ -9872,7 +10462,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/FunctionalAnalysis_SobolevSpaces_PDE_Brezis.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/FunctionalAnalysis_SobolevSpaces_PDE_Brezis.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "core-hirsch-smale",
@@ -9892,10 +10483,10 @@
         "动力系统",
         "线性代数",
         "Hirsch",
-        "Smale"
+        "Smale",
+        "教材"
       ],
       "searchTitles": [
-        "Differential Equations, Dynamical Systems, and Linear Algebra",
         "Differential Equations, Dynamical Systems, and Linear Algebra",
         "Morris W. Hirsch, Stephen Smale",
         "DifferentialEquations_DynamicalSystems_LinearAlgebra_HirschSmale.pdf"
@@ -9943,10 +10534,10 @@
         "数学核心基础课",
         "微分几何",
         "曲线曲面",
-        "北京大学"
+        "北京大学",
+        "教材"
       ],
       "searchTitles": [
-        "微分几何初步",
         "微分几何初步",
         "陈维桓",
         "微分几何初步_陈维桓.pdf"
@@ -9974,7 +10565,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5_%E9%99%88%E7%BB%B4%E6%A1%93.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5_%E9%99%88%E7%BB%B4%E6%A1%93.pdf"
-      }
+      },
+      "subcat": "geometry-topology"
     },
     {
       "id": "core-sauer",
@@ -9993,10 +10585,10 @@
         "数值分析",
         "Sauer",
         "英文原版",
-        "误差分析"
+        "误差分析",
+        "教材"
       ],
       "searchTitles": [
-        "Numerical Analysis (3rd Edition)",
         "Numerical Analysis (3rd Edition)",
         "Timothy Sauer",
         "NumericalAnalysis_Sauer.pdf"
@@ -10024,7 +10616,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/NumericalAnalysis_Sauer.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/NumericalAnalysis_Sauer.pdf"
-      }
+      },
+      "subcat": "applied-math"
     },
     {
       "id": "core-he-shuyuan",
@@ -10042,7 +10635,8 @@
         "数学核心基础课",
         "概率论",
         "数理统计",
-        "北京大学"
+        "北京大学",
+        "教材"
       ],
       "searchTitles": [
         "概率论与数理统计（第2版）",
@@ -10073,7 +10667,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1_%E4%BD%95%E4%B9%A6%E5%85%83_%E7%AC%AC2%E7%89%88.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/06bd088d0899ec0492a8dad6dbde956d0d5f0811/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1_%E4%BD%95%E4%B9%A6%E5%85%83_%E7%AC%AC2%E7%89%88.pdf"
-      }
+      },
+      "subcat": "probability-statistics"
     },
     {
       "id": "core-joharinad-jost",
@@ -10092,10 +10687,10 @@
         "拓扑数据分析",
         "几何数据分析",
         "流形学习",
-        "Jost"
+        "Jost",
+        "教材"
       ],
       "searchTitles": [
-        "Mathematical Principles of Topological and Geometric Data Analysis",
         "Mathematical Principles of Topological and Geometric Data Analysis",
         "Parvaneh Joharinad, Jürgen Jost",
         "MathematicalPrinciples_TopologicalGeometricDataAnalysis_JoharinadJost.pdf"
@@ -10148,13 +10743,15 @@
         "实分析",
         "测度论",
         "Tao",
-        "研究生教材"
+        "研究生教材",
+        "教材"
       ],
       "searchTitles": [
         "An Introduction to Measure Theory（测度论导论）",
         "An Introduction to Measure Theory",
         "Terence Tao",
-        "MeasureTheory_Tao.pdf"
+        "MeasureTheory_Tao.pdf",
+        "陶哲轩 测度论导论"
       ],
       "preview": {
         "images": [
@@ -10179,7 +10776,8 @@
         "provider": "github-private",
         "view": "https://github.com/Nicole8206929/study-materials-originals/blob/534368fa6e013b7bf7d21073c938ff6deab4c9ee/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/MeasureTheory_Tao.pdf",
         "download": "https://github.com/Nicole8206929/study-materials-originals/raw/534368fa6e013b7bf7d21073c938ff6deab4c9ee/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/MeasureTheory_Tao.pdf"
-      }
+      },
+      "subcat": "analysis"
     },
     {
       "id": "core-gallier-notes",
@@ -10198,7 +10796,8 @@
         "微分几何",
         "李群",
         "流形优化",
-        "替代版本"
+        "替代版本",
+        "讲义"
       ],
       "searchTitles": [
         "Notes on Differential Geometry and Lie Groups（讲义版）",
@@ -10239,7 +10838,7 @@
       "author": "John C. Oxtoby",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第2卷：Measure and Category – A Survey of the Analogies between Topological and Measure Spaces。作者：John C. Oxtoby。",
+      "desc": "Springer GTM 第 2 卷，测度与范畴。零测集和第一纲集分别用什么标准表示集合很小？",
       "pages": 115,
       "size": "12.2 MB",
       "year": 1971,
@@ -10253,14 +10852,16 @@
         "点集拓扑",
         "Baire 纲定理",
         "分析",
-        "几何与拓扑"
+        "几何与拓扑",
+        "教材"
       ],
       "searchTitles": [
         "GTM 2",
         "Measure and Category – A Survey of the Analogies between Topological and Measure Spaces",
         "GTM002_Measure_And_Category_A_Survey_Of_The_Analogies.pdf",
         "GTM002",
-        "GTM 第2卷"
+        "GTM 第2卷",
+        "测度与范畴"
       ],
       "preview": {
         "images": [
@@ -10295,7 +10896,7 @@
       "author": "H. H. Schaefer, M. P. Wolff",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第3卷：Topological Vector Spaces。作者：H. H. Schaefer, M. P. Wolff。",
+      "desc": "Springer GTM 第 3 卷，拓扑向量空间。线性空间加上拓扑后，哪些线性映射仍然连续？",
       "pages": 362,
       "size": "38.7 MB",
       "year": 1971,
@@ -10307,14 +10908,16 @@
         "研究生教材",
         "泛函分析",
         "拓扑向量空间",
-        "分析"
+        "分析",
+        "教材"
       ],
       "searchTitles": [
         "GTM 3",
         "Topological Vector Spaces",
         "GTM003_Topological_Vector_Spaces.pdf",
         "GTM003",
-        "GTM 第3卷"
+        "GTM 第3卷",
+        "拓扑向量空间"
       ],
       "preview": {
         "images": [
@@ -10348,7 +10951,7 @@
       "author": "Peter Hilton, Urs Stammbach",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第4卷：A Course in Homological Algebra。作者：Peter Hilton, Urs Stammbach。",
+      "desc": "Springer GTM 第 4 卷，同调代数教程。从核、像与商空间的关系理解同调群。",
       "pages": 350,
       "size": "12.4 MB",
       "year": 1971,
@@ -10359,14 +10962,16 @@
         "Springer",
         "研究生教材",
         "同调代数",
-        "代数"
+        "代数",
+        "教材"
       ],
       "searchTitles": [
         "GTM 4",
         "A Course in Homological Algebra",
         "GTM004_A_Course_In_Homological_Algebra.pdf",
         "GTM004",
-        "GTM 第4卷"
+        "GTM 第4卷",
+        "同调代数教程"
       ],
       "preview": {
         "images": [
@@ -10400,7 +11005,7 @@
       "author": "Gaisi Takeuti, Wilson M. Zaring",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第1卷：Introduction to Axiomatic Set Theory。作者：Gaisi Takeuti, Wilson M. Zaring。",
+      "desc": "Springer GTM 第 1 卷，公理集合论导论。用集合的并、交和幂集熟悉公理化的写法。",
       "pages": 264,
       "size": "13.8 MB",
       "year": 1971,
@@ -10412,14 +11017,16 @@
         "研究生教材",
         "集合论",
         "公理集合论",
-        "数学基础"
+        "数学基础",
+        "教材"
       ],
       "searchTitles": [
         "GTM 1",
         "Introduction to Axiomatic Set Theory",
         "GTM001_Introduction_To_Axiomatic_Set_Theory.pdf",
         "GTM001",
-        "GTM 第1卷"
+        "GTM 第1卷",
+        "公理集合论导论"
       ],
       "preview": {
         "images": [
@@ -10449,7 +11056,7 @@
       "author": "Daniel R. Hughes, Fred C. Piper",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第6卷：Projective Planes。作者：Daniel R. Hughes, Fred C. Piper。",
+      "desc": "Springer GTM 第 6 卷，射影平面。把平行直线也看作相交，需要补上哪些点？",
       "pages": 300,
       "size": "11.6 MB",
       "year": 1973,
@@ -10461,14 +11068,16 @@
         "研究生教材",
         "射影几何",
         "射影平面",
-        "几何与拓扑"
+        "几何与拓扑",
+        "教材"
       ],
       "searchTitles": [
         "GTM 6",
         "Projective Planes",
         "GTM006_Projective_Planes.pdf",
         "GTM006",
-        "GTM 第6卷"
+        "GTM 第6卷",
+        "射影平面"
       ],
       "preview": {
         "images": [
@@ -10502,7 +11111,7 @@
       "author": "Jean-Pierre Serre",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第7卷：A Course in Arithmetic。作者：Jean-Pierre Serre。",
+      "desc": "Springer GTM 第 7 卷，算术教程。从同余方程入手，比较有理数与不同完备化中的解。",
       "pages": 124,
       "size": "10.4 MB",
       "year": 1973,
@@ -10516,14 +11125,16 @@
         "二次型",
         "模形式",
         "Serre",
-        "代数"
+        "代数",
+        "教材"
       ],
       "searchTitles": [
         "GTM 7",
         "A Course in Arithmetic",
         "GTM007_A_Course_In_Arithmetic.pdf",
         "GTM007",
-        "GTM 第7卷"
+        "GTM 第7卷",
+        "算术教程"
       ],
       "preview": {
         "images": [
@@ -10557,7 +11168,7 @@
       "author": "Gaisi Takeuti, Wilson M. Zaring",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第8卷：Axiomatic Set Theory。作者：Gaisi Takeuti, Wilson M. Zaring。",
+      "desc": "Springer GTM 第 8 卷，公理集合论。建议先读同一作者的第 1 卷，再查本卷的专题。",
       "pages": 244,
       "size": "13.9 MB",
       "year": 1973,
@@ -10569,14 +11180,16 @@
         "研究生教材",
         "集合论",
         "公理集合论",
-        "数学基础"
+        "数学基础",
+        "教材"
       ],
       "searchTitles": [
         "GTM 8",
         "Axiomatic Set Theory",
         "GTM008_Axiomatic_Set_Theory.pdf",
         "GTM008",
-        "GTM 第8卷"
+        "GTM 第8卷",
+        "公理集合论"
       ],
       "preview": {
         "images": [
@@ -10606,7 +11219,7 @@
       "author": "James E. Humphreys",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第9卷：Introduction to Lie Algebras and Representation Theory。作者：James E. Humphreys。",
+      "desc": "Springer GTM 第 9 卷，李代数与表示论导论。从矩阵的交换子出发，检查它满足哪些运算规则。",
       "pages": 181,
       "size": "47.3 MB",
       "year": 1972,
@@ -10618,14 +11231,16 @@
         "研究生教材",
         "李代数",
         "表示论",
-        "代数"
+        "代数",
+        "教材"
       ],
       "searchTitles": [
         "GTM 9",
         "Introduction to Lie Algebras and Representation Theory",
         "GTM009_Introduction_To_Lie_Algebras_And_Representation_Theory.pdf",
         "GTM009",
-        "GTM 第9卷"
+        "GTM 第9卷",
+        "李代数与表示论导论"
       ],
       "preview": {
         "images": [
@@ -10659,7 +11274,7 @@
       "author": "Marshall M. Cohen",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer GTM 第 10 卷，主题为单同伦论。",
+      "desc": "Springer GTM 第 10 卷，主题为单同伦论。把一个空间分步塌缩到另一个空间，会保留哪些性质？",
       "pages": 126,
       "size": "4.6 MB",
       "year": 1973,
@@ -10671,14 +11286,16 @@
         "研究生教材",
         "代数拓扑",
         "单同伦论",
-        "几何与拓扑"
+        "几何与拓扑",
+        "教材"
       ],
       "searchTitles": [
         "GTM 10",
         "A Course in Simple-Homotopy Theory",
         "GTM010_A_Course_In_Simple_Homotopy_Theory.pdf",
         "GTM010",
-        "GTM 第10卷"
+        "GTM 第10卷",
+        "单同伦论教程"
       ],
       "preview": {
         "images": [
@@ -10712,7 +11329,7 @@
       "author": "John B. Conway",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第11卷：Functions of One Complex Variable I。作者：John B. Conway。",
+      "desc": "Springer GTM 第 11 卷，单复变函数 第一卷。从全纯函数读到复积分，练习利用留数计算实积分。",
       "pages": 323,
       "size": "26.4 MB",
       "year": 1973,
@@ -10724,14 +11341,16 @@
         "研究生教材",
         "复分析",
         "单复变函数",
-        "分析"
+        "分析",
+        "教材"
       ],
       "searchTitles": [
         "GTM 11",
         "Functions of One Complex Variable I",
         "GTM011_Functions_Of_One_Complex_Variable_I.pdf",
         "GTM011",
-        "GTM 第11卷"
+        "GTM 第11卷",
+        "单复变函数 第一卷"
       ],
       "preview": {
         "images": [
@@ -10765,7 +11384,7 @@
       "author": "Richard Beals",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第12卷：Advanced Mathematical Analysis。作者：Richard Beals。",
+      "desc": "Springer GTM 第 12 卷，高等数学分析。把微积分里的极限放进更一般的空间里，哪些结论仍然成立？",
       "pages": 241,
       "size": "15.0 MB",
       "year": 1973,
@@ -10777,14 +11396,16 @@
         "研究生教材",
         "数学分析",
         "广义函数",
-        "分析"
+        "分析",
+        "教材"
       ],
       "searchTitles": [
         "GTM 12",
         "Advanced Mathematical Analysis",
         "GTM012_Advanced_Mathematical_Analysis.pdf",
         "GTM012",
-        "GTM 第12卷"
+        "GTM 第12卷",
+        "高等数学分析"
       ],
       "preview": {
         "images": [
@@ -10818,7 +11439,7 @@
       "author": "Frank W. Anderson, Kent R. Fuller",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer GTM 第 13 卷，1992 年第二版。主题为环、模和模范畴。",
+      "desc": "Springer GTM 第 13 卷，1992 年第二版。主题为环、模和模范畴。从模同态和正合列入手，比较不同环上模的性质。",
       "pages": 385,
       "size": "26.9 MB",
       "year": 1992,
@@ -10830,7 +11451,8 @@
         "研究生教材",
         "环论",
         "模论",
-        "代数"
+        "代数",
+        "教材"
       ],
       "searchTitles": [
         "GTM 13",
@@ -10838,7 +11460,8 @@
         "GTM013_Rings_And_Categories_Of_Modules.pdf",
         "GTM013",
         "GTM 第13卷",
-        "Rings and Categories of Modules, Second Edition"
+        "Rings and Categories of Modules, Second Edition",
+        "环与模范畴"
       ],
       "preview": {
         "images": [
@@ -10872,7 +11495,7 @@
       "author": "Sterling K. Berberian",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第15卷：Lectures in Functional Analysis and Operator Theory。作者：Sterling K. Berberian。",
+      "desc": "Springer GTM 第 15 卷，泛函分析与算子理论讲义。先复习赋范空间，再看线性算子的连续性和谱。",
       "pages": 364,
       "size": "19.3 MB",
       "year": 1974,
@@ -10884,14 +11507,16 @@
         "研究生教材",
         "泛函分析",
         "算子理论",
-        "分析"
+        "分析",
+        "教材"
       ],
       "searchTitles": [
         "GTM 15",
         "Lectures in Functional Analysis and Operator Theory",
         "GTM015_Lectures_In_Functional_Analysis_And_Operator_Theory.pdf",
         "GTM015",
-        "GTM 第15卷"
+        "GTM 第15卷",
+        "泛函分析与算子理论讲义"
       ],
       "preview": {
         "images": [
@@ -10925,7 +11550,7 @@
       "author": "David J. Winter",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第16卷：The Structure of Fields。作者：David J. Winter。",
+      "desc": "Springer GTM 第 16 卷，域的结构。域扩张会让原来没有根的方程产生哪些新根？",
       "pages": 215,
       "size": "2.1 MB",
       "year": 1974,
@@ -10936,14 +11561,16 @@
         "Springer",
         "研究生教材",
         "域论",
-        "代数"
+        "代数",
+        "教材"
       ],
       "searchTitles": [
         "GTM 16",
         "The Structure of Fields",
         "GTM016_The_Structure_Of_Fields.pdf",
         "GTM016",
-        "GTM 第16卷"
+        "GTM 第16卷",
+        "域的结构"
       ],
       "preview": {
         "images": [
@@ -10977,7 +11604,7 @@
       "author": "Murray Rosenblatt",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第17卷：Random Processes。作者：Murray Rosenblatt。",
+      "desc": "Springer GTM 第 17 卷，随机过程。从联合分布与协方差入手，追踪随机量随时间的关系。",
       "pages": 239,
       "size": "17.8 MB",
       "year": 1974,
@@ -10988,14 +11615,16 @@
         "Springer",
         "研究生教材",
         "随机过程",
-        "概率与统计"
+        "概率与统计",
+        "教材"
       ],
       "searchTitles": [
         "GTM 17",
         "Random Processes",
         "GTM017_Random_Processes.pdf",
         "GTM017",
-        "GTM 第17卷"
+        "GTM 第17卷",
+        "随机过程"
       ],
       "preview": {
         "images": [
@@ -11029,7 +11658,7 @@
       "author": "Paul R. Halmos",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第18卷：Measure Theory。作者：Paul R. Halmos。",
+      "desc": "Springer GTM 第 18 卷，测度论。从可测集、可测函数读到积分，比较几种收敛定理的条件。",
       "pages": 316,
       "size": "9.1 MB",
       "year": 1974,
@@ -11040,14 +11669,16 @@
         "Springer",
         "研究生教材",
         "测度论",
-        "分析"
+        "分析",
+        "教材"
       ],
       "searchTitles": [
         "GTM 18",
         "Measure Theory",
         "GTM018_Measure_Theory.pdf",
         "GTM018",
-        "GTM 第18卷"
+        "GTM 第18卷",
+        "测度论"
       ],
       "preview": {
         "images": [
@@ -11081,7 +11712,7 @@
       "author": "Dale Husemoller",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第20卷：Fibre Bundles。作者：Dale Husemoller。",
+      "desc": "Springer GTM 第 20 卷，纤维丛。用圆柱和莫比乌斯带比较局部平凡与整体平凡。",
       "pages": 313,
       "size": "46.7 MB",
       "year": 1975,
@@ -11093,14 +11724,16 @@
         "研究生教材",
         "代数拓扑",
         "纤维丛",
-        "几何与拓扑"
+        "几何与拓扑",
+        "教材"
       ],
       "searchTitles": [
         "GTM 20",
         "Fibre Bundles",
         "GTM020_Fibre_Bundles.pdf",
         "GTM020",
-        "GTM 第20卷"
+        "GTM 第20卷",
+        "纤维丛"
       ],
       "preview": {
         "images": [
@@ -11134,7 +11767,7 @@
       "author": "James E. Humphreys",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第21卷：Linear Algebraic Groups。作者：James E. Humphreys。",
+      "desc": "Springer GTM 第 21 卷，线性代数群。当一组矩阵由多项式方程定义时，怎样同时研究它的群结构和几何结构？",
       "pages": 267,
       "size": "10.3 MB",
       "year": 1975,
@@ -11147,14 +11780,16 @@
         "代数群",
         "代数几何",
         "代数",
-        "几何与拓扑"
+        "几何与拓扑",
+        "教材"
       ],
       "searchTitles": [
         "GTM 21",
         "Linear Algebraic Groups",
         "GTM021_Linear_Algebraic_Groups.pdf",
         "GTM021",
-        "GTM 第21卷"
+        "GTM 第21卷",
+        "线性代数群"
       ],
       "preview": {
         "images": [
@@ -11189,7 +11824,7 @@
       "author": "Donald W. Barnes, John M. Mack",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第22卷：An Algebraic Introduction to Mathematical Logic。作者：Donald W. Barnes, John M. Mack。",
+      "desc": "Springer GTM 第 22 卷，数理逻辑的代数导论。从代数结构看逻辑中的公式与运算。",
       "pages": 144,
       "size": "8.4 MB",
       "year": 1975,
@@ -11202,14 +11837,16 @@
         "数理逻辑",
         "代数逻辑",
         "数学基础",
-        "代数"
+        "代数",
+        "教材"
       ],
       "searchTitles": [
         "GTM 22",
         "An Algebraic Introduction to Mathematical Logic",
         "GTM022_An_Algebraic_Introduction_To_Mathematical_Logic.pdf",
         "GTM022",
-        "GTM 第22卷"
+        "GTM 第22卷",
+        "数理逻辑的代数导论"
       ],
       "preview": {
         "images": [
@@ -11243,7 +11880,7 @@
       "author": "Werner H. Greub",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第23卷：Linear Algebra。作者：Werner H. Greub。",
+      "desc": "Springer GTM 第 23 卷，线性代数。比较线性映射和矩阵，找出换基时保持不变的量。",
       "pages": 470,
       "size": "5.4 MB",
       "year": 1975,
@@ -11254,14 +11891,16 @@
         "Springer",
         "研究生教材",
         "线性代数",
-        "代数"
+        "代数",
+        "教材"
       ],
       "searchTitles": [
         "GTM 23",
         "Linear Algebra",
         "GTM023_Linear_Algebra.pdf",
         "GTM023",
-        "GTM 第23卷"
+        "GTM 第23卷",
+        "线性代数"
       ],
       "preview": {
         "images": [
@@ -11295,7 +11934,7 @@
       "author": "Richard B. Holmes",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第24卷：Geometric Functional Analysis and Its Applications。作者：Richard B. Holmes。",
+      "desc": "Springer GTM 第 24 卷，几何泛函分析及其应用。用单位球的几何形状研究赋范空间。",
       "pages": 264,
       "size": "15.0 MB",
       "year": 1975,
@@ -11307,14 +11946,16 @@
         "研究生教材",
         "泛函分析",
         "凸分析",
-        "分析"
+        "分析",
+        "教材"
       ],
       "searchTitles": [
         "GTM 24",
         "Geometric Functional Analysis and Its Applications",
         "GTM024_Geometric_Functional_Analysis_And_Its_Applications.pdf",
         "GTM024",
-        "GTM 第24卷"
+        "GTM 第24卷",
+        "几何泛函分析及其应用"
       ],
       "preview": {
         "images": [
@@ -11348,7 +11989,7 @@
       "author": "Edwin Hewitt, Karl Stromberg",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第25卷：Real and Abstract Analysis。作者：Edwin Hewitt, Karl Stromberg。",
+      "desc": "Springer GTM 第 25 卷，实分析与抽象分析。比较具体函数空间与抽象测度空间里的积分。",
       "pages": 486,
       "size": "17.8 MB",
       "year": 1975,
@@ -11360,14 +12001,16 @@
         "研究生教材",
         "实分析",
         "测度论",
-        "分析"
+        "分析",
+        "教材"
       ],
       "searchTitles": [
         "GTM 25",
         "Real and Abstract Analysis",
         "GTM025_Real_And_Abstract_Analysis.pdf",
         "GTM025",
-        "GTM 第25卷"
+        "GTM 第25卷",
+        "实分析与抽象分析"
       ],
       "preview": {
         "images": [
@@ -11401,7 +12044,7 @@
       "author": "Ernest G. Manes",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第26卷：Algebraic Theories。作者：Ernest G. Manes。",
+      "desc": "Springer GTM 第 26 卷，代数理论。用运算与恒等式刻画一类代数结构。",
       "pages": 364,
       "size": "46.9 MB",
       "year": 1976,
@@ -11413,14 +12056,16 @@
         "研究生教材",
         "范畴论",
         "泛代数",
-        "代数"
+        "代数",
+        "教材"
       ],
       "searchTitles": [
         "GTM 26",
         "Algebraic Theories",
         "GTM026_Algebraic_Theories.pdf",
         "GTM026",
-        "GTM 第26卷"
+        "GTM 第26卷",
+        "代数理论"
       ],
       "preview": {
         "images": [
@@ -11454,7 +12099,7 @@
       "author": "Oscar Zariski, Pierre Samuel",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第28卷：Commutative Algebra I。作者：Oscar Zariski, Pierre Samuel。",
+      "desc": "Springer GTM 第 28 卷，交换代数 第一卷。第一卷。先复习理想、商环与局部化，再读第二卷。",
       "pages": 339,
       "size": "15.3 MB",
       "year": 1975,
@@ -11465,14 +12110,16 @@
         "Springer",
         "研究生教材",
         "交换代数",
-        "代数"
+        "代数",
+        "教材"
       ],
       "searchTitles": [
         "GTM 28",
         "Commutative Algebra I",
         "GTM028_Commutative_Algebra_I.pdf",
         "GTM028",
-        "GTM 第28卷"
+        "GTM 第28卷",
+        "交换代数 第一卷"
       ],
       "preview": {
         "images": [
@@ -11506,7 +12153,7 @@
       "author": "Oscar Zariski, Pierre Samuel",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第29卷：Commutative Algebra II。作者：Oscar Zariski, Pierre Samuel。",
+      "desc": "Springer GTM 第 29 卷，交换代数 第二卷。第二卷。建议与第一卷对照，遇到概念时回查对应定义。",
       "pages": 426,
       "size": "8.8 MB",
       "year": 1975,
@@ -11517,14 +12164,16 @@
         "Springer",
         "研究生教材",
         "交换代数",
-        "代数"
+        "代数",
+        "教材"
       ],
       "searchTitles": [
         "GTM 29",
         "Commutative Algebra II",
         "GTM029_Commutative_Algebra_Ii.pdf",
         "GTM029",
-        "GTM 第29卷"
+        "GTM 第29卷",
+        "交换代数 第二卷"
       ],
       "preview": {
         "images": [
@@ -11558,7 +12207,7 @@
       "author": "Morris W. Hirsch",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第33卷：Differential Topology。作者：Morris W. Hirsch。",
+      "desc": "Springer GTM 第 33 卷，微分拓扑。用正则值和横截性研究光滑映射与流形。",
       "pages": 233,
       "size": "8.7 MB",
       "year": 1976,
@@ -11569,14 +12218,16 @@
         "Springer",
         "研究生教材",
         "微分拓扑",
-        "几何与拓扑"
+        "几何与拓扑",
+        "教材"
       ],
       "searchTitles": [
         "GTM 33",
         "Differential Topology",
         "GTM033_Differential_Topology.pdf",
         "GTM033",
-        "GTM 第33卷"
+        "GTM 第33卷",
+        "微分拓扑"
       ],
       "preview": {
         "images": [
@@ -11610,7 +12261,7 @@
       "author": "Frank Spitzer",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer GTM 第 34 卷，1976 年第二版。主题为随机游走。",
+      "desc": "Springer GTM 第 34 卷，1976 年第二版。主题为随机游走。从格点上的随机游走入手，比较不同维数里返回原点的可能性。",
       "pages": 427,
       "size": "6.8 MB",
       "year": 1976,
@@ -11622,14 +12273,16 @@
         "研究生教材",
         "概率论",
         "随机游走",
-        "概率与统计"
+        "概率与统计",
+        "教材"
       ],
       "searchTitles": [
         "GTM 34",
         "Principles of Random Walk",
         "GTM034_Principles_Of_Random_Walk.pdf",
         "GTM034",
-        "GTM 第34卷"
+        "GTM 第34卷",
+        "随机游走原理"
       ],
       "preview": {
         "images": [
@@ -11663,7 +12316,7 @@
       "author": "John L. Kelley, Isaac Namioka",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第36卷：Linear Topological Spaces。作者：John L. Kelley, Isaac Namioka。",
+      "desc": "Springer GTM 第 36 卷，线性拓扑空间。从零点邻域理解线性空间中的收敛与连续。",
       "pages": 280,
       "size": "15.6 MB",
       "year": 1982,
@@ -11675,14 +12328,16 @@
         "研究生教材",
         "泛函分析",
         "拓扑向量空间",
-        "分析"
+        "分析",
+        "教材"
       ],
       "searchTitles": [
         "GTM 36",
         "Linear Topological Spaces",
         "GTM036_Linear_Topological_Spaces.pdf",
         "GTM036",
-        "GTM 第36卷"
+        "GTM 第36卷",
+        "线性拓扑空间"
       ],
       "preview": {
         "images": [
@@ -11716,7 +12371,7 @@
       "author": "J. Donald Monk",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第37卷：Mathematical Logic。作者：J. Donald Monk。",
+      "desc": "Springer GTM 第 37 卷，数理逻辑。从形式语言入手，区分能够证明的命题与模型中成立的命题。",
       "pages": 552,
       "size": "30.0 MB",
       "year": 1976,
@@ -11727,14 +12382,16 @@
         "Springer",
         "研究生教材",
         "数理逻辑",
-        "数学基础"
+        "数学基础",
+        "教材"
       ],
       "searchTitles": [
         "GTM 37",
         "Mathematical Logic",
         "GTM037_Mathematical_Logic.pdf",
         "GTM037",
-        "GTM 第37卷"
+        "GTM 第37卷",
+        "数理逻辑"
       ],
       "preview": {
         "images": [
@@ -11764,7 +12421,7 @@
       "author": "William Arveson",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer GTM 第 39 卷，William Arveson 著。C* 代数与算子理论入门。",
+      "desc": "Springer GTM 第 39 卷，William Arveson 著。C* 代数与算子理论入门。从有界算子和伴随运算进入 C* 代数。",
       "pages": 128,
       "size": "6.8 MB",
       "year": 1976,
@@ -11777,14 +12434,16 @@
         "泛函分析",
         "算子代数",
         "C*代数",
-        "分析"
+        "分析",
+        "教材"
       ],
       "searchTitles": [
         "GTM 39",
         "An Invitation to C∗-Algebras",
         "GTM039_An_Invitation_To_C_Algebras.pdf",
         "GTM039",
-        "GTM 第39卷"
+        "GTM 第39卷",
+        "C 星代数入门"
       ],
       "preview": {
         "images": [
@@ -11818,7 +12477,7 @@
       "author": "Leonard Gillman, Meyer Jerison",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第43卷：Rings of Continuous Functions。作者：Leonard Gillman, Meyer Jerison。",
+      "desc": "Springer GTM 第 43 卷，连续函数环。能从连续函数组成的环里读出哪些拓扑性质？",
       "pages": 307,
       "size": "25.4 MB",
       "year": 1976,
@@ -11832,14 +12491,16 @@
         "点集拓扑",
         "连续函数环",
         "代数",
-        "几何与拓扑"
+        "几何与拓扑",
+        "教材"
       ],
       "searchTitles": [
         "GTM 43",
         "Rings of Continuous Functions",
         "GTM043_Rings_Of_Continuous_Functions.pdf",
         "GTM043",
-        "GTM 第43卷"
+        "GTM 第43卷",
+        "连续函数环"
       ],
       "preview": {
         "images": [
@@ -11874,7 +12535,7 @@
       "author": "Keith Kendig",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第44卷：Elementary Algebraic Geometry。作者：Keith Kendig。",
+      "desc": "Springer GTM 第 44 卷，初等代数几何。比较多项式的零点集和相应的理想。",
       "pages": 315,
       "size": "10.7 MB",
       "year": 1977,
@@ -11886,14 +12547,16 @@
         "研究生教材",
         "代数几何",
         "几何与拓扑",
-        "代数"
+        "代数",
+        "教材"
       ],
       "searchTitles": [
         "GTM 44",
         "Elementary Algebraic Geometry",
         "GTM044_Elementary_Algebraic_Geometry.pdf",
         "GTM044",
-        "GTM 第44卷"
+        "GTM 第44卷",
+        "初等代数几何"
       ],
       "preview": {
         "images": [
@@ -11928,7 +12591,7 @@
       "author": "R. K. Sachs, H. Wu",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第48卷：General Relativity for Mathematicians。作者：R. K. Sachs, H. Wu。",
+      "desc": "Springer GTM 第 48 卷，广义相对论（数学视角）。借助微分几何的语言理解度量、曲率与时空。",
       "pages": 301,
       "size": "6.8 MB",
       "year": 1983,
@@ -11941,14 +12604,16 @@
         "微分几何",
         "广义相对论",
         "数学物理",
-        "几何与拓扑"
+        "几何与拓扑",
+        "教材"
       ],
       "searchTitles": [
         "GTM 48",
         "General Relativity for Mathematicians",
         "GTM048_General_Relativity_For_Mathematicians.pdf",
         "GTM048",
-        "GTM 第48卷"
+        "GTM 第48卷",
+        "广义相对论（数学视角）"
       ],
       "preview": {
         "images": [
@@ -11986,7 +12651,7 @@
       "author": "K. W. Gruenberg, A. J. Weir",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第49卷：Linear Geometry。作者：K. W. Gruenberg, A. J. Weir。",
+      "desc": "Springer GTM 第 49 卷，线性几何。用线性映射、二次型与对偶空间描述几何关系。",
       "pages": 105,
       "size": "9.1 MB",
       "year": 1977,
@@ -11999,14 +12664,16 @@
         "线性几何",
         "线性代数",
         "几何与拓扑",
-        "代数"
+        "代数",
+        "教材"
       ],
       "searchTitles": [
         "GTM 49",
         "Linear Geometry",
         "GTM049_Linear_Geometry.pdf",
         "GTM049",
-        "GTM 第49卷"
+        "GTM 第49卷",
+        "线性几何"
       ],
       "preview": {
         "images": [
@@ -12041,7 +12708,7 @@
       "author": "Harold M. Edwards",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第50卷：Fermat's Last Theorem: A Genetic Introduction to Algebraic Number Theory。作者：Harold M. Edwards。",
+      "desc": "Springer GTM 第 50 卷，费马大定理与代数数论。以费马大定理为线索，理解代数数论中分解问题的来历。",
       "pages": 428,
       "size": "14.7 MB",
       "year": 2000,
@@ -12053,14 +12720,16 @@
         "研究生教材",
         "代数数论",
         "费马大定理",
-        "代数"
+        "代数",
+        "教材"
       ],
       "searchTitles": [
         "GTM 50",
         "Fermat's Last Theorem: A Genetic Introduction to Algebraic Number Theory",
         "GTM050_Fermat_S_Last_Theorem_A_Genetic_Introduction_To.pdf",
         "GTM050",
-        "GTM 第50卷"
+        "GTM 第50卷",
+        "费马大定理与代数数论"
       ],
       "preview": {
         "images": [
@@ -12094,7 +12763,7 @@
       "author": "Robin Hartshorne",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第52卷：Algebraic Geometry。作者：Robin Hartshorne。",
+      "desc": "Springer GTM 第 52 卷，代数几何。从仿射簇和射影簇出发，逐步进入概形与上同调。",
       "pages": 514,
       "size": "22.8 MB",
       "year": 2010,
@@ -12106,14 +12775,16 @@
         "研究生教材",
         "代数几何",
         "几何与拓扑",
-        "代数"
+        "代数",
+        "教材"
       ],
       "searchTitles": [
         "GTM 52",
         "Algebraic Geometry",
         "GTM052_Algebraic_Geometry.pdf",
         "GTM052",
-        "GTM 第52卷"
+        "GTM 第52卷",
+        "代数几何"
       ],
       "preview": {
         "images": [
@@ -12159,7 +12830,9 @@
         "图论",
         "离散数学",
         "Pitman 数学研究笔记",
-        "论文集"
+        "论文集",
+        "论文",
+        "图论与组合"
       ],
       "searchTitles": [
         "GTM 54",
@@ -12169,7 +12842,9 @@
         "GTM 第54卷",
         "R. J. Wilson",
         "Pitman Research Notes in Mathematics 34",
-        "图论与组合数学"
+        "图论与组合数学",
+        "图论和组合数学",
+        "Graph Theory and Combinatorics Wilson"
       ],
       "preview": {
         "images": [
@@ -12199,7 +12874,7 @@
       "author": "Arlen Brown, Carl Pearcy",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "Springer Graduate Texts in Mathematics 第55卷：Introduction to Operator Theory I: Elements of Functional Analysis。作者：Arlen Brown, Carl Pearcy。",
+      "desc": "Springer GTM 第 55 卷，算子理论导论 第一卷。第一卷从泛函分析入手，衔接赋范空间与有界算子。",
       "pages": 489,
       "size": "15.8 MB",
       "year": 1977,
@@ -12211,14 +12886,16 @@
         "研究生教材",
         "算子理论",
         "泛函分析",
-        "分析"
+        "分析",
+        "教材"
       ],
       "searchTitles": [
         "GTM 55",
         "Introduction to Operator Theory I: Elements of Functional Analysis",
         "GTM055_Introduction_To_Operator_Theory_I_Elements_Of_Functional.pdf",
         "GTM055",
-        "GTM 第55卷"
+        "GTM 第55卷",
+        "算子理论导论 第一卷"
       ],
       "preview": {
         "images": [
@@ -12262,7 +12939,8 @@
         "101计划",
         "核心教材",
         "数学分析",
-        "微积分"
+        "微积分",
+        "教材"
       ],
       "searchTitles": [
         "101计划 数学分析（中册）",
@@ -12292,7 +12970,8 @@
       },
       "subcats": [
         "analysis"
-      ]
+      ],
+      "subcat": "analysis"
     },
     {
       "id": "p101-003",
@@ -12300,7 +12979,7 @@
       "author": "梅加强、楼红卫、杨家忠",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：数学分析（下册）。作者：梅加强、楼红卫、杨家忠。",
+      "desc": "101 计划核心教材。下册与中册同属一套。查级数时可先回到中册的函数项级数。",
       "pages": 216,
       "size": "22.7 MB",
       "year": 2025,
@@ -12310,7 +12989,8 @@
         "101计划",
         "核心教材",
         "数学分析",
-        "微积分"
+        "微积分",
+        "教材"
       ],
       "searchTitles": [
         "101计划 数学分析（下册）",
@@ -12340,7 +13020,8 @@
       },
       "subcats": [
         "analysis"
-      ]
+      ],
+      "subcat": "analysis"
     },
     {
       "id": "p101-004",
@@ -12348,7 +13029,7 @@
       "author": "崔贵珍、高延",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：基础复分析。作者：崔贵珍、高延。",
+      "desc": "101 计划核心教材。复可微与实可微的差别在哪里？可用共轭函数检验两种定义。",
       "pages": 216,
       "size": "55.3 MB",
       "year": 2025,
@@ -12357,7 +13038,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "复分析"
+        "复分析",
+        "教材"
       ],
       "searchTitles": [
         "101计划 基础复分析",
@@ -12387,7 +13069,8 @@
       },
       "subcats": [
         "analysis"
-      ]
+      ],
+      "subcat": "analysis"
     },
     {
       "id": "p101-005",
@@ -12395,7 +13078,7 @@
       "author": "李方、邓少强、冯荣权、刘东文",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：代数学（一）。作者：李方、邓少强、冯荣权、刘东文。",
+      "desc": "101 计划代数学系列第一册。检索“101计划 代数学”可按册次对照同系列教材。",
       "pages": 247,
       "size": "71.3 MB",
       "year": 2025,
@@ -12404,7 +13087,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "代数学"
+        "代数学",
+        "教材"
       ],
       "searchTitles": [
         "101计划 代数学（一）",
@@ -12434,7 +13118,8 @@
       },
       "subcats": [
         "algebra"
-      ]
+      ],
+      "subcat": "algebra"
     },
     {
       "id": "p101-006",
@@ -12442,7 +13127,7 @@
       "author": "李方、邓少强、冯荣权、刘东文",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：代数学（二）。作者：李方、邓少强、冯荣权、刘东文。",
+      "desc": "101 计划代数学系列第二册。检索“101计划 代数学”可按册次对照同系列教材。",
       "pages": 245,
       "size": "69.1 MB",
       "year": 2025,
@@ -12451,7 +13136,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "代数学"
+        "代数学",
+        "教材"
       ],
       "searchTitles": [
         "101计划 代数学（二）",
@@ -12481,7 +13167,8 @@
       },
       "subcats": [
         "algebra"
-      ]
+      ],
+      "subcat": "algebra"
     },
     {
       "id": "p101-007",
@@ -12489,7 +13176,7 @@
       "author": "冯荣权、邓少强、李方、徐彬斌",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：代数学（三）。作者：冯荣权、邓少强、李方、徐彬斌。",
+      "desc": "101 计划代数学系列第三册。检索“101计划 代数学”可按册次对照同系列教材。",
       "pages": 261,
       "size": "80.5 MB",
       "year": 2025,
@@ -12498,7 +13185,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "代数学"
+        "代数学",
+        "教材"
       ],
       "searchTitles": [
         "101计划 代数学（三）",
@@ -12528,7 +13216,8 @@
       },
       "subcats": [
         "algebra"
-      ]
+      ],
+      "subcat": "algebra"
     },
     {
       "id": "p101-008",
@@ -12536,7 +13225,7 @@
       "author": "冯荣权、邓少强、李方、徐彬斌",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：代数学（四）。作者：冯荣权、邓少强、李方、徐彬斌。",
+      "desc": "101 计划代数学系列第四册。检索“101计划 代数学”可按册次对照同系列教材。",
       "pages": 256,
       "size": "87.4 MB",
       "year": 2025,
@@ -12545,7 +13234,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "代数学"
+        "代数学",
+        "教材"
       ],
       "searchTitles": [
         "101计划 代数学（四）",
@@ -12575,7 +13265,8 @@
       },
       "subcats": [
         "algebra"
-      ]
+      ],
+      "subcat": "algebra"
     },
     {
       "id": "p101-009",
@@ -12583,7 +13274,7 @@
       "author": "邓少强、李方、冯荣权、常亮",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：代数学（五）。作者：邓少强、李方、冯荣权、常亮。",
+      "desc": "101 计划代数学系列第五册。检索“101计划 代数学”可按册次对照同系列教材。",
       "pages": 190,
       "size": "89.7 MB",
       "year": 2025,
@@ -12592,7 +13283,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "代数学"
+        "代数学",
+        "教材"
       ],
       "searchTitles": [
         "101计划 代数学（五）",
@@ -12622,7 +13314,8 @@
       },
       "subcats": [
         "algebra"
-      ]
+      ],
+      "subcat": "algebra"
     },
     {
       "id": "p101-010",
@@ -12630,7 +13323,7 @@
       "author": "程伟、吕勇、尹会成",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：实变函数。作者：程伟、吕勇、尹会成。",
+      "desc": "101 计划核心教材。用特征函数把集合问题转成积分问题，再检查极限和积分能否交换。",
       "pages": 242,
       "size": "27.9 MB",
       "year": 2025,
@@ -12640,7 +13333,8 @@
         "101计划",
         "核心教材",
         "实分析",
-        "测度论"
+        "测度论",
+        "教材"
       ],
       "searchTitles": [
         "101计划 实变函数",
@@ -12670,7 +13364,8 @@
       },
       "subcats": [
         "analysis"
-      ]
+      ],
+      "subcat": "analysis"
     },
     {
       "id": "p101-012",
@@ -12678,7 +13373,7 @@
       "author": "黎俊彬、袁伟、张会春",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：微分几何。作者：黎俊彬、袁伟、张会春。",
+      "desc": "101 计划核心教材。在平面和球面上分别画出两点间的最短线，比较它们的弯曲方式。",
       "pages": 171,
       "size": "55.5 MB",
       "year": 2025,
@@ -12687,7 +13382,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "微分几何"
+        "微分几何",
+        "教材"
       ],
       "searchTitles": [
         "101计划 微分几何",
@@ -12717,7 +13413,8 @@
       },
       "subcats": [
         "geometry-topology"
-      ]
+      ],
+      "subcat": "geometry-topology"
     },
     {
       "id": "p101-013",
@@ -12725,7 +13422,7 @@
       "author": "雷震、王志强、华波波、曲鹏、黄耿耿",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：数学物理方程。作者：雷震、王志强、华波波、曲鹏、黄耿耿。",
+      "desc": "101 计划核心教材。比较波动方程、热方程和拉普拉斯方程中初值与边界条件的作用。",
       "pages": 175,
       "size": "20.6 MB",
       "year": 2025,
@@ -12735,7 +13432,8 @@
         "101计划",
         "核心教材",
         "偏微分方程",
-        "数学物理"
+        "数学物理",
+        "教材"
       ],
       "searchTitles": [
         "101计划 数学物理方程",
@@ -12775,7 +13473,7 @@
       "author": "王兆军、邹长亮、周永道、冯龙",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：数理统计。作者：王兆军、邹长亮、周永道、冯龙。",
+      "desc": "101 计划核心教材。比较不同估计量时，如何同时考虑偏差和方差？",
       "pages": 222,
       "size": "76.8 MB",
       "year": 2025,
@@ -12784,7 +13482,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数理统计"
+        "数理统计",
+        "教材"
       ],
       "searchTitles": [
         "101计划 数理统计",
@@ -12814,7 +13513,8 @@
       },
       "subcats": [
         "probability-statistics"
-      ]
+      ],
+      "subcat": "probability-statistics"
     },
     {
       "id": "ai-dls",
@@ -12822,7 +13522,7 @@
       "author": "斋藤康毅（著）；陆宇杰（译）",
       "cat": "computer-science",
       "catName": "计算机科学",
-      "desc": "“鱼书”中文版：只用微积分与线性代数即可读懂，不依赖框架，从感知机、反向传播一路手写到卷积网络；每段原理都配可运行代码与示意图，是深度学习零基础的第一本书。",
+      "desc": "中文版从感知机到反向传播与卷积网络，用 Python 逐步实现。建议先熟悉微积分和线性代数。常称“鱼书”。",
       "pages": 314,
       "size": "11.4 MB",
       "year": 2018,
@@ -12834,14 +13534,17 @@
         "零基础",
         "Python",
         "中文教材",
-        "从零实现"
+        "从零实现",
+        "教材",
+        "译本"
       ],
       "searchTitles": [
         "深度学习入门",
         "深度学习入门：基于Python的理论与实现",
         "鱼书",
         "Deep Learning from Scratch",
-        "斋藤康毅"
+        "斋藤康毅",
+        "深度学习入门 Python"
       ],
       "preview": {
         "images": [
@@ -12876,7 +13579,7 @@
       "author": "王凯、姚一隽、黄昭波",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：泛函分析。作者：王凯、姚一隽、黄昭波。",
+      "desc": "101 计划核心教材。用函数空间中的范数衡量近似误差，再看算子怎样放大这种误差。",
       "pages": 254,
       "size": "34.2 MB",
       "year": 2025,
@@ -12885,7 +13588,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "泛函分析"
+        "泛函分析",
+        "教材"
       ],
       "searchTitles": [
         "101计划 泛函分析",
@@ -12915,7 +13619,8 @@
       },
       "subcats": [
         "analysis"
-      ]
+      ],
+      "subcat": "analysis"
     },
     {
       "id": "p101-015",
@@ -12923,7 +13628,7 @@
       "author": "文再文、袁亚湘",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：最优化方法与理论。作者：文再文、袁亚湘。",
+      "desc": "101 计划核心教材。从无约束问题入手，再比较加入等式和不等式约束后的最优性条件。",
       "pages": 423,
       "size": "44.4 MB",
       "year": 2025,
@@ -12932,7 +13637,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "最优化"
+        "最优化",
+        "教材"
       ],
       "searchTitles": [
         "101计划 最优化方法与理论",
@@ -12962,7 +13668,8 @@
       },
       "subcats": [
         "applied-math"
-      ]
+      ],
+      "subcat": "applied-math"
     },
     {
       "id": "p101-016",
@@ -12970,7 +13677,7 @@
       "author": "雷逢春、杨志青、李风玲",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：基础拓扑学及应用。作者：雷逢春、杨志青、李风玲。",
+      "desc": "101 计划核心教材。用连续映射、紧性和连通性比较空间。可先练习区分开区间与闭区间。",
       "pages": 322,
       "size": "49.6 MB",
       "year": 2025,
@@ -12981,7 +13688,8 @@
         "核心教材",
         "拓扑学",
         "领军资料",
-        "几何与拓扑"
+        "几何与拓扑",
+        "教材"
       ],
       "searchTitles": [
         "101计划 基础拓扑学及应用",
@@ -13014,7 +13722,8 @@
       },
       "subcats": [
         "geometry-topology"
-      ]
+      ],
+      "subcat": "geometry-topology"
     },
     {
       "id": "p101-018",
@@ -13022,7 +13731,7 @@
       "author": "李增沪、张梅、何辉",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：概率论（下册）。作者：李增沪、张梅、何辉。",
+      "desc": "101 计划核心教材。与同一组作者编写的上册配套，可先复习随机变量与分布。",
       "pages": 246,
       "size": "73.4 MB",
       "year": 2025,
@@ -13031,7 +13740,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "概率论"
+        "概率论",
+        "教材"
       ],
       "searchTitles": [
         "101计划 概率论（下册）",
@@ -13061,7 +13771,8 @@
       },
       "subcats": [
         "probability-statistics"
-      ]
+      ],
+      "subcat": "probability-statistics"
     },
     {
       "id": "p101-019",
@@ -13069,7 +13780,7 @@
       "author": "方江学",
       "cat": "university-math",
       "catName": "大学数学",
-      "desc": "教育部基础学科系列“101计划”核心教材（数学领域）：数论基础。作者：方江学。",
+      "desc": "101 计划核心教材。从整除和同余关系切入。做题时先检查命题所需的互素条件。",
       "pages": 260,
       "size": "29.5 MB",
       "year": 2025,
@@ -13078,7 +13789,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "数论"
+        "数论",
+        "教材"
       ],
       "searchTitles": [
         "101计划 数论基础",
@@ -13108,7 +13820,8 @@
       },
       "subcats": [
         "algebra"
-      ]
+      ],
+      "subcat": "algebra"
     },
     {
       "id": "p101-020",
@@ -13125,12 +13838,15 @@
       "tags": [
         "101计划",
         "配套参考书",
-        "偏微分方程"
+        "偏微分方程",
+        "教材"
       ],
       "searchTitles": [
         "101计划 微分方程Ⅱ",
         "微分方程Ⅱ",
-        "P101-020_微分方程II.pdf"
+        "P101-020_微分方程II.pdf",
+        "978-7-301-08529-5",
+        "9787301085295"
       ],
       "preview": {
         "images": [
@@ -13155,7 +13871,8 @@
       },
       "subcats": [
         "analysis"
-      ]
+      ],
+      "subcat": "analysis"
     },
     {
       "id": "p101-101",
@@ -13163,7 +13880,7 @@
       "author": "张汉壮、纪文宇、王鑫、王磊、张涵",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：力学。作者：张汉壮、纪文宇、王鑫、王磊、张涵。",
+      "desc": "101 计划核心教材。可以匀速圆周运动为例，区分速度的大小与方向，再分析合力。",
       "pages": 426,
       "size": "58.3 MB",
       "year": 2025,
@@ -13173,7 +13890,8 @@
         "101计划",
         "核心教材",
         "普通物理",
-        "力学"
+        "力学",
+        "教材"
       ],
       "searchTitles": [
         "101计划 力学",
@@ -13218,13 +13936,16 @@
         "101计划",
         "普通物理",
         "力学",
-        "配套参考书"
+        "配套参考书",
+        "教材"
       ],
       "searchTitles": [
         "101计划 力学",
         "力学",
         "P101-102_力学.pdf",
-        "力学（郑永令等著）"
+        "力学（郑永令等著）",
+        "978-7-04-049771-7",
+        "9787040497717"
       ],
       "preview": {
         "images": [
@@ -13264,13 +13985,16 @@
         "101计划",
         "普通物理",
         "热学",
-        "配套参考书"
+        "配套参考书",
+        "教材"
       ],
       "searchTitles": [
         "101计划 热学",
         "热学",
         "P101-103_热学.pdf",
-        "热学（宋峰著）"
+        "热学（宋峰著）",
+        "978-7-03-075242-0",
+        "9787030752420"
       ],
       "preview": {
         "images": [
@@ -13314,13 +14038,16 @@
         "101计划",
         "普通物理",
         "热学",
-        "配套参考书"
+        "配套参考书",
+        "教材"
       ],
       "searchTitles": [
         "101计划 热学",
         "热学",
         "P101-104_热学.pdf",
-        "热学（刘玉鑫著）"
+        "热学（刘玉鑫著）",
+        "7-301-04590-5",
+        "7301045905"
       ],
       "preview": {
         "images": [
@@ -13361,12 +14088,15 @@
         "普通物理",
         "光学",
         "配套参考书",
-        "拔尖计划教材"
+        "拔尖计划教材",
+        "教材"
       ],
       "searchTitles": [
         "101计划 光学",
         "光学",
-        "P101-106_光学.pdf"
+        "P101-106_光学.pdf",
+        "978-7-04-062196-9",
+        "9787040621969"
       ],
       "preview": {
         "images": [
@@ -13400,7 +14130,8 @@
         "完整题解",
         "全书修订稿",
         "数据结构",
-        "算法竞赛"
+        "算法竞赛",
+        "讲义"
       ],
       "searchTitles": [
         "信息学竞赛讲义",
@@ -13457,7 +14188,8 @@
         "会计",
         "管理学",
         "完整题解",
-        "全书修订稿"
+        "全书修订稿",
+        "讲义"
       ],
       "searchTitles": [
         "心理金融管理经济",
@@ -13521,7 +14253,9 @@
         "配套参考书",
         "物理",
         "领军资料",
-        "电磁学与电动力学"
+        "电磁学与电动力学",
+        "教材",
+        "电动力学"
       ],
       "searchTitles": [
         "101计划 电磁学",
@@ -13530,7 +14264,9 @@
         "bd-324df6a8eeec",
         "电磁学与电动力学（上册，第2版）",
         "电磁学与电动力学_上册_第二版(胡友秋_程福臻_叶邦角_刘之景)(z-library.sk_1lib",
-        "电磁学与电动力学_上册_第二版(胡友秋_程福臻_叶邦角_刘之景)(z-library.sk_1lib.pdf"
+        "电磁学与电动力学_上册_第二版(胡友秋_程福臻_叶邦角_刘之景)(z-library.sk_1lib.pdf",
+        "978-7-03-041175-4",
+        "9787030411754"
       ],
       "preview": {
         "images": [
@@ -13570,12 +14306,15 @@
         "101计划",
         "核心教材",
         "普通物理",
-        "原子物理"
+        "原子物理",
+        "教材"
       ],
       "searchTitles": [
         "101计划 原子物理学",
         "原子物理学",
-        "P101-107_原子物理学.pdf"
+        "P101-107_原子物理学.pdf",
+        "978-7-04-062734-3",
+        "9787040627343"
       ],
       "preview": {
         "images": [
@@ -13605,7 +14344,7 @@
       "author": "曹庆宏、杨永宏",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：量子力学。作者：曹庆宏、杨永宏。",
+      "desc": "101 计划核心教材。比较态向量和测量结果，练习用内积计算概率。",
       "pages": 420,
       "size": "58.9 MB",
       "year": 2025,
@@ -13615,7 +14354,8 @@
         "101计划",
         "核心教材",
         "四大力学",
-        "量子力学"
+        "量子力学",
+        "教材"
       ],
       "searchTitles": [
         "101计划 量子力学",
@@ -13650,7 +14390,7 @@
       "author": "刘文彪、管靖",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：理论力学。作者：刘文彪、管靖。",
+      "desc": "101 计划核心教材。同一个约束系统用不同的广义坐标描述，运动方程会怎样改变？",
       "pages": 298,
       "size": "70.2 MB",
       "year": 2025,
@@ -13660,7 +14400,9 @@
         "101计划",
         "核心教材",
         "四大力学",
-        "理论力学"
+        "理论力学",
+        "教材",
+        "力学"
       ],
       "searchTitles": [
         "101计划 理论力学",
@@ -13695,7 +14437,7 @@
       "author": "郭硕鸿",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：电动力学。作者：郭硕鸿。",
+      "desc": "101 计划核心教材。从麦克斯韦方程组出发，比较静态场与时变场的条件。",
       "pages": 357,
       "size": "23.5 MB",
       "year": 2025,
@@ -13705,7 +14447,9 @@
         "101计划",
         "核心教材",
         "四大力学",
-        "电动力学"
+        "电动力学",
+        "教材",
+        "电磁学"
       ],
       "searchTitles": [
         "101计划 电动力学",
@@ -13740,7 +14484,7 @@
       "author": "薛德胜",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：固体物理学。作者：薛德胜。",
+      "desc": "101 计划核心教材。从晶格的周期性出发，理解空间对称性怎样简化物理问题。",
       "pages": 229,
       "size": "65.5 MB",
       "year": 2025,
@@ -13749,7 +14493,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "固体物理"
+        "固体物理",
+        "教材"
       ],
       "searchTitles": [
         "101计划 固体物理学",
@@ -13784,7 +14529,7 @@
       "author": "彭良友",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：计算物理学。作者：彭良友。",
+      "desc": "101 计划核心教材。用不同的步长计算同一条轨道，比较数值误差与运行时间。",
       "pages": 334,
       "size": "11.4 MB",
       "year": 2025,
@@ -13794,7 +14539,8 @@
         "101计划",
         "核心教材",
         "计算物理",
-        "数值方法"
+        "数值方法",
+        "教材"
       ],
       "searchTitles": [
         "101计划 计算物理学",
@@ -13837,7 +14583,7 @@
       "author": "张增明",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：大学物理实验（第一册）。作者：张增明。",
+      "desc": "101 计划大学物理实验第一册。预习时先列测量量、单位与仪器分辨率，记录数据后再估计不确定度。",
       "pages": 282,
       "size": "50.2 MB",
       "year": 2025,
@@ -13846,7 +14592,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "大学物理实验"
+        "大学物理实验",
+        "教材"
       ],
       "searchTitles": [
         "101计划 大学物理实验（第一册）",
@@ -13881,7 +14628,7 @@
       "author": "张增明",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：大学物理实验（第二册）。作者：张增明。",
+      "desc": "101 计划大学物理实验第二册。预习时先列测量量、单位与仪器分辨率，记录数据后再估计不确定度。",
       "pages": 234,
       "size": "41.4 MB",
       "year": 2025,
@@ -13890,7 +14637,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "大学物理实验"
+        "大学物理实验",
+        "教材"
       ],
       "searchTitles": [
         "101计划 大学物理实验（第二册）",
@@ -13925,7 +14673,7 @@
       "author": "张增明",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：大学物理实验（第三册）。作者：张增明。",
+      "desc": "101 计划大学物理实验第三册。预习时先列测量量、单位与仪器分辨率，记录数据后再估计不确定度。",
       "pages": 258,
       "size": "46.7 MB",
       "year": 2025,
@@ -13934,7 +14682,8 @@
       "tags": [
         "101计划",
         "核心教材",
-        "大学物理实验"
+        "大学物理实验",
+        "教材"
       ],
       "searchTitles": [
         "101计划 大学物理实验（第三册）",
@@ -13969,7 +14718,7 @@
       "author": "杨孔庆",
       "cat": "university-physics",
       "catName": "大学物理",
-      "desc": "教育部基础学科系列“101计划”核心教材（物理学领域）：数学物理方法。作者：杨孔庆。",
+      "desc": "101 计划核心教材。从分离变量法入手，观察边界条件怎样决定允许的解。",
       "pages": 415,
       "size": "55.5 MB",
       "year": 2025,
@@ -13979,7 +14728,8 @@
         "101计划",
         "核心教材",
         "数学物理",
-        "数学物理方法"
+        "数学物理方法",
+        "教材"
       ],
       "searchTitles": [
         "101计划 数学物理方法",
@@ -14040,7 +14790,9 @@
         "空间解析几何",
         "微分几何",
         "黄宣国",
-        "几何与拓扑"
+        "几何与拓扑",
+        "教材",
+        "点到平面的距离"
       ],
       "searchTitles": [
         "空间解析几何与微分几何(黄宣国).pdf",
@@ -14049,7 +14801,9 @@
         "黄宣国 空间解析几何 微分几何",
         "复旦大学出版社",
         "7-309-03628-X",
-        "黄宣国微分几何"
+        "黄宣国微分几何",
+        "点面距离",
+        "平面法向量"
       ],
       "ownerAccess": {
         "provider": "github-private",
@@ -14071,6 +14825,71 @@
         ],
         "pageCount": 10,
         "sourcePageCount": 434
+      }
+    },
+    {
+      "id": "bd-c9ca9940b9e8",
+      "title": "图论及其应用（第4版）",
+      "author": "徐俊明",
+      "cat": "university-math",
+      "catName": "大学数学",
+      "cats": [
+        "university-math"
+      ],
+      "subcat": "applied-math",
+      "subcats": [
+        "applied-math"
+      ],
+      "desc": "从树和平面图读到网络流、匹配与染色，再看图和群的联系。中国科学技术大学出版社。书签版便于整本阅读，分章版保留原扫描画质。",
+      "pages": 381,
+      "size": "12.5 MB",
+      "year": 2019,
+      "format": "PDF",
+      "bytes": 12528778,
+      "tags": [
+        "徐俊明",
+        "图论",
+        "离散数学",
+        "网络流",
+        "图的染色",
+        "教材",
+        "图论与组合",
+        "匹配",
+        "二分图",
+        "增广路"
+      ],
+      "searchTitles": [
+        "图论及其应用（第4版）徐俊明.pdf",
+        "图论及其应用 第四版",
+        "Graph Theory with Applications",
+        "978-7-312-04453-3",
+        "9787312044533",
+        "二分图匹配",
+        "最大匹配",
+        "匹配与网络流",
+        "图论及其应用 第4版",
+        "图论及其应用 第四版 徐俊明"
+      ],
+      "preview": {
+        "images": [
+          "previews/bd-c9ca9940b9e8/page-001.webp",
+          "previews/bd-c9ca9940b9e8/page-002.webp",
+          "previews/bd-c9ca9940b9e8/page-003.webp",
+          "previews/bd-c9ca9940b9e8/page-004.webp",
+          "previews/bd-c9ca9940b9e8/page-005.webp",
+          "previews/bd-c9ca9940b9e8/page-006.webp",
+          "previews/bd-c9ca9940b9e8/page-007.webp",
+          "previews/bd-c9ca9940b9e8/page-008.webp",
+          "previews/bd-c9ca9940b9e8/page-009.webp",
+          "previews/bd-c9ca9940b9e8/page-010.webp"
+        ],
+        "pageCount": 10,
+        "sourcePageCount": 381
+      },
+      "ownerAccess": {
+        "provider": "github-private",
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/f9fc0a0edbc66b9b99d197310fb4d414e0f5e705/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%BA%94%E7%94%A8%E6%95%B0%E5%AD%A6/%E5%9B%BE%E8%AE%BA/%E5%9B%BE%E8%AE%BA%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8%EF%BC%88%E7%AC%AC4%E7%89%88%EF%BC%89%E5%BE%90%E4%BF%8A%E6%98%8E/reader.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/f9fc0a0edbc66b9b99d197310fb4d414e0f5e705/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E5%BA%94%E7%94%A8%E6%95%B0%E5%AD%A6/%E5%9B%BE%E8%AE%BA/%E5%9B%BE%E8%AE%BA%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8%EF%BC%88%E7%AC%AC4%E7%89%88%EF%BC%89%E5%BE%90%E4%BF%8A%E6%98%8E/reader.pdf"
       }
     }
   ],
@@ -14202,7 +15021,13 @@
     "applied-math": "应用数学",
     "101计划核心教材": "101计划",
     "数学基础课": "数学核心基础课",
-    "Rudin": "Rudin 教材"
+    "Rudin": "Rudin 教材",
+    "金融量化": "量化金融",
+    "陶哲轩": "Tao",
+    "鲁丁": "Rudin 教材",
+    "曼昆经济学原理": "曼昆",
+    "芒克里斯": "Munkres 拓扑学",
+    "北师大": "北师大物理"
   },
   "tagGroups": [
     {
@@ -14274,12 +15099,29 @@
         "秋叶拓哉",
         "Pitman 数学研究笔记",
         "拔尖计划教材",
-        "徐俊明"
+        "徐俊明",
+        "吴昊",
+        "陈维桓",
+        "李文威",
+        "徐森林",
+        "于品",
+        "Elias M. Stein",
+        "OpenStax"
       ]
     },
     {
       "name": "用途与版本",
       "tags": [
+        "讲义",
+        "题集",
+        "试卷",
+        "论文",
+        "课件",
+        "工具书",
+        "指南",
+        "专著",
+        "资料汇编",
+        "教材",
         "同源资料合订",
         "高中数学讲义",
         "系统讲义",
@@ -14312,7 +15154,6 @@
         "英文原版",
         "中文教材",
         "第三版",
-        "工具书",
         "数学工具书",
         "随身带",
         "工程实践",
@@ -14343,8 +15184,1869 @@
         "大学物理实验",
         "三册合订",
         "配套参考书",
-        "论文集"
+        "论文集",
+        "译本",
+        "重排版"
       ]
     }
-  ]
+  ],
+  "collectionContents": {
+    "upload-737850270": [
+      {
+        "title": "高中数学讲义",
+        "start": 3,
+        "end": 286
+      },
+      {
+        "title": "高中数学竞赛培优教程（一试）",
+        "start": 287,
+        "end": 682
+      }
+    ],
+    "upload-739976186": [
+      {
+        "title": "初中卷 6 · 整除、同余与不定方程",
+        "start": 3,
+        "end": 130
+      },
+      {
+        "title": "初中卷 7 · 组合趣题",
+        "start": 131,
+        "end": 218
+      }
+    ],
+    "upload-735645291": [
+      {
+        "title": "第一次课题目",
+        "start": 3,
+        "end": 3
+      },
+      {
+        "title": "第七次课题目",
+        "start": 4,
+        "end": 4
+      },
+      {
+        "title": "第三次课题目",
+        "start": 5,
+        "end": 14
+      },
+      {
+        "title": "第二次课题目",
+        "start": 15,
+        "end": 15
+      },
+      {
+        "title": "第五次课题目",
+        "start": 16,
+        "end": 16
+      },
+      {
+        "title": "第六次课题目",
+        "start": 17,
+        "end": 17
+      },
+      {
+        "title": "第四次课题目",
+        "start": 18,
+        "end": 27
+      }
+    ],
+    "upload-735645128": [
+      {
+        "title": "SZX 级数",
+        "start": 4,
+        "end": 4
+      },
+      {
+        "title": "代数第一讲",
+        "start": 5,
+        "end": 31
+      },
+      {
+        "title": "代数第三讲",
+        "start": 32,
+        "end": 49
+      },
+      {
+        "title": "代数第四讲",
+        "start": 50,
+        "end": 66
+      },
+      {
+        "title": "代数第七讲",
+        "start": 67,
+        "end": 85
+      },
+      {
+        "title": "代数第八讲",
+        "start": 86,
+        "end": 104
+      },
+      {
+        "title": "代数第九讲",
+        "start": 105,
+        "end": 125
+      },
+      {
+        "title": "代数讲稿 2",
+        "start": 126,
+        "end": 146
+      },
+      {
+        "title": "微积分 II A9",
+        "start": 147,
+        "end": 170
+      },
+      {
+        "title": "群论第二讲",
+        "start": 171,
+        "end": 193
+      },
+      {
+        "title": "群论第三讲",
+        "start": 194,
+        "end": 216
+      },
+      {
+        "title": "群论讲稿 1",
+        "start": 217,
+        "end": 236
+      },
+      {
+        "title": "高等代数学习资料",
+        "start": 237,
+        "end": 319
+      },
+      {
+        "title": "线性代数讲义（第 1–6 讲）",
+        "start": 320,
+        "end": 401
+      },
+      {
+        "title": "线性代数讲义（第 3–4 讲，单独讲次版）",
+        "start": 402,
+        "end": 425
+      },
+      {
+        "title": "线性代数讲义（第 5–6 讲，单独讲次版）",
+        "start": 426,
+        "end": 450
+      },
+      {
+        "title": "内积空间讲义",
+        "start": 451,
+        "end": 458
+      },
+      {
+        "title": "零试专项 · 分析与代数",
+        "start": 459,
+        "end": 488
+      },
+      {
+        "title": "考前零试 · 几何与拓扑",
+        "start": 489,
+        "end": 493
+      },
+      {
+        "title": "考前零试 · 概率统计",
+        "start": 494,
+        "end": 499
+      },
+      {
+        "title": "零试专项 · 应用数学",
+        "start": 500,
+        "end": 528
+      },
+      {
+        "title": "2026 进阶九学 · 一试模拟 1",
+        "start": 529,
+        "end": 530
+      },
+      {
+        "title": "2026 进阶九学 · 一试模拟 2",
+        "start": 531,
+        "end": 532
+      },
+      {
+        "title": "2026 进阶九学 · 一试模拟 3",
+        "start": 533,
+        "end": 535
+      },
+      {
+        "title": "2026 进阶九学 · 一试模拟 4",
+        "start": 536,
+        "end": 537
+      },
+      {
+        "title": "2026 进阶九学 · 一试模拟 5",
+        "start": 538,
+        "end": 539
+      },
+      {
+        "title": "2026 进阶九学 · 一试模拟 6",
+        "start": 540,
+        "end": 542
+      },
+      {
+        "title": "2026 进阶九学 · 一试模拟 7",
+        "start": 543,
+        "end": 544
+      },
+      {
+        "title": "2026 暑期集训 · 模拟测试 1",
+        "start": 545,
+        "end": 546
+      },
+      {
+        "title": "2026 暑期集训 · 模拟测试 2",
+        "start": 547,
+        "end": 548
+      },
+      {
+        "title": "2026 暑期集训 · 模拟测试 3",
+        "start": 549,
+        "end": 550
+      },
+      {
+        "title": "2026 暑期集训 · 模拟测试 4",
+        "start": 551,
+        "end": 552
+      },
+      {
+        "title": "五一集训 · 一试模拟 1",
+        "start": 553,
+        "end": 554
+      },
+      {
+        "title": "五一集训 · 一试模拟 2",
+        "start": 555,
+        "end": 556
+      },
+      {
+        "title": "五一集训 · 一试模拟 3",
+        "start": 557,
+        "end": 558
+      },
+      {
+        "title": "2026 进阶九学 · 一试模拟 4 解析",
+        "start": 559,
+        "end": 567
+      },
+      {
+        "title": "2026 进阶九学 · 一试模拟 5 解析",
+        "start": 568,
+        "end": 578
+      },
+      {
+        "title": "2026 进阶九学 · 一试模拟 6 解析",
+        "start": 579,
+        "end": 586
+      },
+      {
+        "title": "2026 进阶九学 · 一试模拟 7 解析",
+        "start": 587,
+        "end": 596
+      },
+      {
+        "title": "2026 进阶九学 · 一试模拟 8 解析",
+        "start": 597,
+        "end": 605
+      },
+      {
+        "title": "2026 进阶九学 · 一试模拟 9 解析",
+        "start": 606,
+        "end": 614
+      },
+      {
+        "title": "一试模拟 1–2（解析版）",
+        "start": 615,
+        "end": 641
+      },
+      {
+        "title": "一试模拟 3 解析",
+        "start": 642,
+        "end": 652
+      },
+      {
+        "title": "九学三四答案",
+        "start": 653,
+        "end": 666
+      },
+      {
+        "title": "九学两次模拟答案",
+        "start": 667,
+        "end": 683
+      },
+      {
+        "title": "二试模拟 · 概率",
+        "start": 684,
+        "end": 685
+      },
+      {
+        "title": "二试讲义 · 概率",
+        "start": 686,
+        "end": 700
+      },
+      {
+        "title": "2026 进阶九学 · 零试模拟 3",
+        "start": 701,
+        "end": 703
+      },
+      {
+        "title": "2026 进阶九学 · 零试模拟 4",
+        "start": 704,
+        "end": 706
+      },
+      {
+        "title": "2026 进阶九学 · 零试模拟 6",
+        "start": 707,
+        "end": 709
+      },
+      {
+        "title": "2026 进阶九学 · 零试模拟 7",
+        "start": 710,
+        "end": 712
+      },
+      {
+        "title": "零试模拟 1–2（学生版）",
+        "start": 713,
+        "end": 720
+      },
+      {
+        "title": "零试模拟 14",
+        "start": 721,
+        "end": 722
+      },
+      {
+        "title": "2026 进阶九学 · 零试模拟 4 解析",
+        "start": 723,
+        "end": 737
+      },
+      {
+        "title": "2026 进阶九学 · 零试模拟 5 解析",
+        "start": 738,
+        "end": 749
+      },
+      {
+        "title": "2026 进阶九学 · 零试模拟 6 解析",
+        "start": 750,
+        "end": 756
+      },
+      {
+        "title": "2026 进阶九学 · 零试模拟 7 解析",
+        "start": 757,
+        "end": 770
+      },
+      {
+        "title": "2026 进阶九学 · 零试模拟 8 解析",
+        "start": 771,
+        "end": 783
+      },
+      {
+        "title": "2026 进阶九学 · 零试模拟 3 解析",
+        "start": 784,
+        "end": 795
+      },
+      {
+        "title": "零试模拟 1–2（解析版）",
+        "start": 796,
+        "end": 823
+      },
+      {
+        "title": "零试模拟 14 解析",
+        "start": 824,
+        "end": 833
+      },
+      {
+        "title": "九学零试模拟 9 解析",
+        "start": 834,
+        "end": 845
+      },
+      {
+        "title": "丘班数学讲义",
+        "start": 846,
+        "end": 988
+      },
+      {
+        "title": "九学代数手稿 · 高等代数与表示论",
+        "start": 989,
+        "end": 1007
+      },
+      {
+        "title": "九学代数手稿（7 月 24 日）",
+        "start": 1008,
+        "end": 1027
+      },
+      {
+        "title": "九学代数手稿（7 月 25 日）",
+        "start": 1028,
+        "end": 1047
+      },
+      {
+        "title": "九学代数手稿（7 月 26 日）",
+        "start": 1048,
+        "end": 1067
+      }
+    ],
+    "upload-735647630": [
+      {
+        "title": "251001 上午",
+        "start": 4,
+        "end": 9
+      },
+      {
+        "title": "251002 上午",
+        "start": 10,
+        "end": 15
+      },
+      {
+        "title": "251002 晚上",
+        "start": 16,
+        "end": 21
+      },
+      {
+        "title": "251003 下午",
+        "start": 22,
+        "end": 27
+      },
+      {
+        "title": "251004 上午",
+        "start": 28,
+        "end": 32
+      },
+      {
+        "title": "251004 晚上",
+        "start": 33,
+        "end": 37
+      },
+      {
+        "title": "251005 下午",
+        "start": 38,
+        "end": 43
+      },
+      {
+        "title": "251006 上午",
+        "start": 44,
+        "end": 48
+      },
+      {
+        "title": "251006 晚上",
+        "start": 49,
+        "end": 54
+      },
+      {
+        "title": "251007 下午",
+        "start": 55,
+        "end": 60
+      },
+      {
+        "title": "Problems from the Book",
+        "start": 61,
+        "end": 632
+      },
+      {
+        "title": "扫描件（目录第 12 项）",
+        "start": 633,
+        "end": 715
+      },
+      {
+        "title": "250711 上午",
+        "start": 716,
+        "end": 719
+      },
+      {
+        "title": "250711 下午",
+        "start": 720,
+        "end": 724
+      },
+      {
+        "title": "250712 上午",
+        "start": 725,
+        "end": 731
+      },
+      {
+        "title": "250712 下午",
+        "start": 732,
+        "end": 736
+      },
+      {
+        "title": "250713 上午",
+        "start": 737,
+        "end": 741
+      },
+      {
+        "title": "250713 下午",
+        "start": 742,
+        "end": 746
+      },
+      {
+        "title": "250714 上午",
+        "start": 747,
+        "end": 753
+      },
+      {
+        "title": "250714 下午",
+        "start": 754,
+        "end": 760
+      },
+      {
+        "title": "250715 上午",
+        "start": 761,
+        "end": 763
+      },
+      {
+        "title": "250715 下午",
+        "start": 764,
+        "end": 768
+      },
+      {
+        "title": "250716 上午",
+        "start": 769,
+        "end": 774
+      },
+      {
+        "title": "250716 下午",
+        "start": 775,
+        "end": 780
+      },
+      {
+        "title": "250717 上午",
+        "start": 781,
+        "end": 785
+      },
+      {
+        "title": "250717 下午",
+        "start": 786,
+        "end": 790
+      },
+      {
+        "title": "250718 上午",
+        "start": 791,
+        "end": 793
+      },
+      {
+        "title": "250718 下午",
+        "start": 794,
+        "end": 797
+      },
+      {
+        "title": "250402 晚上",
+        "start": 798,
+        "end": 805
+      },
+      {
+        "title": "250403 下午",
+        "start": 806,
+        "end": 812
+      },
+      {
+        "title": "250404 上午",
+        "start": 813,
+        "end": 820
+      },
+      {
+        "title": "250404 晚上",
+        "start": 821,
+        "end": 828
+      },
+      {
+        "title": "250405 下午",
+        "start": 829,
+        "end": 836
+      },
+      {
+        "title": "250406 上午",
+        "start": 837,
+        "end": 844
+      },
+      {
+        "title": "2026 年 5 月新领军一试模拟题 1–5",
+        "start": 845,
+        "end": 851
+      },
+      {
+        "title": "2026 年 5 月新领军一试模拟题 1–5 答案",
+        "start": 852,
+        "end": 898
+      },
+      {
+        "title": "7 月 13 日上午",
+        "start": 899,
+        "end": 912
+      },
+      {
+        "title": "7 月 13 日下午",
+        "start": 913,
+        "end": 924
+      },
+      {
+        "title": "7 月 14 日上午",
+        "start": 925,
+        "end": 934
+      },
+      {
+        "title": "7 月 14 日下午",
+        "start": 935,
+        "end": 945
+      },
+      {
+        "title": "7 月 15 日上午",
+        "start": 946,
+        "end": 955
+      },
+      {
+        "title": "7 月 15 日下午",
+        "start": 956,
+        "end": 965
+      },
+      {
+        "title": "7 月 15 日下午手稿（第 1–4 页 LaTeX 誊录）",
+        "start": 966,
+        "end": 969
+      },
+      {
+        "title": "7 月 15 日下午补发页",
+        "start": 970,
+        "end": 970
+      },
+      {
+        "title": "7 月 15 日下午补发页（LaTeX 誊录）",
+        "start": 971,
+        "end": 971
+      },
+      {
+        "title": "7 月 16 日上午",
+        "start": 972,
+        "end": 982
+      },
+      {
+        "title": "7 月 16 日下午",
+        "start": 983,
+        "end": 991
+      },
+      {
+        "title": "7 月 17 日上午",
+        "start": 992,
+        "end": 1002
+      },
+      {
+        "title": "7 月 17 日下午",
+        "start": 1003,
+        "end": 1013
+      },
+      {
+        "title": "7 月 18 日上午",
+        "start": 1014,
+        "end": 1029
+      },
+      {
+        "title": "7 月 18 日下午",
+        "start": 1030,
+        "end": 1046
+      },
+      {
+        "title": "7 月 19 日全天手稿",
+        "start": 1047,
+        "end": 1077
+      },
+      {
+        "title": "7 月 20 日上午",
+        "start": 1078,
+        "end": 1086
+      },
+      {
+        "title": "7 月 20 日下午",
+        "start": 1087,
+        "end": 1100
+      },
+      {
+        "title": "7 月 21 日上午",
+        "start": 1101,
+        "end": 1109
+      },
+      {
+        "title": "7 月 21 日下午手稿",
+        "start": 1110,
+        "end": 1121
+      },
+      {
+        "title": "数学模拟题 1",
+        "start": 1122,
+        "end": 1138
+      },
+      {
+        "title": "Finite Field Polynomials",
+        "start": 1139,
+        "end": 1157
+      },
+      {
+        "title": "Gronwall 不等式及应用",
+        "start": 1158,
+        "end": 1178
+      },
+      {
+        "title": "TACA 一试讲义",
+        "start": 1179,
+        "end": 1211
+      },
+      {
+        "title": "一维自治 ODE 的长时间估计",
+        "start": 1212,
+        "end": 1215
+      },
+      {
+        "title": "暑假丘班讲义",
+        "start": 1216,
+        "end": 1222
+      },
+      {
+        "title": "非负矩阵",
+        "start": 1223,
+        "end": 1241
+      },
+      {
+        "title": "清北学堂数学模拟题 1 答案",
+        "start": 1242,
+        "end": 1330
+      }
+    ],
+    "upload-735644213": [
+      {
+        "title": "Creative Problem Solving · Homework 1",
+        "start": 4,
+        "end": 10
+      },
+      {
+        "title": "Creative Problem Solving · Homework 2",
+        "start": 11,
+        "end": 17
+      },
+      {
+        "title": "Creative Problem Solving · Homework 3",
+        "start": 18,
+        "end": 31
+      },
+      {
+        "title": "Creative Problem Solving · Homework 4",
+        "start": 32,
+        "end": 52
+      },
+      {
+        "title": "第 1 周 · 初等代数 I",
+        "start": 53,
+        "end": 85
+      },
+      {
+        "title": "第 2 周 · 几何与三角 I",
+        "start": 86,
+        "end": 143
+      },
+      {
+        "title": "第 3 周 · 组合数学",
+        "start": 144,
+        "end": 171
+      },
+      {
+        "title": "第 5 周 · 概率论",
+        "start": 172,
+        "end": 203
+      },
+      {
+        "title": "第 7 周 · 数论 II",
+        "start": 204,
+        "end": 234
+      },
+      {
+        "title": "第 8 周 · 抽象代数",
+        "start": 235,
+        "end": 265
+      },
+      {
+        "title": "第 9 周 · 线性代数 I",
+        "start": 266,
+        "end": 307
+      },
+      {
+        "title": "第 10 周 · 线性代数 II",
+        "start": 308,
+        "end": 336
+      },
+      {
+        "title": "第 11 周 · 实分析 I",
+        "start": 337,
+        "end": 374
+      },
+      {
+        "title": "2023 Analysis",
+        "start": 375,
+        "end": 1096
+      },
+      {
+        "title": "2025 FA",
+        "start": 1097,
+        "end": 1570
+      },
+      {
+        "title": "hw01",
+        "start": 1571,
+        "end": 1572
+      },
+      {
+        "title": "hw02",
+        "start": 1573,
+        "end": 1574
+      },
+      {
+        "title": "hw03",
+        "start": 1575,
+        "end": 1576
+      },
+      {
+        "title": "hw04",
+        "start": 1577,
+        "end": 1578
+      },
+      {
+        "title": "hw05",
+        "start": 1579,
+        "end": 1579
+      },
+      {
+        "title": "hw06",
+        "start": 1580,
+        "end": 1581
+      },
+      {
+        "title": "hw07",
+        "start": 1582,
+        "end": 1582
+      },
+      {
+        "title": "hw08",
+        "start": 1583,
+        "end": 1583
+      },
+      {
+        "title": "hw09",
+        "start": 1584,
+        "end": 1584
+      },
+      {
+        "title": "hw10",
+        "start": 1585,
+        "end": 1586
+      },
+      {
+        "title": "Lecture 1",
+        "start": 1587,
+        "end": 1599
+      },
+      {
+        "title": "Lecture 2",
+        "start": 1600,
+        "end": 1611
+      },
+      {
+        "title": "Lecture 3",
+        "start": 1612,
+        "end": 1623
+      },
+      {
+        "title": "Lecture 4",
+        "start": 1624,
+        "end": 1637
+      },
+      {
+        "title": "Lecture 5",
+        "start": 1638,
+        "end": 1649
+      },
+      {
+        "title": "Lecture 6",
+        "start": 1650,
+        "end": 1662
+      },
+      {
+        "title": "Lecture 7",
+        "start": 1663,
+        "end": 1676
+      },
+      {
+        "title": "Lecture 8",
+        "start": 1677,
+        "end": 1689
+      },
+      {
+        "title": "Lecture 9",
+        "start": 1690,
+        "end": 1702
+      },
+      {
+        "title": "Lecture 10",
+        "start": 1703,
+        "end": 1715
+      },
+      {
+        "title": "Lecture 11",
+        "start": 1716,
+        "end": 1727
+      },
+      {
+        "title": "Lecture 12",
+        "start": 1728,
+        "end": 1740
+      },
+      {
+        "title": "Physics 0",
+        "start": 1741,
+        "end": 1901
+      },
+      {
+        "title": "预科物理",
+        "start": 1902,
+        "end": 1955
+      },
+      {
+        "title": "Putnam 课程补充 · 课程说明、数论与实分析",
+        "start": 1956,
+        "end": 2029
+      },
+      {
+        "title": "求真 Putnam 讲义 · 实分析 III（第 13 周）",
+        "start": 2030,
+        "end": 2099
+      },
+      {
+        "title": "求真拓扑学讲义（林剑峰）",
+        "start": 2100,
+        "end": 2241
+      }
+    ],
+    "upload-735648009": [
+      {
+        "title": "清疏最终版",
+        "start": 3,
+        "end": 1658
+      },
+      {
+        "title": "2024-2025竞赛班补充题库",
+        "start": 1659,
+        "end": 1720
+      },
+      {
+        "title": "2026-7杭州新领军一试讲义",
+        "start": 1721,
+        "end": 1804
+      },
+      {
+        "title": "2024-2025竞赛班讲义(数学类)下(留白版)",
+        "start": 1805,
+        "end": 1927
+      },
+      {
+        "title": "2024-2025竞赛班讲义(非数学类)下(留白版)",
+        "start": 1928,
+        "end": 2106
+      },
+      {
+        "title": "2025-2026竞赛班讲义(数学类)上(留白版)",
+        "start": 2107,
+        "end": 2233
+      },
+      {
+        "title": "2025-2026竞赛班讲义(非数学类)上(留白版)",
+        "start": 2234,
+        "end": 2404
+      },
+      {
+        "title": "2024-2025竞赛班讲义(数学类)下",
+        "start": 2405,
+        "end": 2635
+      },
+      {
+        "title": "2024-2025竞赛班讲义(非数学类)",
+        "start": 2636,
+        "end": 2866
+      },
+      {
+        "title": "2025-2026竞赛班讲义(数学类)上",
+        "start": 2867,
+        "end": 3082
+      },
+      {
+        "title": "2025-2026竞赛班讲义(非数学类)上",
+        "start": 3083,
+        "end": 3292
+      }
+    ],
+    "upload-735649405": [
+      {
+        "title": "微分几何（第二版）",
+        "start": 3,
+        "end": 455
+      },
+      {
+        "title": "微分几何例题详解和习题汇编",
+        "start": 456,
+        "end": 779
+      }
+    ],
+    "bd-7626873ad965": [
+      {
+        "title": "复变函数论（第五版）",
+        "start": 3,
+        "end": 277
+      },
+      {
+        "title": "复变函数论学习指导书（第 5 版）",
+        "start": 278,
+        "end": 621
+      }
+    ],
+    "bd-780d713ae23f": [
+      {
+        "title": "高等代数（丘维声）",
+        "start": 3,
+        "end": 602
+      },
+      {
+        "title": "解析几何（第三版）",
+        "start": 603,
+        "end": 1015
+      }
+    ],
+    "upload-735649640": [
+      {
+        "title": "代数学方法·卷一：基础架构",
+        "start": 3,
+        "end": 447
+      },
+      {
+        "title": "代数学方法·卷二：线性代数",
+        "start": 448,
+        "end": 1095
+      },
+      {
+        "title": "代数学讲义",
+        "start": 1096,
+        "end": 1804
+      }
+    ],
+    "upload-735649051": [
+      {
+        "title": "最优化理论讲义",
+        "start": 3,
+        "end": 71
+      },
+      {
+        "title": "零试积分专题（两册合印）",
+        "start": 72,
+        "end": 75
+      },
+      {
+        "title": "新领军计划概率自学讲义",
+        "start": 76,
+        "end": 179
+      },
+      {
+        "title": "清华数学领军备考",
+        "start": 180,
+        "end": 193
+      },
+      {
+        "title": "2026 年新领军零试模拟题（学生版）",
+        "start": 194,
+        "end": 227
+      },
+      {
+        "title": "2026 年新领军零试模拟题（教师版）",
+        "start": 228,
+        "end": 507
+      },
+      {
+        "title": "Curve Geometry R32",
+        "start": 508,
+        "end": 556
+      },
+      {
+        "title": "Statistics · Exercise Solutions",
+        "start": 557,
+        "end": 608
+      },
+      {
+        "title": "Statistics · Student",
+        "start": 609,
+        "end": 675
+      },
+      {
+        "title": "Statistics · Teacher JX28",
+        "start": 676,
+        "end": 816
+      },
+      {
+        "title": "Topology 16 · Student P07",
+        "start": 817,
+        "end": 820
+      },
+      {
+        "title": "Topology 16 · Teacher P07",
+        "start": 821,
+        "end": 835
+      },
+      {
+        "title": "Topology · National Day 5h R04",
+        "start": 836,
+        "end": 853
+      },
+      {
+        "title": "优化与数值线性代数讲义",
+        "start": 854,
+        "end": 901
+      },
+      {
+        "title": "几何与拓扑 20 小时自学讲义",
+        "start": 902,
+        "end": 954
+      },
+      {
+        "title": "女丘和一试训练题册",
+        "start": 955,
+        "end": 1176
+      },
+      {
+        "title": "女丘和一试训练题册参考解答",
+        "start": 1177,
+        "end": 1406
+      },
+      {
+        "title": "女丘数学模拟卷 2–5 参考解答",
+        "start": 1407,
+        "end": 1430
+      },
+      {
+        "title": "女丘数学模拟卷 2–5 试题",
+        "start": 1431,
+        "end": 1434
+      },
+      {
+        "title": "数值积分与数值微分（基础知识）",
+        "start": 1435,
+        "end": 1443
+      },
+      {
+        "title": "数值积分与数值微分（完整讲义）",
+        "start": 1444,
+        "end": 1469
+      },
+      {
+        "title": "新领军计划概率自学讲义习题答案 R59",
+        "start": 1470,
+        "end": 1534
+      },
+      {
+        "title": "新领军计划计算应用数学合订本 V25",
+        "start": 1535,
+        "end": 1672
+      },
+      {
+        "title": "新领军计划零试模拟 1–16 分类解答",
+        "start": 1673,
+        "end": 1885
+      },
+      {
+        "title": "新领军计划零试模拟 1–16 分类题册",
+        "start": 1886,
+        "end": 1929
+      },
+      {
+        "title": "清华数学领军备考 · 概率统计 69 题详解",
+        "start": 1930,
+        "end": 2007
+      },
+      {
+        "title": "线性方程组的直接解法与矩阵分解",
+        "start": 2008,
+        "end": 2017
+      },
+      {
+        "title": "计算应用数学专题训练（第一至八章，学生题册）",
+        "start": 2018,
+        "end": 2033
+      },
+      {
+        "title": "计算应用数学专题训练（第一至八章，完整解答）",
+        "start": 2034,
+        "end": 2143
+      },
+      {
+        "title": "零试积分中档专题（学生册）",
+        "start": 2144,
+        "end": 2189
+      },
+      {
+        "title": "零试积分中档专题（教师册）",
+        "start": 2190,
+        "end": 2282
+      },
+      {
+        "title": "零试积分提高专题（学生册）",
+        "start": 2283,
+        "end": 2308
+      },
+      {
+        "title": "零试积分提高专题（教师册）",
+        "start": 2309,
+        "end": 2362
+      }
+    ],
+    "upload-735644735": [
+      {
+        "title": "数学分析教程（上册，第 3 版）",
+        "start": 3,
+        "end": 518
+      },
+      {
+        "title": "数学分析教程（下册，第 3 版）",
+        "start": 519,
+        "end": 977
+      },
+      {
+        "title": "复变函数（LaTeX 重排）",
+        "start": 978,
+        "end": 1267
+      }
+    ],
+    "bd-267d789c5c6c": [
+      {
+        "title": "数学分析习题课讲义（上册）",
+        "start": 3,
+        "end": 444
+      },
+      {
+        "title": "数学分析习题课讲义（下册）",
+        "start": 445,
+        "end": 865
+      },
+      {
+        "title": "配套习题解答（学习者编写）",
+        "start": 866,
+        "end": 1536
+      }
+    ],
+    "upload-735651046": [
+      {
+        "title": "实变函数论",
+        "start": 3,
+        "end": 432
+      },
+      {
+        "title": "实变函数习题精选",
+        "start": 433,
+        "end": 930
+      }
+    ],
+    "upload-735644454": [
+      {
+        "title": "Galois 理论（2023）",
+        "start": 3,
+        "end": 175
+      },
+      {
+        "title": "数学分析之课程讲义",
+        "start": 176,
+        "end": 1176
+      }
+    ],
+    "upload-737626449": [
+      {
+        "title": "GTM 27 · General Topology",
+        "start": 3,
+        "end": 320
+      },
+      {
+        "title": "GTM 30 · Lectures in Abstract Algebra I · Basic Concepts",
+        "start": 321,
+        "end": 560
+      },
+      {
+        "title": "GTM 31 · Lectures in Abstract Algebra II · Linear Algebra",
+        "start": 561,
+        "end": 851
+      },
+      {
+        "title": "GTM 32 · Lectures in Abstract Algebra III · Theory of Fields",
+        "start": 852,
+        "end": 1185
+      },
+      {
+        "title": "GTM 40 · Denumerable Markov Chains",
+        "start": 1186,
+        "end": 1680
+      },
+      {
+        "title": "GTM 42 · Linear Representations of Finite Groups",
+        "start": 1681,
+        "end": 1858
+      },
+      {
+        "title": "GTM 45 · Probability Theory（Loève，第 3 版）",
+        "start": 1859,
+        "end": 2570
+      },
+      {
+        "title": "GTM 46 · Probability Theory II",
+        "start": 2571,
+        "end": 2996
+      },
+      {
+        "title": "GTM 47 · Geometric Topology in Dimensions 2 and 3",
+        "start": 2997,
+        "end": 3268
+      },
+      {
+        "title": "GTM 51 · A Course in Differential Geometry",
+        "start": 3269,
+        "end": 3456
+      },
+      {
+        "title": "GTM 73 · Algebra（Hungerford）",
+        "start": 3457,
+        "end": 3979
+      },
+      {
+        "title": "GTM 82 · Differential Forms in Algebraic Topology",
+        "start": 3980,
+        "end": 4321
+      },
+      {
+        "title": "GTM 95 · Probability（Shiryaev，第 2 版）",
+        "start": 4322,
+        "end": 4957
+      },
+      {
+        "title": "GTM 96 · A Course in Functional Analysis（Conway）",
+        "start": 4958,
+        "end": 5376
+      },
+      {
+        "title": "GTM 110 · Algebraic Number Theory",
+        "start": 5377,
+        "end": 5725
+      },
+      {
+        "title": "GTM 115 · Differential Geometry · Manifolds, Curves, and Surfaces",
+        "start": 5726,
+        "end": 6212
+      },
+      {
+        "title": "GTM 139 · Topology and Geometry",
+        "start": 6213,
+        "end": 6788
+      },
+      {
+        "title": "GTM 153 · Algebraic Topology · A First Course",
+        "start": 6789,
+        "end": 7237
+      },
+      {
+        "title": "GTM 166 · Differential Geometry",
+        "start": 7238,
+        "end": 7457
+      },
+      {
+        "title": "GTM 169 · Matrix Analysis",
+        "start": 7458,
+        "end": 7814
+      },
+      {
+        "title": "GTM 176 · Riemannian Manifolds",
+        "start": 7815,
+        "end": 8046
+      },
+      {
+        "title": "GTM 181 · Numerical Analysis",
+        "start": 8047,
+        "end": 8386
+      },
+      {
+        "title": "GTM 191 · Fundamentals of Differential Geometry",
+        "start": 8387,
+        "end": 8939
+      },
+      {
+        "title": "GTM 202 · Introduction to Topological Manifolds",
+        "start": 8940,
+        "end": 9334
+      },
+      {
+        "title": "GTM 208 · Analysis for Applied Mathematics",
+        "start": 9335,
+        "end": 9794
+      },
+      {
+        "title": "GTM 211 · Algebra",
+        "start": 9795,
+        "end": 10717
+      },
+      {
+        "title": "GTM 218 · Introduction to Smooth Manifolds",
+        "start": 10718,
+        "end": 11440
+      },
+      {
+        "title": "GTM 222 · Lie Groups, Lie Algebras, and Representations",
+        "start": 11441,
+        "end": 11893
+      },
+      {
+        "title": "GTM 223 · Fourier Analysis and Its Applications",
+        "start": 11894,
+        "end": 12175
+      },
+      {
+        "title": "GTM 242 · Abstract Algebra",
+        "start": 12176,
+        "end": 12858
+      },
+      {
+        "title": "GTM 249 · Classical Fourier Analysis",
+        "start": 12859,
+        "end": 13505
+      },
+      {
+        "title": "GTM 256 · A Course in Commutative Algebra",
+        "start": 13506,
+        "end": 13753
+      },
+      {
+        "title": "GTM 275 · Differential Geometry · Connections, Curvature, and Characteristic Classes（第 1–6 章中文译稿）",
+        "start": 13754,
+        "end": 14235
+      },
+      {
+        "title": "GTM 281 · Intersection Homology and Perverse Sheaves",
+        "start": 14236,
+        "end": 14513
+      }
+    ],
+    "upload-735650000": [
+      {
+        "title": "Fourier Analysis · 傅里叶分析导论",
+        "start": 3,
+        "end": 328
+      },
+      {
+        "title": "Stein 四册配套解答",
+        "start": 329,
+        "end": 615
+      },
+      {
+        "title": "Complex Analysis · 复分析",
+        "start": 616,
+        "end": 1013
+      },
+      {
+        "title": "Real Analysis · 实分析",
+        "start": 1014,
+        "end": 1436
+      },
+      {
+        "title": "Functional Analysis · 泛函分析",
+        "start": 1437,
+        "end": 1656
+      }
+    ],
+    "upload-730978571": [
+      {
+        "title": "强基计划物理篇",
+        "start": 3,
+        "end": 100
+      },
+      {
+        "title": "2025 清北强基物理",
+        "start": 102,
+        "end": 164
+      }
+    ],
+    "upload-735639528": [
+      {
+        "title": "高中物理课内总结",
+        "start": 3,
+        "end": 2179
+      },
+      {
+        "title": "深中大物资料讲义",
+        "start": 2180,
+        "end": 4784
+      }
+    ],
+    "upload-735648029": [
+      {
+        "title": "理论力学课件 1_00",
+        "start": 3,
+        "end": 24
+      },
+      {
+        "title": "理论力学课件 1_01",
+        "start": 25,
+        "end": 49
+      },
+      {
+        "title": "理论力学课件 1_02",
+        "start": 50,
+        "end": 74
+      },
+      {
+        "title": "理论力学课件 1_03",
+        "start": 75,
+        "end": 94
+      },
+      {
+        "title": "理论力学课件 1_04",
+        "start": 95,
+        "end": 155
+      },
+      {
+        "title": "理论力学课件 1_05",
+        "start": 156,
+        "end": 206
+      },
+      {
+        "title": "理论力学课件 1_06",
+        "start": 207,
+        "end": 230
+      },
+      {
+        "title": "理论力学课件 1_07",
+        "start": 231,
+        "end": 286
+      },
+      {
+        "title": "理论力学课件 1_08",
+        "start": 287,
+        "end": 325
+      },
+      {
+        "title": "理论力学课件 1_09",
+        "start": 326,
+        "end": 362
+      }
+    ],
+    "upload-735648158": [
+      {
+        "title": "线性代数（2024 年 12 月版）",
+        "start": 3,
+        "end": 202
+      },
+      {
+        "title": "Algebraic Topology（2020）",
+        "start": 203,
+        "end": 356
+      },
+      {
+        "title": "Electromagnetism and Geometry",
+        "start": 357,
+        "end": 512
+      },
+      {
+        "title": "Quantum Mechanics and Geometry",
+        "start": 513,
+        "end": 758
+      }
+    ],
+    "upload-736097327": [
+      {
+        "title": "理论力学（刘川）",
+        "start": 3,
+        "end": 215
+      },
+      {
+        "title": "热力学与统计物理（刘川）",
+        "start": 216,
+        "end": 462
+      }
+    ],
+    "upload-735648625": [
+      {
+        "title": "概率论讲义（吴昊）",
+        "start": 3,
+        "end": 116
+      },
+      {
+        "title": "大学物理题库",
+        "start": 117,
+        "end": 769
+      }
+    ],
+    "upload-736097834": [
+      {
+        "title": "热力学与统计物理 1（修订 1.1）",
+        "start": 3,
+        "end": 16
+      },
+      {
+        "title": "热力学与统计物理 2",
+        "start": 17,
+        "end": 27
+      },
+      {
+        "title": "热力学与统计物理 3",
+        "start": 28,
+        "end": 39
+      },
+      {
+        "title": "热力学与统计物理 4",
+        "start": 40,
+        "end": 59
+      },
+      {
+        "title": "热力学与统计物理 5",
+        "start": 60,
+        "end": 86
+      },
+      {
+        "title": "热力学与统计物理 6（修订 1.1）",
+        "start": 87,
+        "end": 110
+      },
+      {
+        "title": "量子力学 1",
+        "start": 111,
+        "end": 138
+      },
+      {
+        "title": "量子力学 2",
+        "start": 139,
+        "end": 161
+      },
+      {
+        "title": "量子力学 3",
+        "start": 162,
+        "end": 189
+      },
+      {
+        "title": "专题讲义 S1 · 量纲分析与数量级估计",
+        "start": 190,
+        "end": 212
+      },
+      {
+        "title": "大物 1 · 质点运动学（26.1）",
+        "start": 213,
+        "end": 224
+      },
+      {
+        "title": "大物 2 · 质点动力学（26.1）",
+        "start": 225,
+        "end": 243
+      },
+      {
+        "title": "大物 3 · 刚体力学基础（26.1）",
+        "start": 244,
+        "end": 263
+      },
+      {
+        "title": "大物 4 · 电荷与电场（26.1）",
+        "start": 264,
+        "end": 297
+      },
+      {
+        "title": "大物 5 · 电流与磁场（26.1）",
+        "start": 298,
+        "end": 332
+      },
+      {
+        "title": "大物 6 · 电磁感应与麦克斯韦方程组（26.1）",
+        "start": 333,
+        "end": 362
+      },
+      {
+        "title": "松松饼的高考捞捞清单合集",
+        "start": 363,
+        "end": 428
+      },
+      {
+        "title": "历年丘赛统计与量子真题解合集（2026.3）",
+        "start": 429,
+        "end": 448
+      }
+    ],
+    "upload-735639440": [
+      {
+        "title": "Principles of Social Psychology",
+        "start": 3,
+        "end": 505
+      },
+      {
+        "title": "Research Methods in Psychology",
+        "start": 506,
+        "end": 826
+      }
+    ],
+    "upload-735637065": [
+      {
+        "title": "Principles of Macroeconomics 3e",
+        "start": 3,
+        "end": 637
+      },
+      {
+        "title": "Principles of Microeconomics 3e",
+        "start": 638,
+        "end": 1232
+      },
+      {
+        "title": "Principles of Finance 2e",
+        "start": 1233,
+        "end": 1861
+      },
+      {
+        "title": "Psychology 2e",
+        "start": 1862,
+        "end": 2616
+      }
+    ],
+    "upload-735637221": [
+      {
+        "title": "Principles of Economics 6e",
+        "start": 3,
+        "end": 892
+      },
+      {
+        "title": "Principles of Microeconomics 8e",
+        "start": 893,
+        "end": 1930
+      }
+    ],
+    "tengtengshe-review-notes": [
+      {
+        "title": "分析 2 复习资料",
+        "start": 3,
+        "end": 95
+      },
+      {
+        "title": "分析与 PDE 复习讲义",
+        "start": 96,
+        "end": 967
+      },
+      {
+        "title": "代数与数论考试复习讲义",
+        "start": 968,
+        "end": 1509
+      },
+      {
+        "title": "表示论复习讲义",
+        "start": 1510,
+        "end": 1611
+      },
+      {
+        "title": "概率论复习讲义",
+        "start": 1612,
+        "end": 1716
+      },
+      {
+        "title": "计算与应用数学复习讲义",
+        "start": 1717,
+        "end": 2529
+      }
+    ],
+    "optimization-theory-notes": [
+      {
+        "title": "优化理论 · 线性规划与无约束优化",
+        "start": 3,
+        "end": 32
+      },
+      {
+        "title": "优化理论 · 罚函数与乘子法",
+        "start": 33,
+        "end": 48
+      }
+    ],
+    "collection-chenjixiu": [
+      {
+        "title": "数学分析（上册）",
+        "start": 3,
+        "end": 383
+      },
+      {
+        "title": "数学分析（下册）",
+        "start": 384,
+        "end": 825
+      }
+    ],
+    "collection-louhongwei": [
+      {
+        "title": "数学分析（上册）",
+        "start": 3,
+        "end": 379
+      },
+      {
+        "title": "数学分析（下册）",
+        "start": 380,
+        "end": 792
+      }
+    ],
+    "collection-xieqihong": [
+      {
+        "title": "高等代数学（第四版）",
+        "start": 3,
+        "end": 494
+      },
+      {
+        "title": "高等代数（第四版配套学习用书）",
+        "start": 495,
+        "end": 1133
+      }
+    ],
+    "collection-cmc-series": [
+      {
+        "title": "全国大学生数学竞赛参赛指南",
+        "start": 3,
+        "end": 384
+      },
+      {
+        "title": "数学竞赛解析教程（非数学专业类）上册",
+        "start": 385,
+        "end": 667
+      },
+      {
+        "title": "数学竞赛解析教程（非数学专业类）下册",
+        "start": 668,
+        "end": 983
+      },
+      {
+        "title": "数学竞赛解析教程（数学专业类）数学分析上册",
+        "start": 984,
+        "end": 1392
+      },
+      {
+        "title": "数学竞赛解析教程（数学专业类）下册",
+        "start": 1393,
+        "end": 1717
+      }
+    ],
+    "collection-cheng-jiafu": [
+      {
+        "title": "中学奥林匹克竞赛物理教程·力学篇（第 2 版）",
+        "start": 3,
+        "end": 547
+      },
+      {
+        "title": "中学奥林匹克竞赛物理教程·电磁学篇（第 2 版）",
+        "start": 548,
+        "end": 1176
+      }
+    ],
+    "noi-resource-handouts": [
+      {
+        "title": "CSP-S 与 NOIP 备赛讲义、课程和教材入口",
+        "start": 1,
+        "end": 3
+      },
+      {
+        "title": "CSP-S 与 NOIP 资源链接及使用说明",
+        "start": 4,
+        "end": 7
+      }
+    ]
+  }
 }

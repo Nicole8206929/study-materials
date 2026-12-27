@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="235" viewBox="0 0 360 235" fill="none">
+  <style>
+    .ink{stroke:#234d45;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .pen{stroke-width:1.1}.hair{stroke-width:.8}
+    .twig{stroke:#235c50}.table{stroke:#558177}
+    .paper{fill:#fff4d9}.gold{fill:#e8a743}.leaf{fill:#39907c}
+    .grain{stroke:#af9265;stroke-width:.8}
+    @media (prefers-color-scheme:dark){
+      .twig{stroke:#93cfb0}.table{stroke:#b0d6b8}
+      .leaf{fill:#55af99}
+    }
+  </style>
+  <g class="ink">
+    <!-- Light pools across the desk. -->
+    <g stroke="none" fill="#458979">
+      <path opacity=".12" d="M20 193Q23 184 72 181L282 173Q332 172 332 181T274 196L162 205Q52 206 20 193Z"/>
+      <path opacity=".2" d="M36 188Q46 181 100 185L215 172Q254 174 227 183L168 203Q137 201 36 188ZM241 179Q279 168 314 179Q329 187 276 189Q244 188 241 179ZM181 215L302 193Q318 194 306 199L204 218Z"/>
+    </g>
+    <path class="table pen" d="M12 185h17m-4 8 28 1m-5 5 36 1m15 1 14 1m106-17 15 1m76-6h31m-19 6h10m-38 18 13-1m-141 14h17"/>
+    <!-- Two leafy stems. -->
+    <g class="twig">
+      <path d="M277 120Q265 77 247 56T219 25M270 106Q274 67 309 43M254 66Q241 55 220 59M243 51Q243 42 246 33M263 85Q251 78 238 80M279 77Q290 68 306 69M288 63Q290 53 286 40"/>
+      <path fill="#97c3a1" d="M227 38C212 38 201 28 201 13C220 16 225 25 227 38Z"/>
+      <path class="leaf" d="M224 59C209 45 190 48 181 56C194 65 212 70 224 59ZM244 42C235 27 253 15 254 13C258 22 257 37 244 42Z"/>
+      <path fill="#79b797" d="M244 80Q232 64 205 73C212 86 232 90 244 80ZM286 44C276 42 271 32 273 21C286 23 291 34 286 44Z"/>
+      <path class="leaf" d="M299 51C300 33 313 24 329 24C324 43 315 50 299 51ZM298 69Q317 56 335 74Q314 86 298 69Z"/>
+      <path fill="#abc9a0" d="M267 94Q280 81 299 92Q287 103 267 94Z"/>
+    </g>
+    <path class="pen" stroke="#295f53" d="M208 21Q222 32 226 37M245 41 251 24M213 75Q225 79 243 80M194 56Q205 58 221 59M277 27Q281 32 286 43M300 50 319 32M300 69 326 72M270 94 288 91"/>
+    <path stroke="#edebc3" class="hair" d="M198 56Q210 57 218 59M301 49 318 33M302 69 321 72M245 40 251 24"/>
+    <!-- A short, round glass bottle. -->
+    <path d="M257 108Q260 122 253 128C237 140 232 153 239 172Q246 188 277 186Q310 184 309 158Q309 142 290 128Q283 123 286 108Z" fill="#e1eee3"/>
+    <path d="M242 149Q259 143 283 147Q299 149 305 146Q315 182 276 183Q238 185 240 157Z" fill="#98cdbd" stroke="none"/>
+    <path d="M254 144C262 142 277 148 291 147Q298 147 303 145M241 148Q274 155 305 149" class="pen" stroke="#438579"/>
+    <path d="M270 107Q269 126 260 143L258 149 250 168M274 109Q275 130 282 149L287 166" stroke="#407c65"/>
+    <path d="M256 106Q254 101 260 101Q269 99 287 101Q292 102 289 109Q277 113 256 110Z" fill="#bcded0"/>
+    <path d="M256 103Q277 107 288 103M268 116Q279 118 285 115M289 132Q301 141 303 151M247 175Q256 182 275 181T299 175" class="pen" stroke="#488577"/>
+    <path d="M260 106h8m-6 9q1 12-7 18m-4 5q-6 4-7 15m0 6 1 5m23 13q19 2 28-6" stroke="#fffff4" stroke-width="3"/>
+    <path d="M298 157a2 2 0 1 0 .01 0M294 164a1.1 1.1 0 1 0 .01 0" stroke="#f4f7de" class="pen"/>
+    <!-- Green cloth binding and a warm page block. -->
+    <path d="M40 157L93 131L224 143Q228 143 225 147L173 175L40 161Z" fill="#408f7d"/>
+    <path d="M167 173L222 146Q218 158 222 171L168 199Z" class="paper"/>
+    <path class="grain" d="M172 177 215 154m-26 17 30-15m-41 26 19-10m-24 15 39-21m-32 21 39-20m-14-5 11-6m-45 38 27-14"/>
+    <path d="M42 184L168 196L223 169Q228 168 226 172L170 201L41 189Z" fill="#296a60"/>
+    <path d="M43 157Q28 156 31 176Q32 188 43 189L169 201Q160 185 172 171Q118 166 43 157Z" fill="#247466"/>
+    <path d="M40 161Q82 165 160 174M33 176Q35 184 40 184L164 197" stroke="#4f9988" class="pen"/>
+    <path d="M51 161Q43 173 50 187M56 162Q49 174 55 188M151 172Q143 182 150 196M156 173Q149 183 155 196" stroke="#efc57c"/>
+    <path d="M70 174 91 176m20 2 19 2m-29-9q-1 6-7 6 6 1 6 7 1-6 7-6-6-1-6-7Z" stroke="#e9c481" class="pen"/>
+    <!-- A slim, ochre volume, set down at a different angle. -->
+    <path d="M58 141L98 110L230 109L231 112L191 144L57 145Z" fill="#f7ca77"/>
+    <path d="M190 142L227 114Q226 123 228 131L189 161Z" fill="#f9ecd1"/>
+    <path class="grain" d="M193 145 224 120m-30 29 21-17m-23 24 34-28m-15 9 12-10"/>
+    <path d="M54 157L190 158L229 128Q233 128 231 132L191 163L57 163Z" fill="#c58239"/>
+    <path d="M61 140L194 140Q187 148 191 163Q140 164 60 163Q51 162 51 151Q51 141 61 140Z" class="gold"/>
+    <path d="M59 144Q113 143 187 144M62 159H178" stroke="#ffe0a3" class="pen"/>
+    <path d="M70 142Q65 149 68 161M177 142Q173 150 175 161" class="pen"/>
+    <path d="M88 147Q118 146 153 147L152 156Q119 157 87 156Z" class="paper pen"/>
+    <!-- A book of orbits. -->
+    <path d="M39 124L90 91L213 108L214 113L164 146L39 128Z" fill="#5a9884"/>
+    <path d="M38 105L164 122L209 94Q207 103 210 112L163 142L39 126Q33 119 38 105Z" class="paper"/>
+    <path d="M164 123Q157 130 163 142M52 110L103 116M116 118L157 124M41 119L71 123M89 124L140 132M123 133L158 138M164 127L191 109M179 122L206 103M171 132L205 111" class="grain"/>
+    <path d="M40 105Q27 102 30 118Q31 126 39 128L57 130L61 107Z" fill="#57a48e"/>
+    <path d="M35 110Q31 119 37 124M44 108Q39 117 44 126" class="pen" stroke="#c2e3c5"/>
+    <path d="M126 125Q116 130 115 140L112 160L122 155L129 162Q128 141 138 127Z" fill="#bd6347"/>
+    <path d="M120 142 117 153M126 132 123 136" class="pen" stroke="#e7a77d"/>
+    <path d="M34 103Q56 87 86 70Q132 76 211 87Q216 88 213 92L164 125Q73 112 34 107Z" fill="#599b86"/>
+    <path d="M33 103L84 69Q123 74 212 87L161 121Z" fill="#bfdbc2"/>
+    <path d="M33 103L84 69L101 71L49 105Z" fill="#5fa894" class="pen"/>
+    <path d="M60 103L102 75L200 89L158 116Z" class="pen" stroke="#628e78"/>
+    <g transform="matrix(1 .14 -.93 .62 130 95)" stroke="#387464">
+      <ellipse rx="31" ry="10" transform="rotate(-19)" class="pen"/>
+      <ellipse rx="26" ry="11.8" transform="rotate(29)" class="pen"/>
+      <circle r="8.5" fill="#f4cb72"/>
+      <circle cx="27" cy="-9" r="3" fill="#fff2cc" class="pen"/>
+      <circle cx="-19" cy="1" r="2" fill="#347b6c"/>
+    </g>
+    <!-- A sharpened pencil. -->
+    <g transform="translate(185 214) rotate(-10)">
+      <path d="M0 0L18-5H115Q121-5 121 0Q121 6 115 6H18Z" class="gold"/>
+      <path d="M0 0L18-5L21-2L17 1L21 3L18 6Z" fill="#fae0b7" class="pen"/>
+      <path d="M0 0L7-2L6 2Z" fill="#254641"/>
+      <path d="M21-2H101M22 3H99" class="pen" stroke="#b97930"/>
+      <path d="M32-3H84" class="hair" stroke="#fff2c9"/>
+      <path d="M110-5H116Q121-5 121 0Q121 6 116 6H110Z" fill="#db9477" class="pen"/>
+      <path d="M100-5H111V6H100Z" fill="#72ab99"/>
+      <path d="M103-5V6M107-5V6" class="hair"/>
+    </g>
+    <g stroke="#ce8b29" stroke-width="1.5">
+      <path d="M70 25Q70 38 81 39Q71 40 69 53Q68 41 58 40Q69 38 70 25ZM155 48Q155 55 162 56Q156 57 155 64Q154 57 148 56Q154 55 155 48Z" fill="#f4bd55"/>
+      <path d="M41 61v12m-6-6h12m275 45v11m-6-6h12"/>
+      <path stroke-dasharray="2 5" class="pen" d="M82 43Q100 58 120 42T160 32"/>
+      <circle cx="124" cy="39" r="2.6" class="gold"/>
+    </g>
+  </g>
+</svg>

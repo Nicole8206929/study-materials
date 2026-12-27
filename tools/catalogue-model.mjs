@@ -73,6 +73,7 @@ export function createCatalogueModel(data, studyEditions = new Map()) {
     return book => {
       const record = indexOf(book);
       if (record.title === phrase) return 10;
+      if (record.author === phrase) return 9.5;
       if (record.title.includes(phrase)) return 9;
       if (record.author.includes(phrase)) return 8;
       if (record.filenames.includes(phrase)) return 7;

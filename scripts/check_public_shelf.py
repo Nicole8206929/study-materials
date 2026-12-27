@@ -72,7 +72,7 @@ def validate():
     check_shelf_curation()
     data = json.loads((ROOT / 'books.json').read_text(encoding='utf-8'))
     assert data['access'] == 'public-preview-only'
-    assert 1 <= data['previewLimit'] <= 20
+    assert 1 <= data['previewLimit'] <= 10
     assert data['books']
     categories = data['categories']
     assert isinstance(categories, list) and categories

@@ -23,7 +23,7 @@ const bookBySearchTitle = text => {
     await context.route('**/upload-service.json',route=>route.fulfill({json:{version:1,ready:false}}));
     await context.route('**/shelf-curation.json',route=>route.fulfill({status:404}));
     const errors=[]; page.on('pageerror',e=>errors.push(e.message));
-    await page.goto('http://127.0.0.1:8765/');
+    await page.goto('http://127.0.0.1:8765/shelf.html');
     await page.waitForSelector('.book');
     assert.equal(await page.locator('input[type=password]').count(),0);
     await assertFirstPage(page, total);
@@ -222,7 +222,7 @@ const bookBySearchTitle = text => {
     assert.equal(await page.locator('#previewPages figcaption').innerText(), '书目题名卡');
     await page.locator('#previewClose').click();
     await page.unroute('**/books.json');
-    await page.goto('http://127.0.0.1:8765/');
+    await page.goto('http://127.0.0.1:8765/shelf.html');
     await page.locator('.owner-entry').click();
     assert(page.url().endsWith('/upload.html'));
     const upload = page.locator('#privateUpload');

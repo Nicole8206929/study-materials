@@ -50,6 +50,8 @@ const origin='http://127.0.0.1:8797',service='https://nicole-private-book-upload
      throw new Error('Unexpected service route '+url.pathname);
     });
     await page.goto(origin+'/upload.html',{waitUntil:'networkidle'});
+    // Let initial authentication complete before deliberately holding the reconnect response.
+    await page.locator("#githubLogin").waitFor({state:"visible"});
     await page.locator('#directFiles').setInputFiles({name:'手机原文件.pdf',mimeType:'application/pdf',buffer:Buffer.from('%PDF-1.7\nbook')});
     holdHealth=true;await page.evaluate(()=>window.dispatchEvent(new Event('online')));
     await page.locator('#githubLogin').click({timeout:5000});
