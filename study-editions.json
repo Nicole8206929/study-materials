@@ -1318,11 +1318,11 @@
     "p101-019": [
       {
         "title": "《数论基础》· 习题补解",
-        "scope": "前三章全部 91 道习题及小问，题解 28 页。第 2.22、2.25（2）、3.18 题附反例及修正条件。",
+        "scope": "前四章全部 122 道习题及小问，题解 37 页。第 2.22、2.25（2）、3.18、4.13、4.23 题附反例及条件说明。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-019_%E6%95%B0%E8%AE%BA%E5%9F%BA%E7%A1%80.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f70d33a380fc3c4edfdfc14ed4643a1e63ba96b2/latex-editions/2026-12-07-p101-019-number-theory-through-ch3/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f70d33a380fc3c4edfdfc14ed4643a1e63ba96b2/latex-editions/2026-12-07-p101-019-number-theory-through-ch3/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/10e3a5ed05c6355a556434027a119ca74b4c168c/latex-editions/2026-12-07-p101-019-number-theory-through-ch4/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/10e3a5ed05c6355a556434027a119ca74b4c168c/latex-editions/2026-12-07-p101-019-number-theory-through-ch4/answers.pdf"
       }
     ],
     "bd-27c9e8e282ec": [
