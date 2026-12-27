@@ -1266,13 +1266,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 8.4 节中文转译",
+        "title": "《动手学深度学习》· 前言至第 8.5 节中文转译",
         "sample": false,
-        "scope": "卷首、第 1–7 章及第 8.1–8.4 节。独立题解收录 242 道原题，其中 235 道有完整解答。七道题含部分解答，待补项见题解和逐题覆盖记录。 中文正文 194 页。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2972974ac7a664e9715585d55a2f1c809aa510ad/latex-editions/2026-12-07-d2l-modern-convolution-blocks/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2972974ac7a664e9715585d55a2f1c809aa510ad/latex-editions/2026-12-07-d2l-modern-convolution-blocks/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2972974ac7a664e9715585d55a2f1c809aa510ad/latex-editions/2026-12-07-d2l-modern-convolution-blocks/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2972974ac7a664e9715585d55a2f1c809aa510ad/latex-editions/2026-12-07-d2l-modern-convolution-blocks/original-and-edition.pdf"
+        "scope": "卷首、第 1–7 章及第 8.1–8.5 节。正文 200 页，独立题解 103 页。249 道原题中 242 道已完整解答，另 7 道部分解答。第 8.5 节附 LeNet 训练曲线与对照实验。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7ce0479dc43758f8baf4381503e08cfaaccc6a20/latex-editions/2026-12-27-d2l-batch-normalization/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7ce0479dc43758f8baf4381503e08cfaaccc6a20/latex-editions/2026-12-27-d2l-batch-normalization/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7ce0479dc43758f8baf4381503e08cfaaccc6a20/latex-editions/2026-12-27-d2l-batch-normalization/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7ce0479dc43758f8baf4381503e08cfaaccc6a20/latex-editions/2026-12-27-d2l-batch-normalization/original-and-edition.pdf"
       }
     ],
     "p101-015": [
