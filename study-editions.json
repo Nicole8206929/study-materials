@@ -1276,13 +1276,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 8 章中文转译",
+        "title": "《动手学深度学习》· 前言至第 9.1 节中文转译",
         "sample": false,
-        "scope": "卷首及第 1–8 章。正文 214 页，独立题解 110 页。263 道原题中 255 道完整解答，8 道部分解答。新增残差网络、稠密连接网络及卷积网络设计，附房价五折验证与结构对照实验。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/0bc5b7c39acee253468376a36a640844cfbb58b1/latex-editions/2026-12-27-d2l-chapter8/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/0bc5b7c39acee253468376a36a640844cfbb58b1/latex-editions/2026-12-27-d2l-chapter8/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/0bc5b7c39acee253468376a36a640844cfbb58b1/latex-editions/2026-12-27-d2l-chapter8/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/0bc5b7c39acee253468376a36a640844cfbb58b1/latex-editions/2026-12-27-d2l-chapter8/original-and-edition.pdf"
+        "scope": "卷首、第 1–8 章、第 9 章导言和第 9.1 节。正文 221 页，独立题解 112 页。267 道原题中 259 道完整解答，8 道部分解答。新增序列模型、递推预测及不同历史窗口的实测对照。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f45b3e422988f7e966ce9d645af57ca3f7b75b70/latex-editions/2026-12-27-d2l-sequences/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f45b3e422988f7e966ce9d645af57ca3f7b75b70/latex-editions/2026-12-27-d2l-sequences/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f45b3e422988f7e966ce9d645af57ca3f7b75b70/latex-editions/2026-12-27-d2l-sequences/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f45b3e422988f7e966ce9d645af57ca3f7b75b70/latex-editions/2026-12-27-d2l-sequences/original-and-edition.pdf"
       }
     ],
     "p101-015": [
