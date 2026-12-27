@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 15.6 节中文转译",
+        "title": "《动手学深度学习》· 前言至第 15 章中文转译",
         "sample": false,
-        "scope": "卷首及第 1–14 章，第 15 章至子词嵌入。正文 537 页，独立题解 232 页。489 道原题中 465 道完整解答，24 道部分解答。含 PTB 语料下采样计时、词向量近邻和动态负采样实测。早期章节部分全量实验仍待核。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/446e88de9261f0fcb1e5df5e7c75ca76761e68ba/latex-editions/2026-12-27-d2l-word2vec/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/446e88de9261f0fcb1e5df5e7c75ca76761e68ba/latex-editions/2026-12-27-d2l-word2vec/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/446e88de9261f0fcb1e5df5e7c75ca76761e68ba/latex-editions/2026-12-27-d2l-word2vec/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/446e88de9261f0fcb1e5df5e7c75ca76761e68ba/latex-editions/2026-12-27-d2l-word2vec/original-and-edition.pdf"
+        "scope": "卷首及第 1–15 章，至 BERT 预训练。正文 556 页，独立题解 237 页。497 道原题中 473 道完整解答，24 道部分解答。含 fastText 全词表检索、WikiText-2 分句及 BERT 内存实测。早期章节部分全量实验仍待核。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/394e60c5e0e2e723fe1d93462e471701353578b9/latex-editions/2026-12-27-d2l-bert/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/394e60c5e0e2e723fe1d93462e471701353578b9/latex-editions/2026-12-27-d2l-bert/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/394e60c5e0e2e723fe1d93462e471701353578b9/latex-editions/2026-12-27-d2l-bert/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/394e60c5e0e2e723fe1d93462e471701353578b9/latex-editions/2026-12-27-d2l-bert/original-and-edition.pdf"
       }
     ],
     "p101-015": [
