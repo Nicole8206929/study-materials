@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至附录 A.2 中文转译",
+        "title": "《动手学深度学习》· 前言至附录 A.7 中文转译",
         "sample": false,
-        "scope": "卷首、第 1–21 章及附录 A.1–A.2，至特征分解。正文 694 页，独立题解 276 页。564 道原题中 529 道完整解答，35 道部分解答。含线性代数、特征分解题解及数值核对。后续附录和早先章节部分实验仍待补。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/07b959468d0d6351db874af78075f3728a45788f/latex-editions/2026-12-27-d2l-math-linear/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/07b959468d0d6351db874af78075f3728a45788f/latex-editions/2026-12-27-d2l-math-linear/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/07b959468d0d6351db874af78075f3728a45788f/latex-editions/2026-12-27-d2l-math-linear/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/07b959468d0d6351db874af78075f3728a45788f/latex-editions/2026-12-27-d2l-math-linear/original-and-edition.pdf"
+        "scope": "卷首、第 1–21 章及附录 A.1–A.7，至极大似然。正文 742 页，独立题解 283 页。583 道原题中 548 道完整解答，35 道部分解答。含微积分、随机变量及极大似然题解与数值核对。后续附录和早先章节部分实验仍待补。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/78f1f78de932f17281c497afa7540e0bee32b2f9/latex-editions/2026-12-27-d2l-math-calculus/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/78f1f78de932f17281c497afa7540e0bee32b2f9/latex-editions/2026-12-27-d2l-math-calculus/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/78f1f78de932f17281c497afa7540e0bee32b2f9/latex-editions/2026-12-27-d2l-math-calculus/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/78f1f78de932f17281c497afa7540e0bee32b2f9/latex-editions/2026-12-27-d2l-math-calculus/original-and-edition.pdf"
       }
     ],
     "p101-015": [
