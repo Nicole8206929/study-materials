@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 21 章中文转译",
+        "title": "《动手学深度学习》· 前言至附录 A.2 中文转译",
         "sample": false,
-        "scope": "卷首及第 1–21 章，至推荐系统概览。正文 673 页，独立题解 272 页。554 道原题中 519 道完整解答，35 道部分解答。含 Fashion-MNIST 生成对抗实验与按类对照。附录尚未纳入，前面章节部分实验仍待补。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9e595b332af54f8f0f6902a75d2c484d9b7be481/latex-editions/2026-12-27-d2l-gan-recs/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9e595b332af54f8f0f6902a75d2c484d9b7be481/latex-editions/2026-12-27-d2l-gan-recs/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9e595b332af54f8f0f6902a75d2c484d9b7be481/latex-editions/2026-12-27-d2l-gan-recs/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9e595b332af54f8f0f6902a75d2c484d9b7be481/latex-editions/2026-12-27-d2l-gan-recs/original-and-edition.pdf"
+        "scope": "卷首、第 1–21 章及附录 A.1–A.2，至特征分解。正文 694 页，独立题解 276 页。564 道原题中 529 道完整解答，35 道部分解答。含线性代数、特征分解题解及数值核对。后续附录和早先章节部分实验仍待补。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/07b959468d0d6351db874af78075f3728a45788f/latex-editions/2026-12-27-d2l-math-linear/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/07b959468d0d6351db874af78075f3728a45788f/latex-editions/2026-12-27-d2l-math-linear/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/07b959468d0d6351db874af78075f3728a45788f/latex-editions/2026-12-27-d2l-math-linear/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/07b959468d0d6351db874af78075f3728a45788f/latex-editions/2026-12-27-d2l-math-linear/original-and-edition.pdf"
       }
     ],
     "p101-015": [
