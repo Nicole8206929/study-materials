@@ -1209,14 +1209,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《力学篇》第 2 版 · 中文连续版及 5.6 全部例题详解",
-        "scope": "正文 140 页，独立题解 131 页，合订 685 页。5.6 例题 5-1 至 5-13，11 组原图，逐问复核随题解答。续接章末习题 5。",
+        "title": "程稼夫《力学篇》第 2 版 · 中文连续版及章末习题 5-1 至 5-53",
+        "scope": "正文 151 页，独立题解 156 页，合订 696 页。第 5 章章末习题 5-1 至 5-53，32 幅题图及 5-48 选答图。核 51 条同版选答，另补两道证明。续接第 6 章。前章课内缺项仍保留。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/81c133583675bab2ecb76e762352f3a744f1f2d0/latex-editions/2026-12-27-cheng-mechanics-through-examples-5-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/81c133583675bab2ecb76e762352f3a744f1f2d0/latex-editions/2026-12-27-cheng-mechanics-through-examples-5-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/81c133583675bab2ecb76e762352f3a744f1f2d0/latex-editions/2026-12-27-cheng-mechanics-through-examples-5-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/81c133583675bab2ecb76e762352f3a744f1f2d0/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/81c133583675bab2ecb76e762352f3a744f1f2d0/latex-editions/2026-12-27-cheng-mechanics-through-examples-5-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d27dbcade7fa4ea95182b44e33aba7438e570cd4/latex-editions/2026-12-27-cheng-mechanics-through-chapter-5-problems-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d27dbcade7fa4ea95182b44e33aba7438e570cd4/latex-editions/2026-12-27-cheng-mechanics-through-chapter-5-problems-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d27dbcade7fa4ea95182b44e33aba7438e570cd4/latex-editions/2026-12-27-cheng-mechanics-through-chapter-5-problems-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/d27dbcade7fa4ea95182b44e33aba7438e570cd4/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d27dbcade7fa4ea95182b44e33aba7438e570cd4/latex-editions/2026-12-27-cheng-mechanics-through-chapter-5-problems-continuous/answers.pdf"
       }
     ],
     "upload-737626449": [
