@@ -1276,13 +1276,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 9.1 节中文转译",
+        "title": "《动手学深度学习》· 前言至第 9.2 节中文转译",
         "sample": false,
-        "scope": "卷首、第 1–8 章、第 9 章导言和第 9.1 节。正文 221 页，独立题解 112 页。267 道原题中 259 道完整解答，8 道部分解答。新增序列模型、递推预测及不同历史窗口的实测对照。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f45b3e422988f7e966ce9d645af57ca3f7b75b70/latex-editions/2026-12-27-d2l-sequences/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f45b3e422988f7e966ce9d645af57ca3f7b75b70/latex-editions/2026-12-27-d2l-sequences/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f45b3e422988f7e966ce9d645af57ca3f7b75b70/latex-editions/2026-12-27-d2l-sequences/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f45b3e422988f7e966ce9d645af57ca3f7b75b70/latex-editions/2026-12-27-d2l-sequences/original-and-edition.pdf"
+        "scope": "卷首、第 1–8 章及第 9.1–9.2 节。正文 226 页，独立题解 114 页。270 道原题中 262 道完整解答，8 道部分解答。含序列预测、词表构造与三份语料的齐普夫指数对照。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4497f2533b99789633cbf83cafb23c0f5efafdc4/latex-editions/2026-12-27-d2l-text-data/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4497f2533b99789633cbf83cafb23c0f5efafdc4/latex-editions/2026-12-27-d2l-text-data/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4497f2533b99789633cbf83cafb23c0f5efafdc4/latex-editions/2026-12-27-d2l-text-data/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4497f2533b99789633cbf83cafb23c0f5efafdc4/latex-editions/2026-12-27-d2l-text-data/original-and-edition.pdf"
       }
     ],
     "p101-015": [
