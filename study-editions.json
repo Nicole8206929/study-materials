@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 13 章中文转译",
+        "title": "《动手学深度学习》· 前言至第 14.6 节中文转译",
         "sample": false,
-        "scope": "卷首及第 1–13 章。正文 432 页，独立题解 198 页。433 道原题中 421 道完整解答，12 道部分解答。含 CPU 实测与多卡程序，GPU 实测待补。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cb2f16c7e1c7337a035f5a7b0579ad3b4f28d7fc/latex-editions/2026-12-27-d2l-systems/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cb2f16c7e1c7337a035f5a7b0579ad3b4f28d7fc/latex-editions/2026-12-27-d2l-systems/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cb2f16c7e1c7337a035f5a7b0579ad3b4f28d7fc/latex-editions/2026-12-27-d2l-systems/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cb2f16c7e1c7337a035f5a7b0579ad3b4f28d7fc/latex-editions/2026-12-27-d2l-systems/original-and-edition.pdf"
+        "scope": "卷首、第 1–13 章及第 14 章至目标检测数据集。正文 464 页，独立题解 208 页。452 道原题中 435 道完整解答，17 道部分解答。含图像增广和微调的子集实验，原规模复测待补。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a9ee32f971a1b9922be15b0b96ccae6b67c2120e/latex-editions/2026-12-27-d2l-transfer/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a9ee32f971a1b9922be15b0b96ccae6b67c2120e/latex-editions/2026-12-27-d2l-transfer/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a9ee32f971a1b9922be15b0b96ccae6b67c2120e/latex-editions/2026-12-27-d2l-transfer/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a9ee32f971a1b9922be15b0b96ccae6b67c2120e/latex-editions/2026-12-27-d2l-transfer/original-and-edition.pdf"
       }
     ],
     "p101-015": [
