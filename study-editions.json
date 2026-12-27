@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 10 章中文转译",
+        "title": "《动手学深度学习》· 前言至第 11.7 节中文转译",
         "sample": false,
-        "scope": "卷首、第 1–10 章。正文 277 页，独立题解 137 页。321 道原题中 313 道完整解答，8 道部分解答。含双向循环网络、英法机器翻译、编码器与解码器、束搜索及训练和解码实测。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1215c5278cc6fe3c5037438b1c282ad068d8d7f2/latex-editions/2026-12-27-d2l-chapter10/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1215c5278cc6fe3c5037438b1c282ad068d8d7f2/latex-editions/2026-12-27-d2l-chapter10/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1215c5278cc6fe3c5037438b1c282ad068d8d7f2/latex-editions/2026-12-27-d2l-chapter10/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1215c5278cc6fe3c5037438b1c282ad068d8d7f2/latex-editions/2026-12-27-d2l-chapter10/original-and-edition.pdf"
+        "scope": "卷首、第 1–10 章及第 11.1–11.7 节。正文 312 页，独立题解 150 页。344 道原题中 336 道完整解答，8 道部分解答。新增注意力机制、位置编码与 Transformer 架构，附多头权重图和英法翻译训练对照。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ddcbe6a9c65ea289447c3a825d3e8a3affc99def/latex-editions/2026-12-27-d2l-multihead/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ddcbe6a9c65ea289447c3a825d3e8a3affc99def/latex-editions/2026-12-27-d2l-multihead/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ddcbe6a9c65ea289447c3a825d3e8a3affc99def/latex-editions/2026-12-27-d2l-multihead/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ddcbe6a9c65ea289447c3a825d3e8a3affc99def/latex-editions/2026-12-27-d2l-multihead/original-and-edition.pdf"
       }
     ],
     "p101-015": [
