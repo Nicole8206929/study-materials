@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 14.6 节中文转译",
+        "title": "《动手学深度学习》· 前言至第 14.8 节中文转译",
         "sample": false,
-        "scope": "卷首、第 1–13 章及第 14 章至目标检测数据集。正文 464 页，独立题解 208 页。452 道原题中 435 道完整解答，17 道部分解答。含图像增广和微调的子集实验，原规模复测待补。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a9ee32f971a1b9922be15b0b96ccae6b67c2120e/latex-editions/2026-12-27-d2l-transfer/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a9ee32f971a1b9922be15b0b96ccae6b67c2120e/latex-editions/2026-12-27-d2l-transfer/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a9ee32f971a1b9922be15b0b96ccae6b67c2120e/latex-editions/2026-12-27-d2l-transfer/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a9ee32f971a1b9922be15b0b96ccae6b67c2120e/latex-editions/2026-12-27-d2l-transfer/original-and-edition.pdf"
+        "scope": "卷首、第 1–13 章及第 14 章至基于区域的卷积神经网络。正文 477 页，独立题解 213 页。456 道原题中 438 道完整解答，18 道部分解答。含单发多框检测的三组子集实测和感兴趣区域汇聚的代码复核，原规模实验待补。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/aec2ac4a757ae158f2db22d878c12289e16b55ae/latex-editions/2026-12-27-d2l-ssd/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/aec2ac4a757ae158f2db22d878c12289e16b55ae/latex-editions/2026-12-27-d2l-ssd/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/aec2ac4a757ae158f2db22d878c12289e16b55ae/latex-editions/2026-12-27-d2l-ssd/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/aec2ac4a757ae158f2db22d878c12289e16b55ae/latex-editions/2026-12-27-d2l-ssd/original-and-edition.pdf"
       }
     ],
     "p101-015": [
