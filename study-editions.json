@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 15 章中文转译",
+        "title": "《动手学深度学习》· 前言至第 16 章中文转译",
         "sample": false,
-        "scope": "卷首及第 1–15 章，至 BERT 预训练。正文 556 页，独立题解 237 页。497 道原题中 473 道完整解答，24 道部分解答。含 fastText 全词表检索、WikiText-2 分句及 BERT 内存实测。早期章节部分全量实验仍待核。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/394e60c5e0e2e723fe1d93462e471701353578b9/latex-editions/2026-12-27-d2l-bert/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/394e60c5e0e2e723fe1d93462e471701353578b9/latex-editions/2026-12-27-d2l-bert/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/394e60c5e0e2e723fe1d93462e471701353578b9/latex-editions/2026-12-27-d2l-bert/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/394e60c5e0e2e723fe1d93462e471701353578b9/latex-editions/2026-12-27-d2l-bert/original-and-edition.pdf"
+        "scope": "卷首及第 1–16 章，至自然语言推断中的 BERT 微调。正文 586 页，独立题解 247 页。515 道原题中 483 道完整解答，32 道部分解答。含 IMDb、SNLI 子集对照和 BERT 大模型试跑，部分全量实验仍待核。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c9617e1a2e038ef0e1380c878e765589281a85e4/latex-editions/2026-12-27-d2l-sentiment/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c9617e1a2e038ef0e1380c878e765589281a85e4/latex-editions/2026-12-27-d2l-sentiment/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c9617e1a2e038ef0e1380c878e765589281a85e4/latex-editions/2026-12-27-d2l-sentiment/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c9617e1a2e038ef0e1380c878e765589281a85e4/latex-editions/2026-12-27-d2l-sentiment/original-and-edition.pdf"
       }
     ],
     "p101-015": [
