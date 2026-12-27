@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 12.9 节中文转译",
+        "title": "《动手学深度学习》· 前言至第 12 章中文转译",
         "sample": false,
-        "scope": "卷首、第 1–11 章及第 12 章至 Adadelta。正文 382 页，独立题解 177 页。395 道原题中 387 道完整解答，8 道部分解答。第 12 章已译九节，44 题均有解答，含学习率调度与服饰图像分类实测。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/0b042e732d21f72fc583e28d2c61eb5df443efe8/latex-editions/2026-12-27-d2l-adadelta/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/0b042e732d21f72fc583e28d2c61eb5df443efe8/latex-editions/2026-12-27-d2l-adadelta/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/0b042e732d21f72fc583e28d2c61eb5df443efe8/latex-editions/2026-12-27-d2l-adadelta/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/0b042e732d21f72fc583e28d2c61eb5df443efe8/latex-editions/2026-12-27-d2l-adadelta/original-and-edition.pdf"
+        "scope": "卷首及第 1–12 章。正文 394 页，独立题解 182 页。404 道原题中 396 道完整解答，8 道部分解答。第 12 章 53 题均有解答，含 Adam 与 Yogi 收敛对照、学习率调度及完整 EMNIST ByClass 实测。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/af03e6384e5ca0c88f6ac8bab71db51b38679a29/latex-editions/2026-12-27-d2l-optimization/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/af03e6384e5ca0c88f6ac8bab71db51b38679a29/latex-editions/2026-12-27-d2l-optimization/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/af03e6384e5ca0c88f6ac8bab71db51b38679a29/latex-editions/2026-12-27-d2l-optimization/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/af03e6384e5ca0c88f6ac8bab71db51b38679a29/latex-editions/2026-12-27-d2l-optimization/original-and-edition.pdf"
       }
     ],
     "p101-015": [
