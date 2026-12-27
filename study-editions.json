@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 16 章中文转译",
+        "title": "《动手学深度学习》· 前言至第 17 章中文转译",
         "sample": false,
-        "scope": "卷首及第 1–16 章，至自然语言推断中的 BERT 微调。正文 586 页，独立题解 247 页。515 道原题中 483 道完整解答，32 道部分解答。含 IMDb、SNLI 子集对照和 BERT 大模型试跑，部分全量实验仍待核。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c9617e1a2e038ef0e1380c878e765589281a85e4/latex-editions/2026-12-27-d2l-sentiment/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c9617e1a2e038ef0e1380c878e765589281a85e4/latex-editions/2026-12-27-d2l-sentiment/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c9617e1a2e038ef0e1380c878e765589281a85e4/latex-editions/2026-12-27-d2l-sentiment/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c9617e1a2e038ef0e1380c878e765589281a85e4/latex-editions/2026-12-27-d2l-sentiment/original-and-edition.pdf"
+        "scope": "卷首及第 1–17 章，至强化学习。正文 600 页，独立题解 251 页。524 道原题中 492 道完整解答，32 道部分解答。含两种冰湖网格上的价值迭代和 Q 学习实测。前面章节部分全量实验仍待核。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/485b4d7d4ed2336cb88de053e34c4b2bbef8fc92/latex-editions/2026-12-27-d2l-rl/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/485b4d7d4ed2336cb88de053e34c4b2bbef8fc92/latex-editions/2026-12-27-d2l-rl/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/485b4d7d4ed2336cb88de053e34c4b2bbef8fc92/latex-editions/2026-12-27-d2l-rl/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/485b4d7d4ed2336cb88de053e34c4b2bbef8fc92/latex-editions/2026-12-27-d2l-rl/original-and-edition.pdf"
       }
     ],
     "p101-015": [
