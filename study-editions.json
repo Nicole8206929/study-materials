@@ -662,14 +662,14 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d86227e5dc42796976fc73bfe5bab4d624359496/latex-editions/2026-12-27-finance-through-front-and-index-continuous/answers.pdf"
       },
       {
-        "title": "OpenStax《心理学》第二版 · 中文连续版至第 16 章末",
-        "scope": "正文 455 页，独立题解 138 页，合订 1210 页。续译 16.2–16.5、关键术语与小结，保留表 16.1–16.2、图 16.9–16.20。第 16 章题解 1–26 沿用。卷首、文献、索引和前章缺项待核。",
+        "title": "OpenStax《心理学》第二版 · 第 1–16 章及卷首、文献与英汉索引",
+        "scope": "正文 580 页，独立题解 130 页，合订 1335 页。新增卷首、16 章参考文献与 983 条英汉索引。独立题解核对 589 个原题编号，补入 22 组选择题选项和第 9 章个人应用 33 题干。前章部分图文及小问仍待复核。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/30cfe3a4f12746f99d321810897e73e190254231/latex-editions/2026-12-27-psychology-through-chapter-16-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/30cfe3a4f12746f99d321810897e73e190254231/latex-editions/2026-12-27-psychology-through-chapter-16-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/30cfe3a4f12746f99d321810897e73e190254231/latex-editions/2026-12-27-psychology-through-chapter-16-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/30cfe3a4f12746f99d321810897e73e190254231/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/Psychology2e_OpenStax.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/30cfe3a4f12746f99d321810897e73e190254231/latex-editions/2026-12-27-psychology-through-chapter-16-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e973ecc2f1290d401daf0e16603f64dad2484318/latex-editions/2026-12-27-psychology-with-references-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e973ecc2f1290d401daf0e16603f64dad2484318/latex-editions/2026-12-27-psychology-with-references-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e973ecc2f1290d401daf0e16603f64dad2484318/latex-editions/2026-12-27-psychology-with-references-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e973ecc2f1290d401daf0e16603f64dad2484318/%E5%BF%83%E7%90%86%E9%87%91%E8%9E%8D%E4%B9%A6%E7%B1%8D/Psychology2e_OpenStax.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e973ecc2f1290d401daf0e16603f64dad2484318/latex-editions/2026-12-27-psychology-with-references-continuous/answers.pdf"
       }
     ],
     "gtm-002": [
