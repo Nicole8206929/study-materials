@@ -2335,14 +2335,14 @@
     ],
     "p101-103": [
       {
-        "title": "宋峰《热学基础教程》 · 第 1、2 章习题详解与校注",
-        "scope": "习题答案校注 4 页，独立题解 26 页，原书附校注 291 页。沿用中文原版。第 1、2 章共 69 题逐项对照，补推导及原题图。第 2 章部分题的条件、单位与书末选答有出入，已标明不同读法。续接第 3 章。",
+        "title": "宋峰《热学基础教程》 · 第 1 至 3 章习题详解与校注",
+        "scope": "习题答案校注 5 页，独立题解 44 页，原书附校注 292 页。沿用中文原版。第 1 至 3 章共 108 题逐项核对，补推导和题图。第三章核对 39 个题号、21 组图，补绘 3.8，3.39 原题中译。续接第 4 章，3.15、3.20、3.31 等题面疑点保留。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7286d6724c1dbd888376afea259644424eea276b/latex-editions/2026-12-27-song-thermal-physics-chapter-2-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7286d6724c1dbd888376afea259644424eea276b/latex-editions/2026-12-27-song-thermal-physics-chapter-2-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7286d6724c1dbd888376afea259644424eea276b/latex-editions/2026-12-27-song-thermal-physics-chapter-2-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/7286d6724c1dbd888376afea259644424eea276b/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-103_%E7%83%AD%E5%AD%A6.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7286d6724c1dbd888376afea259644424eea276b/latex-editions/2026-12-27-song-thermal-physics-chapter-2-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c4de6fde355225b55896ad12c5afdc61d5fe6768/latex-editions/2026-12-27-song-thermal-physics-chapter-3-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c4de6fde355225b55896ad12c5afdc61d5fe6768/latex-editions/2026-12-27-song-thermal-physics-chapter-3-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c4de6fde355225b55896ad12c5afdc61d5fe6768/latex-editions/2026-12-27-song-thermal-physics-chapter-3-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c4de6fde355225b55896ad12c5afdc61d5fe6768/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-103_%E7%83%AD%E5%AD%A6.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c4de6fde355225b55896ad12c5afdc61d5fe6768/latex-editions/2026-12-27-song-thermal-physics-chapter-3-continuous/answers.pdf"
       }
     ]
   }
