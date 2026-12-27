@@ -1209,14 +1209,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至 7.4 流体静力学",
-        "scope": "正文 288 页，独立题解 277 页，合订 833 页。7.3.1–7.3.3、7.4.1–7.4.3，练习 7-17 至 7-24，含图 7-8、七组随题图、两幅力矩符号图。7.3 平衡的稳定性、7.4 流体静力学，练习 7-17 至 7-24。核对浮木临界比重、旋转圆环和曲面压力。续接 7.5，旧缺项保留。",
+        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至 7.5 例题 7-13",
+        "scope": "正文 310 页，独立题解 301 页，合订 855 页。7.5 例题 7-1 至 7-6，六组原图，原脚注与随题原解。 7.5 例题 7-7 至 7-13，七组原图与随题原解。7.5 例题 7-1 至 7-13，核对静摩擦临界、分层浮力、三绳张力与天梯长度。续接章末习题 7，旧缺项保留。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/190535e0d25d281ab7d7d7ff82d57104310f0c8a/latex-editions/2026-12-27-cheng-mechanics-through-exercise-7-24-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/190535e0d25d281ab7d7d7ff82d57104310f0c8a/latex-editions/2026-12-27-cheng-mechanics-through-exercise-7-24-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/190535e0d25d281ab7d7d7ff82d57104310f0c8a/latex-editions/2026-12-27-cheng-mechanics-through-exercise-7-24-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/190535e0d25d281ab7d7d7ff82d57104310f0c8a/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/190535e0d25d281ab7d7d7ff82d57104310f0c8a/latex-editions/2026-12-27-cheng-mechanics-through-exercise-7-24-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c0114e32dbd18791a4c0c5bf01bada35d3d94c6c/latex-editions/2026-12-27-cheng-mechanics-through-exercise-7-example-13-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c0114e32dbd18791a4c0c5bf01bada35d3d94c6c/latex-editions/2026-12-27-cheng-mechanics-through-exercise-7-example-13-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c0114e32dbd18791a4c0c5bf01bada35d3d94c6c/latex-editions/2026-12-27-cheng-mechanics-through-exercise-7-example-13-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c0114e32dbd18791a4c0c5bf01bada35d3d94c6c/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c0114e32dbd18791a4c0c5bf01bada35d3d94c6c/latex-editions/2026-12-27-cheng-mechanics-through-exercise-7-example-13-continuous/answers.pdf"
       }
     ],
     "upload-737626449": [
