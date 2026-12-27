@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 14 章中文转译",
+        "title": "《动手学深度学习》· 前言至第 15.6 节中文转译",
         "sample": false,
-        "scope": "卷首及第 1–14 章。正文 513 页，独立题解 223 页。472 道原题中 448 道完整解答，24 道部分解答。新增语义分割、转置卷积、全卷积网络、风格迁移和两项图像分类竞赛。含逐像素预测与实测对照，部分全量实验及竞赛成绩待核。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e431b950d7ea014aad1b7ef04eeeb44a24ebcaa9/latex-editions/2026-12-27-d2l-vision/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e431b950d7ea014aad1b7ef04eeeb44a24ebcaa9/latex-editions/2026-12-27-d2l-vision/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e431b950d7ea014aad1b7ef04eeeb44a24ebcaa9/latex-editions/2026-12-27-d2l-vision/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e431b950d7ea014aad1b7ef04eeeb44a24ebcaa9/latex-editions/2026-12-27-d2l-vision/original-and-edition.pdf"
+        "scope": "卷首及第 1–14 章，第 15 章至子词嵌入。正文 537 页，独立题解 232 页。489 道原题中 465 道完整解答，24 道部分解答。含 PTB 语料下采样计时、词向量近邻和动态负采样实测。早期章节部分全量实验仍待核。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/446e88de9261f0fcb1e5df5e7c75ca76761e68ba/latex-editions/2026-12-27-d2l-word2vec/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/446e88de9261f0fcb1e5df5e7c75ca76761e68ba/latex-editions/2026-12-27-d2l-word2vec/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/446e88de9261f0fcb1e5df5e7c75ca76761e68ba/latex-editions/2026-12-27-d2l-word2vec/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/446e88de9261f0fcb1e5df5e7c75ca76761e68ba/latex-editions/2026-12-27-d2l-word2vec/original-and-edition.pdf"
       }
     ],
     "p101-015": [
