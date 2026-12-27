@@ -1328,11 +1328,11 @@
     "p101-019": [
       {
         "title": "《数论基础》· 习题补解",
-        "scope": "前八章全部 190 道习题及小问，题解 66 页。保留原题，对条件缺漏附反例及说明。",
+        "scope": "八章及附录 A全部 212 道习题及小问，题解 73 页。保留原题，对条件缺漏附反例及说明。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/576abe58e5dea34544ae5e1ddec1bdf187ad0b37/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/101%E8%AE%A1%E5%88%92/P101-019_%E6%95%B0%E8%AE%BA%E5%9F%BA%E7%A1%80.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5199986751624d75f5c5a5d578400570a26a4938/latex-editions/2026-12-07-p101-019-number-theory-through-ch8/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5199986751624d75f5c5a5d578400570a26a4938/latex-editions/2026-12-07-p101-019-number-theory-through-ch8/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ce66d67623fcb362db172b5e943c1e3733e69ec2/latex-editions/2026-12-07-p101-019-number-theory-through-appendix-a/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ce66d67623fcb362db172b5e943c1e3733e69ec2/latex-editions/2026-12-07-p101-019-number-theory-through-appendix-a/answers.pdf"
       }
     ],
     "bd-27c9e8e282ec": [
