@@ -1276,13 +1276,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 9.3 节中文转译",
+        "title": "《动手学深度学习》· 前言至第 9.4 节中文转译",
         "sample": false,
-        "scope": "卷首、第 1–8 章及第 9.1–9.3 节。正文 229 页，独立题解 116 页。275 道原题中 267 道完整解答，8 道部分解答。含序列预测、词频实测、语言模型、困惑度与序列抽样。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5ef0b03a30e1f05c7a7fd5fd1bcfa9673be29fcf/latex-editions/2026-12-27-d2l-language-models/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5ef0b03a30e1f05c7a7fd5fd1bcfa9673be29fcf/latex-editions/2026-12-27-d2l-language-models/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5ef0b03a30e1f05c7a7fd5fd1bcfa9673be29fcf/latex-editions/2026-12-27-d2l-language-models/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5ef0b03a30e1f05c7a7fd5fd1bcfa9673be29fcf/latex-editions/2026-12-27-d2l-language-models/original-and-edition.pdf"
+        "scope": "卷首、第 1–8 章及第 9.1–9.4 节。正文 232 页，独立题解 118 页。279 道原题中 271 道完整解答，8 道部分解答。含序列预测、语言模型、循环神经网络与百步梯度实测。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/09cb5418e41c44750625c5f13f5f3060bb8b3731/latex-editions/2026-12-27-d2l-rnn-state/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/09cb5418e41c44750625c5f13f5f3060bb8b3731/latex-editions/2026-12-27-d2l-rnn-state/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/09cb5418e41c44750625c5f13f5f3060bb8b3731/latex-editions/2026-12-27-d2l-rnn-state/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/09cb5418e41c44750625c5f13f5f3060bb8b3731/latex-editions/2026-12-27-d2l-rnn-state/original-and-edition.pdf"
       }
     ],
     "p101-015": [
