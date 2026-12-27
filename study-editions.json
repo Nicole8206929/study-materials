@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 13.4 节中文转译",
+        "title": "《动手学深度学习》· 前言至第 13 章中文转译",
         "sample": false,
-        "scope": "卷首、第 1–12 章及第 13 章至硬件一节。正文 416 页，独立题解 192 页。424 道原题中 415 道完整解答，9 道部分解答。含 CPU 性能剖析、内存步幅及虚拟以太网实测。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1d2af37b8ced847890b7d6e3f755a640dc5117e3/latex-editions/2026-12-27-d2l-parallelism/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1d2af37b8ced847890b7d6e3f755a640dc5117e3/latex-editions/2026-12-27-d2l-parallelism/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1d2af37b8ced847890b7d6e3f755a640dc5117e3/latex-editions/2026-12-27-d2l-parallelism/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1d2af37b8ced847890b7d6e3f755a640dc5117e3/latex-editions/2026-12-27-d2l-parallelism/original-and-edition.pdf"
+        "scope": "卷首及第 1–13 章。正文 432 页，独立题解 198 页。433 道原题中 421 道完整解答，12 道部分解答。含 CPU 实测与多卡程序，GPU 实测待补。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cb2f16c7e1c7337a035f5a7b0579ad3b4f28d7fc/latex-editions/2026-12-27-d2l-systems/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cb2f16c7e1c7337a035f5a7b0579ad3b4f28d7fc/latex-editions/2026-12-27-d2l-systems/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cb2f16c7e1c7337a035f5a7b0579ad3b4f28d7fc/latex-editions/2026-12-27-d2l-systems/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cb2f16c7e1c7337a035f5a7b0579ad3b4f28d7fc/latex-editions/2026-12-27-d2l-systems/original-and-edition.pdf"
       }
     ],
     "p101-015": [
