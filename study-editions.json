@@ -1209,14 +1209,14 @@
     ],
     "collection-cheng-jiafu": [
       {
-        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至章末习题 7-32",
-        "scope": "正文 319 页，独立题解 319 页，合订 864 页。章末习题 7-1 至 7-32，二十六幅原图及三十二项选答。章末习题 7-1 至 7-32，逐题对照原选答。7-10 的转角、7-31 的表面张力等有异文，保留原值和复算。续接第 8 章，旧缺项保留。",
+        "title": "程稼夫《力学篇》第 2 版 · 中文连续版至 8.1.3 简谐振动的判定",
+        "scope": "正文 332 页，独立题解 328 页，合订 877 页。8.1.1 至 8.1.3，练习 8-1、8-3 至 8-8，式（8.18）、（8.19）后未编号证明。第 8 章至 8.1.3，练习 8-1、8-3 至 8-8，补证三角函数增量式、核对滚柱双支承条件。8-2 及旧缺项保留，续接 8.1.4。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7c5c67ed329f619104566d384a3c4d183eff5d09/latex-editions/2026-12-27-cheng-mechanics-through-exercise-7-problems-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7c5c67ed329f619104566d384a3c4d183eff5d09/latex-editions/2026-12-27-cheng-mechanics-through-exercise-7-problems-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7c5c67ed329f619104566d384a3c4d183eff5d09/latex-editions/2026-12-27-cheng-mechanics-through-exercise-7-problems-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/7c5c67ed329f619104566d384a3c4d183eff5d09/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7c5c67ed329f619104566d384a3c4d183eff5d09/latex-editions/2026-12-27-cheng-mechanics-through-exercise-7-problems-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a05b4963bfd174806da7a94e23e8e51eaf6338bc/latex-editions/2026-12-27-cheng-mechanics-through-exercise-8-8-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a05b4963bfd174806da7a94e23e8e51eaf6338bc/latex-editions/2026-12-27-cheng-mechanics-through-exercise-8-8-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a05b4963bfd174806da7a94e23e8e51eaf6338bc/latex-editions/2026-12-27-cheng-mechanics-through-exercise-8-8-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/a05b4963bfd174806da7a94e23e8e51eaf6338bc/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B/%E4%B8%AD%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E7%89%A9%E7%90%86%E6%95%99%E7%A8%8B-%E5%8A%9B%E5%AD%A6%E7%AF%87%28%E7%AC%AC2%E7%89%88%29.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a05b4963bfd174806da7a94e23e8e51eaf6338bc/latex-editions/2026-12-27-cheng-mechanics-through-exercise-8-8-continuous/answers.pdf"
       }
     ],
     "upload-737626449": [
