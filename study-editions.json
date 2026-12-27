@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至第 12.3 节中文转译",
+        "title": "《动手学深度学习》· 前言至第 12.6 节中文转译",
         "sample": false,
-        "scope": "卷首、第 1–11 章及第 12 章至梯度下降。正文 348 页，独立题解 162 页。368 道原题中 360 道完整解答，8 道部分解答。第 12 章已译三节，含凸性证明、线搜索与预条件实验，17 题均有解答。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6ecebf6960cd3c6ef25d38a923976cabb4261f08/latex-editions/2026-12-27-d2l-convexity/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6ecebf6960cd3c6ef25d38a923976cabb4261f08/latex-editions/2026-12-27-d2l-convexity/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6ecebf6960cd3c6ef25d38a923976cabb4261f08/latex-editions/2026-12-27-d2l-convexity/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6ecebf6960cd3c6ef25d38a923976cabb4261f08/latex-editions/2026-12-27-d2l-convexity/original-and-edition.pdf"
+        "scope": "卷首、第 1–11 章及第 12 章至动量法。正文 371 页，独立题解 171 页。381 道原题中 373 道完整解答，8 道部分解答。第 12 章已译六节，30 题均有解答，含学习率调度、采样、小批量与动量实验。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/56bf241aea725f68e7375252f839069ca3f6049b/latex-editions/2026-12-27-d2l-sgd/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/56bf241aea725f68e7375252f839069ca3f6049b/latex-editions/2026-12-27-d2l-sgd/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/56bf241aea725f68e7375252f839069ca3f6049b/latex-editions/2026-12-27-d2l-sgd/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/56bf241aea725f68e7375252f839069ca3f6049b/latex-editions/2026-12-27-d2l-sgd/original-and-edition.pdf"
       }
     ],
     "p101-015": [
