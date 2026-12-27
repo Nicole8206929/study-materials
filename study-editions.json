@@ -1099,14 +1099,14 @@
     ],
     "upload-750427450": [
       {
-        "title": "《数学与物理积木》 · 原书与至 4.8 的连续校注",
-        "scope": "正文 151 页，独立题解 54 页，合订 612 页。4.8 统计推断补充，保留原版二十一块，补九组校算。下一节为 4.9。",
+        "title": "《数学与物理积木》 · 原书与至 4.9 的连续校注",
+        "scope": "正文 155 页，独立题解 56 页，合订 616 页。4.9 回归与多元统计，保留原版二十三块，补十组校算。4.10 未计入覆盖，续接 4.11。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2490f9273565f1a4211708b9645b3d0dc81b66c6/latex-editions/2026-12-27-math-physics-blocks-through-numerical-4.8-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2490f9273565f1a4211708b9645b3d0dc81b66c6/latex-editions/2026-12-27-math-physics-blocks-through-numerical-4.8-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2490f9273565f1a4211708b9645b3d0dc81b66c6/latex-editions/2026-12-27-math-physics-blocks-through-numerical-4.8-continuous/original-and-edition.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/64c490059fab653b84ce9a71d8e3566e1eb62b54/latex-editions/2026-12-27-math-physics-blocks-through-numerical-4.9-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/64c490059fab653b84ce9a71d8e3566e1eb62b54/latex-editions/2026-12-27-math-physics-blocks-through-numerical-4.9-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/64c490059fab653b84ce9a71d8e3566e1eb62b54/latex-editions/2026-12-27-math-physics-blocks-through-numerical-4.9-continuous/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2490f9273565f1a4211708b9645b3d0dc81b66c6/latex-editions/2026-12-27-math-physics-blocks-through-numerical-4.8-continuous/answers.pdf"
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/64c490059fab653b84ce9a71d8e3566e1eb62b54/latex-editions/2026-12-27-math-physics-blocks-through-numerical-4.9-continuous/answers.pdf"
       }
     ],
     "qf-mathfinance": [
