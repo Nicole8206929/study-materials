@@ -1411,14 +1411,14 @@
     ],
     "upload-750427450": [
       {
-        "title": "《数学与物理积木》 · 原书与至第 4 章末的连续校注",
-        "scope": "正文 177 页，独立题解 61 页，合订 638 页。4.12–4.14 及章末补充积木 5.15–5.18、6.1–6.17，共 73 块，保留 14 组参考文献。续接第 5 章应用数学。",
+        "title": "《数学与物理积木》 · 至第 6 章力学末的连续版与独立校注",
+        "scope": "正文 247 页，独立校注 69 页，合订 708 页。第 5 章应用数学和第 6 章力学共 365 块、21 组参考文献。补核两章公式及条件，附斜面滚动、梯子滑动与静水压示意图。两章无独立编号习题。下接第 7 章。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b940b05bccd21afdc577ad770402e64109423759/latex-editions/2026-12-27-math-physics-blocks-chapter-4-end-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b940b05bccd21afdc577ad770402e64109423759/latex-editions/2026-12-27-math-physics-blocks-chapter-4-end-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b940b05bccd21afdc577ad770402e64109423759/latex-editions/2026-12-27-math-physics-blocks-chapter-4-end-continuous/original-and-edition.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/76c856bbd665e374753dbcdcb54edb396bdeb181/latex-editions/2026-12-28-math-physics-blocks-chapter-6-end-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/76c856bbd665e374753dbcdcb54edb396bdeb181/latex-editions/2026-12-28-math-physics-blocks-chapter-6-end-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/76c856bbd665e374753dbcdcb54edb396bdeb181/latex-editions/2026-12-28-math-physics-blocks-chapter-6-end-continuous/original-and-edition.pdf",
         "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-dd684e2a-2754-469d-acdc-707104a92709.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b940b05bccd21afdc577ad770402e64109423759/latex-editions/2026-12-27-math-physics-blocks-chapter-4-end-continuous/answers.pdf"
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/76c856bbd665e374753dbcdcb54edb396bdeb181/latex-editions/2026-12-28-math-physics-blocks-chapter-6-end-continuous/answers.pdf"
       }
     ],
     "qf-mathfinance": [
