@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 分数规划与 SG 函数",
+        "title": "《算法竞赛进阶指南》· 数学知识总结与练习",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x3A。中文重排 153 页，题解 153 页，合订 651 页。累计已核 96 例，0x33 高次同余方程未收录，剪纸单格开局按注明约定。另有 39 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e8db1f70e699fa03058ab2cbee0c426a12235ea6/latex-editions/2026-12-28-algo-guide-sg/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e8db1f70e699fa03058ab2cbee0c426a12235ea6/latex-editions/2026-12-28-algo-guide-sg/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e8db1f70e699fa03058ab2cbee0c426a12235ea6/latex-editions/2026-12-28-algo-guide-sg/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e8db1f70e699fa03058ab2cbee0c426a12235ea6/latex-editions/2026-12-28-algo-guide-sg/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x3B。中文重排 154 页，题解 160 页，合订 652 页。累计已核 96 例，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 55 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/603447039f4eb56173b3cc1153f29593bd4d4fb8/latex-editions/2026-12-28-algo-guide-math-practice/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/603447039f4eb56173b3cc1153f29593bd4d4fb8/latex-editions/2026-12-28-algo-guide-math-practice/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/603447039f4eb56173b3cc1153f29593bd4d4fb8/latex-editions/2026-12-28-algo-guide-math-practice/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/603447039f4eb56173b3cc1153f29593bd4d4fb8/latex-editions/2026-12-28-algo-guide-math-practice/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
