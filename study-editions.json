@@ -1854,11 +1854,11 @@
       {
         "title": "《动手学深度学习》· 书名页至参考文献 中文转译",
         "sample": false,
-        "scope": "书名页至文献，含 21 章、附录 A 与 B、419 条双语参考文献。正文 879 页，题解 307 页。610 题中 568 道完整解答、42 道部分解答。已复校卷首至第 15 章末。整册复核中。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2d6a6d19385587e3569e8ee1f18e3edd05429bd4/latex-editions/2026-12-28-d2l-pretrainingproof/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2d6a6d19385587e3569e8ee1f18e3edd05429bd4/latex-editions/2026-12-28-d2l-pretrainingproof/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2d6a6d19385587e3569e8ee1f18e3edd05429bd4/latex-editions/2026-12-28-d2l-pretrainingproof/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2d6a6d19385587e3569e8ee1f18e3edd05429bd4/latex-editions/2026-12-28-d2l-pretrainingproof/original-and-edition.pdf"
+        "scope": "书名页至文献，含 21 章、附录 A 与 B、419 条双语参考文献。正文 879 页，题解 307 页。610 题中 568 道完整解答、42 道部分解答。已复校卷首至第 16 章末。整册复核中。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/fa0af6549f785eb612796c3a2d35c49511112fb4/latex-editions/2026-12-28-d2l-nlpapplicationsproof/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/fa0af6549f785eb612796c3a2d35c49511112fb4/latex-editions/2026-12-28-d2l-nlpapplicationsproof/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/fa0af6549f785eb612796c3a2d35c49511112fb4/latex-editions/2026-12-28-d2l-nlpapplicationsproof/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/fa0af6549f785eb612796c3a2d35c49511112fb4/latex-editions/2026-12-28-d2l-nlpapplicationsproof/original-and-edition.pdf"
       }
     ],
     "p101-015": [
