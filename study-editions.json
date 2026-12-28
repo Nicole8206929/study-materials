@@ -1854,11 +1854,11 @@
       {
         "title": "《动手学深度学习》· 书名页至参考文献 中文转译",
         "sample": false,
-        "scope": "书名页至文献，含 21 章、附录 A 与 B、419 条双语参考文献。正文 878 页，题解 309 页。610 题中 568 道完整解答、42 道部分解答。卷首、21 章、附录和文献已复校。第 19 章补入两项识别任务的三组配对实验。实验仍在核验。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ba2349c487f3a6366e8523a0bd026eb0a8bd5e8f/latex-editions/2026-12-28-d2l-two-benchmarks/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ba2349c487f3a6366e8523a0bd026eb0a8bd5e8f/latex-editions/2026-12-28-d2l-two-benchmarks/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ba2349c487f3a6366e8523a0bd026eb0a8bd5e8f/latex-editions/2026-12-28-d2l-two-benchmarks/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ba2349c487f3a6366e8523a0bd026eb0a8bd5e8f/latex-editions/2026-12-28-d2l-two-benchmarks/original-and-edition.pdf"
+        "scope": "书名页至文献，含 21 章、附录 A 与 B、419 条双语参考文献。正文 878 页，题解 310 页。610 题中 568 道完整解答、42 道部分解答。卷首、21 章、附录和文献已复校。第 14 章补入全量训练的检测框排序与 AP 验算。实验仍在核验。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ea8d674269a5e49151edc7cd3d588776b6ee7501/latex-editions/2026-12-28-d2l-detection-ranks/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ea8d674269a5e49151edc7cd3d588776b6ee7501/latex-editions/2026-12-28-d2l-detection-ranks/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ea8d674269a5e49151edc7cd3d588776b6ee7501/latex-editions/2026-12-28-d2l-detection-ranks/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ea8d674269a5e49151edc7cd3d588776b6ee7501/latex-editions/2026-12-28-d2l-detection-ranks/original-and-edition.pdf"
       }
     ],
     "p101-015": [
