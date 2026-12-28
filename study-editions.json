@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 约数与欧拉函数",
+        "title": "《算法竞赛进阶指南》· 同余选段与矩阵乘法",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x32。中文重排 122 页，题解 126 页，合订 620 页。前三章与 0x32 已核 77 例。另有 39 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/99510ad050456c64df94d865fcff8d785b3cddf1/latex-editions/2026-12-28-algo-guide-divisors/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/99510ad050456c64df94d865fcff8d785b3cddf1/latex-editions/2026-12-28-algo-guide-divisors/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/99510ad050456c64df94d865fcff8d785b3cddf1/latex-editions/2026-12-28-algo-guide-divisors/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/99510ad050456c64df94d865fcff8d785b3cddf1/latex-editions/2026-12-28-algo-guide-divisors/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x34。中文重排 129 页，题解 134 页，合订 627 页。累计已核 83 例，0x33 高次同余方程未收录。另有 39 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/51b38d6adf5771a6a8a0ecedf8f723f8c3fe7c1d/latex-editions/2026-12-28-algo-guide-congruences-matrices/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/51b38d6adf5771a6a8a0ecedf8f723f8c3fe7c1d/latex-editions/2026-12-28-algo-guide-congruences-matrices/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/51b38d6adf5771a6a8a0ecedf8f723f8c3fe7c1d/latex-editions/2026-12-28-algo-guide-congruences-matrices/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/51b38d6adf5771a6a8a0ecedf8f723f8c3fe7c1d/latex-editions/2026-12-28-algo-guide-congruences-matrices/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
