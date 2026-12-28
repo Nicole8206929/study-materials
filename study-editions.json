@@ -1434,14 +1434,14 @@
     ],
     "qf-investmentscience": [
       {
-        "title": "Luenberger《投资科学》第二版 · 中文连续版卷首至第 18 章末",
-        "scope": "正文 330 页，独立题解 130 页，合订 970 页。卷首及第 1–18 章。第四编扉页及第 18 章投资组合的最优增长 9 节、9 例、10 图，独立题解收齐 15 道题面，详解 3、6–11、13–15。第 18 章习题 1、2、4、5、12 只收题面。7、8、13–15 的条件与原文差异见注。前章未解及待核项保留。",
+        "title": "Luenberger《投资科学》第二版 · 中文连续版卷首至第 19 章末",
+        "scope": "正文 351 页，独立题解 138 页，合订 991 页。卷首及第 1–19 章。第 19 章一般投资评价 10 节、7 例、13 图、2 表及习题 1–12，含节点分离补图、双重格点和原油期货报价复算。第 19 章题 4–7 的原数与复算差异见注。附录、索引待续，前章未解及待核项保留。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1671c679629f6bd80d64427918a18bd7e29a1d30/latex-editions/2026-12-28-luenberger-through-chapter-18-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1671c679629f6bd80d64427918a18bd7e29a1d30/latex-editions/2026-12-28-luenberger-through-chapter-18-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1671c679629f6bd80d64427918a18bd7e29a1d30/latex-editions/2026-12-28-luenberger-through-chapter-18-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/1671c679629f6bd80d64427918a18bd7e29a1d30/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1671c679629f6bd80d64427918a18bd7e29a1d30/latex-editions/2026-12-28-luenberger-through-chapter-18-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/81a688deb5bb07aaa40a11773b6553373b12e70e/latex-editions/2026-12-28-luenberger-through-chapter-19-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/81a688deb5bb07aaa40a11773b6553373b12e70e/latex-editions/2026-12-28-luenberger-through-chapter-19-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/81a688deb5bb07aaa40a11773b6553373b12e70e/latex-editions/2026-12-28-luenberger-through-chapter-19-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/81a688deb5bb07aaa40a11773b6553373b12e70e/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/81a688deb5bb07aaa40a11773b6553373b12e70e/latex-editions/2026-12-28-luenberger-through-chapter-19-continuous/answers.pdf"
       }
     ],
     "bd-8395f525eab9": [
