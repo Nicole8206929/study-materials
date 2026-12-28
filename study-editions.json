@@ -2828,6 +2828,16 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9eb8df4f20c964e319bbabe320a8223e4b112830/latex-editions/2026-12-28-optimization-notes/linear.pdf",
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9eb8df4f20c964e319bbabe320a8223e4b112830/latex-editions/2026-12-28-optimization-notes/linear.pdf"
       }
+    ],
+    "tengtengshe-review-notes": [
+      {
+        "title": "分析 2 · 积分、子流形与傅里叶分析",
+        "scope": "原讲义 93 页，含例题 1.1–3.6 与 Problem 1–22 随题解答。另附轴上场、边界取向、傅里叶积分等 12 处补解与校注。",
+        "sample": false,
+        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-1829cf55-0bc6-481c-9979-e39aa2799302.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/fc962d32584e54cdc9150c736a143e97890edda5/latex-editions/2026-12-28-tengtengshe-analysis2-a8a8ab/answers.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/fc962d32584e54cdc9150c736a143e97890edda5/latex-editions/2026-12-28-tengtengshe-analysis2-a8a8ab/answers.pdf"
+      }
     ]
   }
 }
