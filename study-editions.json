@@ -1568,14 +1568,14 @@
     ],
     "bd-8395f525eab9": [
       {
-        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版与独立题解至综合题 8.95",
-        "scope": "正文 309 页，独立题解 336 页，合订 1907 页。第 6 章含 Q6.1–Q6.24、6.1–6.104 及章末答案。第 7 章含 7.1–7.5、例 7.1–7.14、图 7.1–7.25、小结、衔接题、Q7.1–Q7.24、7.1–7.87 及章末答案。第 8 章含 8.1–8.6、例 8.1–8.16、检验理解 8.1–8.6、小结、衔接题、Q8.1–Q8.26 和习题 8.1–8.65、综合题 8.66–8.95。下接综合题 8.96。Q6.17 缺个人实测值，早期题面仍待核。",
+        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版与独立题解至第 8 章末",
+        "scope": "正文 314 页，独立题解 345 页，合订 1912 页。第 6 章含 Q6.1–Q6.24、6.1–6.104 及章末答案。第 7 章含 7.1–7.5、例 7.1–7.14、图 7.1–7.25、小结、衔接题、Q7.1–Q7.24、7.1–7.87 及章末答案。第 8 章含 8.1–8.6、例 8.1–8.16、检验理解 8.1–8.6、小结、衔接题、Q8.1–Q8.26 和习题 8.1–8.65、综合题 8.66–8.113、挑战题 8.114–8.116 及章末答案。下接第 9 章刚体的转动。8.111（b）竖直部分缺数据，已列参数式。Q6.17 缺个人实测值，早期题面仍待核。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2fa08aee4b7701b8f51d376ed5490e16428521eb/latex-editions/2026-12-28-young-freedman-13e-problem-8.95-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2fa08aee4b7701b8f51d376ed5490e16428521eb/latex-editions/2026-12-28-young-freedman-13e-problem-8.95-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2fa08aee4b7701b8f51d376ed5490e16428521eb/latex-editions/2026-12-28-young-freedman-13e-problem-8.95-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/2fa08aee4b7701b8f51d376ed5490e16428521eb/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2fa08aee4b7701b8f51d376ed5490e16428521eb/latex-editions/2026-12-28-young-freedman-13e-problem-8.95-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3f00f30bb0831e2c7ab09e0d0f2d61106dd30773/latex-editions/2026-12-28-young-freedman-13e-chapter-8-end-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3f00f30bb0831e2c7ab09e0d0f2d61106dd30773/latex-editions/2026-12-28-young-freedman-13e-chapter-8-end-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3f00f30bb0831e2c7ab09e0d0f2d61106dd30773/latex-editions/2026-12-28-young-freedman-13e-chapter-8-end-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/3f00f30bb0831e2c7ab09e0d0f2d61106dd30773/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3f00f30bb0831e2c7ab09e0d0f2d61106dd30773/latex-editions/2026-12-28-young-freedman-13e-chapter-8-end-continuous/answers.pdf"
       }
     ],
     "upload-735649051": [
