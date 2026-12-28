@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至附录 B 中文转译",
+        "title": "《动手学深度学习》· 书名页至参考文献 中文转译",
         "sample": false,
-        "scope": "前言、安装、符号、第 1–21 章与附录 A、B。正文 820 页，独立题解 297 页。610 道题中 566 道完整解答、44 道部分解答。书后文献、部分实验与整册终审待续。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bda67ac6e04984f46a438b95369a2be418e0e39e/latex-editions/2026-12-28-d2l-tools/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/bda67ac6e04984f46a438b95369a2be418e0e39e/latex-editions/2026-12-28-d2l-tools/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bda67ac6e04984f46a438b95369a2be418e0e39e/latex-editions/2026-12-28-d2l-tools/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/bda67ac6e04984f46a438b95369a2be418e0e39e/latex-editions/2026-12-28-d2l-tools/original-and-edition.pdf"
+        "scope": "书名页、目录、前言、第 1–21 章、附录 A 与 B、419 条双语参考文献。正文 856 页，独立题解 303 页。610 道原题中 567 道完整解答、43 道部分解答。实验补测与整册复校仍在进行。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/080d6ebd2f032ac533c8490b9321042e6952ee5f/latex-editions/2026-12-28-d2l-references/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/080d6ebd2f032ac533c8490b9321042e6952ee5f/latex-editions/2026-12-28-d2l-references/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/080d6ebd2f032ac533c8490b9321042e6952ee5f/latex-editions/2026-12-28-d2l-references/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/080d6ebd2f032ac533c8490b9321042e6952ee5f/latex-editions/2026-12-28-d2l-references/original-and-edition.pdf"
       }
     ],
     "p101-015": [
