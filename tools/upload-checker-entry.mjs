@@ -270,6 +270,9 @@ async function resumePage() {
   const context = readContext(new URL(location.href));
   if (!context) return;
   returnedAt = Date.now(); refreshingInventory = true;
+  const resumeStatus = element('resumeStatus');
+  resumeStatus.setAttribute('aria-busy','true');
+  resumeStatus.textContent = '正在刷新核对记录…';
   const currentVersion = loadVersion, request = new AbortController();
   const timer = setTimeout(() => request.abort(),20000);
   try {
@@ -283,14 +286,18 @@ async function resumePage() {
     try { localStorage.setItem(savedContextKey,JSON.stringify(context)); } catch {}
     showInventory();
     element('recordRecovery').hidden = true;
+    resumeStatus.textContent = changed ? '已返回前台，核对记录已更新。' : '已返回前台，核对记录未变；当前选择与处理进度保留。';
     if (changed && selection.entries.length && pausedByUser) {
       revision++; checkAgain = false; invalidatePlan(); renderSelection();
       status.textContent = '已取消的处理保持停止。核对记录已更新，已选文件保留；点“重新核对已选文件”继续。';
     } else if (changed && selection.entries.length) selectionChanged('返回前台后已载入更新的记录，正在重新核对已选文件。');
-    else element('resumeStatus').textContent = '已返回前台，核对记录未变；当前选择与处理进度保留。';
   } catch {
     if (currentVersion === loadVersion) element('resumeStatus').textContent = '返回前台后暂未刷新到核对记录，已选文件保留；联网后会重试。';
-  } finally { clearTimeout(timer); refreshingInventory = false; }
+  } finally {
+    clearTimeout(timer); refreshingInventory = false;
+    resumeStatus.setAttribute('aria-busy','false');
+    if (currentVersion !== loadVersion) resumeStatus.textContent = '';
+  }
 }
 document.addEventListener('visibilitychange',resumePage);
 window.addEventListener('pageshow',event => { if (event.persisted) resumePage(); });
