@@ -2905,11 +2905,11 @@
     "upload-735648009": [
       {
         "title": "豌豆讲义 · 刘适禛《2026-7 杭州新领军一试讲义》",
-        "scope": "前两章「积分学及其应用」「拓展·实变函数」（原件第 1–29 页）。18 道例题、3 道随堂习题、11 道章末习题及 8 项定理、命题与推论均附详解。含正弦商幂积分、次水平集最佳常数及中点凸性注释辨误。累计 18 页。",
+        "scope": "前三章「积分学及其应用」「拓展·实变函数」「级数理论及其应用」（原件第 1–42 页）。27 道例题、4 道随堂习题、16 道章末习题及 10 项定理、命题与推论。例题 3.1.1 缺结论，另列习题 3.2.1 开头阶乘界的两种读法和反例，原意待核。累计 26 页。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/88c225dc4714d2f65a3c58c1fde522327fd57ddf/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%9C%BA%E6%9E%84%E8%B5%84%E6%96%99/%E8%B1%8C%E8%B1%86%E4%B8%8E%E6%B8%85%E7%96%8F/%E8%B1%8C%E8%B1%86%E8%AE%B2%E4%B9%89/2026-7%E6%9D%AD%E5%B7%9E%E6%96%B0%E9%A2%86%E5%86%9B%E4%B8%80%E8%AF%95%E8%AE%B2%E4%B9%89.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bd79c6f401af2042bc0c2d8429375b3939e3b8bd/latex-editions/2026-12-28-D-wandou-hangzhou-lingjun-202607-c02-a941bf36ccd0/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bd79c6f401af2042bc0c2d8429375b3939e3b8bd/latex-editions/2026-12-28-D-wandou-hangzhou-lingjun-202607-c02-a941bf36ccd0/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5f48bf74eb3074678e001a5756724263fddc9fb2/latex-editions/2026-12-28-D-wandou-hangzhou-lingjun-202607-c03-a941bf36ccd0/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5f48bf74eb3074678e001a5756724263fddc9fb2/latex-editions/2026-12-28-D-wandou-hangzhou-lingjun-202607-c03-a941bf36ccd0/answers.pdf"
       }
     ]
   }
