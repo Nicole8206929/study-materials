@@ -1466,14 +1466,14 @@
     ],
     "qf-investmentscience": [
       {
-        "title": "Luenberger《投资科学》第二版 · 中文连续版卷首至附录 B",
-        "scope": "正文 357 页，独立题解 138 页，合订 997 页。卷首、第 1–19 章与附录 A、B。附录含概率论基础、微积分与最优化，保留图 A.1、式 A.1–4 及 B.2 原式，另注泰勒展开校核。附录无新增习题。索引与封底待续，前章未解及待核项保留。",
+        "title": "Luenberger《投资科学》第二版 · 中文连续版含双语索引与封底",
+        "scope": "正文 369 页，独立题解 138 页，合订 1009 页。卷首、第 1–19 章、附录 A、B，续入 853 项中英对照索引和卷末印制记录、封底可辨文字。索引沿用原书印刷页码。封底遮挡、各章未解及待核项保留。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1a6716c78b7434df83f32edd8b55ef9539ce6b6e/latex-editions/2026-12-28-luenberger-through-appendices-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1a6716c78b7434df83f32edd8b55ef9539ce6b6e/latex-editions/2026-12-28-luenberger-through-appendices-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1a6716c78b7434df83f32edd8b55ef9539ce6b6e/latex-editions/2026-12-28-luenberger-through-appendices-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/1a6716c78b7434df83f32edd8b55ef9539ce6b6e/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1a6716c78b7434df83f32edd8b55ef9539ce6b6e/latex-editions/2026-12-28-luenberger-through-appendices-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a483b9aaf40b6ea10ac82e64b3f6029e3fabc3da/latex-editions/2026-12-28-luenberger-through-index-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a483b9aaf40b6ea10ac82e64b3f6029e3fabc3da/latex-editions/2026-12-28-luenberger-through-index-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a483b9aaf40b6ea10ac82e64b3f6029e3fabc3da/latex-editions/2026-12-28-luenberger-through-index-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/a483b9aaf40b6ea10ac82e64b3f6029e3fabc3da/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a483b9aaf40b6ea10ac82e64b3f6029e3fabc3da/latex-editions/2026-12-28-luenberger-through-index-continuous/answers.pdf"
       }
     ],
     "bd-8395f525eab9": [
