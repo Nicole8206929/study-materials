@@ -2866,11 +2866,11 @@
       },
       {
         "title": "计算与应用数学 · 博士资格考试复习讲义",
-        "scope": "原讲义 813 页，保留随题解答。第 1–19 章补解与校注，含数值逼近、求积、方程求解、矩阵计算、偏微分方程差分、有限元及谱方法。",
+        "scope": "原讲义 813 页，保留随题解答。第 1–20 章补解与校注，含数值逼近、求积、方程求解、矩阵计算、偏微分方程数值解及渐近分析。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-2cc9b7bd-a5ae-4a27-81b1-ee8008bb1cb6.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3f4b9a42f0a4ae80d7ac8499fd04717650035cb3/latex-editions/2026-12-28-tengtengshe-comp-applied-d1b881-c19/answers.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3f4b9a42f0a4ae80d7ac8499fd04717650035cb3/latex-editions/2026-12-28-tengtengshe-comp-applied-d1b881-c19/answers.pdf"
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e336c0dc6f59112be5d2f4a162dd16861f940d8a/latex-editions/2026-12-28-tengtengshe-comp-applied-d1b881-c20/answers.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e336c0dc6f59112be5d2f4a162dd16861f940d8a/latex-editions/2026-12-28-tengtengshe-comp-applied-d1b881-c20/answers.pdf"
       }
     ],
     "algo-competition-advanced-guide": [
