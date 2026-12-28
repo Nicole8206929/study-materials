@@ -2913,11 +2913,11 @@
       },
       {
         "title": "豌豆讲义 · 2024–2025 竞赛班讲义（数学类）下册",
-        "scope": "前言至第七章第 7.3 节「Jordan 标准型」。55 道例题、56 道习题、1 道同号附题及 57 项定理、命题、推论与结论，累计 216 页。补齐 7.1 节证明、二次矩阵方程分类与矩阵开根判据，例题 7.3.2 分列原题反例和交错和证明。",
+        "scope": "前言至第七章第 7.6 节「不变子空间」。64 道例题、56 道习题、1 道同号附题及 67 项定理、命题、推论、引理与结论，累计 245 页。补齐矩阵指数与对数的两种证明、数值域凸性及不变子空间的分类和计数。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e60c3a0420dabc6a52f87a13ee1535b87b10434e/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%9C%BA%E6%9E%84%E8%B5%84%E6%96%99/%E8%B1%8C%E8%B1%86%E4%B8%8E%E6%B8%85%E7%96%8F/%E8%B1%8C%E8%B1%86%E8%AE%B2%E4%B9%89/%E7%95%99%E7%99%BD%E7%89%88/2024-2025%E7%AB%9E%E8%B5%9B%E7%8F%AD%E8%AE%B2%E4%B9%89%28%E6%95%B0%E5%AD%A6%E7%B1%BB%29%E4%B8%8B%28%E7%95%99%E7%99%BD%E7%89%88%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7b8b234dd4b4ce0cf414275b6bfba57039f500fe/latex-editions/2026-12-28-D-wandou-competition-math-2425-lower-c07-03-b6549b663a66/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7b8b234dd4b4ce0cf414275b6bfba57039f500fe/latex-editions/2026-12-28-D-wandou-competition-math-2425-lower-c07-03-b6549b663a66/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/591093a972ac51af5337c9a33de9b749ca05edb4/latex-editions/2026-12-28-D-wandou-competition-math-2425-lower-c07-06-b6549b663a66/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/591093a972ac51af5337c9a33de9b749ca05edb4/latex-editions/2026-12-28-D-wandou-competition-math-2425-lower-c07-06-b6549b663a66/answers.pdf"
       }
     ]
   }
