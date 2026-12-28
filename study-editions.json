@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 广搜变形",
+        "title": "《算法竞赛进阶指南》· 启发式搜索与全章练习",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x26。中文重排 103 页，题解 105 页，合订 601 页。已核前两章 52 例及搜索前十四例。前两章另有 26 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/648fa247114b62d7914d954e8b6b3a2a598f551b/latex-editions/2026-12-28-algo-guide-bfs-variants/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/648fa247114b62d7914d954e8b6b3a2a598f551b/latex-editions/2026-12-28-algo-guide-bfs-variants/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/648fa247114b62d7914d954e8b6b3a2a598f551b/latex-editions/2026-12-28-algo-guide-bfs-variants/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/648fa247114b62d7914d954e8b6b3a2a598f551b/latex-editions/2026-12-28-algo-guide-bfs-variants/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x29。中文重排 110 页，题解 119 页，合订 608 页。前三章已核 71 例。另有 39 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/da42f68c2b78613710519fa9177b272da109dfd5/latex-editions/2026-12-28-algo-guide-heuristics/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/da42f68c2b78613710519fa9177b272da109dfd5/latex-editions/2026-12-28-algo-guide-heuristics/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/da42f68c2b78613710519fa9177b272da109dfd5/latex-editions/2026-12-28-algo-guide-heuristics/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/da42f68c2b78613710519fa9177b272da109dfd5/latex-editions/2026-12-28-algo-guide-heuristics/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
