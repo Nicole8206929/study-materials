@@ -2810,6 +2810,24 @@
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/3e5d802435e833fc2b2674cc7c43d188930da769/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/101%E8%AE%A1%E5%88%92/P101-103_%E7%83%AD%E5%AD%A6.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3e5d802435e833fc2b2674cc7c43d188930da769/latex-editions/2026-12-27-song-thermal-physics-solutions-audit-continuous/answers.pdf"
       }
+    ],
+    "optimization-theory-notes": [
+      {
+        "title": "优化理论 · 罚函数与最速下降法",
+        "scope": "原讲义 16 页，第 3 节练习题 1–7、第 4 节课后题 1–13，独立详解 7 页。",
+        "sample": false,
+        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-10f0e77e-3c00-4587-8c48-c0f755f2459a.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9eb8df4f20c964e319bbabe320a8223e4b112830/latex-editions/2026-12-28-optimization-notes/penalty.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9eb8df4f20c964e319bbabe320a8223e4b112830/latex-editions/2026-12-28-optimization-notes/penalty.pdf"
+      },
+      {
+        "title": "优化理论 · 线性规划与凸优化",
+        "scope": "原讲义 30 页，第 5 节练习题 1–8、第 6 节课后题 1–12，独立详解 8 页。",
+        "sample": false,
+        "original": "https://github.com/Nicole8206929/study-materials-originals/releases/download/upload-20261115084928-3a49f93bcc7ee22c/file-695aef4f-910b-4cf1-91ad-79e0da431fd4.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9eb8df4f20c964e319bbabe320a8223e4b112830/latex-editions/2026-12-28-optimization-notes/linear.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9eb8df4f20c964e319bbabe320a8223e4b112830/latex-editions/2026-12-28-optimization-notes/linear.pdf"
+      }
     ]
   }
 }
