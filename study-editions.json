@@ -2877,11 +2877,11 @@
       {
         "title": "《算法竞赛进阶指南》· 基本算法",
         "sample": false,
-        "scope": "卷首、全书目录、0x01 位运算与 0x02 递推与递归。中文重排 21 页，题解 15 页，合订 519 页。0x08 第 1 题已核前两节 12 个实现，含组合枚举的两种写法。其余各节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/74f58c8aa756a13351857456e0df75ec921cd2e7/latex-editions/2026-12-28-algo-guide-recursion/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/74f58c8aa756a13351857456e0df75ec921cd2e7/latex-editions/2026-12-28-algo-guide-recursion/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/74f58c8aa756a13351857456e0df75ec921cd2e7/latex-editions/2026-12-28-algo-guide-recursion/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/74f58c8aa756a13351857456e0df75ec921cd2e7/latex-editions/2026-12-28-algo-guide-recursion/original-and-edition.pdf"
+        "scope": "卷首、全书目录与基本算法 0x01 至 0x04，含前缀和、差分及二分。中文重排 29 页，题解 22 页，合订 527 页。0x08 第 1 题已核前四节 17 个实现。其余各节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/690758c22ee1d94ece6fefabe5b782f684e83f08/latex-editions/2026-12-28-algo-guide-binary/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/690758c22ee1d94ece6fefabe5b782f684e83f08/latex-editions/2026-12-28-algo-guide-binary/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/690758c22ee1d94ece6fefabe5b782f684e83f08/latex-editions/2026-12-28-algo-guide-binary/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/690758c22ee1d94ece6fefabe5b782f684e83f08/latex-editions/2026-12-28-algo-guide-binary/original-and-edition.pdf"
       }
     ]
   }
