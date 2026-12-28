@@ -1440,13 +1440,13 @@
     ],
     "ai-d2l": [
       {
-        "title": "《动手学深度学习》· 前言至附录 A.11 中文转译",
+        "title": "《动手学深度学习》· 前言至附录 B 中文转译",
         "sample": false,
-        "scope": "前言、安装、符号、第 1–21 章及附录 A，至信息论。正文 779 页，独立题解 291 页。597 道原题中 562 道完整解答、35 道部分解答。含 MNIST 全集朴素贝叶斯复算及 100 组置信区间图。附录 B、书后文献、早期实验与整册终审待续。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/94a2e67160c6d2461ea1d3a8e6a597ed4db93dbd/latex-editions/2026-12-28-d2l-math-appendix/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/94a2e67160c6d2461ea1d3a8e6a597ed4db93dbd/latex-editions/2026-12-28-d2l-math-appendix/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/94a2e67160c6d2461ea1d3a8e6a597ed4db93dbd/latex-editions/2026-12-28-d2l-math-appendix/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/94a2e67160c6d2461ea1d3a8e6a597ed4db93dbd/latex-editions/2026-12-28-d2l-math-appendix/original-and-edition.pdf"
+        "scope": "前言、安装、符号、第 1–21 章与附录 A、B。正文 820 页，独立题解 297 页。610 道题中 566 道完整解答、44 道部分解答。书后文献、部分实验与整册终审待续。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bda67ac6e04984f46a438b95369a2be418e0e39e/latex-editions/2026-12-28-d2l-tools/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/bda67ac6e04984f46a438b95369a2be418e0e39e/latex-editions/2026-12-28-d2l-tools/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bda67ac6e04984f46a438b95369a2be418e0e39e/latex-editions/2026-12-28-d2l-tools/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/bda67ac6e04984f46a438b95369a2be418e0e39e/latex-editions/2026-12-28-d2l-tools/original-and-edition.pdf"
       }
     ],
     "p101-015": [
