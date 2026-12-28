@@ -2869,11 +2869,11 @@
       {
         "title": "《算法竞赛进阶指南》· 基本算法",
         "sample": false,
-        "scope": "卷首、全书目录和 0x01 位运算。中文重排 13 页，题解 6 页，合订 511 页。0x08 第 1 题已写出本节四道例题的完整程序，并核对 9694 组本地输入。其余各节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f81f2c4d63f4c7621611637c465a52375e673466/latex-editions/2026-12-28-algo-guide-bits/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f81f2c4d63f4c7621611637c465a52375e673466/latex-editions/2026-12-28-algo-guide-bits/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f81f2c4d63f4c7621611637c465a52375e673466/latex-editions/2026-12-28-algo-guide-bits/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f81f2c4d63f4c7621611637c465a52375e673466/latex-editions/2026-12-28-algo-guide-bits/original-and-edition.pdf"
+        "scope": "卷首、全书目录、0x01 位运算与 0x02 递推与递归。中文重排 21 页，题解 15 页，合订 519 页。0x08 第 1 题已核前两节 12 个实现，含组合枚举的两种写法。其余各节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/74f58c8aa756a13351857456e0df75ec921cd2e7/latex-editions/2026-12-28-algo-guide-recursion/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/74f58c8aa756a13351857456e0df75ec921cd2e7/latex-editions/2026-12-28-algo-guide-recursion/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/74f58c8aa756a13351857456e0df75ec921cd2e7/latex-editions/2026-12-28-algo-guide-recursion/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/74f58c8aa756a13351857456e0df75ec921cd2e7/latex-editions/2026-12-28-algo-guide-recursion/original-and-edition.pdf"
       }
     ]
   }
