@@ -1506,14 +1506,14 @@
     ],
     "qf-investmentscience": [
       {
-        "title": "Luenberger《投资科学》第二版 · 中文连续版与双语索引、习题增订",
-        "scope": "正文 368 页，独立题解 138 页，合订 1008 页。卷首、第 1–19 章、两附录与 853 项双语索引。第 2 章 17 题按号连排，补齐独立题解中的伐树时点和年金现值，补入第 3 章第 11 题完整条件及第 5、6 章题解目录。九道题保留题面，未附解答。原书校注和缺口另记。",
+        "title": "Luenberger《投资科学》第二版 · 中文连续版、双语索引与逐题书签",
+        "scope": "正文 368 页，独立题解 138 页，合订 1008 页。卷首、第 1–19 章、两附录及 853 项双语索引。独立题解可按章跳到 267 道原题，已调整第 4 章前 3 题的次序。其中 9 道仅有题面。原书疑点另有校注。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cfa67a91fff737e3994272462e0b6740d7b0ea09/latex-editions/2026-12-28-luenberger-early-exercises-review-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/cfa67a91fff737e3994272462e0b6740d7b0ea09/latex-editions/2026-12-28-luenberger-early-exercises-review-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/cfa67a91fff737e3994272462e0b6740d7b0ea09/latex-editions/2026-12-28-luenberger-early-exercises-review-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/cfa67a91fff737e3994272462e0b6740d7b0ea09/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cfa67a91fff737e3994272462e0b6740d7b0ea09/latex-editions/2026-12-28-luenberger-early-exercises-review-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/40870f7d8bea9930289bdc2c052724037109b65a/latex-editions/2026-12-28-luenberger-exercise-navigation-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/40870f7d8bea9930289bdc2c052724037109b65a/latex-editions/2026-12-28-luenberger-exercise-navigation-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/40870f7d8bea9930289bdc2c052724037109b65a/latex-editions/2026-12-28-luenberger-exercise-navigation-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/40870f7d8bea9930289bdc2c052724037109b65a/%E9%87%8F%E5%8C%96AI%E4%B9%A6%E7%B1%8D/InvestmentScience_Luenberger.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/40870f7d8bea9930289bdc2c052724037109b65a/latex-editions/2026-12-28-luenberger-exercise-navigation-continuous/answers.pdf"
       }
     ],
     "bd-8395f525eab9": [
