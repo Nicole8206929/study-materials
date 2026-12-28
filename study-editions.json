@@ -1421,13 +1421,13 @@
       },
       {
         "title": "清华大学 · 吴昊《概率论导引》",
-        "scope": "全书目录、参考文献及第 1–5 章，至鞅、分枝过程、反向鞅、重对数律与习题 5.6.16。连续版 88 页，参考解答 62 页，含章末全部 79 题、正文练习与补证，合订 202 页。",
+        "scope": "全书目录、参考文献及第 1–6 章，至有限状态空间上的马尔可夫链与习题 6.5.5。连续版 98 页，参考解答 67 页，含章末全部 84 题、正文练习与补证，合订 212 页。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/414c0b04f0bee9a24a7726a039ee637907bd4bf6/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E5%88%86%E6%9E%90%E5%AD%A6/%E6%A6%82%E7%8E%87%E8%AE%BA/%E6%B8%85%E5%8D%8E%E5%90%B4%E6%98%8A%E6%A6%82%E7%8E%87%E8%AE%BA%281%29%E8%AE%B2%E4%B9%89.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/327ca97d957bb94403ca750ff265eefe83f57e14/latex-editions/2026-12-28-wu-probability-c5-a5ce77e75274/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/327ca97d957bb94403ca750ff265eefe83f57e14/latex-editions/2026-12-28-wu-probability-c5-a5ce77e75274/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/327ca97d957bb94403ca750ff265eefe83f57e14/latex-editions/2026-12-28-wu-probability-c5-a5ce77e75274/original-and-edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/327ca97d957bb94403ca750ff265eefe83f57e14/latex-editions/2026-12-28-wu-probability-c5-a5ce77e75274/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/36d5f351d650e8c5df49170d1b1d1f8f5112986d/latex-editions/2026-12-28-wu-probability-c6-a5ce77e75274/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/36d5f351d650e8c5df49170d1b1d1f8f5112986d/latex-editions/2026-12-28-wu-probability-c6-a5ce77e75274/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/36d5f351d650e8c5df49170d1b1d1f8f5112986d/latex-editions/2026-12-28-wu-probability-c6-a5ce77e75274/original-and-edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/36d5f351d650e8c5df49170d1b1d1f8f5112986d/latex-editions/2026-12-28-wu-probability-c6-a5ce77e75274/answers.pdf"
       }
     ],
     "gtm-004": [
