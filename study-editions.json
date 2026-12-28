@@ -1568,14 +1568,14 @@
     ],
     "bd-8395f525eab9": [
       {
-        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版与独立题解至 8.3 动量守恒与碰撞",
-        "scope": "正文 279 页，独立题解 285 页，合订 1877 页。第 6 章含 Q6.1–Q6.24、6.1–6.104 及章末答案。第 7 章含 7.1–7.5、例 7.1–7.14、图 7.1–7.25、小结、衔接题、Q7.1–Q7.24、7.1–7.87 及章末答案。第 8 章至 8.3，含例 8.1–8.9、检验理解 8.1–8.3。下接 8.4。Q6.17 缺个人实测值，早期题面仍待核。",
+        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版与独立题解至 8.4 弹性碰撞",
+        "scope": "正文 284 页，独立题解 288 页，合订 1882 页。第 6 章含 Q6.1–Q6.24、6.1–6.104 及章末答案。第 7 章含 7.1–7.5、例 7.1–7.14、图 7.1–7.25、小结、衔接题、Q7.1–Q7.24、7.1–7.87 及章末答案。第 8 章至 8.4，含例 8.1–8.12、检验理解 8.1–8.4。下接 8.5。Q6.17 缺个人实测值，早期题面仍待核。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f1712fab26a46f92068152f70fb9b9d4b6e11921/latex-editions/2026-12-28-young-freedman-13e-section-8.3-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f1712fab26a46f92068152f70fb9b9d4b6e11921/latex-editions/2026-12-28-young-freedman-13e-section-8.3-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f1712fab26a46f92068152f70fb9b9d4b6e11921/latex-editions/2026-12-28-young-freedman-13e-section-8.3-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/f1712fab26a46f92068152f70fb9b9d4b6e11921/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f1712fab26a46f92068152f70fb9b9d4b6e11921/latex-editions/2026-12-28-young-freedman-13e-section-8.3-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2d709b172764c80e2f983c895328a4f65a382060/latex-editions/2026-12-28-young-freedman-13e-section-8.4-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2d709b172764c80e2f983c895328a4f65a382060/latex-editions/2026-12-28-young-freedman-13e-section-8.4-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2d709b172764c80e2f983c895328a4f65a382060/latex-editions/2026-12-28-young-freedman-13e-section-8.4-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/2d709b172764c80e2f983c895328a4f65a382060/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2d709b172764c80e2f983c895328a4f65a382060/latex-editions/2026-12-28-young-freedman-13e-section-8.4-continuous/answers.pdf"
       }
     ],
     "upload-735649051": [
