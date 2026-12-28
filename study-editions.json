@@ -2864,6 +2864,17 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/32c9a6a4194ac54c50c3268b9da8011f992604df/latex-editions/2026-12-28-tengtengshe-analysis-pde-237114-c17/answers.pdf",
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/32c9a6a4194ac54c50c3268b9da8011f992604df/latex-editions/2026-12-28-tengtengshe-analysis-pde-237114-c17/answers.pdf"
       }
+    ],
+    "algo-competition-advanced-guide": [
+      {
+        "title": "《算法竞赛进阶指南》· 基本算法",
+        "sample": false,
+        "scope": "卷首、全书目录和 0x01 位运算。中文重排 13 页，题解 6 页，合订 511 页。0x08 第 1 题已写出本节四道例题的完整程序，并核对 9694 组本地输入。其余各节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f81f2c4d63f4c7621611637c465a52375e673466/latex-editions/2026-12-28-algo-guide-bits/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f81f2c4d63f4c7621611637c465a52375e673466/latex-editions/2026-12-28-algo-guide-bits/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f81f2c4d63f4c7621611637c465a52375e673466/latex-editions/2026-12-28-algo-guide-bits/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f81f2c4d63f4c7621611637c465a52375e673466/latex-editions/2026-12-28-algo-guide-bits/original-and-edition.pdf"
+      }
     ]
   }
 }
