@@ -2913,11 +2913,11 @@
       },
       {
         "title": "豌豆讲义 · 2024–2025 竞赛班讲义（数学类）下册",
-        "scope": "前言至第五章「级数证明综合」。35 道例题、48 道习题、1 道同号附题及 39 项定理、命题、推论与结论。原解和补证共 166 页，含时滞方程、级数换序与傅里叶级数唯一性证明。两组同号例题按小节区分。",
+        "scope": "前言至第六章「特征值问题」。48 道例题、56 道习题、1 道同号附题及 42 项定理、命题、推论与结论。原解和补证共 191 页。补全共轭相似标准型、实矩阵平方判据和矩阵排列题的特征值一问。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e60c3a0420dabc6a52f87a13ee1535b87b10434e/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%9C%BA%E6%9E%84%E8%B5%84%E6%96%99/%E8%B1%8C%E8%B1%86%E4%B8%8E%E6%B8%85%E7%96%8F/%E8%B1%8C%E8%B1%86%E8%AE%B2%E4%B9%89/%E7%95%99%E7%99%BD%E7%89%88/2024-2025%E7%AB%9E%E8%B5%9B%E7%8F%AD%E8%AE%B2%E4%B9%89%28%E6%95%B0%E5%AD%A6%E7%B1%BB%29%E4%B8%8B%28%E7%95%99%E7%99%BD%E7%89%88%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e1f54901851b192d74a2dc50761eb0b80a36e07d/latex-editions/2026-12-28-D-wandou-competition-math-2425-lower-c05-b6549b663a66/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e1f54901851b192d74a2dc50761eb0b80a36e07d/latex-editions/2026-12-28-D-wandou-competition-math-2425-lower-c05-b6549b663a66/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/36c765e4105a109449d6429b774d70d4aeed9cb1/latex-editions/2026-12-28-D-wandou-competition-math-2425-lower-c06-b6549b663a66/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/36c765e4105a109449d6429b774d70d4aeed9cb1/latex-editions/2026-12-28-D-wandou-competition-math-2425-lower-c06-b6549b663a66/answers.pdf"
       }
     ]
   }
