@@ -519,13 +519,13 @@
       },
       {
         "title": "清北学堂 · Problems from the Book《天书中的数学问题》",
-        "scope": "前言、目录及前十一章（原件第 1–280 页）。中译 112 页，含 127 道例题原解。213 道训练题已解 209 道，另解 6 组文中练习。4.2 第 8 题奇数情形待补，7.2 第 4 题、9.2 第 14 题和 10.2 第 20 题题面待核。11.2 第 16 题（b）给出反例和限制次数后的证明。答案 107 页，合订本 684 页。",
+        "scope": "前言、目录及前十二章（原件第 1–306 页）。中译 122 页，含 139 道例题原解。238 道训练题中 234 道给出解答或反例，另解 6 组文中练习。4.2 第 8 题奇数情形待补，7.2 第 4 题、9.2 第 14 题和 10.2 第 20 题题面待核。第十二章例 9 补证恰选十六人，训练题 1、5 区分原题反例与改题证明。答案 119 页，合订本 694 页。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/7e892471f0ce817ede1a753d1bb2423646bdf6f0/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%9C%BA%E6%9E%84%E8%B5%84%E6%96%99/%E6%B8%85%E5%8C%97%E5%AD%A6%E5%A0%82/25%E5%9B%BD%E5%BA%86%E6%B8%85%E5%8C%97%E5%AD%A6%E5%A0%82/%5Bproblems-from-the-book-1-pdf_1380724174.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/90410a43dfcf11567f3a28bb8a6bab20bfc21bed/latex-editions/2026-12-28-D-qingbei-problems-from-the-book-c11-6ab5040a4c15/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/90410a43dfcf11567f3a28bb8a6bab20bfc21bed/latex-editions/2026-12-28-D-qingbei-problems-from-the-book-c11-6ab5040a4c15/answers.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/90410a43dfcf11567f3a28bb8a6bab20bfc21bed/latex-editions/2026-12-28-D-qingbei-problems-from-the-book-c11-6ab5040a4c15/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/90410a43dfcf11567f3a28bb8a6bab20bfc21bed/latex-editions/2026-12-28-D-qingbei-problems-from-the-book-c11-6ab5040a4c15/original-and-edition.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4ce4badd95750c9d503104369ad18baead835815/latex-editions/2026-12-28-D-qingbei-problems-from-the-book-c12-6ab5040a4c15/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4ce4badd95750c9d503104369ad18baead835815/latex-editions/2026-12-28-D-qingbei-problems-from-the-book-c12-6ab5040a4c15/answers.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/4ce4badd95750c9d503104369ad18baead835815/latex-editions/2026-12-28-D-qingbei-problems-from-the-book-c12-6ab5040a4c15/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/4ce4badd95750c9d503104369ad18baead835815/latex-editions/2026-12-28-D-qingbei-problems-from-the-book-c12-6ab5040a4c15/original-and-edition.pdf"
       }
     ],
     "upload-735644213": [
