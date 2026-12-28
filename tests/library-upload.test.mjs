@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {makeUploadRelease, validateUploadStatus} from '../tools/library-upload.mjs';
+import {makeUploadRelease, validateUploadStatus, isAcceptedBatch} from '../tools/library-upload.mjs';
 const {categories,subcategories} = JSON.parse(readFileSync(new URL('../books.json',import.meta.url)));
 
 test('selected category and tags travel to a new private upload, without a token or draft instruction', () => {
@@ -53,4 +53,11 @@ test('informatics and mathematics subcategories are validated against their sele
   assert.deepEqual(makeUploadRelease(selected,categories,options).spec.subcats, selected.subcats);
   assert.throws(()=>makeUploadRelease({...selected,cats:['university-math']},categories,options),/所选学科/);
   assert.throws(()=>makeUploadRelease({...selected,subcats:['unknown-child']},categories,options),/所选学科/);
+});
+
+test('finalization requires acceptance of this exact batch, even after a lost response',()=>{
+  const batch='upload-20261228120000-1234abcd';
+  for(const state of ['queued','archiving','processing','ready'])assert.equal(isAcceptedBatch({batch,state},batch),true);
+  for(const value of [null,{}, {batch,state:'uploading'}, {batch,state:'failed'}, {batch:batch+'a',state:'ready'}])
+    assert.equal(isAcceptedBatch(value,batch),false);
 });

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="自己选择分类和标签，上传后自动整理到书架；原件保存在私有资料库。">
+  <meta name="description" content="选择分类上传资料，凭入库回执确认上架。">
   <meta name="color-scheme" content="light dark">
   <meta name="robots" content="noindex">
   <meta name="referrer" content="no-referrer">
@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="assets/styles.css?v=shelf-20261123">
   <link rel="stylesheet" href="assets/upload.css?v=20261123">
   <script src="assets/upload-checker-bootstrap.js?v=direct-upload-1" defer></script>
-  <script src="assets/upload-checker.js?v=owner-original-20261207" defer></script>
+  <script src="assets/upload-checker.js?v=upload-receipts-20261228" defer></script>
 </head>
 <body class="owner-upload-page">
   <div class="container guide-container">
@@ -21,7 +21,7 @@
     <main class="upload-guide">
       <div class="upload-intro">
         <h1>上传并分类</h1>
-        <p>用手机自带浏览器选择文件和学科，上传后自动归入书架。原件存入私有资料库，访客可看试读页。</p>
+        <p>用手机自带浏览器选择文件和学科。原件仅供本人访问，访客可看试读页。</p>
       </div>
       <p id="automationState" role="status">正在读取上传设置…</p>
       <p id="automationSetup" hidden><a class="upload-link" href="upload-setup.html">首次启用自动入库</a></p>
@@ -65,7 +65,7 @@
         <input id="uploadTitle" maxlength="120" placeholder="留空时使用原文件名">
         <label for="uploadExpected">本批文件总数（选填）</label>
         <input id="uploadExpected" type="number" inputmode="numeric" min="1" max="1000" placeholder="填写后会检查是否齐全">
-        <p>点击开始后，本页逐个分块上传并显示实际传输进度。服务器收齐并校验后才显示“上传成功”。后台会定时接收并按所选分类入库。</p>
+        <p>上传进度达到 100% 后，还需等待服务器校验。请保留原文件，直到下方出现“已入库”。</p>
         <p id="legacyUploadInstructions" hidden>旧上传入口：在 GitHub 添加附件，全部成功后点 Publish release。新资料请使用本页直接上传。</p>
         <button id="startNewUpload" class="primary" type="submit" disabled>开始上传</button>
         <p class="muted"><a href="upload.html?legacyUpload=1">使用原上传方式（备用）</a></p>
@@ -74,7 +74,7 @@
       </form>
       <section id="uploadTracking" hidden aria-labelledby="pendingHeading">
         <h2 id="pendingHeading">待处理</h2>
-        <p>上传中的进度显示在上方；只有服务器收齐文件后才进入这里。已确认失败的批次会自动移出，点“×”可移除本机记录。云端整理启动后可以关闭网页。</p>
+        <p>上传中的进度显示在上方；只有服务器收齐文件后才进入这里。已确认失败的批次会自动移出，点“×”可移除本机记录。若长时间没有入库回执，请查看处理记录，避免重复上传。</p>
         <button id="refreshUploadStatus" class="text-button" type="button">刷新处理结果</button>
         <ul id="pendingUploads" class="upload-receipts"></ul>
         <ul id="completedUploads" class="upload-receipts" aria-label="最近入库成功记录"></ul>
@@ -151,7 +151,7 @@
       <section id="nextSteps" hidden aria-labelledby="uploadHeading">
         <h2 id="uploadHeading">3. 只上传这一个 ZIP</h2>
         <p>本地核对产物：<strong id="packageName"></strong>。旧物理批次已归档；这个 ZIP 不作为新自动入库的上传格式。</p>
-        <p>新资料请使用上方“前往上传”，分类会随批次保存，发布后自动整理。</p>
+        <p>新资料请使用上方“前往上传”，分类会随批次保存，发布后请在本页核对入库回执。</p>
       </section>
       <p><a id="privateUpload" href="https://github.com/Nicole8206929/study-materials-originals/releases" rel="noreferrer">打开原 GitHub 私有上传区</a></p>
       <p class="upload-privacy">旧核对区使用专用链接对应的归档记录，不实时查询 GitHub；新自动入库的状态在上方显示。私人链接仅用于读取加密的核对清单，不授予原件下载权限。</p>

@@ -1,3 +1,4 @@
+import {isAcceptedBatch} from './library-upload.mjs';
 import {DirectUploadClient} from './direct-upload-client.mjs';
 import {screenActivity} from './screen-activity.mjs';
 import {initializeGithubLogin} from './github-login.mjs';
@@ -101,7 +102,7 @@ export function initializeDirectUpload({config,authorizationUrl=location.href,pr
   el('directUploadState').textContent='正在本地核对所选文件…';
   const finish=record=>{
    onQueued({...record,source:'direct'});active=null;write(activeKey,null);rows=[];el('directFiles').value='';renderRows();
-   el('directUploadState').textContent='上传成功，服务器已收齐并校验文件。已进入自动整理队列（后台定时处理），完成后会显示“已入库”。';notify('文件已上传并私有保存。可以关闭网页；后台会自动按所选分类整理。');
+   el('directUploadState').textContent='上传成功，服务器已收齐并校验文件。请在下方核对入库结果。';notify('请保留原文件，等待入库回执。刷新只查询状态，不会重复上传。');
   };
   try{
    const unique=[],seen=new Set(),uniqueNames=new Set();let checked=0,last=0;
@@ -153,12 +154,14 @@ export function initializeDirectUpload({config,authorizationUrl=location.href,pr
    el('cancelDirectUpload').hidden=true;
    finalizing=true;
    const record=await client.request('/api/batches/'+encodeURIComponent(batch)+'/finalize',{method:'POST',body:{},signal});
+   if(!isAcceptedBatch(record,batch))throw Object.assign(new Error('最终回执不匹配'),{retryable:true});
    finish(record);
   }catch(error){
    if(finalizing&&batch&&error.name!=='AbortError'){
     let confirmed;try{confirmed=await client.status(batch);}catch{}
-    if(confirmed&&['queued','archiving','processing','ready'].includes(confirmed.state)){finish(confirmed);return;}
-    if(!confirmed&&error.retryable){el('directUploadState').textContent='文件已发送，暂未确认最终回执。恢复联网后会自动查询；现在不重复发送文件。';notify('正在等待服务器确认，尚未误报为上传失败或入库成功。');return;}
+    if(isAcceptedBatch(confirmed,batch)){finish(confirmed);return;}
+    const terminal=confirmed?.batch===batch&&['failed','cancelled'].includes(confirmed.state);
+    if(!terminal){el('directUploadState').textContent='文件已发送，暂未确认最终回执。请保留原文件并刷新页面核对，暂勿重传。';notify('尚未确认接收，请勿重复上传。');return;}
    }
    if(error.name==='AbortError'){
     if(batch){try{await client.cancel(batch);}catch{write(failedKey,[...read(failedKey,[]),{batch,code:'cancelled'}].slice(-20));}}
