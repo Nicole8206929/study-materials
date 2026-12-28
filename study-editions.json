@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 数学知识与质数",
+        "title": "《算法竞赛进阶指南》· 约数与欧拉函数",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x31。中文重排 114 页，题解 122 页，合订 612 页。前三章与 0x31 已核 73 例。另有 39 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c507aaa732a980a53eab6e080509f2cd59a11072/latex-editions/2026-12-28-algo-guide-primes/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c507aaa732a980a53eab6e080509f2cd59a11072/latex-editions/2026-12-28-algo-guide-primes/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c507aaa732a980a53eab6e080509f2cd59a11072/latex-editions/2026-12-28-algo-guide-primes/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c507aaa732a980a53eab6e080509f2cd59a11072/latex-editions/2026-12-28-algo-guide-primes/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x32。中文重排 122 页，题解 126 页，合订 620 页。前三章与 0x32 已核 77 例。另有 39 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/99510ad050456c64df94d865fcff8d785b3cddf1/latex-editions/2026-12-28-algo-guide-divisors/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/99510ad050456c64df94d865fcff8d785b3cddf1/latex-editions/2026-12-28-algo-guide-divisors/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/99510ad050456c64df94d865fcff8d785b3cddf1/latex-editions/2026-12-28-algo-guide-divisors/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/99510ad050456c64df94d865fcff8d785b3cddf1/latex-editions/2026-12-28-algo-guide-divisors/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
