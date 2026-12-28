@@ -2921,11 +2921,11 @@
       },
       {
         "title": "豌豆讲义 · 2024–2025 竞赛班讲义（数学类）下册",
-        "scope": "前言至第七章「相似标准型及其应用」。64 道例题、72 道习题、1 道同号附题及 87 项定理、命题、推论、引理与结论，累计 277 页。补证第 7.7 节，给出定理 7.7.17 和习题 7.8.13 的反例，补全习题 7.8.15 的构造。",
+        "scope": "全册，前言至第八章「二次型与双线性型」。75 道例题、79 道习题、1 道同号附题及 91 项定理、命题、推论、引理与结论。参考答案 304 页，含补证、反例和原解。第七章两处原命题的反例见定理 7.7.17 和习题 7.8.13，第八章补齐哈代不等式的严格性及两条极值公式。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e60c3a0420dabc6a52f87a13ee1535b87b10434e/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%9C%BA%E6%9E%84%E8%B5%84%E6%96%99/%E8%B1%8C%E8%B1%86%E4%B8%8E%E6%B8%85%E7%96%8F/%E8%B1%8C%E8%B1%86%E8%AE%B2%E4%B9%89/%E7%95%99%E7%99%BD%E7%89%88/2024-2025%E7%AB%9E%E8%B5%9B%E7%8F%AD%E8%AE%B2%E4%B9%89%28%E6%95%B0%E5%AD%A6%E7%B1%BB%29%E4%B8%8B%28%E7%95%99%E7%99%BD%E7%89%88%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/546dac3adb38c9314edcb15a9b8a8c617e7d7152/latex-editions/2026-12-28-D-wandou-competition-math-2425-lower-c07-b6549b663a66/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/546dac3adb38c9314edcb15a9b8a8c617e7d7152/latex-editions/2026-12-28-D-wandou-competition-math-2425-lower-c07-b6549b663a66/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a9ad1f8be53c0a2246e090c7fceb5e913c34669d/latex-editions/2026-12-28-D-wandou-competition-math-2425-lower-c08-b6549b663a66/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a9ad1f8be53c0a2246e090c7fceb5e913c34669d/latex-editions/2026-12-28-D-wandou-competition-math-2425-lower-c08-b6549b663a66/answers.pdf"
       }
     ]
   }
