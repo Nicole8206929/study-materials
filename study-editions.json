@@ -1854,11 +1854,11 @@
       {
         "title": "《动手学深度学习》· 书名页至参考文献 中文转译",
         "sample": false,
-        "scope": "书名页至文献，含 21 章、附录 A 与 B、419 条双语参考文献。正文 878 页，题解 311 页。610 题中 569 道完整解答、41 道部分解答。卷首、21 章、附录和文献已复校。第 19 章补入完整划分上四个种子的局部搜索对照。实验仍在核验。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8506b27fdb517322dd7b8036528fbb363ab67cfa/latex-editions/2026-12-28-d2l-four-seeds/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8506b27fdb517322dd7b8036528fbb363ab67cfa/latex-editions/2026-12-28-d2l-four-seeds/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8506b27fdb517322dd7b8036528fbb363ab67cfa/latex-editions/2026-12-28-d2l-four-seeds/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8506b27fdb517322dd7b8036528fbb363ab67cfa/latex-editions/2026-12-28-d2l-four-seeds/original-and-edition.pdf"
+        "scope": "书名页至文献，含 21 章、附录 A 与 B、419 条双语参考文献。正文 878 页，题解 312 页。610 题中 569 道完整解答、41 道部分解答。卷首、21 章、附录和文献已复校。第 14 章补入完整划分上检测框定位精度对照。实验仍在核验。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a4efee437c5c07aee24c86c4ef6f4df7d54cf836/latex-editions/2026-12-28-d2l-localization/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a4efee437c5c07aee24c86c4ef6f4df7d54cf836/latex-editions/2026-12-28-d2l-localization/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a4efee437c5c07aee24c86c4ef6f4df7d54cf836/latex-editions/2026-12-28-d2l-localization/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a4efee437c5c07aee24c86c4ef6f4df7d54cf836/latex-editions/2026-12-28-d2l-localization/original-and-edition.pdf"
       }
     ],
     "p101-015": [
