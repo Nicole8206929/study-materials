@@ -2877,11 +2877,11 @@
       {
         "title": "《算法竞赛进阶指南》· 基本算法",
         "sample": false,
-        "scope": "卷首、全书目录与基本算法 0x01 至 0x04，含前缀和、差分及二分。中文重排 29 页，题解 22 页，合订 527 页。0x08 第 1 题已核前四节 17 个实现。其余各节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/690758c22ee1d94ece6fefabe5b782f684e83f08/latex-editions/2026-12-28-algo-guide-binary/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/690758c22ee1d94ece6fefabe5b782f684e83f08/latex-editions/2026-12-28-algo-guide-binary/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/690758c22ee1d94ece6fefabe5b782f684e83f08/latex-editions/2026-12-28-algo-guide-binary/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/690758c22ee1d94ece6fefabe5b782f684e83f08/latex-editions/2026-12-28-algo-guide-binary/original-and-edition.pdf"
+        "scope": "卷首、全书目录与基本算法 0x01 至 0x08。中文重排 43 页，题解 42 页，合订 541 页。第 1 题已核 29 个例题实现。第 2 至 13 题按列明条件作答并验算，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1e045e39da47f18c214a291b13851a5c9e83468e/latex-editions/2026-12-28-algo-guide-sorting/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1e045e39da47f18c214a291b13851a5c9e83468e/latex-editions/2026-12-28-algo-guide-sorting/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1e045e39da47f18c214a291b13851a5c9e83468e/latex-editions/2026-12-28-algo-guide-sorting/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1e045e39da47f18c214a291b13851a5c9e83468e/latex-editions/2026-12-28-algo-guide-sorting/original-and-edition.pdf"
       }
     ]
   }
