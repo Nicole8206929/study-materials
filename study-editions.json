@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 字符串与字典树",
+        "title": "《算法竞赛进阶指南》· 基本算法与基本数据结构",
         "sample": false,
-        "scope": "卷首、全书目录、基本算法与基本数据结构至 0x16。中文重排 69 页，题解 67 页，合订 567 页。0x18 第 1 题已核前 6 节的 18 个例题，另有两种表达式求值和最小表示法。0x08 第 2 至 13 题待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/dd165afa5a433c23703977c7d01019b4753bb64a/latex-editions/2026-12-28-algo-guide-kmp-trie/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/dd165afa5a433c23703977c7d01019b4753bb64a/latex-editions/2026-12-28-algo-guide-kmp-trie/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/dd165afa5a433c23703977c7d01019b4753bb64a/latex-editions/2026-12-28-algo-guide-kmp-trie/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/dd165afa5a433c23703977c7d01019b4753bb64a/latex-editions/2026-12-28-algo-guide-kmp-trie/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x18。中文重排 78 页，题解 80 页，合订 576 页。两章共 52 个例题已编程核验。其余 26 道章末练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ca856b6eba4da8802691193777618db6f35ced8f/latex-editions/2026-12-28-algo-guide-heap/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ca856b6eba4da8802691193777618db6f35ced8f/latex-editions/2026-12-28-algo-guide-heap/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ca856b6eba4da8802691193777618db6f35ced8f/latex-editions/2026-12-28-algo-guide-heap/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ca856b6eba4da8802691193777618db6f35ced8f/latex-editions/2026-12-28-algo-guide-heap/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
