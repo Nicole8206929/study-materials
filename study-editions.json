@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 基本算法与基本数据结构",
+        "title": "《算法竞赛进阶指南》· 遍历与深度优先搜索",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x18。中文重排 78 页，题解 80 页，合订 576 页。两章共 52 个例题已编程核验。其余 26 道章末练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ca856b6eba4da8802691193777618db6f35ced8f/latex-editions/2026-12-28-algo-guide-heap/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ca856b6eba4da8802691193777618db6f35ced8f/latex-editions/2026-12-28-algo-guide-heap/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ca856b6eba4da8802691193777618db6f35ced8f/latex-editions/2026-12-28-algo-guide-heap/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ca856b6eba4da8802691193777618db6f35ced8f/latex-editions/2026-12-28-algo-guide-heap/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x22。中文重排 87 页，题解 85 页，合订 585 页。已核前两章 52 例及搜索前三例。前两章另有 26 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/94d977886394f067938a35d003c14c0466e7cc17/latex-editions/2026-12-28-algo-guide-search/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/94d977886394f067938a35d003c14c0466e7cc17/latex-editions/2026-12-28-algo-guide-search/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/94d977886394f067938a35d003c14c0466e7cc17/latex-editions/2026-12-28-algo-guide-search/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/94d977886394f067938a35d003c14c0466e7cc17/latex-editions/2026-12-28-algo-guide-search/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
