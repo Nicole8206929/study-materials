@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 剪枝",
+        "title": "《算法竞赛进阶指南》· 迭代加深与广度优先搜索",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x23。中文重排 92 页，题解 91 页，合订 590 页。已核前两章 52 例及搜索前六例。前两章另有 26 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b2e28a655e3df8ee2f521f01c67244e5203aa002/latex-editions/2026-12-28-algo-guide-pruning/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/b2e28a655e3df8ee2f521f01c67244e5203aa002/latex-editions/2026-12-28-algo-guide-pruning/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b2e28a655e3df8ee2f521f01c67244e5203aa002/latex-editions/2026-12-28-algo-guide-pruning/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/b2e28a655e3df8ee2f521f01c67244e5203aa002/latex-editions/2026-12-28-algo-guide-pruning/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x25。中文重排 100 页，题解 100 页，合订 598 页。已核前两章 52 例及搜索前十一例。前两章另有 26 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/68dffea32a667b38c873abe46c2881bb6e8b450b/latex-editions/2026-12-28-algo-guide-iterative/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/68dffea32a667b38c873abe46c2881bb6e8b450b/latex-editions/2026-12-28-algo-guide-iterative/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/68dffea32a667b38c873abe46c2881bb6e8b450b/latex-editions/2026-12-28-algo-guide-iterative/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/68dffea32a667b38c873abe46c2881bb6e8b450b/latex-editions/2026-12-28-algo-guide-iterative/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
