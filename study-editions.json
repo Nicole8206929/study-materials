@@ -1558,14 +1558,14 @@
     ],
     "bd-8395f525eab9": [
       {
-        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版与独立题解至讨论题 Q6.24",
-        "scope": "正文 201 页，独立题解 196 页，合订 1799 页。第 6 章功与动能，6.1–6.4 和小结。章首问题、例 6.1–6.10、四节检验理解及非线性弹簧衔接题（a）至（d）与九项指引。讨论题 Q6.1–Q6.24，含图 Q6.8 及两幅补图。Q6.17 给出计算式，实测数值由读者填写。下接习题 6.1。",
+        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版与独立题解至习题 6.30",
+        "scope": "正文 205 页，独立题解 208 页，合订 1803 页。第 6 章至习题 6.30。讨论题 Q6.1–Q6.24、习题 6.1–6.30，含图 E6.7、三幅补图及 6.3（b）同版选答舍入校注。下接 6.31。Q6.17 保留实测公式。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8bc3feaf35c57ef538b16654655482c4bc95ca7f/latex-editions/2026-12-28-young-freedman-13e-discussion-6.24-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8bc3feaf35c57ef538b16654655482c4bc95ca7f/latex-editions/2026-12-28-young-freedman-13e-discussion-6.24-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8bc3feaf35c57ef538b16654655482c4bc95ca7f/latex-editions/2026-12-28-young-freedman-13e-discussion-6.24-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/8bc3feaf35c57ef538b16654655482c4bc95ca7f/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8bc3feaf35c57ef538b16654655482c4bc95ca7f/latex-editions/2026-12-28-young-freedman-13e-discussion-6.24-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/979cd3a9a37f48ad1edde5063fa8ccbdbb695786/latex-editions/2026-12-28-young-freedman-13e-exercise-6.30-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/979cd3a9a37f48ad1edde5063fa8ccbdbb695786/latex-editions/2026-12-28-young-freedman-13e-exercise-6.30-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/979cd3a9a37f48ad1edde5063fa8ccbdbb695786/latex-editions/2026-12-28-young-freedman-13e-exercise-6.30-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/979cd3a9a37f48ad1edde5063fa8ccbdbb695786/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/979cd3a9a37f48ad1edde5063fa8ccbdbb695786/latex-editions/2026-12-28-young-freedman-13e-exercise-6.30-continuous/answers.pdf"
       }
     ],
     "upload-735649051": [
