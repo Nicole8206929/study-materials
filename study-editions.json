@@ -1568,14 +1568,14 @@
     ],
     "bd-8395f525eab9": [
       {
-        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版与独立题解至 7.2 弹性势能",
-        "scope": "正文 233 页，独立题解 236 页，合订 1831 页。第 6 章含 Q6.1–Q6.24、6.1–6.104 及章末答案。第 7 章至检验理解 7.2，含例 7.1–7.9、图 7.1–7.17 和随问，例 7.6 校正摩擦功负号。下接 7.3。Q6.17 缺个人实测值。",
+        "title": "Young–Freedman《大学物理学》第 13 版 · 中文连续版与独立题解至 7.3 保守力和非保守力",
+        "scope": "正文 237 页，独立题解 237 页，合订 1835 页。第 6 章含 Q6.1–Q6.24、6.1–6.104 及章末答案。第 7 章至检验理解 7.3，含例 7.1–7.12、图 7.1–7.21 和随问。例 7.6 校正摩擦功负号，例 7.11 补注闭合路径判据。下接 7.4。Q6.17 缺个人实测值。",
         "sample": false,
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/688caa17040c6a9a6e666feb5af6cb985389f602/latex-editions/2026-12-28-young-freedman-13e-section-7.2-continuous/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/688caa17040c6a9a6e666feb5af6cb985389f602/latex-editions/2026-12-28-young-freedman-13e-section-7.2-continuous/edition.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/688caa17040c6a9a6e666feb5af6cb985389f602/latex-editions/2026-12-28-young-freedman-13e-section-7.2-continuous/original-and-edition.pdf",
-        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/688caa17040c6a9a6e666feb5af6cb985389f602/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/688caa17040c6a9a6e666feb5af6cb985389f602/latex-editions/2026-12-28-young-freedman-13e-section-7.2-continuous/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bae50317eda5acec4135f990ea48e1c982d541c9/latex-editions/2026-12-28-young-freedman-13e-section-7.3-continuous/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/bae50317eda5acec4135f990ea48e1c982d541c9/latex-editions/2026-12-28-young-freedman-13e-section-7.3-continuous/edition.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/bae50317eda5acec4135f990ea48e1c982d541c9/latex-editions/2026-12-28-young-freedman-13e-section-7.3-continuous/original-and-edition.pdf",
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/bae50317eda5acec4135f990ea48e1c982d541c9/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E7%89%A9%E7%90%86/%E6%99%AE%E9%80%9A%E7%89%A9%E7%90%86/University%20physics%20with%20modern%20physics%2013th-Yound%26Freedman.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bae50317eda5acec4135f990ea48e1c982d541c9/latex-editions/2026-12-28-young-freedman-13e-section-7.3-continuous/answers.pdf"
       }
     ],
     "upload-735649051": [
