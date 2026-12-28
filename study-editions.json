@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 栈、队列、链表与邻接表",
+        "title": "《算法竞赛进阶指南》· 散列表与字符串",
         "sample": false,
-        "scope": "卷首、全书目录、基本算法与基本数据结构至 0x13。中文重排 55 页，题解 56 页，合订 553 页。0x18 第 1 题已核前 3 节的 10 个例题，另有两种表达式求值。0x08 第 2 至 13 题待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/33fb12a9eaf4e07a453132709a56ff4856a0876f/latex-editions/2026-12-28-algo-guide-stack-queue/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/33fb12a9eaf4e07a453132709a56ff4856a0876f/latex-editions/2026-12-28-algo-guide-stack-queue/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/33fb12a9eaf4e07a453132709a56ff4856a0876f/latex-editions/2026-12-28-algo-guide-stack-queue/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/33fb12a9eaf4e07a453132709a56ff4856a0876f/latex-editions/2026-12-28-algo-guide-stack-queue/original-and-edition.pdf"
+        "scope": "卷首、全书目录、基本算法与基本数据结构至 0x14。中文重排 61 页，题解 61 页，合订 559 页。0x18 第 1 题已核前 4 节的 14 个例题，另有两种表达式求值。0x08 第 2 至 13 题待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9a261df35b2aacf9ddfb9d5a534f3cd7c225d11b/latex-editions/2026-12-28-algo-guide-hash/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9a261df35b2aacf9ddfb9d5a534f3cd7c225d11b/latex-editions/2026-12-28-algo-guide-hash/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9a261df35b2aacf9ddfb9d5a534f3cd7c225d11b/latex-editions/2026-12-28-algo-guide-hash/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9a261df35b2aacf9ddfb9d5a534f3cd7c225d11b/latex-editions/2026-12-28-algo-guide-hash/original-and-edition.pdf"
       }
     ]
   }
