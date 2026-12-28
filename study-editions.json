@@ -1854,11 +1854,11 @@
       {
         "title": "《动手学深度学习》· 书名页至参考文献 中文转译",
         "sample": false,
-        "scope": "书名页至文献，含 21 章、附录 A 与 B、419 条双语参考文献。正文 878 页，题解 307 页。610 题中 568 道完整解答、42 道部分解答。已复校卷首至第 21 章末。整册复核中。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e3a0f1edd9902adfa5e65dfbd62f939e9bdc2754/latex-editions/2026-12-28-d2l-through21proof/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e3a0f1edd9902adfa5e65dfbd62f939e9bdc2754/latex-editions/2026-12-28-d2l-through21proof/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e3a0f1edd9902adfa5e65dfbd62f939e9bdc2754/latex-editions/2026-12-28-d2l-through21proof/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e3a0f1edd9902adfa5e65dfbd62f939e9bdc2754/latex-editions/2026-12-28-d2l-through21proof/original-and-edition.pdf"
+        "scope": "书名页至文献，含 21 章、附录 A 与 B、419 条双语参考文献。正文 878 页，题解 307 页。610 题中 568 道完整解答、42 道部分解答。卷首、21 章、附录和文献已复校。实验与题解仍在核验。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3f8509c8ae7d06a966d30edd261aced62518a7e0/latex-editions/2026-12-28-d2l-appendicesproof/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3f8509c8ae7d06a966d30edd261aced62518a7e0/latex-editions/2026-12-28-d2l-appendicesproof/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3f8509c8ae7d06a966d30edd261aced62518a7e0/latex-editions/2026-12-28-d2l-appendicesproof/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3f8509c8ae7d06a966d30edd261aced62518a7e0/latex-editions/2026-12-28-d2l-appendicesproof/original-and-edition.pdf"
       }
     ],
     "p101-015": [
