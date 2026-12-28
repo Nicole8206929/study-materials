@@ -41,3 +41,8 @@ export function validateUploadStatus(value,batch) {
       (value.stage==='ready' && !value.bookIds.length)) throw new Error('处理记录不完整，请打开 GitHub 处理记录核实。');
   return value;
 }
+
+export function isAcceptedBatch(value,batch) {
+  return batchPattern.test(batch) && value?.batch===batch &&
+    ['queued','archiving','processing','ready'].includes(value.state);
+}

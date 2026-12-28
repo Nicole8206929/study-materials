@@ -73,10 +73,14 @@ export function initializeLibraryUpload() {
     const detail=document.createElement('p');detail.className='muted';detail.textContent=`批次 ${item.batch.replace('upload-','')}${item.sourceCount?` · ${item.sourceCount} 份资料`:''}`;li.append(detail);
     if(done){
       for(const cat of item.cats||[item.cat]){
-        const link=document.createElement('a');link.href=`./?cat=${encodeURIComponent(cat)}`;
+        const link=document.createElement('a');link.href=`shelf.html?cat=${encodeURIComponent(cat)}`;
         link.textContent=`查看${categories.find(c=>c.id===cat)?.name||'所选分类'}`;link.className='receipt-category-link';li.append(link);
       }
-    }else if(item.source!=='direct'){
+    }else if(item.source==='direct'){
+      const link=document.createElement('a');link.rel='noreferrer';
+      link.href='https://github.com/Nicole8206929/study-materials-originals/actions/workflows/receive-web-uploads.yml';
+      link.textContent='查看私有接收记录';li.append(link);
+    }else{
       const link=document.createElement('a');link.rel='noreferrer';
       link.href=item.stage?'https://github.com/Nicole8206929/study-materials-originals/actions/workflows/auto-library.yml':'https://github.com/Nicole8206929/study-materials-originals/releases';
       link.textContent=item.stage?'查看私有处理记录':'回 GitHub 继续上传／发布';li.append(link);
@@ -116,7 +120,7 @@ export function initializeLibraryUpload() {
         } catch {item.statusError=item.source==='direct'?'暂时无法查询最新入库结果，请稍后刷新。已确认接收的文件不会重复传输。':'暂时无法查询最新处理结果，请稍后刷新。若 GitHub 添加附件失败，请回原上传页重试；刷新不会重传手机文件。';}
       }
       save();render();
-      if(failed)el('newUploadNotice').textContent=`${failed} 批上传未完成，已从未完成列表移除。可重新选择文件再试。`;
+      if(failed)el('newUploadNotice').textContent=`${failed} 批上传未完成。请保留原文件，先核对私有处理记录，避免重复上传。`;
     } finally {refreshing=false;}
   }
   const input=()=>({cats:checked('uploadCategories'),subcats:checked('uploadSubcategories'),tags:el('uploadTags').value,mode:el('uploadMode').value,title:el('uploadTitle').value,expectedCount:el('uploadExpected').value});
@@ -164,7 +168,7 @@ export function initializeLibraryUpload() {
         showChoices('uploadCategories',categories,groups,selected);renderSubcategories(children);catalogueKey=key;render();
       }
       ready=state.version===1&&state.ready===true;el('startNewUpload').disabled=!ready||!legacyUpload;
-      el('automationSetup').hidden=ready;el('automationState').textContent=ready?'自动入库已启用。选择分类后上传，不需要回聊天处理。':'自动入库已准备好，尚需完成一次 GitHub 发布授权。启用前不会把资料误报成已入库。';
+      el('automationSetup').hidden=ready;el('automationState').textContent=ready?'上传入口已配置。暂时无法确认后台是否可用，请先少量上传，看到“已入库”后再传下一批。':'自动入库尚未配置，请先完成 GitHub 发布授权。';
       if(!legacyUpload){
         const response=await fetch('upload-service.json',{cache:'no-store'});
         if(!response.ok)throw new Error('原页上传设置暂未载入，请稍后刷新。');

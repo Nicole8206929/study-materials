@@ -67,7 +67,17 @@ def check_shelf_curation():
             assert 'replacement' in entry and 'location' in entry, 'Missing replacement location for shortcut'
             check_owner_url(entry['view'])
 
+def check_upload_receipts():
+    fields={'version','batch','stage','message','updatedAt','cat','cats','subcats','bookIds','sourceCount','failurePhase'}
+    for path in (ROOT/'upload-status').glob('*.json'):
+        value=json.loads(path.read_text(encoding='utf-8'))
+        assert isinstance(value,dict) and set(value)<=fields, 'Unexpected public upload receipt field'
+        assert value.get('batch')==path.stem, 'Mismatched upload receipt'
+        assert not re.search(r'(?i)\b[0-9a-f]{64}\b',json.dumps(value)), 'Private digest in public receipt'
+
+
 def validate():
+    check_upload_receipts()
     check_study_editions()
     check_shelf_curation()
     data = json.loads((ROOT / 'books.json').read_text(encoding='utf-8'))
