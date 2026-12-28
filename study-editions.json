@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 容斥原理与 Möbius 函数",
+        "title": "《算法竞赛进阶指南》· 概率与数学期望",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x37。中文重排 145 页，题解 147 页，合订 643 页。累计已核 92 例，0x33 高次同余方程未收录。另有 39 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/0e73a98d3ffa4497b6c7349bce30a2db0a787301/latex-editions/2026-12-28-algo-guide-inclusion/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/0e73a98d3ffa4497b6c7349bce30a2db0a787301/latex-editions/2026-12-28-algo-guide-inclusion/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/0e73a98d3ffa4497b6c7349bce30a2db0a787301/latex-editions/2026-12-28-algo-guide-inclusion/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/0e73a98d3ffa4497b6c7349bce30a2db0a787301/latex-editions/2026-12-28-algo-guide-inclusion/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x38。中文重排 149 页，题解 151 页，合订 647 页。累计已核 95 例，0x33 高次同余方程未收录。另有 39 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3600afc808a9b984470e3bdf8a7c20fc81f924fb/latex-editions/2026-12-28-algo-guide-expectation/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/3600afc808a9b984470e3bdf8a7c20fc81f924fb/latex-editions/2026-12-28-algo-guide-expectation/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3600afc808a9b984470e3bdf8a7c20fc81f924fb/latex-editions/2026-12-28-algo-guide-expectation/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/3600afc808a9b984470e3bdf8a7c20fc81f924fb/latex-editions/2026-12-28-algo-guide-expectation/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
