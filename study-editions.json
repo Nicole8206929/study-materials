@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 高斯消元与线性空间",
+        "title": "《算法竞赛进阶指南》· 组合计数",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x35。中文重排 137 页，题解 140 页，合订 635 页。累计已核 87 例，0x33 高次同余方程未收录。另有 39 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/87bf36a2b32b982b0e653fc541c50aa31a2cdabf/latex-editions/2026-12-28-algo-guide-elimination/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/87bf36a2b32b982b0e653fc541c50aa31a2cdabf/latex-editions/2026-12-28-algo-guide-elimination/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/87bf36a2b32b982b0e653fc541c50aa31a2cdabf/latex-editions/2026-12-28-algo-guide-elimination/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/87bf36a2b32b982b0e653fc541c50aa31a2cdabf/latex-editions/2026-12-28-algo-guide-elimination/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x36。中文重排 142 页，题解 144 页，合订 640 页。累计已核 90 例，0x33 高次同余方程未收录。另有 39 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/407c5dbfa94f2575caac6b41adbed730c43031af/latex-editions/2026-12-28-algo-guide-combinatorics/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/407c5dbfa94f2575caac6b41adbed730c43031af/latex-editions/2026-12-28-algo-guide-combinatorics/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/407c5dbfa94f2575caac6b41adbed730c43031af/latex-editions/2026-12-28-algo-guide-combinatorics/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/407c5dbfa94f2575caac6b41adbed730c43031af/latex-editions/2026-12-28-algo-guide-combinatorics/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
