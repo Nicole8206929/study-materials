@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 启发式搜索与全章练习",
+        "title": "《算法竞赛进阶指南》· 数学知识与质数",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x29。中文重排 110 页，题解 119 页，合订 608 页。前三章已核 71 例。另有 39 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/da42f68c2b78613710519fa9177b272da109dfd5/latex-editions/2026-12-28-algo-guide-heuristics/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/da42f68c2b78613710519fa9177b272da109dfd5/latex-editions/2026-12-28-algo-guide-heuristics/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/da42f68c2b78613710519fa9177b272da109dfd5/latex-editions/2026-12-28-algo-guide-heuristics/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/da42f68c2b78613710519fa9177b272da109dfd5/latex-editions/2026-12-28-algo-guide-heuristics/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x31。中文重排 114 页，题解 122 页，合订 612 页。前三章与 0x31 已核 73 例。另有 39 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c507aaa732a980a53eab6e080509f2cd59a11072/latex-editions/2026-12-28-algo-guide-primes/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c507aaa732a980a53eab6e080509f2cd59a11072/latex-editions/2026-12-28-algo-guide-primes/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c507aaa732a980a53eab6e080509f2cd59a11072/latex-editions/2026-12-28-algo-guide-primes/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c507aaa732a980a53eab6e080509f2cd59a11072/latex-editions/2026-12-28-algo-guide-primes/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
