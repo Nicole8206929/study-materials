@@ -2995,6 +2995,17 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c511f1dfa4e049790f9db46e1d4266057f703c62/latex-editions/2026-12-29-zhang-analysis-58e72c-c21/answers.pdf",
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c511f1dfa4e049790f9db46e1d4266057f703c62/latex-editions/2026-12-29-zhang-analysis-58e72c-c21/answers.pdf"
       }
+    ],
+    "programming-contest-challenge-2e": [
+      {
+        "title": "《挑战程序设计竞赛（第 2 版）》· 准备篇",
+        "sample": false,
+        "scope": "卷首、全书目录及第 1 章。中文重排 21 页，独立题解 5 页，合订 446 页。含抽签与加难版、A+B、三角形及排序优化、Ants 的最短与最长时间。已做 1689 次本地程序核对，后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/97b77eec79a06a264750b3cdbfac2bdc38cc295a/latex-editions/2026-12-29-contest-challenge-start/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/97b77eec79a06a264750b3cdbfac2bdc38cc295a/latex-editions/2026-12-29-contest-challenge-start/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/97b77eec79a06a264750b3cdbfac2bdc38cc295a/latex-editions/2026-12-29-contest-challenge-start/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/97b77eec79a06a264750b3cdbfac2bdc38cc295a/latex-editions/2026-12-29-contest-challenge-start/original-and-edition.pdf"
+      }
     ]
   }
 }
