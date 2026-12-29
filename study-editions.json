@@ -2893,13 +2893,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 二分图的覆盖与独立集",
+        "title": "《算法竞赛进阶指南》· 网络流初步",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x69 的捉迷藏程序末。中文重排 348 页，题解 332 页，合订 846 页。累计已核 202 个例题实现（含同题不同解法），另补 Intervals 贪心解法，另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 98 道练习按注明条件作答，待核同版完整题面。二分图部分输入约定与共线情形待核。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a73a78b104ed0886975c2d9f2ec35b359b8e7191/latex-editions/2026-12-29-algo-guide-cover/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a73a78b104ed0886975c2d9f2ec35b359b8e7191/latex-editions/2026-12-29-algo-guide-cover/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a73a78b104ed0886975c2d9f2ec35b359b8e7191/latex-editions/2026-12-29-algo-guide-cover/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a73a78b104ed0886975c2d9f2ec35b359b8e7191/latex-editions/2026-12-29-algo-guide-cover/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x6A 的 K 取方格数程序末。中文重排 358 页，题解 337 页，合订 856 页。累计已核 205 个例题实现（含同题不同解法），另补 Intervals 贪心解法，另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 98 道练习按注明条件作答，待核同版完整题面。二分图部分输入约定与共线情形、完全图约定及格值范围待核。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d3d33ec7f69c1c8b131d5b8cc2a7b189ddf90569/latex-editions/2026-12-29-algo-guide-flow/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d3d33ec7f69c1c8b131d5b8cc2a7b189ddf90569/latex-editions/2026-12-29-algo-guide-flow/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d3d33ec7f69c1c8b131d5b8cc2a7b189ddf90569/latex-editions/2026-12-29-algo-guide-flow/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d3d33ec7f69c1c8b131d5b8cc2a7b189ddf90569/latex-editions/2026-12-29-algo-guide-flow/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
