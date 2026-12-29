@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 计数与数位统计 DP",
+        "title": "《算法竞赛进阶指南》· 动态规划章末练习",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x5D。中文重排 274 页，题解 262 页，合订 772 页。累计已核 161 个例题实现（含同题不同解法），另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 69 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8ace057bbfef65de551ead5a4ef5d3034e6921ee/latex-editions/2026-12-29-algo-guide-counting-dp/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8ace057bbfef65de551ead5a4ef5d3034e6921ee/latex-editions/2026-12-29-algo-guide-counting-dp/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8ace057bbfef65de551ead5a4ef5d3034e6921ee/latex-editions/2026-12-29-algo-guide-counting-dp/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8ace057bbfef65de551ead5a4ef5d3034e6921ee/latex-editions/2026-12-29-algo-guide-counting-dp/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x60 图论引言。中文重排 276 页，题解 273 页，合订 774 页。累计已核 161 个例题实现（含同题不同解法），另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 98 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a201596b6903a31da3df41136175bf761f60acc0/latex-editions/2026-12-29-algo-guide-summary50/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a201596b6903a31da3df41136175bf761f60acc0/latex-editions/2026-12-29-algo-guide-summary50/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a201596b6903a31da3df41136175bf761f60acc0/latex-editions/2026-12-29-algo-guide-summary50/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a201596b6903a31da3df41136175bf761f60acc0/latex-editions/2026-12-29-algo-guide-summary50/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
