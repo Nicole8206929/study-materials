@@ -1872,11 +1872,11 @@
       {
         "title": "《动手学深度学习》· 书名页至参考文献 中文转译",
         "sample": false,
-        "scope": "书名页至文献，含 21 章、附录 A 与 B、419 条双语参考文献。正文 878 页，题解 316 页。610 题中 573 道完整解答、37 道部分解答。卷首、21 章、附录和文献已复校。第 14 章补入三种子、三组损失的全量目标检测对照，第 16 章已核完整 IMDb 的轮数和学习率。实验仍在核验。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bd95b1eccd122e8da71f34dbbfa96bb9f9aecaf1/latex-editions/2026-12-29-d2l-ssd-seeds/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/bd95b1eccd122e8da71f34dbbfa96bb9f9aecaf1/latex-editions/2026-12-29-d2l-ssd-seeds/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bd95b1eccd122e8da71f34dbbfa96bb9f9aecaf1/latex-editions/2026-12-29-d2l-ssd-seeds/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/bd95b1eccd122e8da71f34dbbfa96bb9f9aecaf1/latex-editions/2026-12-29-d2l-ssd-seeds/original-and-edition.pdf"
+        "scope": "书名页至文献，含 21 章、附录 A 与 B、419 条双语参考文献。正文 878 页，题解 317 页。610 题中 574 道完整解答、36 道部分解答。卷首、21 章、附录和文献已复校。第 14 章补入三种子、三组损失的全量目标检测对照，第 16 章已核完整 IMDb 的轮数、学习率及 100 维和 300 维词向量对照。实验仍在核验。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/eb2d67273148c964c1f2eadf41a0af0dae7b1e2e/latex-editions/2026-12-29-d2l-imdb-wide/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/eb2d67273148c964c1f2eadf41a0af0dae7b1e2e/latex-editions/2026-12-29-d2l-imdb-wide/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/eb2d67273148c964c1f2eadf41a0af0dae7b1e2e/latex-editions/2026-12-29-d2l-imdb-wide/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/eb2d67273148c964c1f2eadf41a0af0dae7b1e2e/latex-editions/2026-12-29-d2l-imdb-wide/original-and-edition.pdf"
       }
     ],
     "p101-015": [
