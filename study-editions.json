@@ -2883,13 +2883,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 最近公共祖先",
+        "title": "《算法竞赛进阶指南》· 基环树与差分约束",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x64 基环树引入，0x63 已连排。中文重排 307 页，题解 301 页，合订 805 页。累计已核 179 个例题实现（含同题不同解法），另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 98 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6d3316edfacb47f605c9364c285cacfe583f19fa/latex-editions/2026-12-29-algo-guide-lca/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6d3316edfacb47f605c9364c285cacfe583f19fa/latex-editions/2026-12-29-algo-guide-lca/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6d3316edfacb47f605c9364c285cacfe583f19fa/latex-editions/2026-12-29-algo-guide-lca/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6d3316edfacb47f605c9364c285cacfe583f19fa/latex-editions/2026-12-29-algo-guide-lca/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x65 负环与差分约束。中文重排 312 页，题解 309 页，合订 810 页。累计已核 184 个例题实现（含同题不同解法），另补 Intervals 贪心解法，另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 98 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9bfcfd50d1cea2bb18f23ecb2fd25732a87a3c32/latex-editions/2026-12-29-algo-guide-cycles/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9bfcfd50d1cea2bb18f23ecb2fd25732a87a3c32/latex-editions/2026-12-29-algo-guide-cycles/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9bfcfd50d1cea2bb18f23ecb2fd25732a87a3c32/latex-editions/2026-12-29-algo-guide-cycles/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9bfcfd50d1cea2bb18f23ecb2fd25732a87a3c32/latex-editions/2026-12-29-algo-guide-cycles/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
