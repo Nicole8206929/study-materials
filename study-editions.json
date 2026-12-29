@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 并查集",
+        "title": "《算法竞赛进阶指南》· 树状数组",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x41。中文重排 162 页，题解 166 页，合订 660 页。累计已核 101 个例题实现（含同题不同解法），0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 55 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/0df294d0d2b8dff626fcdd1c92cc37d756262ef0/latex-editions/2026-12-29-algo-guide-dsu/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/0df294d0d2b8dff626fcdd1c92cc37d756262ef0/latex-editions/2026-12-29-algo-guide-dsu/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/0df294d0d2b8dff626fcdd1c92cc37d756262ef0/latex-editions/2026-12-29-algo-guide-dsu/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/0df294d0d2b8dff626fcdd1c92cc37d756262ef0/latex-editions/2026-12-29-algo-guide-dsu/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x42。中文重排 169 页，题解 170 页，合订 667 页。累计已核 105 个例题实现（含同题不同解法），0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 55 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f10dbb7be4c11c49b3996508e4396dd9626ada66/latex-editions/2026-12-29-algo-guide-fenwick/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f10dbb7be4c11c49b3996508e4396dd9626ada66/latex-editions/2026-12-29-algo-guide-fenwick/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f10dbb7be4c11c49b3996508e4396dd9626ada66/latex-editions/2026-12-29-algo-guide-fenwick/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f10dbb7be4c11c49b3996508e4396dd9626ada66/latex-editions/2026-12-29-algo-guide-fenwick/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
