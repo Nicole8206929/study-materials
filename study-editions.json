@@ -2953,11 +2953,11 @@
       },
       {
         "title": "豌豆讲义 · 2024–2025 竞赛班补充题库",
-        "scope": "数学类题 1.0.1–1.0.25，共 25 题，参考答案 13 页。题 1.0.24 的最佳指数断言仅在二元情形成立，附高维反例。",
+        "scope": "数学类题 1.0.1–1.0.40，共 40 题，参考答案 19 页。题 1.0.24 给出高维反例，题 1.0.38（3）区分原式与根式共轭积。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/06f9caffc1249b0dd5e3dd8cf955e9188c66bb4a/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%9C%BA%E6%9E%84%E8%B5%84%E6%96%99/%E8%B1%8C%E8%B1%86%E4%B8%8E%E6%B8%85%E7%96%8F/%E8%B1%8C%E8%B1%86%E8%AE%B2%E4%B9%89/2024-2025%E7%AB%9E%E8%B5%9B%E7%8F%AD%E8%A1%A5%E5%85%85%E9%A2%98%E5%BA%93.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6c99a213f99883b97dcbca05539d50fdfb47c519/latex-editions/2026-12-29-D-wandou-supplement-2425-p006-1be0deafff5b/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6c99a213f99883b97dcbca05539d50fdfb47c519/latex-editions/2026-12-29-D-wandou-supplement-2425-p006-1be0deafff5b/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3b60c0b294fc04e1ac7784343c4ae591874dcd79/latex-editions/2026-12-29-D-wandou-supplement-2425-p008-1be0deafff5b/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3b60c0b294fc04e1ac7784343c4ae591874dcd79/latex-editions/2026-12-29-D-wandou-supplement-2425-p008-1be0deafff5b/answers.pdf"
       }
     ],
     "bd-67c5050cca3f": [
