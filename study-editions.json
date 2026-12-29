@@ -2937,11 +2937,11 @@
       },
       {
         "title": "豌豆讲义 · 2025–2026 竞赛班讲义（数学类）上册",
-        "scope": "前言至第五章「常微分方程」。累计 157 页，52 道例题、43 道习题、4 道附题和 39 项定理、命题等。补出向左延拓的反例，校订零点密度与间距的关系。",
+        "scope": "前言至第六章「多项式」。累计 184 页，64 道例题、54 道习题、4 道附题和 41 项定理、命题等。补证分圆多项式与闵茨定理，回答删去倒数和发散条件后的追问。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/b507d61a135f16b3d0f46ed06d4a1450bed19792/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%9C%BA%E6%9E%84%E8%B5%84%E6%96%99/%E8%B1%8C%E8%B1%86%E4%B8%8E%E6%B8%85%E7%96%8F/%E8%B1%8C%E8%B1%86%E8%AE%B2%E4%B9%89/%E7%95%99%E7%99%BD%E7%89%88/2025-2026%E7%AB%9E%E8%B5%9B%E7%8F%AD%E8%AE%B2%E4%B9%89%28%E6%95%B0%E5%AD%A6%E7%B1%BB%29%E4%B8%8A%28%E7%95%99%E7%99%BD%E7%89%88%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d5068cf57dc9f5c3eb977b7d50a9041ce683681f/latex-editions/2026-12-29-D-wandou-competition-math-2526-upper-c05-d855a4d0e349/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d5068cf57dc9f5c3eb977b7d50a9041ce683681f/latex-editions/2026-12-29-D-wandou-competition-math-2526-upper-c05-d855a4d0e349/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/edf994db4eb5414e777636b324cae02b687b88b1/latex-editions/2026-12-29-D-wandou-competition-math-2526-upper-c06-d855a4d0e349/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/edf994db4eb5414e777636b324cae02b687b88b1/latex-editions/2026-12-29-D-wandou-competition-math-2526-upper-c06-d855a4d0e349/answers.pdf"
       }
     ]
   }
