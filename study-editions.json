@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 线段树",
+        "title": "《算法竞赛进阶指南》· 分块",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x43。中文重排 179 页，题解 177 页，合订 677 页。累计已核 110 个例题实现（含同题不同解法），0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 55 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c14efb464fc8e8ac78b74f5f8a71a43073788e6a/latex-editions/2026-12-29-algo-guide-segment/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c14efb464fc8e8ac78b74f5f8a71a43073788e6a/latex-editions/2026-12-29-algo-guide-segment/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c14efb464fc8e8ac78b74f5f8a71a43073788e6a/latex-editions/2026-12-29-algo-guide-segment/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c14efb464fc8e8ac78b74f5f8a71a43073788e6a/latex-editions/2026-12-29-algo-guide-segment/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x44。中文重排 184 页，题解 182 页，合订 682 页。累计已核 114 个例题实现（含同题不同解法），0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 55 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7c158a89f3c4c559fb728efd976e46be743751f5/latex-editions/2026-12-29-algo-guide-blocks/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/7c158a89f3c4c559fb728efd976e46be743751f5/latex-editions/2026-12-29-algo-guide-blocks/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7c158a89f3c4c559fb728efd976e46be743751f5/latex-editions/2026-12-29-algo-guide-blocks/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/7c158a89f3c4c559fb728efd976e46be743751f5/latex-editions/2026-12-29-algo-guide-blocks/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
