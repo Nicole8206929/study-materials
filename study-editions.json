@@ -2883,13 +2883,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 基环树与差分约束",
+        "title": "《算法竞赛进阶指南》· 割点与桥",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x65 负环与差分约束。中文重排 312 页，题解 309 页，合订 810 页。累计已核 184 个例题实现（含同题不同解法），另补 Intervals 贪心解法，另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 98 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9bfcfd50d1cea2bb18f23ecb2fd25732a87a3c32/latex-editions/2026-12-29-algo-guide-cycles/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9bfcfd50d1cea2bb18f23ecb2fd25732a87a3c32/latex-editions/2026-12-29-algo-guide-cycles/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9bfcfd50d1cea2bb18f23ecb2fd25732a87a3c32/latex-editions/2026-12-29-algo-guide-cycles/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9bfcfd50d1cea2bb18f23ecb2fd25732a87a3c32/latex-editions/2026-12-29-algo-guide-cycles/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x66 割点与桥的 BLO 例题末。中文重排 318 页，题解 310 页，合订 816 页。累计已核 185 个例题实现（含同题不同解法），另补 Intervals 贪心解法，另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 98 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/71e32ce4090b107e9748645034d8ab052da3eb06/latex-editions/2026-12-29-algo-guide-bridges/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/71e32ce4090b107e9748645034d8ab052da3eb06/latex-editions/2026-12-29-algo-guide-bridges/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/71e32ce4090b107e9748645034d8ab052da3eb06/latex-editions/2026-12-29-algo-guide-bridges/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/71e32ce4090b107e9748645034d8ab052da3eb06/latex-editions/2026-12-29-algo-guide-bridges/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
