@@ -3000,11 +3000,11 @@
       {
         "title": "《挑战程序设计竞赛（第 2 版）》· 准备篇与初级篇",
         "sample": false,
-        "scope": "卷首、目录、第 1 章及 2.1–2.2。中文重排 40 页，独立题解 15 页，合订 465 页。含穷竭搜索、剪枝与贪心法，已核前 11 个索引例题，另补栈模拟、区间调度反例及每 80 字符换行。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a9968c9355fc207289cffb46a0d78bdf68456469/latex-editions/2026-12-29-contest-challenge-search/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a9968c9355fc207289cffb46a0d78bdf68456469/latex-editions/2026-12-29-contest-challenge-search/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a9968c9355fc207289cffb46a0d78bdf68456469/latex-editions/2026-12-29-contest-challenge-search/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a9968c9355fc207289cffb46a0d78bdf68456469/latex-editions/2026-12-29-contest-challenge-search/original-and-edition.pdf"
+        "scope": "卷首、目录、第 1 章及 2.1–2.3。中文重排 55 页，独立题解 21 页，合订 480 页。已核前 19 个索引例题，含搜索、贪心法与动态规划。补全背包、子序列、计数等问题的推导，校正多重部分和样例。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6a2558f2f25c6c955aaf749eac7010e9de4e4bca/latex-editions/2026-12-29-contest-challenge-dp/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6a2558f2f25c6c955aaf749eac7010e9de4e4bca/latex-editions/2026-12-29-contest-challenge-dp/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6a2558f2f25c6c955aaf749eac7010e9de4e4bca/latex-editions/2026-12-29-contest-challenge-dp/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6a2558f2f25c6c955aaf749eac7010e9de4e4bca/latex-editions/2026-12-29-contest-challenge-dp/original-and-edition.pdf"
       }
     ]
   }
