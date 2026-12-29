@@ -2893,13 +2893,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 双连通分量与欧拉路",
+        "title": "《算法竞赛进阶指南》· 有向图连通性与 2-SAT",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x66 欧拉路的 Watchcow 例题末。中文重排 326 页，题解 314 页，合订 824 页。累计已核 188 个例题实现（含同题不同解法），另补 Intervals 贪心解法，另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 98 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/850948c94049a6c4dadfdd2b76f49b50f86a3c39/latex-editions/2026-12-29-algo-guide-dcc/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/850948c94049a6c4dadfdd2b76f49b50f86a3c39/latex-editions/2026-12-29-algo-guide-dcc/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/850948c94049a6c4dadfdd2b76f49b50f86a3c39/latex-editions/2026-12-29-algo-guide-dcc/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/850948c94049a6c4dadfdd2b76f49b50f86a3c39/latex-editions/2026-12-29-algo-guide-dcc/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x67 的 2-SAT 构造程序末。中文重排 335 页，题解 322 页，合订 833 页。累计已核 193 个例题实现（含同题不同解法），另补 Intervals 贪心解法，另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 98 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6d9358f825789c5a7d27683ea986b7c9ffff8fc6/latex-editions/2026-12-29-algo-guide-scc/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6d9358f825789c5a7d27683ea986b7c9ffff8fc6/latex-editions/2026-12-29-algo-guide-scc/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6d9358f825789c5a7d27683ea986b7c9ffff8fc6/latex-editions/2026-12-29-algo-guide-scc/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6d9358f825789c5a7d27683ea986b7c9ffff8fc6/latex-editions/2026-12-29-algo-guide-scc/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
