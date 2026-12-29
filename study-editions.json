@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 数据结构优化 DP",
+        "title": "《算法竞赛进阶指南》· 单调队列优化 DP",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x58。中文重排 249 页，题解 240 页，合订 747 页。累计已核 147 个例题实现（含同题不同解法），另核三道入门题和两问思考题，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 69 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8ea573ccb2a6f12ab89d9b5f7e0f1bcd19f07eba/latex-editions/2026-12-29-algo-guide-structure-dp/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8ea573ccb2a6f12ab89d9b5f7e0f1bcd19f07eba/latex-editions/2026-12-29-algo-guide-structure-dp/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8ea573ccb2a6f12ab89d9b5f7e0f1bcd19f07eba/latex-editions/2026-12-29-algo-guide-structure-dp/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8ea573ccb2a6f12ab89d9b5f7e0f1bcd19f07eba/latex-editions/2026-12-29-algo-guide-structure-dp/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x59。中文重排 255 页，题解 242 页，合订 753 页。累计已核 149 个例题实现（含同题不同解法），另核三道入门题和两问思考题，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 69 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c9a223d3509ecba6cb99317d4816ac6d4d58e517/latex-editions/2026-12-29-algo-guide-monotone-dp/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c9a223d3509ecba6cb99317d4816ac6d4d58e517/latex-editions/2026-12-29-algo-guide-monotone-dp/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c9a223d3509ecba6cb99317d4816ac6d4d58e517/latex-editions/2026-12-29-algo-guide-monotone-dp/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c9a223d3509ecba6cb99317d4816ac6d4d58e517/latex-editions/2026-12-29-algo-guide-monotone-dp/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
