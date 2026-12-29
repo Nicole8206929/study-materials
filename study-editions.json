@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 点分治",
+        "title": "《算法竞赛进阶指南》· 二叉查找树与平衡树初步",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x45。中文重排 186 页，题解 185 页，合订 684 页。累计已核 115 个例题实现（含同题不同解法），0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 55 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f0987b26213499ad27028b9ba641b1171855713e/latex-editions/2026-12-29-algo-guide-centroid/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/f0987b26213499ad27028b9ba641b1171855713e/latex-editions/2026-12-29-algo-guide-centroid/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f0987b26213499ad27028b9ba641b1171855713e/latex-editions/2026-12-29-algo-guide-centroid/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/f0987b26213499ad27028b9ba641b1171855713e/latex-editions/2026-12-29-algo-guide-centroid/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x46。中文重排 195 页，题解 188 页，合订 693 页。累计已核 116 个例题实现（含同题不同解法），0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 55 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1eb4003a13b91226d4b2dbd72a251848e4a282f5/latex-editions/2026-12-29-algo-guide-treap/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/1eb4003a13b91226d4b2dbd72a251848e4a282f5/latex-editions/2026-12-29-algo-guide-treap/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1eb4003a13b91226d4b2dbd72a251848e4a282f5/latex-editions/2026-12-29-algo-guide-treap/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/1eb4003a13b91226d4b2dbd72a251848e4a282f5/latex-editions/2026-12-29-algo-guide-treap/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
