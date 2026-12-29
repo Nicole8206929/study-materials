@@ -1854,11 +1854,11 @@
       {
         "title": "《动手学深度学习》· 书名页至参考文献 中文转译",
         "sample": false,
-        "scope": "书名页至文献，含 21 章、附录 A 与 B、419 条双语参考文献。正文 878 页，题解 315 页。610 题中 572 道完整解答、38 道部分解答。卷首、21 章、附录和文献已复校。第 19 章补入完整划分上的三档并行计时和最优值轨迹。实验仍在核验。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2e75ad1b6ce2e240d36fa960f0c225357310f92e/latex-editions/2026-12-28-d2l-workers/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2e75ad1b6ce2e240d36fa960f0c225357310f92e/latex-editions/2026-12-28-d2l-workers/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2e75ad1b6ce2e240d36fa960f0c225357310f92e/latex-editions/2026-12-28-d2l-workers/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2e75ad1b6ce2e240d36fa960f0c225357310f92e/latex-editions/2026-12-28-d2l-workers/original-and-edition.pdf"
+        "scope": "书名页至文献，含 21 章、附录 A 与 B、419 条双语参考文献。正文 878 页，题解 316 页。610 题中 573 道完整解答、37 道部分解答。卷首、21 章、附录和文献已复校。第 16 章补入完整 IMDb 上双向循环网络的轮数和学习率对照。实验仍在核验。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/672d9360d6eae6cbe46e8dfd68d4d5c3952683d6/latex-editions/2026-12-29-d2l-imdb-rnn/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/672d9360d6eae6cbe46e8dfd68d4d5c3952683d6/latex-editions/2026-12-29-d2l-imdb-rnn/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/672d9360d6eae6cbe46e8dfd68d4d5c3952683d6/latex-editions/2026-12-29-d2l-imdb-rnn/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/672d9360d6eae6cbe46e8dfd68d4d5c3952683d6/latex-editions/2026-12-29-d2l-imdb-rnn/original-and-edition.pdf"
       }
     ],
     "p101-015": [
