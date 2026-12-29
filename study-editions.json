@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 单调队列优化 DP",
+        "title": "《算法竞赛进阶指南》· 斜率优化",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x59。中文重排 255 页，题解 242 页，合订 753 页。累计已核 149 个例题实现（含同题不同解法），另核三道入门题和两问思考题，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 69 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c9a223d3509ecba6cb99317d4816ac6d4d58e517/latex-editions/2026-12-29-algo-guide-monotone-dp/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c9a223d3509ecba6cb99317d4816ac6d4d58e517/latex-editions/2026-12-29-algo-guide-monotone-dp/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c9a223d3509ecba6cb99317d4816ac6d4d58e517/latex-editions/2026-12-29-algo-guide-monotone-dp/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c9a223d3509ecba6cb99317d4816ac6d4d58e517/latex-editions/2026-12-29-algo-guide-monotone-dp/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x5A。中文重排 261 页，题解 248 页，合订 759 页。累计已核 153 个例题实现（含同题不同解法），另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 69 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9006ad8eb77689b92d5733c87687edfcf9fd6fa9/latex-editions/2026-12-29-algo-guide-hull-dp/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/9006ad8eb77689b92d5733c87687edfcf9fd6fa9/latex-editions/2026-12-29-algo-guide-hull-dp/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9006ad8eb77689b92d5733c87687edfcf9fd6fa9/latex-editions/2026-12-29-algo-guide-hull-dp/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/9006ad8eb77689b92d5733c87687edfcf9fd6fa9/latex-editions/2026-12-29-algo-guide-hull-dp/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
