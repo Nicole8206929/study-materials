@@ -2937,11 +2937,11 @@
       },
       {
         "title": "豌豆讲义 · 2025–2026 竞赛班讲义（数学类）上册",
-        "scope": "前言至第七章「行列式与矩阵」。累计 235 页，87 道例题、68 道习题、4 道附题和 45 项定理、命题等。例题 7.1.1 对照示例说明下标，例题 7.3.3 单列二阶例外。",
+        "scope": "前言至第八章「解析几何」。累计 255 页，91 道例题、76 道习题、4 道附题和 46 项定理、命题等。补明实圆截面的位置限制，校订斜轴旋转半径与直纹面的取值范围。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/b507d61a135f16b3d0f46ed06d4a1450bed19792/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%9C%BA%E6%9E%84%E8%B5%84%E6%96%99/%E8%B1%8C%E8%B1%86%E4%B8%8E%E6%B8%85%E7%96%8F/%E8%B1%8C%E8%B1%86%E8%AE%B2%E4%B9%89/%E7%95%99%E7%99%BD%E7%89%88/2025-2026%E7%AB%9E%E8%B5%9B%E7%8F%AD%E8%AE%B2%E4%B9%89%28%E6%95%B0%E5%AD%A6%E7%B1%BB%29%E4%B8%8A%28%E7%95%99%E7%99%BD%E7%89%88%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/da69c74392c599e16f492574fedde357a9687ef2/latex-editions/2026-12-29-D-wandou-competition-math-2526-upper-c07-d855a4d0e349/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/da69c74392c599e16f492574fedde357a9687ef2/latex-editions/2026-12-29-D-wandou-competition-math-2526-upper-c07-d855a4d0e349/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/fa200076d7e270322b14dda0915a303ef64b2879/latex-editions/2026-12-29-D-wandou-competition-math-2526-upper-c08-d855a4d0e349/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/fa200076d7e270322b14dda0915a303ef64b2879/latex-editions/2026-12-29-D-wandou-competition-math-2526-upper-c08-d855a4d0e349/answers.pdf"
       }
     ]
   }
