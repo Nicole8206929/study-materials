@@ -2937,11 +2937,11 @@
       },
       {
         "title": "豌豆讲义 · 2025–2026 竞赛班讲义（数学类）上册",
-        "scope": "前言及第二章「欧式空间上的点集」。31 页，核对 11 道例题、7 道习题和 18 项定理、推论与结论。含迪尼导数可数性反例、闭集扩张、凸包与凸集分离的补证。",
+        "scope": "前言至第三章「数列、极限与不等式」。累计 84 页，26 道例题、17 道习题和 23 项定理、命题等。含迪尼导数反例、递推数列渐近展开及最近整数距离不收敛的证明。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/b507d61a135f16b3d0f46ed06d4a1450bed19792/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%9C%BA%E6%9E%84%E8%B5%84%E6%96%99/%E8%B1%8C%E8%B1%86%E4%B8%8E%E6%B8%85%E7%96%8F/%E8%B1%8C%E8%B1%86%E8%AE%B2%E4%B9%89/%E7%95%99%E7%99%BD%E7%89%88/2025-2026%E7%AB%9E%E8%B5%9B%E7%8F%AD%E8%AE%B2%E4%B9%89%28%E6%95%B0%E5%AD%A6%E7%B1%BB%29%E4%B8%8A%28%E7%95%99%E7%99%BD%E7%89%88%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/48ece56cc5f2bd8541f414ae9842f55def694b42/latex-editions/2026-12-29-D-wandou-competition-math-2526-upper-c02-d855a4d0e349/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/48ece56cc5f2bd8541f414ae9842f55def694b42/latex-editions/2026-12-29-D-wandou-competition-math-2526-upper-c02-d855a4d0e349/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3c3ef6e52a45bae30966ccbbe13dcbe635c1d416/latex-editions/2026-12-29-D-wandou-competition-math-2526-upper-c03-d855a4d0e349/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3c3ef6e52a45bae30966ccbbe13dcbe635c1d416/latex-editions/2026-12-29-D-wandou-competition-math-2526-upper-c03-d855a4d0e349/answers.pdf"
       }
     ]
   }
