@@ -2998,13 +2998,13 @@
     ],
     "programming-contest-challenge-2e": [
       {
-        "title": "《挑战程序设计竞赛（第 2 版）》· 准备篇",
+        "title": "《挑战程序设计竞赛（第 2 版）》· 准备篇与初级篇",
         "sample": false,
-        "scope": "卷首、全书目录及第 1 章。中文重排 21 页，独立题解 5 页，合订 446 页。含抽签与加难版、A+B、三角形及排序优化、Ants 的最短与最长时间。已做 1689 次本地程序核对，后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/97b77eec79a06a264750b3cdbfac2bdc38cc295a/latex-editions/2026-12-29-contest-challenge-start/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/97b77eec79a06a264750b3cdbfac2bdc38cc295a/latex-editions/2026-12-29-contest-challenge-start/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/97b77eec79a06a264750b3cdbfac2bdc38cc295a/latex-editions/2026-12-29-contest-challenge-start/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/97b77eec79a06a264750b3cdbfac2bdc38cc295a/latex-editions/2026-12-29-contest-challenge-start/original-and-edition.pdf"
+        "scope": "卷首、目录、第 1 章及 2.1–2.2。中文重排 40 页，独立题解 15 页，合订 465 页。含穷竭搜索、剪枝与贪心法，已核前 11 个索引例题，另补栈模拟、区间调度反例及每 80 字符换行。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a9968c9355fc207289cffb46a0d78bdf68456469/latex-editions/2026-12-29-contest-challenge-search/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a9968c9355fc207289cffb46a0d78bdf68456469/latex-editions/2026-12-29-contest-challenge-search/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a9968c9355fc207289cffb46a0d78bdf68456469/latex-editions/2026-12-29-contest-challenge-search/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a9968c9355fc207289cffb46a0d78bdf68456469/latex-editions/2026-12-29-contest-challenge-search/original-and-edition.pdf"
       }
     ]
   }
