@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 背包",
+        "title": "《算法竞赛进阶指南》· 区间 DP",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x52。中文重排 225 页，题解 219 页，合订 723 页。累计已核 131 个例题实现（含同题不同解法），另核三道入门题和两问思考题，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 69 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/367adb51cd25511e520282bf4b6fe9ac7981d9ed/latex-editions/2026-12-29-algo-guide-knapsack/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/367adb51cd25511e520282bf4b6fe9ac7981d9ed/latex-editions/2026-12-29-algo-guide-knapsack/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/367adb51cd25511e520282bf4b6fe9ac7981d9ed/latex-editions/2026-12-29-algo-guide-knapsack/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/367adb51cd25511e520282bf4b6fe9ac7981d9ed/latex-editions/2026-12-29-algo-guide-knapsack/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x53。中文重排 229 页，题解 222 页，合订 727 页。累计已核 134 个例题实现（含同题不同解法），另核三道入门题和两问思考题，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 69 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2b66b5c5291f9c7913391877bd5d37e0987d98f9/latex-editions/2026-12-29-algo-guide-interval-dp/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/2b66b5c5291f9c7913391877bd5d37e0987d98f9/latex-editions/2026-12-29-algo-guide-interval-dp/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2b66b5c5291f9c7913391877bd5d37e0987d98f9/latex-editions/2026-12-29-algo-guide-interval-dp/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/2b66b5c5291f9c7913391877bd5d37e0987d98f9/latex-editions/2026-12-29-algo-guide-interval-dp/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
