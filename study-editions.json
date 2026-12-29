@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 可持久化数据结构与总结练习",
+        "title": "《算法竞赛进阶指南》· 动态规划与线性 DP",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x49。中文重排 208 页，题解 203 页，合订 706 页。累计已核 120 个例题实现（含同题不同解法），0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 69 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/27a90942a045b86d88939b9462fe07a75c838243/latex-editions/2026-12-29-algo-guide-persistent/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/27a90942a045b86d88939b9462fe07a75c838243/latex-editions/2026-12-29-algo-guide-persistent/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/27a90942a045b86d88939b9462fe07a75c838243/latex-editions/2026-12-29-algo-guide-persistent/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/27a90942a045b86d88939b9462fe07a75c838243/latex-editions/2026-12-29-algo-guide-persistent/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x51。中文重排 218 页，题解 215 页，合订 716 页。累计已核 127 个例题实现（含同题不同解法），另核三道入门题和两问思考题，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 69 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ce68ee39fe4bb19768ec55aa3cb4cbc2d2a1d4f3/latex-editions/2026-12-29-algo-guide-linear-dp/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ce68ee39fe4bb19768ec55aa3cb4cbc2d2a1d4f3/latex-editions/2026-12-29-algo-guide-linear-dp/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ce68ee39fe4bb19768ec55aa3cb4cbc2d2a1d4f3/latex-editions/2026-12-29-algo-guide-linear-dp/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ce68ee39fe4bb19768ec55aa3cb4cbc2d2a1d4f3/latex-editions/2026-12-29-algo-guide-linear-dp/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
