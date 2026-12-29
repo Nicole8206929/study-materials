@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 倍增优化 DP",
+        "title": "《算法竞赛进阶指南》· 数据结构优化 DP",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x57。中文重排 247 页，题解 237 页，合订 745 页。累计已核 145 个例题实现（含同题不同解法），另核三道入门题和两问思考题，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 69 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/42ad99e5d0dc111f111db7e08f8e383b1645c845/latex-editions/2026-12-29-algo-guide-doubling-dp/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/42ad99e5d0dc111f111db7e08f8e383b1645c845/latex-editions/2026-12-29-algo-guide-doubling-dp/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/42ad99e5d0dc111f111db7e08f8e383b1645c845/latex-editions/2026-12-29-algo-guide-doubling-dp/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/42ad99e5d0dc111f111db7e08f8e383b1645c845/latex-editions/2026-12-29-algo-guide-doubling-dp/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x58。中文重排 249 页，题解 240 页，合订 747 页。累计已核 147 个例题实现（含同题不同解法），另核三道入门题和两问思考题，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 69 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8ea573ccb2a6f12ab89d9b5f7e0f1bcd19f07eba/latex-editions/2026-12-29-algo-guide-structure-dp/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/8ea573ccb2a6f12ab89d9b5f7e0f1bcd19f07eba/latex-editions/2026-12-29-algo-guide-structure-dp/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8ea573ccb2a6f12ab89d9b5f7e0f1bcd19f07eba/latex-editions/2026-12-29-algo-guide-structure-dp/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/8ea573ccb2a6f12ab89d9b5f7e0f1bcd19f07eba/latex-editions/2026-12-29-algo-guide-structure-dp/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
