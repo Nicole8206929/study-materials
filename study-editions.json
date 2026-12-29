@@ -2875,13 +2875,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 离线分治算法",
+        "title": "《算法竞赛进阶指南》· 可持久化数据结构与总结练习",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x47。中文重排 201 页，题解 193 页，合订 699 页。累计已核 118 个例题实现（含同题不同解法），0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 55 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6a49f73545f184fd885a71f07d4f5d31eb447241/latex-editions/2026-12-29-algo-guide-offline/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6a49f73545f184fd885a71f07d4f5d31eb447241/latex-editions/2026-12-29-algo-guide-offline/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6a49f73545f184fd885a71f07d4f5d31eb447241/latex-editions/2026-12-29-algo-guide-offline/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6a49f73545f184fd885a71f07d4f5d31eb447241/latex-editions/2026-12-29-algo-guide-offline/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x49。中文重排 208 页，题解 203 页，合订 706 页。累计已核 120 个例题实现（含同题不同解法），0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 69 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/27a90942a045b86d88939b9462fe07a75c838243/latex-editions/2026-12-29-algo-guide-persistent/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/27a90942a045b86d88939b9462fe07a75c838243/latex-editions/2026-12-29-algo-guide-persistent/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/27a90942a045b86d88939b9462fe07a75c838243/latex-editions/2026-12-29-algo-guide-persistent/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/27a90942a045b86d88939b9462fe07a75c838243/latex-editions/2026-12-29-algo-guide-persistent/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
