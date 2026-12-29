@@ -3000,11 +3000,11 @@
       {
         "title": "《挑战程序设计竞赛（第 2 版）》· 准备篇与初级篇",
         "sample": false,
-        "scope": "卷首、目录、第 1 章及 2.1–2.3。中文重排 55 页，独立题解 21 页，合订 480 页。已核前 19 个索引例题，含搜索、贪心法与动态规划。补全背包、子序列、计数等问题的推导，校正多重部分和样例。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6a2558f2f25c6c955aaf749eac7010e9de4e4bca/latex-editions/2026-12-29-contest-challenge-dp/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6a2558f2f25c6c955aaf749eac7010e9de4e4bca/latex-editions/2026-12-29-contest-challenge-dp/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6a2558f2f25c6c955aaf749eac7010e9de4e4bca/latex-editions/2026-12-29-contest-challenge-dp/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6a2558f2f25c6c955aaf749eac7010e9de4e4bca/latex-editions/2026-12-29-contest-challenge-dp/original-and-edition.pdf"
+        "scope": "卷首、目录、第 1 章及 2.1–2.4。中文重排 71 页，独立题解 25 页，合订 496 页。已核前 21 个索引例题，含搜索、贪心法、动态规划与数据结构。新增加油问题、二叉搜索树与食物链的推导和程序核验。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d00b94c6b5ee1876d853d9c34a9eb27ffd9a4505/latex-editions/2026-12-29-contest-challenge-trees/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d00b94c6b5ee1876d853d9c34a9eb27ffd9a4505/latex-editions/2026-12-29-contest-challenge-trees/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d00b94c6b5ee1876d853d9c34a9eb27ffd9a4505/latex-editions/2026-12-29-contest-challenge-trees/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d00b94c6b5ee1876d853d9c34a9eb27ffd9a4505/latex-editions/2026-12-29-contest-challenge-trees/original-and-edition.pdf"
       }
     ]
   }
