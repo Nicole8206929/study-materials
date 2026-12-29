@@ -2883,13 +2883,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 最短路",
+        "title": "《算法竞赛进阶指南》· 最小生成树",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x61 最短路。中文重排 287 页，题解 281 页，合订 785 页。累计已核 167 个例题实现（含同题不同解法），另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 98 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/0c2fb740799a8e457b321542980c995dcdf4079e/latex-editions/2026-12-29-algo-guide-shortest-paths/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/0c2fb740799a8e457b321542980c995dcdf4079e/latex-editions/2026-12-29-algo-guide-shortest-paths/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/0c2fb740799a8e457b321542980c995dcdf4079e/latex-editions/2026-12-29-algo-guide-shortest-paths/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/0c2fb740799a8e457b321542980c995dcdf4079e/latex-editions/2026-12-29-algo-guide-shortest-paths/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x62 最小生成树。中文重排 292 页，题解 287 页，合订 790 页。累计已核 171 个例题实现（含同题不同解法），另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 98 道练习按注明条件作答，待核同版完整题面。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/00a6e0c7ae51fa2fd664949c5dd72f6d43a1d348/latex-editions/2026-12-29-algo-guide-mst/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/00a6e0c7ae51fa2fd664949c5dd72f6d43a1d348/latex-editions/2026-12-29-algo-guide-mst/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/00a6e0c7ae51fa2fd664949c5dd72f6d43a1d348/latex-editions/2026-12-29-algo-guide-mst/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/00a6e0c7ae51fa2fd664949c5dd72f6d43a1d348/latex-editions/2026-12-29-algo-guide-mst/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
