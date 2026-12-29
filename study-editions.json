@@ -2893,13 +2893,13 @@
     ],
     "algo-competition-advanced-guide": [
       {
-        "title": "《算法竞赛进阶指南》· 网络流初步",
+        "title": "《算法竞赛进阶指南》· 图论练习与 C++ STL",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x6A 的 K 取方格数程序末。中文重排 358 页，题解 337 页，合订 856 页。累计已核 205 个例题实现（含同题不同解法），另补 Intervals 贪心解法，另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 98 道练习按注明条件作答，待核同版完整题面。二分图部分输入约定与共线情形、完全图约定及格值范围待核。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d3d33ec7f69c1c8b131d5b8cc2a7b189ddf90569/latex-editions/2026-12-29-algo-guide-flow/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d3d33ec7f69c1c8b131d5b8cc2a7b189ddf90569/latex-editions/2026-12-29-algo-guide-flow/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d3d33ec7f69c1c8b131d5b8cc2a7b189ddf90569/latex-editions/2026-12-29-algo-guide-flow/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d3d33ec7f69c1c8b131d5b8cc2a7b189ddf90569/latex-editions/2026-12-29-algo-guide-flow/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x71 的二分查找末。中文重排 370 页，题解 348 页，合订 868 页。累计已核 205 个例题实现（含同题不同解法），另补 Intervals 贪心解法，另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 128 道练习按注明条件讨论（0x6B 第 3、4 题仅列假设模型），待核同版完整题面。二分图部分输入约定与共线情形、完全图约定及格值范围待核。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ed2102f717b9ed773d61fde038c74736f2cefbcc/latex-editions/2026-12-29-algo-guide-graph-review/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ed2102f717b9ed773d61fde038c74736f2cefbcc/latex-editions/2026-12-29-algo-guide-graph-review/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ed2102f717b9ed773d61fde038c74736f2cefbcc/latex-editions/2026-12-29-algo-guide-graph-review/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/ed2102f717b9ed773d61fde038c74736f2cefbcc/latex-editions/2026-12-29-algo-guide-graph-review/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
