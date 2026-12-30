@@ -4701,7 +4701,7 @@
         "high-school-physics"
       ],
       "catName": "高中物理",
-      "desc": "全书修订稿，25 章，含独立数学准备章、300 道例题、650 道练习及 160 道概念短检。正文、实验图示和题解合订。",
+      "desc": "2026 年 12 月 30 日修订，25 章，945 页，含 300 道例题、650 道练习和 160 道概念短检。补充读图、推导和实验条件说明。",
       "year": 2026,
       "tags": [
         "系统讲义",
@@ -4719,10 +4719,10 @@
         "高考满分冲刺与强基提升",
         "R5"
       ],
-      "bytes": 5716938,
-      "size": "5.5 MB",
+      "bytes": 11457076,
+      "size": "10.9 MB",
       "format": "PDF",
-      "pages": 646,
+      "pages": 945,
       "preview": {
         "images": [
           "previews/high-school-strong-physics-r5/page-001.webp",
@@ -4737,12 +4737,12 @@
           "previews/high-school-strong-physics-r5/page-010.webp"
         ],
         "pageCount": 10,
-        "sourcePageCount": 646
+        "sourcePageCount": 945
       },
       "ownerAccess": {
         "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/8deb7f1e5b1c505230c671586b7177fbff5fa8ef/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E9%AB%98%E4%B8%AD%E5%BC%BA%E5%9F%BA%E7%89%A9%E7%90%86%E8%AE%B2%E4%B9%89.pdf",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/8deb7f1e5b1c505230c671586b7177fbff5fa8ef/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E9%AB%98%E4%B8%AD%E5%BC%BA%E5%9F%BA%E7%89%A9%E7%90%86%E8%AE%B2%E4%B9%89.pdf"
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/343deda4ebbc090b70a523a140d3cbbd1d82e988/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E9%AB%98%E4%B8%AD%E5%BC%BA%E5%9F%BA%E7%89%A9%E7%90%86%E8%AE%B2%E4%B9%89.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/343deda4ebbc090b70a523a140d3cbbd1d82e988/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E9%AB%98%E4%B8%AD%E5%BC%BA%E5%9F%BA%E7%89%A9%E7%90%86%E8%AE%B2%E4%B9%89.pdf"
       }
     },
     {

@@ -3092,6 +3092,16 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7bea28bf2e9bedef665c4c43216a7740d6dd471a/latex-editions/2026-12-30-D-qiu-algebra08b-df0abc4cc5ed/answers.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7bea28bf2e9bedef665c4c43216a7740d6dd471a/latex-editions/2026-12-30-D-qiu-algebra08b-df0abc4cc5ed/answers.pdf"
       }
+    ],
+    "high-school-strong-physics-r5": [
+      {
+        "title": "高中强基物理讲义（全书修订稿）",
+        "scope": "2026 年 12 月 30 日 · 945 页，含 300 道例题、650 道练习及详解、160 道短检。复编包含固定 PDF 底本、可编辑 LaTeX 段落和组版程序。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/343deda4ebbc090b70a523a140d3cbbd1d82e988/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E9%AB%98%E4%B8%AD%E5%BC%BA%E5%9F%BA%E7%89%A9%E7%90%86%E8%AE%B2%E4%B9%89.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/343deda4ebbc090b70a523a140d3cbbd1d82e988/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E9%AB%98%E4%B8%AD%E5%BC%BA%E5%9F%BA%E7%89%A9%E7%90%86%E8%AE%B2%E4%B9%89.pdf",
+        "source": "https://github.com/Nicole8206929/study-materials-originals/raw/343deda4ebbc090b70a523a140d3cbbd1d82e988/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E9%AB%98%E4%B8%AD%E5%BC%BA%E5%9F%BA%E7%89%A9%E7%90%86%E8%AE%B2%E4%B9%89-LaTeX%E6%BA%90%E7%A0%81.zip"
+      }
     ]
   }
 }
