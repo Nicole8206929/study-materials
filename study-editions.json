@@ -3060,9 +3060,9 @@
         "title": "陈纪修、於崇华、金路《数学分析》（第三版·上册）",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/df965c94606eb6acf9099f6c9e268d9760480964/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90_%E5%A4%8D%E6%97%A6%E9%99%88%E7%BA%AA%E4%BF%AE_%E7%AC%AC3%E7%89%88_%E4%B8%8A%E5%86%8C.pdf",
-        "scope": "上册第一至三章。保留中文原版 381 页，独立详解 39 页，含十节 108 道纸本习题及两幅图。3.2 第 8 题（10）题面与书后答案有出入，已分别说明。三章数字补充习题待核。",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cf37fcdd1474989d084f5c132bab4f3e87631b00/latex-editions/2026-12-30-chen-analysis-e22b63-c3s4/answers.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cf37fcdd1474989d084f5c132bab4f3e87631b00/latex-editions/2026-12-30-chen-analysis-e22b63-c3s4/answers.pdf"
+        "scope": "上册第一章至第四章第 3 节。保留中文原版 381 页，独立详解 48 页，含十三节 131 道纸本习题及三幅图。3.2 第 8 题（10）及 4.3 第 3 题（9）的题面与书后答案有出入，已分别说明。前三章数字补充习题待核。",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cd0b379feddf2ba61b6e6511cc7ebd82082ce2a3/latex-editions/2026-12-30-chen-analysis-e22b63-c4s3/answers.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cd0b379feddf2ba61b6e6511cc7ebd82082ce2a3/latex-editions/2026-12-30-chen-analysis-e22b63-c4s3/answers.pdf"
       }
     ]
   }
