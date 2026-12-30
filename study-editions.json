@@ -3076,9 +3076,9 @@
         "title": "陈纪修、於崇华、金路《数学分析》（第三版·下册）",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6c2318f21e2261abb10097a92c0b5b1ba0ef4767/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90_%E9%99%88%E7%BA%AA%E4%BF%AE_%E7%AC%AC3%E7%89%88_%E4%B8%8B%E5%86%8C.pdf",
-        "scope": "下册第九章五节。沿用中文原书 442 页，独立详解 16 页，含 45 组 111 项纸本习题。第 4、5 节新增 22 组 47 项，核对同版书末提示，补记零因子与无穷乘积的定义域。补充习题待核题面。",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5860e85ff2598ac6774b2e39e267a6bb4c4373d7/latex-editions/2026-12-30-chen-analysis-5a9456-c9/answers.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5860e85ff2598ac6774b2e39e267a6bb4c4373d7/latex-editions/2026-12-30-chen-analysis-5a9456-c9/answers.pdf"
+        "scope": "下册第九章和第十章第 1 节。沿用中文原书 442 页，独立详解 19 页，含 53 组 142 项纸本习题。第十章第 1 节新增 8 组 31 项，核对一致收敛、积分交换和求导交换的参数边界。第九章电子补充习题待核题面。",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/476b4cf087fe88bd4b3f5f319d97f9f09e0dd796/latex-editions/2026-12-30-chen-analysis-5a9456-c10s1/answers.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/476b4cf087fe88bd4b3f5f319d97f9f09e0dd796/latex-editions/2026-12-30-chen-analysis-5a9456-c10s1/answers.pdf"
       }
     ],
     "psychology-economics-finance-management": [
