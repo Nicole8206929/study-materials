@@ -3071,6 +3071,14 @@
         "scope": "上册第一章至第八章第 2 节。保留中文原版 381 页，独立详解 148 页，含三十二节 374 组纸本习题及实习，附十八幅图。3.2 第 8 题（10）及 4.3 第 3 题（9）的题面与书后答案有出入，已分别说明。第 4.5 节另核对原点导数、隐函数实解与参数曲线导数的符号。第五章含中值定理、凸性、极限、Taylor 公式、插值、误差估计、渐近线、函数作图、极值应用和方程的近似求解。计算实习的 26 个数值均已实算并用区间运算核对舍入。第六章含不定积分的运算法则、换元和分部积分，另对 74 个积分及 3 个负半轴分支作数值求导抽查。有理函数积分、根式、三角函数及综合积分另核 60 个原函数，含参数特例和左右分支。第七章前四节含可积性判据、积分不等式、微积分基本定理和几何计算。数值复核第 3 节第 6 题的二十个结果和第 4 节的三十九项计算。第 4 节第 7 题（4）绕纵轴旋转的书末结果少了一个圆周率因子，已注明。另核第 5 节应用题及第 6 节全部计算实习，附人口模型、河流断面、正弦积分图。第八章第 1 节含 12 道习题和一组五项计算实习，已实跑高斯求积并对照精确值。第 2 节核完反常积分的收敛判别，含端点与内部奇点。八章数字补充习题待核。",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c1aab65ca416cc98dc8e586e181662de8eec6840/latex-editions/2026-12-30-chen-analysis-e22b63-c8s2/answers.pdf",
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c1aab65ca416cc98dc8e586e181662de8eec6840/latex-editions/2026-12-30-chen-analysis-e22b63-c8s2/answers.pdf"
+      },
+      {
+        "title": "陈纪修、於崇华、金路《数学分析》（第三版·下册）",
+        "sample": false,
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6c2318f21e2261abb10097a92c0b5b1ba0ef4767/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90_%E9%99%88%E7%BA%AA%E4%BF%AE_%E7%AC%AC3%E7%89%88_%E4%B8%8B%E5%86%8C.pdf",
+        "scope": "下册第九章第 1、2 节。沿用中文原书 442 页，习题详解 4 页，含 9 组 27 项。核对同版书末答案与提示，补齐证明及计算。",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4464a37aab1df1b541580ffa1ec394bc0710f296/latex-editions/2026-12-30-chen-analysis-5a9456-c9s2/answers.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4464a37aab1df1b541580ffa1ec394bc0710f296/latex-editions/2026-12-30-chen-analysis-5a9456-c9s2/answers.pdf"
       }
     ],
     "psychology-economics-finance-management": [
