@@ -3118,6 +3118,26 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/343deda4ebbc090b70a523a140d3cbbd1d82e988/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E9%AB%98%E4%B8%AD%E5%BC%BA%E5%9F%BA%E7%89%A9%E7%90%86%E8%AE%B2%E4%B9%89.pdf",
         "source": "https://github.com/Nicole8206929/study-materials-originals/raw/343deda4ebbc090b70a523a140d3cbbd1d82e988/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E9%AB%98%E4%B8%AD%E5%BC%BA%E5%9F%BA%E7%89%A9%E7%90%86%E8%AE%B2%E4%B9%89-LaTeX%E6%BA%90%E7%A0%81.zip"
       }
+    ],
+    "informatics-competition-handbook": [
+      {
+        "title": "信息学竞赛学习讲义（全书修订稿）",
+        "scope": "2026 年 12 月 30 日 · 934 页，43 章，202 道独立练习及详解，136 份分步提示。含可编辑 LaTeX、配图和配套程序。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ac33e92dcf6b6d7b0be15f68015304c7c8880c3a/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ac33e92dcf6b6d7b0be15f68015304c7c8880c3a/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf",
+        "source": "https://github.com/Nicole8206929/study-materials-originals/raw/ac33e92dcf6b6d7b0be15f68015304c7c8880c3a/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B%E8%AE%B2%E4%B9%89-LaTeX%E6%BA%90%E7%A0%81.zip"
+      }
+    ],
+    "upload-743483749": [
+      {
+        "title": "高中数学一试讲义（全书修订稿）",
+        "scope": "2026 年 12 月 30 日 · 808 页，第 0 至 22 章及附录，345 道例题，801 道练习及详解。第 16 章沿用原题号。复编包含固定 PDF 底本、可编辑 LaTeX 段落与组版程序。",
+        "sample": false,
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ac33e92dcf6b6d7b0be15f68015304c7c8880c3a/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E9%AB%98%E4%B8%AD%E4%B8%80%E8%AF%95%E6%95%B0%E5%AD%A6%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/ac33e92dcf6b6d7b0be15f68015304c7c8880c3a/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E9%AB%98%E4%B8%AD%E4%B8%80%E8%AF%95%E6%95%B0%E5%AD%A6%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf",
+        "source": "https://github.com/Nicole8206929/study-materials-originals/raw/ac33e92dcf6b6d7b0be15f68015304c7c8880c3a/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E9%AB%98%E4%B8%AD%E4%B8%80%E8%AF%95%E6%95%B0%E5%AD%A6%E8%AE%B2%E4%B9%89-LaTeX%E6%BA%90%E7%A0%81.zip"
+      }
     ]
   }
 }

@@ -301,7 +301,7 @@
       "title": "高中数学一试讲义（全书修订稿）",
       "author": "讲义编写组",
       "catName": "高中数学",
-      "desc": "全书修订稿，23 章，覆盖高中数学主线、全国高中数学联赛一试专题和综合训练。含更新后的讲解、图示、详解及题答跳转。",
+      "desc": "2026 年 12 月 30 日修订，共 808 页。23 章，覆盖高中数学主线、全国高中数学联赛一试专题和综合训练。含更新后的讲解、图示、详解及题答跳转。",
       "year": 2026,
       "tags": [
         "高中数学讲义",
@@ -325,8 +325,8 @@
         "高中一试数学讲义",
         "高中数学一试讲义（系统讲义·第三版修订本）"
       ],
-      "bytes": 5302422,
-      "size": "5.1 MB",
+      "bytes": 10061474,
+      "size": "9.6 MB",
       "format": "PDF",
       "cat": "high-school-math",
       "cats": [
@@ -335,10 +335,10 @@
       ],
       "ownerAccess": {
         "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/8deb7f1e5b1c505230c671586b7177fbff5fa8ef/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E9%AB%98%E4%B8%AD%E4%B8%80%E8%AF%95%E6%95%B0%E5%AD%A6%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/8deb7f1e5b1c505230c671586b7177fbff5fa8ef/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E9%AB%98%E4%B8%AD%E4%B8%80%E8%AF%95%E6%95%B0%E5%AD%A6%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf"
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/ac33e92dcf6b6d7b0be15f68015304c7c8880c3a/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E9%AB%98%E4%B8%AD%E4%B8%80%E8%AF%95%E6%95%B0%E5%AD%A6%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/ac33e92dcf6b6d7b0be15f68015304c7c8880c3a/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E9%AB%98%E4%B8%AD%E4%B8%80%E8%AF%95%E6%95%B0%E5%AD%A6%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf"
       },
-      "pages": 602,
+      "pages": 808,
       "preview": {
         "images": [
           "previews/upload-743483749/page-001.webp",
@@ -353,7 +353,7 @@
           "previews/upload-743483749/page-010.webp"
         ],
         "pageCount": 10,
-        "sourcePageCount": 602
+        "sourcePageCount": 808
       }
     },
     {
@@ -14144,10 +14144,10 @@
       "cats": [
         "informatics-competition"
       ],
-      "desc": "全书修订稿，43 章，从 C++ 入门到 NOI 综合解题。含逐步讲解、算法图示、独立练习、提示与详解。",
-      "pages": 853,
-      "bytes": 3601484,
-      "size": "3.4 MB",
+      "desc": "2026 年 12 月 30 日修订，共 934 页。43 章，从 C++ 入门到 NOI 综合解题。含逐步讲解、算法图示、独立练习、提示与详解。",
+      "pages": 934,
+      "bytes": 3954724,
+      "size": "3.8 MB",
       "format": "PDF",
       "year": 2026,
       "preview": {
@@ -14164,12 +14164,12 @@
           "previews/informatics-competition-handbook/page-010.webp"
         ],
         "pageCount": 10,
-        "sourcePageCount": 853
+        "sourcePageCount": 934
       },
       "ownerAccess": {
         "provider": "github-private",
-        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/8deb7f1e5b1c505230c671586b7177fbff5fa8ef/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf",
-        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/8deb7f1e5b1c505230c671586b7177fbff5fa8ef/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf"
+        "view": "https://github.com/Nicole8206929/study-materials-originals/blob/ac33e92dcf6b6d7b0be15f68015304c7c8880c3a/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf",
+        "download": "https://github.com/Nicole8206929/study-materials-originals/raw/ac33e92dcf6b6d7b0be15f68015304c7c8880c3a/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E4%BF%A1%E6%81%AF%E5%AD%A6%E7%AB%9E%E8%B5%9B%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf"
       },
       "subcat": "ic-basics",
       "subcats": [
