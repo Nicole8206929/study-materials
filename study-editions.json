@@ -3082,6 +3082,16 @@
         "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/75e8b235483cc146d5a1f546000808bd6b093625/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E5%BF%83%E7%90%86%E5%AD%A6%E4%B8%8E%E7%BB%8F%E6%B5%8E%E9%87%91%E8%9E%8D%E7%AE%A1%E7%90%86%E8%AE%B2%E4%B9%89-%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2%E7%A8%BF.pdf",
         "source": "https://github.com/Nicole8206929/study-materials-originals/raw/75e8b235483cc146d5a1f546000808bd6b093625/%E8%87%AA%E7%BC%96%E6%95%99%E6%9D%90/%E5%85%A8%E4%B9%A6%E4%BF%AE%E8%AE%A2-2026-12-06/%E5%BF%83%E7%90%86%E5%AD%A6%E4%B8%8E%E7%BB%8F%E6%B5%8E%E9%87%91%E8%9E%8D%E7%AE%A1%E7%90%86%E8%AE%B2%E4%B9%89-LaTeX%E6%BA%90%E7%A0%81.zip"
       }
+    ],
+    "bd-780d713ae23f": [
+      {
+        "title": "丘维声《高等代数》 · 科学出版社 2013 年版",
+        "scope": "保留中文原版。核至引言及第一章《线性方程组的解法》末，原件第 1–42 页。参考答案 8 页，含引言 5 题、第一章 12 题、补充题一 3 题及两处补证。",
+        "sample": false,
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/f2aca2fe41d4b1105051d2498669a0176406d53e/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/%E5%9F%BA%E7%A1%80%E7%AF%87/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0%20%28%E4%B8%98%E7%BB%B4%E5%A3%B0%29%20%28z-library.sk%2C%201lib.sk%2C%20z-lib.sk%29.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/34c86cfab15f102f657a917743300f7c2db17662/latex-editions/2026-12-30-D-qiu-algebra01-df0abc4cc5ed/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/34c86cfab15f102f657a917743300f7c2db17662/latex-editions/2026-12-30-D-qiu-algebra01-df0abc4cc5ed/answers.pdf"
+      }
     ]
   }
 }
