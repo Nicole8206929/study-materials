@@ -3000,11 +3000,11 @@
       {
         "title": "《挑战程序设计竞赛（第 2 版）》· 准备篇与初级篇",
         "sample": false,
-        "scope": "卷首、目录、第 1 章及 2.1–2.4。中文重排 71 页，独立题解 25 页，合订 496 页。已核前 21 个索引例题，含搜索、贪心法、动态规划与数据结构。新增加油问题、二叉搜索树与食物链的推导和程序核验。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d00b94c6b5ee1876d853d9c34a9eb27ffd9a4505/latex-editions/2026-12-29-contest-challenge-trees/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d00b94c6b5ee1876d853d9c34a9eb27ffd9a4505/latex-editions/2026-12-29-contest-challenge-trees/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d00b94c6b5ee1876d853d9c34a9eb27ffd9a4505/latex-editions/2026-12-29-contest-challenge-trees/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d00b94c6b5ee1876d853d9c34a9eb27ffd9a4505/latex-editions/2026-12-29-contest-challenge-trees/original-and-edition.pdf"
+        "scope": "卷首、目录、第 1 章及 2.1–2.5。中文重排 90 页，独立题解 31 页，合订 515 页。已核前 25 个索引例题，含搜索、贪心法、动态规划、数据结构与图论。新增二分图、次短路、征募与排队问题的详解，附两组原程序漏判的反例。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c99be29cb1fa359fc4859b3d131b814ba5ff9410/latex-editions/2026-12-30-contest-challenge-graphs/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/c99be29cb1fa359fc4859b3d131b814ba5ff9410/latex-editions/2026-12-30-contest-challenge-graphs/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c99be29cb1fa359fc4859b3d131b814ba5ff9410/latex-editions/2026-12-30-contest-challenge-graphs/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/c99be29cb1fa359fc4859b3d131b814ba5ff9410/latex-editions/2026-12-30-contest-challenge-graphs/original-and-edition.pdf"
       }
     ]
   }
