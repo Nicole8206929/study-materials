@@ -3086,11 +3086,11 @@
     "bd-780d713ae23f": [
       {
         "title": "丘维声《高等代数》 · 科学出版社 2013 年版",
-        "scope": "保留中文原版。核至第五章《一元多项式环》及补充题五末，原件第 1–273 页。参考答案 127 页，含引言至第四章 315 题、第五章及补充题五 102 题，另有六处补证。",
+        "scope": "保留中文原版。核至第六章《线性映射》§6.5 末，原件第 1–309 页及第 310 页上部。参考答案 147 页，含引言至第五章 417 题、第六章 73 题，另有六处补证。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/f2aca2fe41d4b1105051d2498669a0176406d53e/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/%E5%9F%BA%E7%A1%80%E7%AF%87/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0%20%28%E4%B8%98%E7%BB%B4%E5%A3%B0%29%20%28z-library.sk%2C%201lib.sk%2C%20z-lib.sk%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/fcd45e8b77067de52490bc4eb62607c98930e533/latex-editions/2026-12-30-D-qiu-algebra05-df0abc4cc5ed/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/fcd45e8b77067de52490bc4eb62607c98930e533/latex-editions/2026-12-30-D-qiu-algebra05-df0abc4cc5ed/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f98f15e07aa097a3bff8c00e8c7951e1d482b1fd/latex-editions/2026-12-30-D-qiu-algebra06a-df0abc4cc5ed/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f98f15e07aa097a3bff8c00e8c7951e1d482b1fd/latex-editions/2026-12-30-D-qiu-algebra06a-df0abc4cc5ed/answers.pdf"
       }
     ]
   }
