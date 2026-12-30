@@ -2998,13 +2998,13 @@
     ],
     "programming-contest-challenge-2e": [
       {
-        "title": "《挑战程序设计竞赛（第 2 版）》· 准备篇至高级篇 4.7.1",
+        "title": "《挑战程序设计竞赛（第 2 版）》· 准备篇至高级篇 4.7.2",
         "sample": false,
-        "scope": "卷首、目录及第 1 章至第 4.7.1 节。中文重排 291 页，独立题解 227 页，合订 716 页。前 107 道索引例题中 106 道附独立解答，2.7.4 仅保留原书书影。第 2 章练习表 56 题均附解答，已在本地核对 61 组样例。第 3 章练习表 69 题均附独立解答，通过 77 组样例与 72 组补测。第 4.7.1 节实测 4244 组输入，校注多模式匹配程序的初值。后续在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/5bacabce50b0134aa25f9171558660a148b4adba/latex-editions/2026-12-30-contest-challenge-strings-471/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/5bacabce50b0134aa25f9171558660a148b4adba/latex-editions/2026-12-30-contest-challenge-strings-471/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/5bacabce50b0134aa25f9171558660a148b4adba/latex-editions/2026-12-30-contest-challenge-strings-471/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/5bacabce50b0134aa25f9171558660a148b4adba/latex-editions/2026-12-30-contest-challenge-strings-471/original-and-edition.pdf"
+        "scope": "卷首、目录及第 1 章至第 4.7.2 节。中文重排 295 页，独立题解 229 页，合订 720 页。前 108 道索引例题中 107 道附独立解答，2.7.4 仅保留原书书影。第 2 章练习表 56 题均附解答，已在本地核对 61 组样例。第 3 章练习表 69 题均附独立解答，通过 77 组样例与 72 组补测。第 4.7.2 节实测两段字符串例程和星座的两种实现。后续在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d619c8ce335fa70a1c0ee192268e162c527ed4dd/latex-editions/2026-12-30-contest-challenge-strings-472/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/d619c8ce335fa70a1c0ee192268e162c527ed4dd/latex-editions/2026-12-30-contest-challenge-strings-472/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d619c8ce335fa70a1c0ee192268e162c527ed4dd/latex-editions/2026-12-30-contest-challenge-strings-472/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/d619c8ce335fa70a1c0ee192268e162c527ed4dd/latex-editions/2026-12-30-contest-challenge-strings-472/original-and-edition.pdf"
       }
     ],
     "bd-prob-101-core": [
