@@ -3000,11 +3000,11 @@
       {
         "title": "《挑战程序设计竞赛（第 2 版）》· 准备篇、初级篇与中级篇",
         "sample": false,
-        "scope": "卷首、目录、第 1、2 章及 3.1–3.3。中文重排 147 页，独立题解 90 页，合订 572 页。前 51 道索引例题中 50 道附独立解答，2.7.4 仅保留原书书影。第 2 章练习表 56 题均附解答，已在本地核对 61 组样例。后续章节在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6600331e1d01eef0e3bd54280a0f23cb3944decf/latex-editions/2026-12-30-contest-challenge-range/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/6600331e1d01eef0e3bd54280a0f23cb3944decf/latex-editions/2026-12-30-contest-challenge-range/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6600331e1d01eef0e3bd54280a0f23cb3944decf/latex-editions/2026-12-30-contest-challenge-range/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/6600331e1d01eef0e3bd54280a0f23cb3944decf/latex-editions/2026-12-30-contest-challenge-range/original-and-edition.pdf"
+        "scope": "卷首、目录、第 1、2 章及 3.1–3.4。中文重排 159 页，独立题解 98 页，合订 584 页。前 59 道索引例题中 58 道附独立解答，2.7.4 仅保留原书书影。第 2 章练习表 56 题均附解答，已在本地核对 61 组样例。后续章节在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/efb4c5fedbdb85a95bdafb74389f4308cbd6387f/latex-editions/2026-12-30-contest-challenge-dp3/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/efb4c5fedbdb85a95bdafb74389f4308cbd6387f/latex-editions/2026-12-30-contest-challenge-dp3/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/efb4c5fedbdb85a95bdafb74389f4308cbd6387f/latex-editions/2026-12-30-contest-challenge-dp3/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/efb4c5fedbdb85a95bdafb74389f4308cbd6387f/latex-editions/2026-12-30-contest-challenge-dp3/original-and-edition.pdf"
       }
     ]
   }
