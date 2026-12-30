@@ -3076,9 +3076,9 @@
         "title": "陈纪修、於崇华、金路《数学分析》（第三版·下册）",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/6c2318f21e2261abb10097a92c0b5b1ba0ef4767/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90_%E9%99%88%E7%BA%AA%E4%BF%AE_%E7%AC%AC3%E7%89%88_%E4%B8%8B%E5%86%8C.pdf",
-        "scope": "下册第九章第 1、2 节。沿用中文原书 442 页，习题详解 4 页，含 9 组 27 项。核对同版书末答案与提示，补齐证明及计算。",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4464a37aab1df1b541580ffa1ec394bc0710f296/latex-editions/2026-12-30-chen-analysis-5a9456-c9s2/answers.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4464a37aab1df1b541580ffa1ec394bc0710f296/latex-editions/2026-12-30-chen-analysis-5a9456-c9s2/answers.pdf"
+        "scope": "下册第九章第 1 至 3 节。沿用中文原书 442 页，独立详解 9 页，含 23 组 64 项。第 3 节新增 14 组 37 项，核对书末提示，补齐敛散判别、Raabe 临界值与 Fibonacci 级数推导。",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/99f762badfcba7b203e03713c17c5f51444ae04a/latex-editions/2026-12-30-chen-analysis-5a9456-c9s3/answers.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/99f762badfcba7b203e03713c17c5f51444ae04a/latex-editions/2026-12-30-chen-analysis-5a9456-c9s3/answers.pdf"
       }
     ],
     "psychology-economics-finance-management": [
