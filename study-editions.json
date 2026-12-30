@@ -2998,13 +2998,13 @@
     ],
     "programming-contest-challenge-2e": [
       {
-        "title": "《挑战程序设计竞赛（第 2 版）》· 准备篇至高级篇 4.7.3",
+        "title": "《挑战程序设计竞赛（第 2 版）》· 准备篇至高级篇 4.8.1",
         "sample": false,
-        "scope": "卷首、目录及第 1 章至第 4.7.3 节。中文重排 302 页，独立题解 233 页，合订 727 页。前 111 道索引例题中 110 道附独立解答，2.7.4 仅保留原书书影。第 2 章练习表 56 题均附解答，已在本地核对 61 组样例。第 3 章练习表 69 题均附独立解答，通过 77 组样例与 72 组补测。第 4.7.3 节实测后缀数组和三道例题，校注三段反转的空后缀边界。后续在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/39aa74539e0310b01c9d90d739a6470e223a61fa/latex-editions/2026-12-30-contest-challenge-strings-473/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/39aa74539e0310b01c9d90d739a6470e223a61fa/latex-editions/2026-12-30-contest-challenge-strings-473/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/39aa74539e0310b01c9d90d739a6470e223a61fa/latex-editions/2026-12-30-contest-challenge-strings-473/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/39aa74539e0310b01c9d90d739a6470e223a61fa/latex-editions/2026-12-30-contest-challenge-strings-473/original-and-edition.pdf"
+        "scope": "卷首、目录及第 1 章至第 4.8.1 节。中文重排 306 页，独立题解 235 页，合订 731 页。前 112 道索引例题中 111 道附独立解答，2.7.4 仅保留原书书影。第 2 章练习表 56 题均附解答，已在本地核对 61 组样例。第 3 章练习表 69 题均附独立解答，通过 77 组样例与 72 组补测。第 4.8.1 节核对 Mine Layer 样例与题图，实测原程序和独立递推解法。后续在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/25f1674a4a4e29039b18bf9dae2ffbda12c45e35/latex-editions/2026-12-30-contest-challenge-gcj-481/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/25f1674a4a4e29039b18bf9dae2ffbda12c45e35/latex-editions/2026-12-30-contest-challenge-gcj-481/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/25f1674a4a4e29039b18bf9dae2ffbda12c45e35/latex-editions/2026-12-30-contest-challenge-gcj-481/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/25f1674a4a4e29039b18bf9dae2ffbda12c45e35/latex-editions/2026-12-30-contest-challenge-gcj-481/original-and-edition.pdf"
       }
     ],
     "bd-prob-101-core": [
