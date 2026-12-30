@@ -3036,6 +3036,16 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/ca1a54fffeffccfb0e5ad89c1d8bfc8613a48352/latex-editions/2026-12-30-liuchuan-49b138-c9/answers.pdf",
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/ca1a54fffeffccfb0e5ad89c1d8bfc8613a48352/latex-editions/2026-12-30-liuchuan-49b138-c9/answers.pdf"
       }
+    ],
+    "upload-735649640": [
+      {
+        "title": "李文威《代数学方法》卷二 · 线性代数",
+        "scope": "保留卷二中文原版。卷首至第一章《范畴论拾遗》核至原件第 82 页。独立详解 8 页，含正文 6 处验证与章末第 1–17 题。",
+        "sample": false,
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/df965c94606eb6acf9099f6c9e268d9760480964/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E5%90%8C%E8%B0%83%E4%BB%A3%E6%95%B0/%E6%9D%8E%E6%96%87%E5%A8%81%20-%20%E4%BB%A3%E6%95%B0%E5%AD%A6%E6%96%B9%E6%B3%95%28%E7%AC%AC%E4%BA%8C%E5%8D%B7%29_%20%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/c6c8641103691f2c779cf60877e8d4b4f0d5272b/latex-editions/2026-12-30-D-li-ch01-0d08ec8fd42d/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/c6c8641103691f2c779cf60877e8d4b4f0d5272b/latex-editions/2026-12-30-D-li-ch01-0d08ec8fd42d/answers.pdf"
+      }
     ]
   }
 }
