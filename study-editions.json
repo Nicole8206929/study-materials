@@ -2998,13 +2998,13 @@
     ],
     "programming-contest-challenge-2e": [
       {
-        "title": "《挑战程序设计竞赛（第 2 版）》· 准备篇至高级篇 4.1.4",
+        "title": "《挑战程序设计竞赛（第 2 版）》· 准备篇至高级篇 4.2.3",
         "sample": false,
-        "scope": "卷首、目录及第 1 章至第 4.1.4 节。中文重排 234 页，独立题解 192 页，合订 659 页。前 86 道索引例题中 85 道附独立解答，2.7.4 仅保留原书书影。第 2 章练习表 56 题均附解答，已在本地核对 61 组样例。第 3 章练习表 69 题均附独立解答，通过 77 组样例与 72 组补测。4.1 节含矩阵、模运算、计数及具有对称性的计数，新增三道索引例题，核对 9 组样例和 437 组补测。后续在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/001c249f763fa5113428c951aef3b71d24884494/latex-editions/2026-12-30-contest-challenge-counting/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/001c249f763fa5113428c951aef3b71d24884494/latex-editions/2026-12-30-contest-challenge-counting/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/001c249f763fa5113428c951aef3b71d24884494/latex-editions/2026-12-30-contest-challenge-counting/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/001c249f763fa5113428c951aef3b71d24884494/latex-editions/2026-12-30-contest-challenge-counting/original-and-edition.pdf"
+        "scope": "卷首、目录及第 1 章至第 4.2.3 节。中文重排 245 页，独立题解 199 页，合订 670 页。前 93 道索引例题中 92 道附独立解答，2.7.4 仅保留原书书影。第 2 章练习表 56 题均附解答，已在本地核对 61 组样例。第 3 章练习表 69 题均附独立解答，通过 77 组样例与 72 组补测。第 4.2 节新增七题，核对 14 组样例和 15230 组补测。A Funny Game 零枚时原程序与通常规则的差异另注。后续在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e191b62ac6a19224d568797ede531bdbd0fc01a2/latex-editions/2026-12-30-contest-challenge-games/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e191b62ac6a19224d568797ede531bdbd0fc01a2/latex-editions/2026-12-30-contest-challenge-games/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e191b62ac6a19224d568797ede531bdbd0fc01a2/latex-editions/2026-12-30-contest-challenge-games/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e191b62ac6a19224d568797ede531bdbd0fc01a2/latex-editions/2026-12-30-contest-challenge-games/original-and-edition.pdf"
       }
     ],
     "bd-prob-101-core": [
