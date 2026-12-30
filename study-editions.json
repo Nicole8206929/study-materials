@@ -3010,11 +3010,11 @@
     "bd-prob-101-core": [
       {
         "title": "李增沪、张梅、何辉《概率论》（上册）",
-        "scope": "第一至三章，按节核对 64 道练习和 97 个编号例。原版正文配独立详解 33 页。",
+        "scope": "第一至四章，按节核对 88 道练习和 137 个编号例。原版正文配独立详解 46 页。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/844cda375874b5fd3fecf88da53e12926d91f88a/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8A%E5%86%8C_%E6%A0%B8%E5%BF%83%E6%95%99%E6%9D%90_101.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/29b6d4f6e43dc8cc77a35e31752c299fd0c141cd/latex-editions/2026-12-30-probability-101-26f3bf-c3/answers.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/29b6d4f6e43dc8cc77a35e31752c299fd0c141cd/latex-editions/2026-12-30-probability-101-26f3bf-c3/answers.pdf"
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/af18de227d5fbcd6f13dfaf0ca4fe4c57c42b31f/latex-editions/2026-12-30-probability-101-26f3bf-c4/answers.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/af18de227d5fbcd6f13dfaf0ca4fe4c57c42b31f/latex-editions/2026-12-30-probability-101-26f3bf-c4/answers.pdf"
       }
     ]
   }
