@@ -3068,9 +3068,9 @@
         "title": "陈纪修、於崇华、金路《数学分析》（第三版·上册）",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/df965c94606eb6acf9099f6c9e268d9760480964/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90_%E5%A4%8D%E6%97%A6%E9%99%88%E7%BA%AA%E4%BF%AE_%E7%AC%AC3%E7%89%88_%E4%B8%8A%E5%86%8C.pdf",
-        "scope": "上册第一章至第五章第 1 节。保留中文原版 381 页，独立详解 68 页，含十六节 183 道纸本习题及三幅图。3.2 第 8 题（10）及 4.3 第 3 题（9）的题面与书后答案有出入，已分别说明。第 4.5 节另核对原点导数、隐函数实解与参数曲线导数的符号。第五章第 1 节含中值定理、凸性与 Jensen 不等式。前四章数字补充习题待核。",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b4553aa07e393dc1ad55483c6110241adc98112c/latex-editions/2026-12-30-chen-analysis-e22b63-c5s1/answers.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b4553aa07e393dc1ad55483c6110241adc98112c/latex-editions/2026-12-30-chen-analysis-e22b63-c5s1/answers.pdf"
+        "scope": "上册第一章至第五章第 3 节。保留中文原版 381 页，独立详解 74 页，含十八节 197 道纸本习题及三幅图。3.2 第 8 题（10）及 4.3 第 3 题（9）的题面与书后答案有出入，已分别说明。第 4.5 节另核对原点导数、隐函数实解与参数曲线导数的符号。第五章含中值定理、凸性、极限、Taylor 公式及插值。前四章数字补充习题待核。",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1ac4b07575a7075b8d6bd055bb0511793ad0a66c/latex-editions/2026-12-30-chen-analysis-e22b63-c5s3/answers.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1ac4b07575a7075b8d6bd055bb0511793ad0a66c/latex-editions/2026-12-30-chen-analysis-e22b63-c5s3/answers.pdf"
       }
     ],
     "psychology-economics-finance-management": [
