@@ -2998,13 +2998,13 @@
     ],
     "programming-contest-challenge-2e": [
       {
-        "title": "《挑战程序设计竞赛（第 2 版）》· 准备篇至高级篇 4.3.3",
+        "title": "《挑战程序设计竞赛（第 2 版）》· 准备篇至高级篇 4.4.3",
         "sample": false,
-        "scope": "卷首、目录及第 1 章至第 4.3.3 节。中文重排 258 页，独立题解 205 页，合订 683 页。前 96 道索引例题中 95 道附独立解答，2.7.4 仅保留原书书影。第 2 章练习表 56 题均附解答，已在本地核对 61 组样例。第 3 章练习表 69 题均附独立解答，通过 77 组样例与 72 组补测。第 4.3 节三道例题均已实测，核对 3 组样例及 5626 组补测，另测三种最近公共祖先算法。后续在编。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/06ec3a99232d05ad8ef45c073d55886653f0231e/latex-editions/2026-12-30-contest-challenge-scc-lca/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/06ec3a99232d05ad8ef45c073d55886653f0231e/latex-editions/2026-12-30-contest-challenge-scc-lca/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/06ec3a99232d05ad8ef45c073d55886653f0231e/latex-editions/2026-12-30-contest-challenge-scc-lca/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/06ec3a99232d05ad8ef45c073d55886653f0231e/latex-editions/2026-12-30-contest-challenge-scc-lca/original-and-edition.pdf"
+        "scope": "卷首、目录及第 1 章至第 4.4.3 节。中文重排 271 页，独立题解 213 页，合订 696 页。前 101 道索引例题中 100 道附独立解答，2.7.4 仅保留原书书影。第 2 章练习表 56 题均附解答，已在本地核对 61 组样例。第 3 章练习表 69 题均附独立解答，通过 77 组样例与 72 组补测。第 4.4 节五题已实测，含 6 组样例和观看计划的排序后线性解法。后续在编。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/33ac65eafd67f8ffc049bf2117a986e6da334af1/latex-editions/2026-12-30-contest-challenge-stack-deque/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/33ac65eafd67f8ffc049bf2117a986e6da334af1/latex-editions/2026-12-30-contest-challenge-stack-deque/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/33ac65eafd67f8ffc049bf2117a986e6da334af1/latex-editions/2026-12-30-contest-challenge-stack-deque/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/33ac65eafd67f8ffc049bf2117a986e6da334af1/latex-editions/2026-12-30-contest-challenge-stack-deque/original-and-edition.pdf"
       }
     ],
     "bd-prob-101-core": [
