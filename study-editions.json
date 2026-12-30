@@ -3006,6 +3006,16 @@
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/99d090e97c1021a31b5381356b3c0bac192443ec/latex-editions/2026-12-30-contest-challenge-geometry/answers.pdf",
         "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/99d090e97c1021a31b5381356b3c0bac192443ec/latex-editions/2026-12-30-contest-challenge-geometry/original-and-edition.pdf"
       }
+    ],
+    "bd-prob-101-core": [
+      {
+        "title": "李增沪、张梅、何辉《概率论》（上册）",
+        "scope": "第一章，按节核对 25 道练习和 51 个编号例。原版正文配独立详解 13 页。",
+        "sample": false,
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/844cda375874b5fd3fecf88da53e12926d91f88a/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8A%E5%86%8C_%E6%A0%B8%E5%BF%83%E6%95%99%E6%9D%90_101.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b199eb3385cae4997e2d2949728f46254b652e64/latex-editions/2026-12-30-probability-101-26f3bf-c1/answers.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b199eb3385cae4997e2d2949728f46254b652e64/latex-editions/2026-12-30-probability-101-26f3bf-c1/answers.pdf"
+      }
     ]
   }
 }
