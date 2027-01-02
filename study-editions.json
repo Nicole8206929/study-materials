@@ -2130,11 +2130,11 @@
       },
       {
         "title": "黄宣国《空间解析几何与微分几何》",
-        "scope": "第 1–8 章及空间解析几何八份试卷累计核对 295 道编号题。整体曲线论补足平均曲率点、外切正方形、闭曲线全挠率与椭球面面积界，并完成原书留题。",
+        "scope": "累计核对 315 道编号题，新增第 9 章例 9.1–9.20。复核切平面、包络、曲面基本形式、Gauss 曲率和 Hopf 微分，标明原书可展构造中的奇异线。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/4c60bf5e8817a501aa854ffc4923dd569e57a6f5/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E5%87%A0%E4%BD%95%E4%B8%8E%E6%8B%93%E6%89%91/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95/%E7%A9%BA%E9%97%B4%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E4%B8%8E%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95%28%E9%BB%84%E5%AE%A3%E5%9B%BD%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/0fad3d865f9db64cd190175494a2815d4a502770/latex-editions/2027-01-02-D-huang-xuanguo-space-diffgeo-c1-c8-exams1-8-19bc04841f74/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/0fad3d865f9db64cd190175494a2815d4a502770/latex-editions/2027-01-02-D-huang-xuanguo-space-diffgeo-c1-c8-exams1-8-19bc04841f74/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/35c5719a8f74393799cca4733f26a787c847d075/latex-editions/2027-01-02-D-huang-xuanguo-space-diffgeo-c1-c9-example20-exams1-8-19bc04841f74/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/35c5719a8f74393799cca4733f26a787c847d075/latex-editions/2027-01-02-D-huang-xuanguo-space-diffgeo-c1-c9-example20-exams1-8-19bc04841f74/answers.pdf"
       }
     ],
     "collection-cmc-series": [
