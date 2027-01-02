@@ -3328,6 +3328,16 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/b6816a32254237323a8455ed03e3a412193c767d/latex-editions/2027-01-02-D-chen-weihuan-intro-c1-c7-app-cd9e48e5d441/answers.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/b6816a32254237323a8455ed03e3a412193c767d/latex-editions/2027-01-02-D-chen-weihuan-intro-c1-c7-app-cd9e48e5d441/answers.pdf"
       }
+    ],
+    "bd-a3fb647bbfa4": [
+      {
+        "title": "王作勤《拓扑学（H）》",
+        "scope": "第 1 章度量空间与基本拓扑结构。中文题面与详解覆盖习题 1 两部分和习题 2 第一部分，共 12 道编号题，含选做小问。",
+        "sample": false,
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/e64d3b1e24059558660cc152d997014376454490/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E5%87%A0%E4%BD%95%E4%B8%8E%E6%8B%93%E6%89%91/%E5%9F%BA%E7%A1%80%E6%8B%93%E6%89%91%E5%AD%A6%EF%BC%88%E7%82%B9%E9%9B%86%EF%BC%8B%E4%BB%A3%E6%95%B0%E5%88%9D%E6%AD%A5%EF%BC%89/%E7%8E%8B%E4%BD%9C%E5%8B%A4%E3%80%8A%E6%8B%93%E6%89%91%E5%AD%A6%28H%29%E3%80%8B%281%29.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/74d8b206dacdd3b51d87e7b5ca1d6e26b9597962/latex-editions/2027-01-02-D-wang-zuoqin-topology-h-c1-metric-d24552c973d4/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/74d8b206dacdd3b51d87e7b5ca1d6e26b9597962/latex-editions/2027-01-02-D-wang-zuoqin-topology-h-c1-metric-d24552c973d4/answers.pdf"
+      }
     ]
   }
 }
