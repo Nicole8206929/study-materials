@@ -3352,11 +3352,11 @@
     "bd-1aaa2c77ce86": [
       {
         "title": "聂灵沼、丁石孙《代数学引论》（第三版）",
-        "scope": "累计补齐第零至第四章的 234 道编号习题和全部小问。新增高斯整数、Hurwitz 四元数、二次整环、素理想分解及 Noether 性。",
+        "scope": "累计补齐第零至第五章 265 道编号习题及全部小问。新增商环作用、单模、同态群、自由模、直和和投射模。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/84c55f2504a0ab5360c418a611d352389ae76577/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%8A%BD%E8%B1%A1%E4%BB%A3%E6%95%B0/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%BC%95%E8%AE%BA%2C%20%E7%AC%AC%E4%B8%89%E7%89%88%20%28%E8%81%82%E7%81%B5%E6%B2%BC%2C%20%E4%B8%81%E7%9F%B3%E5%AD%99%29%20%28Z-Library%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/f2f445668470c249e8e498ffc5bfce8368f3a0e7/latex-editions/2027-01-02-D-nie-ding-introduction-algebra3-c4-divisibility-69f3eaa2ea6b/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/f2f445668470c249e8e498ffc5bfce8368f3a0e7/latex-editions/2027-01-02-D-nie-ding-introduction-algebra3-c4-divisibility-69f3eaa2ea6b/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4f1c9e210474bb62308676ad61e5dcfb39f97cce/latex-editions/2027-01-02-D-nie-ding-introduction-algebra3-c5-modules-69f3eaa2ea6b/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4f1c9e210474bb62308676ad61e5dcfb39f97cce/latex-editions/2027-01-02-D-nie-ding-introduction-algebra3-c5-modules-69f3eaa2ea6b/answers.pdf"
       }
     ]
   }
