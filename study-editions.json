@@ -3314,11 +3314,11 @@
     "core-chen-weihuan": [
       {
         "title": "陈维桓《微分几何初步》",
-        "scope": "《微分几何初步》核到第五章末，逐题审读 125 道编号题，补齐曲面论基本定理全章。第四章 1 个原件指数待核。",
+        "scope": "《微分几何初步》核到第六章末，共审读 154 道编号题，补齐测地曲率、测地线及平行移动。本册此前的原件指数仍待核。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/aeeaabfdd37f715d3085124a2c2dada4dbf7be3b/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E6%A0%B8%E5%BF%83%E5%9F%BA%E7%A1%80%E8%AF%BE/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5_%E9%99%88%E7%BB%B4%E6%A1%93.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/39cfa6991cd33228508e19529dcee999bacac83f/latex-editions/2027-01-02-D-chen-weihuan-intro-c1-c5-cd9e48e5d441/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/39cfa6991cd33228508e19529dcee999bacac83f/latex-editions/2027-01-02-D-chen-weihuan-intro-c1-c5-cd9e48e5d441/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/02b74b7d0feb6e27777537deaec701911d424d11/latex-editions/2027-01-02-D-chen-weihuan-intro-c1-c6-cd9e48e5d441/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/02b74b7d0feb6e27777537deaec701911d424d11/latex-editions/2027-01-02-D-chen-weihuan-intro-c1-c6-cd9e48e5d441/answers.pdf"
       }
     ]
   }
