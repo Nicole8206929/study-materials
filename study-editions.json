@@ -3304,11 +3304,11 @@
       },
       {
         "title": "陈维桓《微分几何例题详解和习题汇编》",
-        "scope": "陈维桓汇编版，核对前四章全部 63 道例题及 165 道习题与各小问，补齐第二基本形式、渐近线及曲率线的独立题解。",
+        "scope": "陈维桓汇编版，核对前五章全部 75 道例题及 190 道习题与各小问，补齐曲面论基本定理的相容性与保长对应。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/c24d8b33d3df8b1f8e6ba0aeb666a8aa50ac8784/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E5%87%A0%E4%BD%95%E4%B8%8E%E6%8B%93%E6%89%91/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95%E4%BE%8B%E9%A2%98%E8%AF%A6%E8%A7%A3%E5%92%8C%E4%B9%A0%E9%A2%98%E6%B1%87%E7%BC%96%20%28%E9%99%88%E7%BB%B4%E6%A1%93%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/55198d67394d2479e7b3261a5aa4487346e20394/latex-editions/2027-01-02-D-chen-weihuan-workbook-c4-6c1dd42bfda7/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/55198d67394d2479e7b3261a5aa4487346e20394/latex-editions/2027-01-02-D-chen-weihuan-workbook-c4-6c1dd42bfda7/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/3abf7289b0e78a72fcd2552e62896368eebbd6ca/latex-editions/2027-01-02-D-chen-weihuan-workbook-c5-6c1dd42bfda7/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/3abf7289b0e78a72fcd2552e62896368eebbd6ca/latex-editions/2027-01-02-D-chen-weihuan-workbook-c5-6c1dd42bfda7/answers.pdf"
       }
     ]
   }
