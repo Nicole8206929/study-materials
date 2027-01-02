@@ -3348,6 +3348,16 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1506613dbd92c8ea97f3cd9f8fb465b99a777e63/latex-editions/2027-01-02-D-feng-liu-algebraic-number-theory-c7-applications-8f2157ce3b1d/answers.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1506613dbd92c8ea97f3cd9f8fb465b99a777e63/latex-editions/2027-01-02-D-feng-liu-algebraic-number-theory-c7-applications-8f2157ce3b1d/answers.pdf"
       }
+    ],
+    "bd-1aaa2c77ce86": [
+      {
+        "title": "聂灵沼、丁石孙《代数学引论》（第三版）",
+        "scope": "第零章现有 27 道习题及全部小问补解，含映射、Peano 运算、整数同余、乘性函数和 Möbius 反演。",
+        "sample": false,
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/84c55f2504a0ab5360c418a611d352389ae76577/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%8A%BD%E8%B1%A1%E4%BB%A3%E6%95%B0/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%BC%95%E8%AE%BA%2C%20%E7%AC%AC%E4%B8%89%E7%89%88%20%28%E8%81%82%E7%81%B5%E6%B2%BC%2C%20%E4%B8%81%E7%9F%B3%E5%AD%99%29%20%28Z-Library%29.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/bf890342ca73bf7f14253ee8cd271d3951fb0506/latex-editions/2027-01-02-D-nie-ding-introduction-algebra3-c0-sets-and-integers-69f3eaa2ea6b/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/bf890342ca73bf7f14253ee8cd271d3951fb0506/latex-editions/2027-01-02-D-nie-ding-introduction-algebra3-c0-sets-and-integers-69f3eaa2ea6b/answers.pdf"
+      }
     ]
   }
 }
