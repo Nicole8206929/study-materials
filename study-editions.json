@@ -2130,11 +2130,11 @@
       },
       {
         "title": "黄宣国《空间解析几何与微分几何》",
-        "scope": "累计核对 330 道编号题，局部曲面论续至例 9.35。复核三个基本形式、渐近网与主方向，给出 Laplace 变换失去正则性的反例。",
+        "scope": "累计核对 345 道编号题，局部曲面论续至例 9.50。新增测地线、极小曲面、等距和保角变形，并补椭球面脐点测地线的延续。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/4c60bf5e8817a501aa854ffc4923dd569e57a6f5/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E5%87%A0%E4%BD%95%E4%B8%8E%E6%8B%93%E6%89%91/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95/%E7%A9%BA%E9%97%B4%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E4%B8%8E%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95%28%E9%BB%84%E5%AE%A3%E5%9B%BD%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/05090e8650c5a5a3dca36696413fab4c89c91c79/latex-editions/2027-01-02-D-huang-xuanguo-space-diffgeo-c1-c9-example35-exams1-8-19bc04841f74/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/05090e8650c5a5a3dca36696413fab4c89c91c79/latex-editions/2027-01-02-D-huang-xuanguo-space-diffgeo-c1-c9-example35-exams1-8-19bc04841f74/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/53bbdde63594afe906ada320962128b9b675b194/latex-editions/2027-01-02-D-huang-xuanguo-space-diffgeo-c1-c9-example50-exams1-8-19bc04841f74/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/53bbdde63594afe906ada320962128b9b675b194/latex-editions/2027-01-02-D-huang-xuanguo-space-diffgeo-c1-c9-example50-exams1-8-19bc04841f74/answers.pdf"
       }
     ],
     "collection-cmc-series": [
