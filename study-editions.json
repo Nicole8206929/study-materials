@@ -3296,11 +3296,11 @@
     "upload-735649405": [
       {
         "title": "陈维桓《微分几何》（第 2 版）· 习题补解与校订",
-        "scope": "保留北京大学出版社第 2 版。核对卷首、绪论、第一章及第二章曲线论全章的 59 道习题和全部小问，附原解对应、补证与校订。",
+        "scope": "保留北京大学出版社第 2 版。核对卷首、绪论及前三章，曲线论和第一基本形式共 102 道习题及全部小问已核对。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/f8ec1ba36bf65903bb6f086eaf09d97d74208634/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E5%87%A0%E4%BD%95%E4%B8%8E%E6%8B%93%E6%89%91/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95%28%E7%AC%AC%E4%BA%8C%E7%89%88%29%20%28%E9%99%88%E7%BB%B4%E6%A1%93%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/9151731d9700d421b3495ed498eacc87a66d96bd/latex-editions/2027-01-02-D-chen-weihuan-diffgeo2-s28-af42f657a83f/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/9151731d9700d421b3495ed498eacc87a66d96bd/latex-editions/2027-01-02-D-chen-weihuan-diffgeo2-s28-af42f657a83f/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8dfe4d52d6f6ce966e506367c5a54c9fd32351c4/latex-editions/2027-01-02-D-chen-weihuan-diffgeo2-s36-af42f657a83f/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8dfe4d52d6f6ce966e506367c5a54c9fd32351c4/latex-editions/2027-01-02-D-chen-weihuan-diffgeo2-s36-af42f657a83f/answers.pdf"
       }
     ]
   }
