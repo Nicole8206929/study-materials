@@ -3388,6 +3388,16 @@
         "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/2567ca81d3f798c7e6287d69f697548e0c63e99e/latex-editions/2027-01-02-D-wang-xinmao-linear-algebra-2026-all-chapters-and-appendices-78068071397f/answers.pdf",
         "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/2567ca81d3f798c7e6287d69f697548e0c63e99e/latex-editions/2027-01-02-D-wang-xinmao-linear-algebra-2026-all-chapters-and-appendices-78068071397f/answers.pdf"
       }
+    ],
+    "bd-14888fda5f39": [
+      {
+        "title": "谢启鸿《复旦大学高等代数习题集》",
+        "scope": "§1.1 的 15 道题与两组明确小问已核对。复用 8 道完整同题原解，补充其余 7 道的边界、论证或验算。",
+        "sample": false,
+        "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ee725d2e479f62ae16f8cb9da58ad51906b0804c/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/%E4%B9%A0%E9%A2%98%E9%9B%86/%E5%A4%8D%E6%97%A6%E5%A4%A7%E5%AD%A6%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0%E4%B9%A0%E9%A2%98%E9%9B%86.pdf",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e807d01525db12f4fc74e409e8a75e90ee08d482/latex-editions/2027-01-02-D-xie-qihong-fudan-problems-weekly-2014-spring-62a5efcd592d/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e807d01525db12f4fc74e409e8a75e90ee08d482/latex-editions/2027-01-02-D-xie-qihong-fudan-problems-weekly-2014-spring-62a5efcd592d/answers.pdf"
+      }
     ]
   }
 }
