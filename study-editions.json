@@ -3352,11 +3352,11 @@
     "bd-1aaa2c77ce86": [
       {
         "title": "聂灵沼、丁石孙《代数学引论》（第三版）",
-        "scope": "累计补齐第零、第一章 72 道编号习题与全部小问，新增群、子群、商群、环、理想、素域和华罗庚恒等式。",
+        "scope": "累计补齐第零至第二章 129 道编号习题及全部小问；第二章补群作用、Sylow 子群、可解群与自同构，并校注四元数展示题。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/84c55f2504a0ab5360c418a611d352389ae76577/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%8A%BD%E8%B1%A1%E4%BB%A3%E6%95%B0/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%BC%95%E8%AE%BA%2C%20%E7%AC%AC%E4%B8%89%E7%89%88%20%28%E8%81%82%E7%81%B5%E6%B2%BC%2C%20%E4%B8%81%E7%9F%B3%E5%AD%99%29%20%28Z-Library%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e0588ead3c0d46ae01efa37a491808adf0c60284/latex-editions/2027-01-02-D-nie-ding-introduction-algebra3-c1-algebraic-structures-69f3eaa2ea6b/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e0588ead3c0d46ae01efa37a491808adf0c60284/latex-editions/2027-01-02-D-nie-ding-introduction-algebra3-c1-algebraic-structures-69f3eaa2ea6b/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/06c853efc73fc7d6d9c28f785caa5616b1c49733/latex-editions/2027-01-02-D-nie-ding-introduction-algebra3-c2-groups-69f3eaa2ea6b/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/06c853efc73fc7d6d9c28f785caa5616b1c49733/latex-editions/2027-01-02-D-nie-ding-introduction-algebra3-c2-groups-69f3eaa2ea6b/answers.pdf"
       }
     ]
   }
