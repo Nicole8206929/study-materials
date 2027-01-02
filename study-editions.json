@@ -3392,11 +3392,11 @@
     "bd-14888fda5f39": [
       {
         "title": "谢启鸿《复旦大学高等代数习题集》",
-        "scope": "累计核对 42 道题，复用 27 道完整原解，增补或校订 15 道。2015 年春 14 题的各小问均已核对。",
+        "scope": "累计核对 74 道题，复用 46 道完整原解，增补或校订 28 道。新增 2015 年秋、2016 年春两组共 32 道及相应小问，包括节末所要求的复数域版本。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/ee725d2e479f62ae16f8cb9da58ad51906b0804c/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/%E4%B9%A0%E9%A2%98%E9%9B%86/%E5%A4%8D%E6%97%A6%E5%A4%A7%E5%AD%A6%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0%E4%B9%A0%E9%A2%98%E9%9B%86.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/cf7eb7c6c5a740de39ed11f679bb070b5b688ccd/latex-editions/2027-01-02-D-xie-qihong-fudan-problems-weekly-through-2015-spring-62a5efcd592d/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/cf7eb7c6c5a740de39ed11f679bb070b5b688ccd/latex-editions/2027-01-02-D-xie-qihong-fudan-problems-weekly-through-2015-spring-62a5efcd592d/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/541963a63f0b0950bae65ec47ec06a77e5f3f329/latex-editions/2027-01-02-D-xie-qihong-fudan-problems-weekly-through-2016-spring-62a5efcd592d/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/541963a63f0b0950bae65ec47ec06a77e5f3f329/latex-editions/2027-01-02-D-xie-qihong-fudan-problems-weekly-through-2016-spring-62a5efcd592d/answers.pdf"
       }
     ]
   }
