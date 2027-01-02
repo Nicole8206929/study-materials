@@ -3382,11 +3382,11 @@
     "bd-8004963b42d0": [
       {
         "title": "王新茂《线性代数讲义》",
-        "scope": "累计核对 409 道编号习题，408 道全解。§8.5 的 13 道及所有小问已核验，保留 8.4.10(2) 的一般复数域待补。",
+        "scope": "累计核对 427 道编号习题，426 道全解。第八章直和、补空间、直积与商空间的 18 道及所有小问已核验。8.4.10(2) 一般复数域待补。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/7056c9a8ab96cc0a14ba7a325f5e86fa8ddd8df0/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/%E6%8F%90%E9%AB%98%E7%AF%87/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E8%AE%B2%E4%B9%89%EF%BC%88%E7%8E%8B%E6%96%B0%E8%8C%8226%E5%B9%B4%EF%BC%89%20.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1d0b2c351eb7611b8aa52cb7ce4803163e6c0b5b/latex-editions/2027-01-02-D-wang-xinmao-linear-algebra-2026-c1-c7-and-space-sums-78068071397f/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1d0b2c351eb7611b8aa52cb7ce4803163e6c0b5b/latex-editions/2027-01-02-D-wang-xinmao-linear-algebra-2026-c1-c7-and-space-sums-78068071397f/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/350815d50ffadac269db181e85d9ad51f875bbe4/latex-editions/2027-01-02-D-wang-xinmao-linear-algebra-2026-c1-c7-and-c8-78068071397f/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/350815d50ffadac269db181e85d9ad51f875bbe4/latex-editions/2027-01-02-D-wang-xinmao-linear-algebra-2026-c1-c7-and-c8-78068071397f/answers.pdf"
       }
     ]
   }
