@@ -3342,11 +3342,11 @@
     "bd-445fcf0b797b": [
       {
         "title": "冯克勤、刘凤梅《代数数论简明讲义》",
-        "scope": "累计 113 道编号题及全部小问。本批补理想范、合同方程、二次型和素理想在二次域、分圆域及一般数域中的分解。",
+        "scope": "累计 122 道编号题及全部小问。本批补理想类群与类数，核对实二次、虚二次及分圆域的类数计算。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/8b4e5c6b08af4c2352632b9d8a786aa0d4bae629/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/%E5%86%AF%E5%85%8B%E5%8B%A4%20%3D%20%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA%E7%AE%80%E6%98%8E%E8%AE%B2%E4%B9%89.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e1f8f8d5dcc32c306e29875ae0ede9bf0b9a39d6/latex-editions/2027-01-02-D-feng-liu-algebraic-number-theory-c4-prime-ideal-factorization-8f2157ce3b1d/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e1f8f8d5dcc32c306e29875ae0ede9bf0b9a39d6/latex-editions/2027-01-02-D-feng-liu-algebraic-number-theory-c4-prime-ideal-factorization-8f2157ce3b1d/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4b6df9165168facb03927364b4daa876e7ac102f/latex-editions/2027-01-02-D-feng-liu-algebraic-number-theory-c5-class-groups-8f2157ce3b1d/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4b6df9165168facb03927364b4daa876e7ac102f/latex-editions/2027-01-02-D-feng-liu-algebraic-number-theory-c5-class-groups-8f2157ce3b1d/answers.pdf"
       }
     ]
   }
