@@ -2130,11 +2130,11 @@
       },
       {
         "title": "黄宣国《空间解析几何与微分几何》",
-        "scope": "2003 年版前五章核至印刷第 154 页，累计核对 126 道例题，补齐射影平面的调和、配极与变动三角形。",
+        "scope": "前五章及空间解析几何试卷一至三累计核对 173 道编号题。前两卷各有一处旋转轴或直线条件待核，已给照录判定及可证的条件解。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/4c60bf5e8817a501aa854ffc4923dd569e57a6f5/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E5%87%A0%E4%BD%95%E4%B8%8E%E6%8B%93%E6%89%91/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95/%E7%A9%BA%E9%97%B4%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E4%B8%8E%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95%28%E9%BB%84%E5%AE%A3%E5%9B%BD%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/62a55809e99f316a47340548dc11085508e0fbfe/latex-editions/2027-01-02-D-huang-xuanguo-space-diffgeo-c1-c5-19bc04841f74/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/62a55809e99f316a47340548dc11085508e0fbfe/latex-editions/2027-01-02-D-huang-xuanguo-space-diffgeo-c1-c5-19bc04841f74/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/8fd4a8fb8806b816ae84f35b72bd255c27d7cfda/latex-editions/2027-01-02-D-huang-xuanguo-space-diffgeo-c1-c5-exams1-3-19bc04841f74/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/8fd4a8fb8806b816ae84f35b72bd255c27d7cfda/latex-editions/2027-01-02-D-huang-xuanguo-space-diffgeo-c1-c5-exams1-3-19bc04841f74/answers.pdf"
       }
     ],
     "collection-cmc-series": [
