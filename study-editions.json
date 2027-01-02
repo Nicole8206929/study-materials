@@ -3372,11 +3372,11 @@
     "upload-735644454": [
       {
         "title": "于品《群与 Galois 理论》",
-        "scope": "本讲义正文 31 道编号练习及全部小问已核。第七章补解正规扩张、完美域、整闭性和一个六次式的 Galois 群。",
+        "scope": "正文 31 道练习，第一次作业 A、B 两组 17 道及不提交练习 23 道，共 71 道及各小问。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/2deaf74e6d8420e830409f13b49dbf63c6ef8c52/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%8A%BD%E8%B1%A1%E4%BB%A3%E6%95%B0/Galois2023%281%29%20%281%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/6b0baabaafd0c54df117b65a4d189014cbce2767/latex-editions/2027-01-02-D-yu-pin-groups-galois-c1-c7-numbered-exercises-c7ef63ca3d1f/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/6b0baabaafd0c54df117b65a4d189014cbce2767/latex-editions/2027-01-02-D-yu-pin-groups-galois-c1-c7-numbered-exercises-c7ef63ca3d1f/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/7102a786cf3965ba3030b59e0d36a076e7fe3780/latex-editions/2027-01-02-D-yu-pin-groups-galois-c1-c7-and-assignment-one-c7ef63ca3d1f/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/7102a786cf3965ba3030b59e0d36a076e7fe3780/latex-editions/2027-01-02-D-yu-pin-groups-galois-c1-c7-and-assignment-one-c7ef63ca3d1f/answers.pdf"
       }
     ]
   }
