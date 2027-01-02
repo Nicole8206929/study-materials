@@ -3372,11 +3372,11 @@
     "upload-735644454": [
       {
         "title": "于品《群与 Galois 理论》",
-        "scope": "累计 194 道编号练习及作业题。第五次作业 26 道分组题和 12 道不提交练习，附局部化交换图、Pell 方程通解和理想性质证明。",
+        "scope": "累计 217 道编号练习及作业题。第六次作业 13 道分组题和 10 道不提交练习，补齐非主理想、分圆多项式、模正合列与五引理的全部小问。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/2deaf74e6d8420e830409f13b49dbf63c6ef8c52/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%8A%BD%E8%B1%A1%E4%BB%A3%E6%95%B0/Galois2023%281%29%20%281%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/eb0eaaa53c9a0ebaa70537713ef1336554d6ee0e/latex-editions/2027-01-02-D-yu-pin-groups-galois-c1-c7-and-assignments-one-five-c7ef63ca3d1f/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/eb0eaaa53c9a0ebaa70537713ef1336554d6ee0e/latex-editions/2027-01-02-D-yu-pin-groups-galois-c1-c7-and-assignments-one-five-c7ef63ca3d1f/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/4f6de21b79c0a4a60c3a973c4919eee91152eecd/latex-editions/2027-01-02-D-yu-pin-groups-galois-c1-c7-and-assignments-one-six-c7ef63ca3d1f/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/4f6de21b79c0a4a60c3a973c4919eee91152eecd/latex-editions/2027-01-02-D-yu-pin-groups-galois-c1-c7-and-assignments-one-six-c7ef63ca3d1f/answers.pdf"
       }
     ]
   }
