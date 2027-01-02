@@ -3352,11 +3352,11 @@
     "bd-1aaa2c77ce86": [
       {
         "title": "聂灵沼、丁石孙《代数学引论》（第三版）",
-        "scope": "累计补齐第零至第八章 380 道编号习题与全部小问。第八章核对自同构与不动域、分圆子域、根式可解、有限域加法扩张及原题第 39 题的群。",
+        "scope": "原书全卷 370 页核对完毕，累计补齐十章 401 道编号习题及全部小问。本批新增对偶空间、张量积、外代数与互补次数配对。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/84c55f2504a0ab5360c418a611d352389ae76577/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E6%8A%BD%E8%B1%A1%E4%BB%A3%E6%95%B0/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%BC%95%E8%AE%BA%2C%20%E7%AC%AC%E4%B8%89%E7%89%88%20%28%E8%81%82%E7%81%B5%E6%B2%BC%2C%20%E4%B8%81%E7%9F%B3%E5%AD%99%29%20%28Z-Library%29.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/716e2125c4d59419c3aae07f9e27941c1f2db6c3/latex-editions/2027-01-02-D-nie-ding-introduction-algebra3-c8-galois-theory-69f3eaa2ea6b/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/716e2125c4d59419c3aae07f9e27941c1f2db6c3/latex-editions/2027-01-02-D-nie-ding-introduction-algebra3-c8-galois-theory-69f3eaa2ea6b/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a543fdae0dd19f363bab450bd8f608ac4a179e8a/latex-editions/2027-01-02-D-nie-ding-introduction-algebra3-c9-multilinear-and-index-69f3eaa2ea6b/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a543fdae0dd19f363bab450bd8f608ac4a179e8a/latex-editions/2027-01-02-D-nie-ding-introduction-algebra3-c9-multilinear-and-index-69f3eaa2ea6b/answers.pdf"
       }
     ]
   }
