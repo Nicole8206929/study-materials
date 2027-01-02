@@ -3402,11 +3402,11 @@
     "collection-xieqihong": [
       {
         "title": "谢启鸿、姚慕生、吴泉水《高等代数学（第四版）》",
-        "scope": "保留第四版中文原书。第一章 §§1.1–1.7 和复习题一共 63 题及各小问已核校，收录同版出版社原解及缺项补证。",
+        "scope": "保留第四版中文原书。第一章和第二章共 163 题及各小问已核校，收录同版出版社原解及缺项补证。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/7fc8fff8004d511ab2c815f27961948c0edc8869/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0%E5%AD%A6_%E7%AC%AC4%E7%89%88_%E8%B0%A2%E5%90%AF%E9%B8%BF.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/37e5cb8c814e30f2deebb77a75adf23433e3f251/latex-editions/2027-01-02-D-xie-qihong-advanced-algebra-fourth-determinant-chapter-d02e23607db1/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/37e5cb8c814e30f2deebb77a75adf23433e3f251/latex-editions/2027-01-02-D-xie-qihong-advanced-algebra-fourth-determinant-chapter-d02e23607db1/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/46e31a5edf1921281cd4b7ad8b90c8d88e06b1b8/latex-editions/2027-01-02-D-xie-qihong-advanced-algebra-fourth-determinant-and-matrix-chapters-d02e23607db1/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/46e31a5edf1921281cd4b7ad8b90c8d88e06b1b8/latex-editions/2027-01-02-D-xie-qihong-advanced-algebra-fourth-determinant-and-matrix-chapters-d02e23607db1/answers.pdf"
       }
     ]
   }
