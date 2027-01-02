@@ -3047,11 +3047,11 @@
       {
         "title": "《算法竞赛进阶指南》· 随机数据生成与对拍、附录",
         "sample": false,
-        "scope": "卷首、全书目录与正文至 0x72，含两份附录及封底。中文重排 388 页，题解 350 页，合订 886 页。累计已核 205 个例题实现（含同题不同解法），另补 Intervals 贪心解法，另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 128 道练习按注明条件讨论（0x6B 第 3、4 题仅列假设模型），待核同版完整题面。二分图部分输入约定与共线情形、完全图约定及格值范围待核。0x72 另解三类树图构造。附录 330 项已核，光盘题面和部分署名字形待核。",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/e87b5cd69d742641a6bfbca176f1017def592fec/latex-editions/2026-12-29-algo-guide-appendix/edition.pdf",
-        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/e87b5cd69d742641a6bfbca176f1017def592fec/latex-editions/2026-12-29-algo-guide-appendix/edition.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/e87b5cd69d742641a6bfbca176f1017def592fec/latex-editions/2026-12-29-algo-guide-appendix/answers.pdf",
-        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/e87b5cd69d742641a6bfbca176f1017def592fec/latex-editions/2026-12-29-algo-guide-appendix/original-and-edition.pdf"
+        "scope": "卷首、全书目录与正文至 0x72，含两份附录及封底。中文重排 388 页，题解 350 页，合订 886 页。累计已核 205 个例题实现（含同题不同解法），另补 Intervals 贪心解法，另核三道入门题及两道思考题共四问，0x33 高次同余方程未收录，剪纸单格开局按注明约定。0x3B 清单缺一项，第 6 题仅索引。共 128 道练习按注明条件讨论（0x6B 第 3、4 题仅列假设模型），待核同版完整题面。已核 POJ1966、3422、3565、3621 官方题面与代码，二分图其他输入约定待核。0x72 另解三类树图构造。附录 330 项已核，光盘题面和部分署名字形待核。",
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/a3391fe2f3863640fd67f8a606e59190bc60aa00/latex-editions/2027-01-02-algo-guide-official-graph-conditions/edition.pdf",
+        "pdf": "https://github.com/Nicole8206929/study-materials-originals/raw/a3391fe2f3863640fd67f8a606e59190bc60aa00/latex-editions/2027-01-02-algo-guide-official-graph-conditions/edition.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/a3391fe2f3863640fd67f8a606e59190bc60aa00/latex-editions/2027-01-02-algo-guide-official-graph-conditions/answers.pdf",
+        "combined": "https://github.com/Nicole8206929/study-materials-originals/raw/a3391fe2f3863640fd67f8a606e59190bc60aa00/latex-editions/2027-01-02-algo-guide-official-graph-conditions/original-and-edition.pdf"
       }
     ],
     "upload-735644735": [
