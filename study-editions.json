@@ -3342,11 +3342,11 @@
     "bd-445fcf0b797b": [
       {
         "title": "冯克勤、刘凤梅《代数数论简明讲义》",
-        "scope": "累计 158 道编号题及全部小问。本批补 p 进展开、完备域、Hensel、局部平方根、Hilbert 符号和局部—整体判据。",
+        "scope": "覆盖现存 176 页，累计补齐 189 道原有编号题及全部小问。第七章原件末尾一条定理缺续页，保留待补。",
         "sample": false,
         "original": "https://github.com/Nicole8206929/study-materials-originals/raw/8b4e5c6b08af4c2352632b9d8a786aa0d4bae629/%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6/%E9%AB%98%E5%B9%B4%E7%BA%A7%E8%AF%BE%E7%A8%8B/%E9%AB%98%E5%B9%B4%E7%BA%A7%E4%BB%A3%E6%95%B0%E5%AD%A6/%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA/%E5%86%AF%E5%85%8B%E5%8B%A4%20%3D%20%E4%BB%A3%E6%95%B0%E6%95%B0%E8%AE%BA%E7%AE%80%E6%98%8E%E8%AE%B2%E4%B9%89.pdf",
-        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/d412b1a2b7207be8bc25b2e02f479f7019eb7ac0/latex-editions/2027-01-02-D-feng-liu-algebraic-number-theory-c6-p-adic-fields-8f2157ce3b1d/answers.pdf",
-        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/d412b1a2b7207be8bc25b2e02f479f7019eb7ac0/latex-editions/2027-01-02-D-feng-liu-algebraic-number-theory-c6-p-adic-fields-8f2157ce3b1d/answers.pdf"
+        "preview": "https://github.com/Nicole8206929/study-materials-originals/blob/1506613dbd92c8ea97f3cd9f8fb465b99a777e63/latex-editions/2027-01-02-D-feng-liu-algebraic-number-theory-c7-applications-8f2157ce3b1d/answers.pdf",
+        "answers": "https://github.com/Nicole8206929/study-materials-originals/raw/1506613dbd92c8ea97f3cd9f8fb465b99a777e63/latex-editions/2027-01-02-D-feng-liu-algebraic-number-theory-c7-applications-8f2157ce3b1d/answers.pdf"
       }
     ]
   }
